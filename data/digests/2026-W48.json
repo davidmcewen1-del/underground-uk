@@ -1,7 +1,8 @@
 {
  "label": "Week 48 · 27 Nov 2026",
  "playlists": {
-  "labels": "https://open.spotify.com/playlist/5t831q4KBkVWJitBiQO0oR"
+  "labels": "https://open.spotify.com/playlist/5t831q4KBkVWJitBiQO0oR",
+  "self-released": "https://open.spotify.com/playlist/4sgFXVTc5M1nTnwgJydJIV"
  },
  "releases": [
   {
@@ -429,7 +430,7 @@
    "release_date": "2026-11-27",
    "self_released": true,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/24zG7FpVgzTIdfgai7zcqM",
    "tags": [
     "alternative",
     "alternative indie rock",
@@ -454,7 +455,7 @@
    "release_date": "2026-11-27",
    "self_released": true,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7HEXeukxDBGORakilyJEUN",
    "tags": [
     "alternative",
     "grunge",
@@ -505,7 +506,7 @@
    "release_date": "2026-11-27",
    "self_released": true,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0AhtRCffo1rA3cTUP21NDP",
    "tags": [
     "alternative",
     "desert rock",
@@ -607,7 +608,7 @@
    "release_date": "2026-11-27",
    "self_released": true,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/00mG0Th8rjc9PMuVZ0Fw8n",
    "tags": [
     "alternative",
     "diy",
@@ -737,7 +738,7 @@
    "release_date": "2026-11-27",
    "self_released": true,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0V1TFvefp4bQvAtlvseQXd",
    "tags": [
     "ambient",
     "drone",
@@ -1573,7 +1574,7 @@
    "release_date": "2026-11-27",
    "self_released": true,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7jxmTaZ6KvNdkUVGWnMwT2",
    "tags": [
     "electronic",
     "140",
@@ -1839,7 +1840,7 @@
    "release_date": "2026-11-24",
    "self_released": true,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3gr0GyYEB90MJM7w32dyD7",
    "tags": [
     "house",
     "electronic"
@@ -2055,7 +2056,7 @@
    "release_date": "2026-11-15",
    "self_released": true,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0XFn4dEPWJ5sv7MIPglccc",
    "tags": [
     "happy hardcore",
     "electronic"
@@ -2077,7 +2078,7 @@
    "release_date": "2026-11-24",
    "self_released": true,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/599aiTlfRm8WLuAla3083j",
    "tags": [
     "happy hardcore",
     "electronic"
@@ -2656,7 +2657,7 @@
    "release_date": "2026-11-27",
    "self_released": true,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/54HKo3xsss8eMqt4UWAZM8",
    "tags": [
     "electronic",
     "experimental",
@@ -2901,7 +2902,7 @@
    "release_date": "2026-11-06",
    "self_released": true,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5004Dv4dnvNQvA7JPptxiq",
    "tags": [
     "emo",
     "screamo",
@@ -4168,7 +4169,7 @@
    "release_date": "2026-11-06",
    "self_released": true,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0T39udCvgPONAJtahySGOR",
    "tags": [
     "ambient",
     "electronic"
@@ -5624,7 +5625,7 @@
    "release_date": "2026-11-11",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0IejBDoBm0qudxuMuxQ1gE",
    "tags": [
     "ambient",
     "electronic"
@@ -5647,7 +5648,7 @@
    "release_date": "2026-11-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0uIktnuwgTsUQ2uf7TRyxq",
    "tags": [
     "tech house",
     "electronic"
@@ -5670,7 +5671,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6fUEvKRkZd9MaEw92K8hMs",
    "tags": [
     "trance",
     "electronic"
@@ -5722,7 +5723,7 @@
    "release_date": "2026-04-03",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3PUfmv0iYAusasG7j6zuiC",
    "tags": [
     "breaks",
     "uk garage",
@@ -5771,7 +5772,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2jMIgavdmluq83P3mNAQQS",
    "tags": [
     "progressive trance",
     "tech trance",
@@ -5844,7 +5845,7 @@
    "release_date": "2026-11-06",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5skr88lFRsc13RqFVl11FH",
    "tags": [
     "progressive breaks",
     "electronic"
@@ -5867,7 +5868,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3FyXxpumIi5pTuD6FYQQIw",
    "tags": [
     "trance",
     "electronic"
@@ -5890,7 +5891,7 @@
    "release_date": "2026-11-06",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7N1gk6U349Tf6QsWrNGJHj",
    "tags": [
     "experimental",
     "synth-pop",
@@ -5937,7 +5938,7 @@
    "release_date": "2026-07-03",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5lgaA3esy6OuG1HsvFy2Ps",
    "tags": [
     "tech house",
     "minimal techno",
@@ -6011,7 +6012,7 @@
    "release_date": "2026-03-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3VkP0xOljvyMn7Nce623Mj",
    "tags": [
     "drum n bass",
     "electronic"
@@ -6084,7 +6085,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6R4hMGoEtHcTIPiY4gfb83",
    "tags": [
     "techno",
     "ambient",
@@ -6161,7 +6162,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/79UbN9iSIM6cg58kAmnw7L",
    "tags": [
     "house",
     "indie rock",
@@ -6353,7 +6354,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0xToKb2oFZ0vqjHk31dB3a",
    "tags": [
     "dance",
     "electro swing",
@@ -6432,7 +6433,7 @@
    "release_date": "2026-09-18",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6di14tEch7EQ0jMglRwcf6",
    "tags": [
     "euro house",
     "synth-pop",
@@ -6458,7 +6459,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0H94BYKp6gF8m1exH66MeC",
    "tags": [
     "dubstep",
     "electronic"
@@ -6481,7 +6482,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0dQAdBM2ahseGsTkOeL0In",
    "tags": [
     "dubstep",
     "electronic"
@@ -6526,7 +6527,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/12LXLDtHC0AzCwBIiOQMED",
    "tags": [
     "electronic",
     "house",
@@ -6576,7 +6577,7 @@
    "release_date": "2026-11-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6ct7TtEK2tJy78z9d57PIL",
    "tags": [
     "drum n bass",
     "jungle",
@@ -6648,7 +6649,7 @@
    "release_date": "2026-11-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6FfPRPqwWnccnty0O3cfWA",
    "tags": [
     "house",
     "deep house",
@@ -6695,7 +6696,7 @@
    "release_date": "2026-11-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7xLC3QwdiW7fHpsvE0HI4K",
    "tags": [
     "dubstep",
     "techno",
@@ -6767,7 +6768,7 @@
    "release_date": "2026-11-25",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/1DoHJfzVuf1Aoo69WXW8Ff",
    "tags": [
     "trance",
     "electronic"
@@ -6813,7 +6814,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/1Bx68vt91VQbgRN0wOuqCO",
    "tags": [
     "drum & bass",
     "electronic",
@@ -6911,7 +6912,7 @@
    "release_date": "2026-02-06",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2j6B4HOsvs2iin6VsQ34i3",
    "tags": [
     "minimal techno",
     "electronic"
@@ -6934,7 +6935,7 @@
    "release_date": "2026-11-06",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6pB0CPnfW6ChkiaWVJHalI",
    "tags": [
     "house",
     "electronic"
@@ -6957,7 +6958,7 @@
    "release_date": "2026-11-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5XShOXPMhsFwxV3xojGXVj",
    "tags": [
     "vaporwave",
     "electronic"
@@ -7002,7 +7003,7 @@
    "release_date": "2026-11-19",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/54V1Zwtg25Su5tSaeRo4a6",
    "tags": [
     "deep house",
     "progressive house",
@@ -7202,7 +7203,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7wuVTRbKXlwR5uGH79tqq1",
    "tags": [
     "folk, world, & country"
    ],
@@ -7224,7 +7225,7 @@
    "release_date": "2026-11-06",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/54GhlKTx8CcmfEJPU7HKds",
    "tags": [
     "folk, world, & country"
    ],
@@ -7296,7 +7297,7 @@
    "release_date": "2026-10-23",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6HUAytnvjcdYb4jsq0naBE",
    "tags": [
     "folk",
     "folk, world, & country"
@@ -7369,7 +7370,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0xvN4tl3BJ4ajx79JZkRnd",
    "tags": [
     "celtic",
     "folk, world, & country"
@@ -7392,7 +7393,7 @@
    "release_date": "2026-05-10",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4lVUdI2n9wy6VGEwQQRrjn",
    "tags": [
     "gangsta",
     "trap",
@@ -7417,7 +7418,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5W6ek5kiJ8XQVystgsxq3z",
    "tags": [
     "boom bap",
     "hip hop"
@@ -7440,7 +7441,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2FO2Y8abEsCT10uLce2Thh",
    "tags": [
     "boom bap",
     "hardcore hip-hop",
@@ -7560,7 +7561,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5P2cRe7h2TLqtmVZNorBql",
    "tags": [
     "hip hop"
    ],
@@ -7582,7 +7583,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2XCSTHVFG50wCnWPnkerRh",
    "tags": [
     "cloud rap",
     "trap",
@@ -7629,7 +7630,7 @@
    "release_date": "2026-06-05",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/49q1HNNngQn7A798rHU8rp",
    "tags": [
     "hip hop"
    ],
@@ -7695,7 +7696,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6ifpfhW9Xq0PXQOLUrxQV9",
    "tags": [
     "soul",
     "contemporary jazz",
@@ -7722,7 +7723,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/46T2xKEcc1Z4T9ldan7Do1",
    "tags": [
     "avant-garde jazz",
     "prog rock",
@@ -7747,7 +7748,7 @@
    "release_date": "2026-11-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/46wFMRmxML4djePV25vKiW",
    "tags": [
     "fusion",
     "jazz"
@@ -7770,7 +7771,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4BVjUhRIwkj0PvQT0ayUkk",
    "tags": [
     "jazz",
     "blues",
@@ -7794,7 +7795,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3RrcvRfyo729yT2ypXQKKZ",
    "tags": [
     "contemporary jazz",
     "jazz"
@@ -7817,7 +7818,7 @@
    "release_date": "2026-02-14",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0G0v4dvdBEC4tgch3SnI9g",
    "tags": [
     "smooth jazz",
     "jazz"
@@ -7840,7 +7841,7 @@
    "release_date": "2026-06-05",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0dqLNntNSkqFh75FygLo9g",
    "tags": [
     "contemporary jazz",
     "contemporary r&b",
@@ -7911,7 +7912,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2e4U2ToTkimDJ7GCnjLoob",
    "tags": [
     "bossa nova",
     "afrobeat",
@@ -8083,7 +8084,7 @@
    "release_date": "2026-07-17",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5UpyajDE0Usce71FUXRyBG",
    "tags": [
     "vocal",
     "pop",
@@ -8107,7 +8108,7 @@
    "release_date": "2026-09-18",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4HAVc6YzBbuuyVizCEJ2Zy",
    "tags": [
     "indie pop",
     "pop"
@@ -8200,7 +8201,7 @@
    "release_date": "2026-04-15",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2SlPZaxbN6331jX3AQLOJR",
    "tags": [
     "contemporary r&b",
     "funk / soul",
@@ -8417,7 +8418,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/1oQuowVVRZ5kQOLbCSAA3t",
    "tags": [
     "roots reggae",
     "dub",
@@ -8441,7 +8442,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7rrbzuddetZldAglH7ogN3",
    "tags": [
     "roots reggae",
     "reggae"
@@ -8489,7 +8490,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0iSOSAUAblGCDEXg34CHfN",
    "tags": [
     "psychedelic rock",
     "rock"
@@ -8512,7 +8513,7 @@
    "release_date": "2026-10-23",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7k1WOQszzy4kXArNnFNkIx",
    "tags": [
     "psychedelic rock",
     "rock"
@@ -8535,7 +8536,7 @@
    "release_date": "2026-06-26",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3hDYPRI8eCLE4oVLA095rj",
    "tags": [
     "mod",
     "rock"
@@ -8558,7 +8559,7 @@
    "release_date": "2026-07-21",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2MHzDMPH3rjnkkxkBACqhN",
    "tags": [
     "punk",
     "hardcore",
@@ -8582,7 +8583,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/63PrhnUKpx8gco4nFfTPs1",
    "tags": [
     "comedy",
     "field recording",
@@ -8609,7 +8610,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4KphO9qw65luVeM3PabQxj",
    "tags": [
     "comedy",
     "field recording",
@@ -8660,7 +8661,7 @@
    "release_date": "2026-11-25",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4afUWQMtV0OC9UYGVOhJj8",
    "tags": [
     "folk rock",
     "post rock",
@@ -8686,7 +8687,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0OV2Oh9w52VScvy99guYWk",
    "tags": [
     "rock",
     "pop"
@@ -8754,7 +8755,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2AKNnewiklMkna3HbigH5X",
    "tags": [
     "heavy metal",
     "rock"
@@ -8777,7 +8778,7 @@
    "release_date": "2026-09-18",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7mphbyuaupKOmnyxbIguzh",
    "tags": [
     "hard rock",
     "punk",
@@ -8801,7 +8802,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3x9ECSGd0Jn6sqzrvLt30r",
    "tags": [
     "melodic death metal",
     "folk metal",
@@ -8848,7 +8849,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/10DBK44NlCwQzdEscS2awp",
    "tags": [
     "rock"
    ],
@@ -8892,7 +8893,7 @@
    "release_date": "2026-09-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6kRrVA0I6FPCakrFnKNDCg",
    "tags": [
     "indie rock",
     "rock"
@@ -8915,7 +8916,7 @@
    "release_date": "2026-11-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7niuX4gTqQ9bnkpzsn7gne",
    "tags": [
     "indie rock",
     "rock"
@@ -8938,7 +8939,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0QOGRzoPLPYNxE6LI2NG2P",
    "tags": [
     "alternative rock",
     "indie rock",
@@ -8962,7 +8963,7 @@
    "release_date": "2026-03-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/1vlG6WxFBSBLaoC4VdvLHt",
    "tags": [
     "dream pop",
     "shoegaze",
@@ -9013,7 +9014,7 @@
    "release_date": "2026-11-23",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2U7QFn86Katdo9KnvfuQaa",
    "tags": [
     "alternative rock",
     "pop rock",
@@ -9038,7 +9039,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0iDFck40nDfufM5k9Rp5Gv",
    "tags": [
     "post-punk",
     "rock"
@@ -9061,7 +9062,7 @@
    "release_date": "2026-10-12",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6Xp5yThU7EmjSKR1EX3B14",
    "tags": [
     "doom metal",
     "rock"
@@ -9200,7 +9201,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0DuVSODrn0cMAPygbi9QUp",
    "tags": [
     "space rock",
     "rock"
@@ -9246,7 +9247,7 @@
    "release_date": "2026-03-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0IWKV7UyGP1cpxS59wMEkI",
    "tags": [
     "post-punk",
     "rock"
@@ -9348,7 +9349,7 @@
    "release_date": "2026-08-21",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/1xFF1qWckVMgoijzVLcVZX",
    "tags": [
     "rock",
     "pop"
@@ -9371,7 +9372,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4CBGWqdfWqIKs8WvfjWn8z",
    "tags": [
     "indie rock",
     "alternative rock",
@@ -9440,7 +9441,7 @@
    "release_date": "2026-09-22",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7eH5mrjX4HBxUo7sIiYE7s",
    "tags": [
     "indie rock",
     "folk rock",
@@ -9491,7 +9492,7 @@
    "release_date": "2026-11-16",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3WMJy2muzcHPrbMjaBfJN2",
    "tags": [
     "alternative rock",
     "indie rock",
@@ -9515,7 +9516,7 @@
    "release_date": "2026-08-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7dbH6fseZa4IoN0XkBMrcz",
    "tags": [
     "acoustic",
     "rock",
@@ -9563,7 +9564,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/298Uneqi3Z69d32fjeQURN",
    "tags": [
     "black metal",
     "rock"
@@ -9609,7 +9610,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0XD4j3GXQYNFCrKTmM3pJF",
    "tags": [
     "indie rock",
     "rock"
@@ -9632,7 +9633,7 @@
    "release_date": "2026-05-22",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3W0KFjtlMFzcYSkAY82BCU",
    "tags": [
     "indie rock",
     "dream pop",
@@ -9657,7 +9658,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5SkMsEb4f3ZsptOXyisWIY",
    "tags": [
     "indie rock",
     "rock"
@@ -9703,7 +9704,7 @@
    "release_date": "2026-06-05",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2TFBs5iWa52Q3AKXnCzmPj",
    "tags": [
     "indie rock",
     "rock"
@@ -9799,7 +9800,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0e4wpjT6DTa91DTbVPCOpt",
    "tags": [
     "rock",
     "funk / soul"
@@ -9866,7 +9867,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3M75nxbaITHZkbTy9ocikn",
    "tags": [
     "punk",
     "hardcore",
@@ -9890,7 +9891,7 @@
    "release_date": "2026-06-19",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7lqipdqsF62da2b6dHvHd4",
    "tags": [
     "post-hardcore",
     "screamo",
@@ -9914,7 +9915,7 @@
    "release_date": "2026-07-31",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0UXOeAVoQU4X3HaJHbViBC",
    "tags": [
     "indie rock",
     "rock"
@@ -9937,7 +9938,7 @@
    "release_date": "2026-10-31",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/59q8r3d1szo1lbFbjoHiyy",
    "tags": [
     "post-punk",
     "goth rock",
@@ -9962,7 +9963,7 @@
    "release_date": "2026-11-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/71zrtu2fLI3QUCUJR4hjpF",
    "tags": [
     "death metal",
     "metalcore",
@@ -10011,7 +10012,7 @@
    "release_date": "2026-09-04",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4yTAyevhhRNUAY0BIsfuU7",
    "tags": [
     "alternative rock",
     "goth rock",
@@ -10037,7 +10038,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2jR3pofg0GEeOnfWWXNeVd",
    "tags": [
     "rock"
    ],
@@ -10175,7 +10176,7 @@
    "release_date": "2026-05-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/1e0UQDabJe4yBRzaCZNxDw",
    "tags": [
     "indie pop",
     "rock",
@@ -10199,7 +10200,7 @@
    "release_date": "2026-11-27",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4f8HCjXHmvW2HsnOixs78l",
    "tags": [
     "art rock",
     "indie rock",
@@ -10250,7 +10251,7 @@
    "release_date": "2026-11-06",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6gtQBX7bWXerTMZFamdc15",
    "tags": [
     "alternative rock",
     "indie rock",
@@ -10274,7 +10275,7 @@
    "release_date": "2026-11-20",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6T9TTkyVCQNCkJSTHwiNUz",
    "tags": [
     "garage rock",
     "rock"
@@ -10297,7 +10298,7 @@
    "release_date": "2026-10-30",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7IZS1QsJHWSInicdoWbgmU",
    "tags": [
     "punk",
     "indie rock",
@@ -10321,7 +10322,7 @@
    "release_date": "2026-11-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/6A90b0VR7z9eszGA743ot6",
    "tags": [
     "indie rock",
     "rock"
@@ -10344,7 +10345,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/11NhOuWANX94hihkFXzJAb",
    "tags": [
     "ska",
     "rock"
@@ -10389,7 +10390,7 @@
    "release_date": "2026-09-01",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/2fhItDBkfqjhLzDbK2Yt2I",
    "tags": [
     "melodic hardcore",
     "hardcore",
@@ -10413,7 +10414,7 @@
    "release_date": "2026-11-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/7wbtehj5zEAvLbFYl1dOZW",
    "tags": [
     "punk",
     "rock"
@@ -10508,7 +10509,7 @@
    "release_date": "2026-11-13",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/0apbd6r2Ovwskardm3gcDy",
    "tags": [
     "melodic death metal",
     "rock"
@@ -10531,7 +10532,7 @@
    "release_date": "2026-11-00",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3XBltEoNHM3cP2b6Ijlizw",
    "tags": [
     "indie rock",
     "rock"
@@ -10576,7 +10577,7 @@
    "release_date": "2026",
    "self_released": false,
    "source": "discogs",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3UqdlLZbXRyD0QAbjuPiDg",
    "tags": [
     "soundtrack",
     "video game music",
