@@ -1,30 +1,4 @@
 {
- "bc:1002768539": {
-  "artist": "Various Artists",
-  "artwork": "https://f4.bcbits.com/img/a2848482858_2.jpg",
-  "bandcamp_url": "https://warehouseprojectrecords.bandcamp.com/album/20-years-of-the-warehouse-project",
-  "city": "Manchester, UK",
-  "discogs_url": null,
-  "enriched": true,
-  "genre": "electronic",
-  "key": "bc:1002768539",
-  "label": "Warehouse Project Records",
-  "label_key": "bc:warehouseprojectrecords",
-  "label_url": "https://warehouseprojectrecords.bandcamp.com",
-  "release_date": "2026-12-11",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic",
-   "bass",
-   "breaks",
-   "garage",
-   "house",
-   "techno"
-  ],
-  "title": "20 Years of The Warehouse Project"
- },
  "bc:1048394961": {
   "artist": "Minor Conflict",
   "artwork": "https://f4.bcbits.com/img/a0205505054_2.jpg",
@@ -44,28 +18,6 @@
    "alternative"
   ],
   "title": "Residents",
-  "upcoming": true
- },
- "bc:1059165017": {
-  "artist": "Ben-Ur, Oxar Zero, nAX_Acid",
-  "artwork": "https://f4.bcbits.com/img/a3286511342_2.jpg",
-  "bandcamp_url": "https://aconitorecords.bandcamp.com/album/neptunes-landscapes-2",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:1059165017",
-  "label": "Aconito Records",
-  "label_key": "bc:aconitorecords",
-  "label_url": "https://aconitorecords.bandcamp.com",
-  "release_date": "2026-12-09",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Neptune's Landscapes",
   "upcoming": true
  },
  "bc:1125793021": {
@@ -235,6 +187,33 @@
   "title": "Dodeka - New Reveries",
   "upcoming": true
  },
+ "bc:1354595115": {
+  "artist": "NEIL LAR",
+  "artwork": "https://f4.bcbits.com/img/a3719710236_2.jpg",
+  "bandcamp_url": "https://clandestinerecords.bandcamp.com/album/the-140-tapes-vol-3",
+  "city": "Glasgow, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "alternative",
+  "key": "bc:1354595115",
+  "label": "Clan Destine Records",
+  "label_key": "bc:clandestinerecords",
+  "label_url": "https://clandestinerecords.bandcamp.com",
+  "release_date": "2027-01-23",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "140",
+   "140bpm",
+   "alternative",
+   "clan destine",
+   "clan destine records",
+   "clan destine traxx",
+   "dubstep"
+  ],
+  "title": "THE 140 TAPES VOL 3"
+ },
  "bc:1367912842": {
   "artist": "STOIC YOUTH",
   "artwork": "https://f4.bcbits.com/img/a0922966326_2.jpg",
@@ -284,6 +263,34 @@
   "title": "026_Bigchoc_Extrasensory",
   "upcoming": true
  },
+ "bc:1439613310": {
+  "artist": "Jamal (ft. LO!, Flaco & Adred)",
+  "artwork": "https://f4.bcbits.com/img/a3627217138_2.jpg",
+  "bandcamp_url": "https://dispatchrecordings.bandcamp.com/album/cold-harbour-ep",
+  "city": "Leeds, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": null,
+  "key": "bc:1439613310",
+  "label": "Dispatch Recordings",
+  "label_key": "bc:dispatchrecordings",
+  "label_url": "https://dispatchrecordings.bandcamp.com",
+  "release_date": "2026-12-18",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "adred",
+   "dispatch recordings",
+   "flaco",
+   "jamal",
+   "lo!",
+   "d&b",
+   "d'n'b",
+   "drum & bass"
+  ],
+  "title": "Cold Harbour EP"
+ },
  "bc:143966319": {
   "artist": "no name as of 2026",
   "artwork": "https://f4.bcbits.com/img/a1811367164_2.jpg",
@@ -305,31 +312,30 @@
   "title": "no nose as of 2027",
   "upcoming": true
  },
- "bc:1804361967": {
-  "artist": "Art Of Tones",
-  "artwork": "https://f4.bcbits.com/img/a1138361817_2.jpg",
-  "bandcamp_url": "https://art-of-tones.bandcamp.com/album/so-good",
-  "city": "Paris, France",
+ "bc:1445285941": {
+  "artist": "ZHERAV",
+  "artwork": "https://f4.bcbits.com/img/a0941769805_2.jpg",
+  "bandcamp_url": "https://zherav.bandcamp.com/album/tarim",
+  "city": "New Zealand",
   "discogs_url": null,
   "enriched": true,
-  "genre": "electronic",
-  "key": "bc:1804361967",
-  "label": "G.A.M.M. Enterprises",
-  "label_key": "bc:gammenterprises",
-  "label_url": "https://gammenterprises.bandcamp.com",
-  "release_date": "2026-12-11",
+  "genre": "world",
+  "key": "bc:1445285941",
+  "label": "Batov Records",
+  "label_key": "bc:batovrecords",
+  "label_url": "https://batovrecords.bandcamp.com",
+  "release_date": "2027-03-05",
   "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "electronic",
-   "funk",
-   "house",
-   "soul",
-   "disco",
-   "house"
+   "middle eastern",
+   "world",
+   "fusion",
+   "global-groove",
+   "psychedelic"
   ],
-  "title": "So Good"
+  "title": "TARIM"
  },
  "bc:1823371917": {
   "artist": "TRY2SMILE",
@@ -352,33 +358,26 @@
   "title": "LOVE",
   "upcoming": true
  },
- "bc:1860116296": {
-  "artist": "Various Artists",
-  "artwork": "https://f4.bcbits.com/img/a2519976876_2.jpg",
-  "bandcamp_url": "https://yamatairecords.bandcamp.com/album/5-years-of-yamatai-remixed",
-  "city": "Bristol, UK",
+ "bc:1859221019": {
+  "artist": "Mudd",
+  "artwork": "https://f4.bcbits.com/img/a0321297941_2.jpg",
+  "bandcamp_url": "https://mudd56.bandcamp.com/album/junto",
+  "city": "London, UK",
   "discogs_url": null,
   "enriched": true,
-  "genre": "electronic",
-  "key": "bc:1860116296",
-  "label": "Yamatai Records",
-  "label_key": "bc:yamatairecords",
-  "label_url": "https://yamatairecords.bandcamp.com",
-  "release_date": "2026-12-11",
+  "genre": "experimental",
+  "key": "bc:1859221019",
+  "label": "Claremont 56",
+  "label_key": "bc:claremont56",
+  "label_url": "https://claremont56.bandcamp.com",
+  "release_date": "2027-02-05",
   "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "drum & bass",
-   "electronic",
-   "dnb",
-   "dnbmusic",
-   "dnbnation",
-   "drum and bass",
-   "drum n bass",
-   "music"
+   "experimental"
   ],
-  "title": "5 Years Of Yamatai [Remixed]"
+  "title": "Junto"
  },
  "bc:1913138369": {
   "artist": "Slate",
@@ -506,34 +505,6 @@
   "title": "Beautifully out of Sync",
   "upcoming": true
  },
- "bc:2428612384": {
-  "artist": "Cave Sex",
-  "artwork": "https://f4.bcbits.com/img/a0145633292_2.jpg",
-  "bandcamp_url": "https://lavidaesunmus.bandcamp.com/album/ikonoklasme",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": true,
-  "genre": "punk",
-  "key": "bc:2428612384",
-  "label": "LA VIDA ES UN MUS DISCOS",
-  "label_key": "bc:lavidaesunmus",
-  "label_url": "https://lavidaesunmus.bandcamp.com",
-  "release_date": "2026-12-11",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "punk",
-   "ebm",
-   "hardcore punk",
-   "industrial",
-   "post-punk",
-   "postpunk",
-   "primative",
-   "singapore"
-  ],
-  "title": "Ikonoklasme"
- },
  "bc:2469280328": {
   "artist": "Classic Trucks",
   "artwork": "https://f4.bcbits.com/img/a0849036592_2.jpg",
@@ -554,6 +525,30 @@
   ],
   "title": "Eventually",
   "upcoming": true
+ },
+ "bc:2484522429": {
+  "artist": "Ghettofix Revolution, George Palmer",
+  "artwork": "https://f4.bcbits.com/img/a3315589204_2.jpg",
+  "bandcamp_url": "https://ghettofixrevolution.bandcamp.com/album/mr-babylon-lies-propaganda-riddim",
+  "city": "Norwich, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "reggae",
+  "key": "bc:2484522429",
+  "label": "Ghettofix Revolution Records",
+  "label_key": "bc:ghettofixrevolution",
+  "label_url": "https://ghettofixrevolution.bandcamp.com",
+  "release_date": "2026-12-24",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "dancehall",
+   "dub",
+   "reggae",
+   "roots"
+  ],
+  "title": "Mr Babylon (Lies & Propaganda Riddim)"
  },
  "bc:2568089174": {
   "artist": "Various Artists",
@@ -580,33 +575,6 @@
    "liquid dnb"
   ],
   "title": "DNB Essentials Vol. 2 (Mixed & Curated By Diode)"
- },
- "bc:2626064261": {
-  "artist": "Nostrum x Stormtrooper",
-  "artwork": "https://f4.bcbits.com/img/a2238728616_2.jpg",
-  "bandcamp_url": "https://ravemuzik.bandcamp.com/album/rave-muzik-093",
-  "city": "Glasgow, UK",
-  "discogs_url": null,
-  "enriched": true,
-  "genre": "electronic",
-  "key": "bc:2626064261",
-  "label": "Rave Muzik",
-  "label_key": "bc:ravemuzik",
-  "label_url": "https://ravemuzik.bandcamp.com",
-  "release_date": "2026-12-08",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "early hardcore",
-   "early rave",
-   "electronic",
-   "hard trance",
-   "oldskool rave",
-   "early rave",
-   "hardcore"
-  ],
-  "title": "Rave Muzik 093"
  },
  "bc:2662588928": {
   "artist": "TORMENTED",
@@ -651,26 +619,31 @@
   "title": "Do I See You There?",
   "upcoming": true
  },
- "bc:2800159199": {
-  "artist": "Canine",
-  "artwork": "https://f4.bcbits.com/img/a2944904679_2.jpg",
-  "bandcamp_url": "https://caninenoise.bandcamp.com/album/i-am-not-a-slow-machine-demos",
-  "city": "Manchester, UK",
+ "bc:2833589034": {
+  "artist": "Grinda",
+  "artwork": "https://f4.bcbits.com/img/a3227091344_2.jpg",
+  "bandcamp_url": "https://moceanrecords.bandcamp.com/album/mourning-dawn",
+  "city": "London, UK",
   "discogs_url": null,
-  "enriched": false,
-  "genre": "alternative",
-  "key": "bc:2800159199",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-08",
-  "self_released": true,
+  "enriched": true,
+  "genre": "electronic",
+  "key": "bc:2833589034",
+  "label": "M Ocean Records",
+  "label_key": "bc:moceanrecords",
+  "label_url": "https://moceanrecords.bandcamp.com",
+  "release_date": "2026-12-23",
+  "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "alternative"
+   "d&b",
+   "drum and bass",
+   "electronic",
+   "jungle",
+   "liquid drum & bass",
+   "pop"
   ],
-  "title": "I am not a slow machine! (demos)",
-  "upcoming": true
+  "title": "Mourning Dawn"
  },
  "bc:2836465494": {
   "artist": "niquo",
@@ -782,26 +755,33 @@
   "title": "Hinterland Home Recordings",
   "upcoming": true
  },
- "bc:311315113": {
-  "artist": "Winslow & T.R.A.C.",
-  "artwork": "https://f4.bcbits.com/img/a3333796325_2.jpg",
-  "bandcamp_url": "https://winslowxyz.bandcamp.com/album/see-through-distortions",
-  "city": "Glasgow, UK",
+ "bc:3119190849": {
+  "artist": "Masimba M. Hwati & Friends",
+  "artwork": "https://f4.bcbits.com/img/a1056348056_2.jpg",
+  "bandcamp_url": "https://collapsingdrums.bandcamp.com/album/the-afterlife-of-small-things",
+  "city": "Bristol, UK",
   "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:311315113",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-11",
-  "self_released": true,
+  "enriched": true,
+  "genre": "experimental",
+  "key": "bc:3119190849",
+  "label": "Collapsing Drums",
+  "label_key": "bc:collapsingdrums",
+  "label_url": "https://collapsingdrums.bandcamp.com",
+  "release_date": "2027-03-03",
+  "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "electronic"
+   "experimental",
+   "zimbabwean",
+   "ambient",
+   "avant-garde",
+   "chidzimbahwe",
+   "drone",
+   "electronic",
+   "post-punk"
   ],
-  "title": "See Through Distortions",
-  "upcoming": true
+  "title": "The Afterlife of Small Things"
  },
  "bc:3153834842": {
   "artist": "Ceitidh Mac",
@@ -888,6 +868,30 @@
   "title": "Walrws",
   "upcoming": true
  },
+ "bc:3270038547": {
+  "artist": "Banished Beats",
+  "artwork": "https://f4.bcbits.com/img/a2977480741_2.jpg",
+  "bandcamp_url": "https://banishedbeats.bandcamp.com/album/three-years-of-banished-beats",
+  "city": "Birmingham, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "electronic",
+  "key": "bc:3270038547",
+  "label": "Banished Beats",
+  "label_key": "bc:banishedbeats",
+  "label_url": "https://banishedbeats.bandcamp.com",
+  "release_date": "2027-01-29",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "drum & bass",
+   "electronic",
+   "banished beats",
+   "bass house"
+  ],
+  "title": "Three Years of Banished Beats"
+ },
  "bc:3289687945": {
   "artist": "Scheiß auf die Welt",
   "artwork": "https://f4.bcbits.com/img/a0808885266_2.jpg",
@@ -915,28 +919,31 @@
   ],
   "title": "Scheiß auf die Welt"
  },
- "bc:3306399413": {
-  "artist": "Various Artists",
-  "artwork": "https://f4.bcbits.com/img/a2867018623_2.jpg",
-  "bandcamp_url": "https://viperrecordings.bandcamp.com/album/annual-2027-sampler-2-viper-presents",
-  "city": "Liverpool, UK",
+ "bc:3348110678": {
+  "artist": "Jojo Gladdy & The Soul Proff All-Stars",
+  "artwork": "https://f4.bcbits.com/img/a1893370314_2.jpg",
+  "bandcamp_url": "https://shaolinsound.bandcamp.com/album/jojo-gladdy-the-soul-proff-all-stars-reggae-music-in-a-mighty-splash-limited-10-dubplate-vital-mix-records-pre-order",
+  "city": "Norwich, UK",
   "discogs_url": null,
   "enriched": true,
-  "genre": null,
-  "key": "bc:3306399413",
-  "label": "Viper Recordings",
-  "label_key": "bc:viperrecordings",
-  "label_url": "https://viperrecordings.bandcamp.com",
-  "release_date": "2026-12-11",
+  "genre": "reggae",
+  "key": "bc:3348110678",
+  "label": "Shaolin Records",
+  "label_key": "bc:shaolinsound",
+  "label_url": "https://shaolinsound.bandcamp.com",
+  "release_date": "2027-01-11",
   "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "drum & bass",
-   "dnb",
-   "dnbnation"
+   "dancehall",
+   "dub",
+   "reggae",
+   "rocksteady",
+   "roots",
+   "rubadub"
   ],
-  "title": "Annual 2027 Sampler 2 (Viper Presents)"
+  "title": "Jojo Gladdy & The Soul Proff All-Stars - Reggae Music In A Mighty Splash (Limited 10\" DUBPLATE) (Vital Mix Records) PRE-ORDER"
  },
  "bc:3378765344": {
   "artist": "Triplestack",
@@ -959,6 +966,29 @@
    "electronic"
   ],
   "title": "Hatch / The Box"
+ },
+ "bc:3386262226": {
+  "artist": "Sunsplit Stone",
+  "artwork": "https://f4.bcbits.com/img/a2576687327_2.jpg",
+  "bandcamp_url": "https://nosoapworld.bandcamp.com/album/stop-following-amber-light",
+  "city": "Glasgow, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "alternative",
+  "key": "bc:3386262226",
+  "label": "No Soap",
+  "label_key": "bc:nosoapworld",
+  "label_url": "https://nosoapworld.bandcamp.com",
+  "release_date": "2027-01-22",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "alternative",
+   "indepedent",
+   "slowcore"
+  ],
+  "title": "Stop Following Amber Light"
  },
  "bc:3390901225": {
   "artist": "Shed Seven",
@@ -1135,6 +1165,59 @@
   ],
   "title": "apocaliptic",
   "upcoming": true
+ },
+ "bc:3925077807": {
+  "artist": "Jiri Jiri",
+  "artwork": "https://f4.bcbits.com/img/a3178963454_2.jpg",
+  "bandcamp_url": "https://jirijiri.bandcamp.com/album/uno-due-brrr",
+  "city": "Berlin, Germany",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "electronic",
+  "key": "bc:3925077807",
+  "label": "Batov Records",
+  "label_key": "bc:batovrecords",
+  "label_url": "https://batovrecords.bandcamp.com",
+  "release_date": "2027-02-12",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic",
+   "balearic",
+   "disco",
+   "italio disco",
+   "slow jam"
+  ],
+  "title": "Uno Due Brrr"
+ },
+ "bc:4019434558": {
+  "artist": "KALI YUGA VARIOUS",
+  "artwork": "https://f4.bcbits.com/img/a1200058062_2.jpg",
+  "bandcamp_url": "https://clandestinerecords.bandcamp.com/album/kali-yuga-noiseinvocation",
+  "city": "Glasgow, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "alternative",
+  "key": "bc:4019434558",
+  "label": "Clan Destine Records",
+  "label_key": "bc:clandestinerecords",
+  "label_url": "https://clandestinerecords.bandcamp.com",
+  "release_date": "2027-01-23",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "alternative",
+   "clan destine",
+   "clan destine records",
+   "clan destine traxx",
+   "cut up noise",
+   "harsh noise",
+   "harsh noise wall",
+   "industrial"
+  ],
+  "title": "KALI YUGA - NOISEINVOCATION"
  },
  "bc:4116575920": {
   "artist": "Tube Alloys",
@@ -1336,30 +1419,72 @@
   "title": "Periphery Lives",
   "upcoming": true
  },
- "bc:965475548": {
-  "artist": "Peter Broderick",
-  "artwork": "https://f4.bcbits.com/img/a0644652239_2.jpg",
-  "bandcamp_url": "https://peterbroderick1.bandcamp.com/album/4-track-songs-remastered-20th-anniversary-edition",
+ "bc:728711039": {
+  "artist": "Feryanto",
+  "artwork": "https://f4.bcbits.com/img/a2568184853_2.jpg",
+  "bandcamp_url": "https://dougthomas.bandcamp.com/track/sylvan-126-ncj-011-2026",
   "city": "London, UK",
   "discogs_url": null,
   "enriched": true,
-  "genre": "alternative",
-  "key": "bc:965475548",
-  "label": "Erased Tapes",
-  "label_key": "bc:erasedtapes",
-  "label_url": "https://erasedtapes.bandcamp.com",
-  "release_date": "2026-12-11",
+  "genre": "classical",
+  "key": "bc:728711039",
+  "label": "NOOX",
+  "label_key": "bc:dougthomas",
+  "label_url": "https://dougthomas.bandcamp.com",
+  "release_date": "2027-09-25",
   "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "alternative",
+   "classical",
+   "ambient",
+   "avant-garde",
    "folk",
-   "contemporary",
-   "folk",
-   "singer-songwriter"
+   "jazz"
   ],
-  "title": "4 Track Songs (Remastered 20th Anniversary Edition)"
+  "title": "SYLVAN [126, NCJ 011] (2026)"
+ },
+ "bc:778930573": {
+  "artist": "Various Artists",
+  "artwork": "https://f4.bcbits.com/img/a2385383133_2.jpg",
+  "bandcamp_url": "https://dansudiscsuk.bandcamp.com/album/dansu-discs-best-of-2026",
+  "city": "Manchester, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": null,
+  "key": "bc:778930573",
+  "label": "Dansu Discs",
+  "label_key": "bc:dansudiscsuk",
+  "label_url": "https://dansudiscsuk.bandcamp.com",
+  "release_date": "2026-12-18",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "house",
+   "tech house",
+   "house music"
+  ],
+  "title": "Dansu Discs: Best Of 2026"
+ },
+ "bc:898181106": {
+  "artist": "Layne Fox",
+  "artwork": "https://f4.bcbits.com/img/a0928131276_2.jpg",
+  "bandcamp_url": "https://lengrecords.bandcamp.com/album/moving-pieces",
+  "city": "London, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": null,
+  "key": "bc:898181106",
+  "label": "Leng Records",
+  "label_key": "bc:lengrecords",
+  "label_url": "https://lengrecords.bandcamp.com",
+  "release_date": "2027-01-29",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "Moving Pieces"
  },
  "bc:96956172": {
   "artist": "Dharma Collective",
@@ -1383,6 +1508,30 @@
    "world music"
   ],
   "title": "Island Edits"
+ },
+ "bc:985147749": {
+  "artist": "Truesounds, George Palmer",
+  "artwork": "https://f4.bcbits.com/img/a0179922598_2.jpg",
+  "bandcamp_url": "https://ghettofixrevolution.bandcamp.com/album/get-up-natty-enemies-riddim",
+  "city": "Norwich, UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "reggae",
+  "key": "bc:985147749",
+  "label": "Ghettofix Revolution Records",
+  "label_key": "bc:ghettofixrevolution",
+  "label_url": "https://ghettofixrevolution.bandcamp.com",
+  "release_date": "2026-12-25",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "dancehall",
+   "dub",
+   "reggae",
+   "roots"
+  ],
+  "title": "Get Up Natty (Enemies Riddim)"
  },
  "dg:38892450": {
   "added": "2026-10-31",
@@ -1411,33 +1560,6 @@
   ],
   "title": "Dunedin"
  },
- "dg:39002855": {
-  "added": "2026-11-11",
-  "artist": "Discothèque Credits",
-  "artwork": "https://i.discogs.com/bpguF-H-sAOnVhSZNcjh5HBB2Rm6SGEALy8Q0crq29A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDAy/ODU1LTE3OTQ0MTY1/MzktMTU5OS5wbmc.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 4299316,
-  "discogs_url": "https://www.discogs.com/release/39002855-Discothèque-Credits-Forgiveness-Not-Permission-EP-5",
-  "enriched": true,
-  "genre": "electronic",
-  "have": 0,
-  "key": "dg:39002855",
-  "label": "Forgiveness Not Permission",
-  "label_key": "dg:4299316",
-  "release_date": "2026-12-08",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "disco",
-   "balearic",
-   "house",
-   "italo-disco",
-   "electronic"
-  ],
-  "title": "Forgiveness Not Permission EP 5"
- },
  "dg:39052241": {
   "added": "2026-11-16",
   "artist": "Night Wolf, Lois Powell",
@@ -1463,82 +1585,6 @@
    "folk, world, & country"
   ],
   "title": "Rainbow Bridge"
- },
- "dg:39062177": {
-  "added": "2026-11-17",
-  "artist": "DJ Tubby",
-  "artwork": "https://i.discogs.com/4vZYNbb59tR7rTyiABZbr4sDcYPzP4rJ6z9jXBcuPYQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDYy/MTc3LTE3OTQ5OTMw/MzUtOTkxMS5qcGVn.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 4553511,
-  "discogs_url": "https://www.discogs.com/release/39062177-DJ-Tubby-100-Dubplate",
-  "enriched": true,
-  "genre": "electronic",
-  "have": 0,
-  "key": "dg:39062177",
-  "label": "Positive Pressure",
-  "label_key": "dg:4553511",
-  "release_date": "2026-12-11",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "grime",
-   "dubstep",
-   "electronic"
-  ],
-  "title": "100% Dubplate"
- },
- "dg:39095874": {
-  "added": "2026-11-20",
-  "artist": "Rig Thrall",
-  "artwork": null,
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 4570089,
-  "discogs_url": "https://www.discogs.com/release/39095874-Rig-Thrall-Dead-Hype",
-  "enriched": true,
-  "genre": "electronic",
-  "have": 1,
-  "key": "dg:39095874",
-  "label": "Braintickle",
-  "label_key": "dg:4570089",
-  "release_date": "2026-12-09",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "techno",
-   "acid",
-   "idm",
-   "ambient",
-   "electronic"
-  ],
-  "title": "Dead Hype"
- },
- "dg:39110499": {
-  "added": "2026-11-21",
-  "artist": "Kerouac",
-  "artwork": "https://i.discogs.com/Aq6dEgCod0Vk70MdNusfy-fYxQB9caju6CEH0wu0u4k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTEw/NDk5LTE3OTUzMDM0/NTItMTUwOS5qcGVn.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 4682166,
-  "discogs_url": "https://www.discogs.com/release/39110499-Kerouac-Green-Drift-EP",
-  "enriched": true,
-  "genre": "electronic",
-  "have": 1,
-  "key": "dg:39110499",
-  "label": "Goodtunes Limited",
-  "label_key": "dg:4682166",
-  "release_date": "2026-12-12",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "tech house",
-   "electronic"
-  ],
-  "title": "Green Drift EP"
  },
  "dg:39142026": {
   "added": "2026-11-24",
@@ -1647,56 +1693,6 @@
   ],
   "title": "The Bricks 010"
  },
- "dg:39212904": {
-  "added": "2026-12-02",
-  "artist": "Xana",
-  "artwork": "https://i.discogs.com/hmn0taXVvcjedqZtX7cyuWG_3EXWqaKnEfN_yB4X1uw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjEy/OTA0LTE3OTYyMjE4/MTktNzAyMC5qcGVn.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 3679462,
-  "discogs_url": "https://www.discogs.com/release/39212904-Xana-One-More-Time",
-  "enriched": true,
-  "genre": "electronic",
-  "have": 0,
-  "key": "dg:39212904",
-  "label": "Dirty Kitchen Rave",
-  "label_key": "dg:3679462",
-  "release_date": "2026-12-09",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "breaks",
-   "breakbeat",
-   "electronic"
-  ],
-  "title": "One More Time"
- },
- "dg:39212964": {
-  "added": "2026-12-02",
-  "artist": "DexterBeat",
-  "artwork": "https://i.discogs.com/sxY0Koom3ivWYgBCBqiqS5sxe4SZh9wCvHuksRHtzts/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjEy/OTY0LTE3OTYyMjIx/MzktNjQzMi5qcGVn.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 3679462,
-  "discogs_url": "https://www.discogs.com/release/39212964-DexterBeat-Popes-Viper",
-  "enriched": true,
-  "genre": "electronic",
-  "have": 0,
-  "key": "dg:39212964",
-  "label": "Dirty Kitchen Rave",
-  "label_key": "dg:3679462",
-  "release_date": "2026-12-10",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "breaks",
-   "breakbeat",
-   "electronic"
-  ],
-  "title": "Popes Viper"
- },
  "dg:39212976": {
   "added": "2026-12-02",
   "artist": "NOIX",
@@ -1745,30 +1741,6 @@
    "electronic"
   ],
   "title": "Elektrolopithecus"
- },
- "dg:39213222": {
-  "added": "2026-12-02",
-  "artist": "Kid Ellipsis",
-  "artwork": "https://i.discogs.com/kM_CvBgpTWxDpACH19psmJKGvQWm9-CnZQq4_yt9xb4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjEz/MjIyLTE3OTYyMjQw/MzMtMjg2MC5qcGVn.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 3679462,
-  "discogs_url": "https://www.discogs.com/release/39213222-Kid-Ellipsis-Cruising-Round-the-Block",
-  "enriched": true,
-  "genre": "electronic",
-  "have": 0,
-  "key": "dg:39213222",
-  "label": "Dirty Kitchen Rave",
-  "label_key": "dg:3679462",
-  "release_date": "2026-12-08",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "dubstep",
-   "electronic"
-  ],
-  "title": "Cruising Round the Block"
  },
  "dg:39213240": {
   "added": "2026-12-02",
@@ -1819,73 +1791,52 @@
   ],
   "title": "The System / Hardcore Tricks"
  },
- "dg:39223593": {
-  "added": "2026-12-03",
-  "artist": "Evil Ed",
-  "artwork": "https://i.discogs.com/lyVKyUKHSMXi2kX5XHtJ3Pp2y01FlaCnFLTUJWQy3A0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjIz/NTkzLTE3OTYzMjA1/MjctNDg4OC5qcGVn.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 23190,
-  "discogs_url": "https://www.discogs.com/release/39223593-Evil-Ed-2-The-Enthusiast-II",
-  "enriched": true,
-  "genre": "hip-hop/rap",
-  "have": 0,
-  "key": "dg:39223593",
-  "label": "Hidden Identity Productions",
-  "label_key": "dg:23190",
-  "release_date": "2026-12-11",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "hip hop"
-  ],
-  "title": "The Enthusiast II"
- },
- "dg:39223728": {
-  "added": "2026-12-03",
-  "artist": "Evil Ed",
-  "artwork": "https://i.discogs.com/WCxwJKfI5qb0gudzbFRATzll7fH6Gw9ev1sdHZKJ4ag/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjIz/NzI4LTE3OTYzMjA2/MDYtMzk4OS5qcGVn.jpeg",
-  "bandcamp_url": null,
-  "city": "UK",
-  "discogs_label_id": 23190,
-  "discogs_url": "https://www.discogs.com/release/39223728-Evil-Ed-2-The-Enthusiast-II",
-  "enriched": true,
-  "genre": "hip-hop/rap",
-  "have": 0,
-  "key": "dg:39223728",
-  "label": "Hidden Identity Productions",
-  "label_key": "dg:23190",
-  "release_date": "2026-12-11",
-  "self_released": false,
-  "source": "discogs",
-  "spotify_url": null,
-  "tags": [
-   "hip hop"
-  ],
-  "title": "The Enthusiast II"
- },
- "dg:39223746": {
-  "added": "2026-12-03",
-  "artist": "Evil Ed",
+ "dg:39233070": {
+  "added": "2026-12-04",
+  "artist": "Jumpin Jack Frost",
   "artwork": null,
   "bandcamp_url": null,
   "city": "UK",
-  "discogs_label_id": 23190,
-  "discogs_url": "https://www.discogs.com/release/39223746-Evil-Ed-2-The-Enthusiast-II",
+  "discogs_label_id": 4809642,
+  "discogs_url": "https://www.discogs.com/release/39233070-Jumpin-Jack-Frost-Kunta-Kinte-Return-Of-The-Lion-Good-People",
   "enriched": true,
-  "genre": "hip-hop/rap",
-  "have": 0,
-  "key": "dg:39223746",
-  "label": "Hidden Identity Productions",
-  "label_key": "dg:23190",
-  "release_date": "2026-12-11",
+  "genre": "electronic",
+  "have": 1,
+  "key": "dg:39233070",
+  "label": "Frostworks",
+  "label_key": "dg:4809642",
+  "release_date": "2026-12-17",
   "self_released": false,
   "source": "discogs",
   "spotify_url": null,
   "tags": [
-   "hip hop"
+   "jungle",
+   "electronic"
   ],
-  "title": "The Enthusiast II"
+  "title": "Kunta Kinte Return Of The Lion / Good People"
+ },
+ "dg:39239973": {
+  "added": "2026-12-05",
+  "artist": "Manic, Rob Cain",
+  "artwork": "https://i.discogs.com/iiXGK6lTB3InzdnKIw9tPeMK1g0nkiVnKyNJWkoD61I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjM5/OTczLTE3OTY0NzI1/MjktMjI5Mi5qcGVn.jpeg",
+  "bandcamp_url": null,
+  "city": "UK",
+  "discogs_label_id": 3599092,
+  "discogs_url": "https://www.discogs.com/release/39239973-Manic-41-Rob-Cain-Start-To-Move",
+  "enriched": true,
+  "genre": "electronic",
+  "have": 1,
+  "key": "dg:39239973",
+  "label": "MANIC MUSIC",
+  "label_key": "dg:3599092",
+  "release_date": "2026-12-14",
+  "self_released": false,
+  "source": "discogs",
+  "spotify_url": null,
+  "tags": [
+   "hard house",
+   "electronic"
+  ],
+  "title": "Start To Move"
  }
 }
