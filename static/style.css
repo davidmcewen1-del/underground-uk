@@ -171,6 +171,33 @@ button.save[aria-pressed="true"] { color: var(--accent); border-color: var(--acc
 #pl-down[aria-pressed="true"] { border-color: var(--down); background: color-mix(in srgb, var(--down) 15%, var(--surface)); }
 #pl-frame iframe { display: block; width: 100%; border: 0; border-radius: 10px; }
 body.player-open { padding-bottom: 200px; }
+.pl-rel { font-size: 0.85rem; font-weight: 600; padding: 0 10px; white-space: nowrap; }
+.pl-btn:disabled { opacity: 0.4; cursor: default; }
+.au { max-width: 900px; margin: 0 auto; }
+.au[hidden] { display: none; }
+.au-row { display: flex; align-items: center; gap: 6px; }
+.au-main { min-width: 56px; font-size: 1.3rem; border-color: var(--accent); color: var(--accent); }
+.au-info { flex: 1; min-width: 0; padding-left: 6px; }
+.au-name { font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.au-seek-row { display: flex; align-items: center; gap: 8px; }
+.au-time { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 3.2em; }
+.au-time:last-child { text-align: right; }
+/* Position bar: a tall touch area with a thin track, filled up to where the music is. */
+#au-seek {
+  flex: 1; min-width: 0; height: 36px; margin: 0; background: transparent; cursor: pointer;
+  -webkit-appearance: none; appearance: none;
+}
+#au-seek::-webkit-slider-runnable-track {
+  height: 6px; border-radius: 3px;
+  background: linear-gradient(to right, var(--accent) var(--done, 0%), var(--line) var(--done, 0%));
+}
+#au-seek::-moz-range-track { height: 6px; border-radius: 3px; background: var(--line); }
+#au-seek::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--accent); }
+#au-seek::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 22px; height: 22px; margin-top: -8px; border-radius: 50%;
+  background: var(--accent); border: 2px solid var(--surface);
+}
+#au-seek::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--accent); border: 2px solid var(--surface); }
 .view { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
 .view button {
   min-height: 40px; padding: 0 14px; border: 0; background: var(--surface); color: var(--muted);

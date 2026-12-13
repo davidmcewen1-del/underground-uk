@@ -8,6 +8,9 @@
 //   GET  /saved  -> {"bc:somelabel": {"name": "...", "url": "...", "kind": "label", "at": "..."}, ...}
 //   POST /save   {"key": "bc:somelabel", "name": "...", "url": "https://...", "kind": "label" | "artist",
 //                 "save": true | false}
+//   GET  /tracks?ref=bc:album:123  -> {"tracks": [{"title", "artist", "duration", "url"}, ...]}
+//        No PIN needed. Looks up a Bandcamp release's audio links for the site's own player;
+//        Bandcamp's links expire after about a day, so they are fetched when you press play.
 
 export default {
   async fetch(request, env) {
@@ -21,6 +24,13 @@ export default {
       new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
 
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+
+    const url = new URL(request.url);
+    if (url.pathname === "/tracks" && request.method === "GET") {
+      try { return reply(await bandcampTracks(url.searchParams.get("ref"))); }
+      catch (e) { return reply({ error: String(e.message || e) }, 502); }
+    }
+
     if (!env.VOTE_KEY || request.headers.get("Authorization") !== `Bearer ${env.VOTE_KEY}`) {
       return reply({ error: "unauthorised" }, 401);
     }
@@ -80,3 +90,29 @@ export default {
     return reply({ error: "not found" }, 404);
   },
 };
+
+// Reads the track list from Bandcamp's own embedded player page for one release.
+async function bandcampTracks(ref) {
+  const m = /^bc:(album|track):(\d{1,15})$/.exec(ref || "");
+  if (!m) throw new Error("bad ref");
+  const res = await fetch(`https://bandcamp.com/EmbeddedPlayer/${m[1]}=${m[2]}/`, {
+    headers: { "User-Agent": "Mozilla/5.0 (compatible; underground-uk player)" },
+    cf: { cacheTtl: 3600, cacheEverything: true }, // links last about a day; keep them an hour
+  });
+  if (!res.ok) throw new Error("bandcamp " + res.status);
+  const found = /data-player-data="([^"]+)"/.exec(await res.text());
+  if (!found) throw new Error("no player data");
+  const data = JSON.parse(unescapeHtml(found[1]));
+  const tracks = (data.tracks || [])
+    .filter((t) => t.file && t.file["mp3-128"])
+    .map((t) => ({ title: t.title || "", artist: t.artist || "", duration: t.duration || 0, url: t.file["mp3-128"] }));
+  return { tracks };
+}
+
+function unescapeHtml(text) {
+  return text
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&");
+}
