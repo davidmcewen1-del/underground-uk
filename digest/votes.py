@@ -33,6 +33,24 @@ def sync(worker_url, vote_key, digests):
     return votes
 
 
+def sync_set(worker_url, vote_key):
+    """Your set crate (single tracks) from the Worker, kept in data/set.json."""
+    crate = load_json("set.json", {})
+    if not worker_url or not vote_key:
+        return crate
+    try:
+        crate = PoliteSession(0).get(worker_url.rstrip("/") + "/set",
+                                     headers={"Authorization": f"Bearer {vote_key}"}).json()
+    except Exception as exc:
+        log.warning("Set crate: could not reach the Worker (%s), using saved copy", exc)
+        return crate
+    if isinstance(crate, dict) and "error" not in crate:
+        save_json("set.json", crate)
+    else:
+        crate = load_json("set.json", {})
+    return crate
+
+
 def sync_saved(worker_url, vote_key):
     """Saved labels/artists from the Worker, kept in data/saved.json (also used if the Worker is down)."""
     saved = load_json("saved.json", {})

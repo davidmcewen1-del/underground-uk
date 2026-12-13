@@ -190,6 +190,7 @@ PLAYER = """<div id="player" class="player" hidden>
   <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
   <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
  </div>
@@ -244,7 +245,7 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
   <h1>{escape(cfg['digest']['title'])}</h1>
   <p class="sub">{escape(label)} · {len(releases)} new releases {what}</p>
  </div>
- <nav>{playlist}<a class="btn" href="{prefix}liked.html">👍 Liked</a><a class="btn" href="{prefix}mixes.html">Mixes</a><a class="btn" href="{prefix}backlog.html">Still to listen</a><a class="btn" href="{prefix}labels.html">Labels</a><a class="btn" href="{prefix}saved.html">My labels</a><a class="btn" href="{prefix}taste.html">My taste</a><a class="btn" href="{prefix}archive.html">Archive</a></nav>
+ <nav>{playlist}<a class="btn" href="{prefix}liked.html">👍 Liked</a><a class="btn" href="{prefix}mixes.html">Mixes</a><a class="btn" href="{prefix}set.html">Set crate</a><a class="btn" href="{prefix}backlog.html">Still to listen</a><a class="btn" href="{prefix}labels.html">Labels</a><a class="btn" href="{prefix}saved.html">My labels</a><a class="btn" href="{prefix}taste.html">My taste</a><a class="btn" href="{prefix}archive.html">Archive</a></nav>
 </header>
 <nav class="tabs" aria-label="Digest pages">{tabs}</nav>
 <nav class="jump" aria-label="Genres">{jump}</nav>
@@ -356,6 +357,30 @@ def tag_playlists(releases, min_size=3, limit=30):
             groups.setdefault(name, []).append(rel)
     names = sorted((n for n in groups if len(groups[n]) >= min_size), key=lambda n: (-len(groups[n]), n))[:limit]
     return {n: groups[n] for n in names}
+
+
+def set_page(cfg):
+    """The set crate: single tracks saved with + Set in the player. Built in the browser from
+    the vote server (live) and docs/set-data.json (tempo, key, price: filled in hourly)."""
+    body = f"""<header class="top">
+ <div>
+  <h1>Set crate</h1>
+  <p class="sub">Tracks saved with <strong>+ Set</strong> in the player. Tempo and key are worked out from the
+  Bandcamp audio at the next hourly update (estimates: check them in your DJ software). Tick ✓ when you've bought one.</p>
+ </div>
+ <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="liked.html">👍 Liked</a><a class="btn" href="mixes.html">Mixes</a></nav>
+</header>
+<section class="filters" aria-label="Sort and filter">
+ <label>Sort <select id="set-sort"><option value="added">Newest first</option><option value="bpm">BPM</option>
+  <option value="key">Key (Camelot)</option></select></label>
+ <label>Show <select id="set-show"><option value="">All</option><option value="tobuy">To buy</option>
+  <option value="bought">Bought</option></select></label>
+ <span id="set-total" class="status"></span>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres"><div id="set-list" class="set-list"></div></main>
+{PLAYER}"""
+    return _page("Set crate", body, "", cfg["votes"]["worker_url"])
 
 
 def liked_page(cfg, digests, all_votes):
@@ -585,6 +610,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "saved.html").write_text(saved_page(cfg, saved or {}, suggestions), encoding="utf-8")
     (DOCS / "backlog.html").write_text(backlog_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
+    (DOCS / "set.html").write_text(set_page(cfg), encoding="utf-8")
     (DOCS / "mixes.html").write_text(mixes_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "taste.html").write_text(taste_page(cfg, all_votes or {}, saved or {}, digests), encoding="utf-8")
     write_labels(cfg, load_json("labels.json", {}) if labels is None else labels, digests, saved or {}, all_votes or {})

@@ -14,7 +14,11 @@
   }
   let pin = store(true);
   let votedOn = () => {}; // set in the player section: a vote on the playing release moves on
-  let onPin = () => {}; // set further down: loads your votes once the PIN is known
+  let onPin = () => {};
+  const setItems = {};            // the set crate: id -> {title, artist, release, url, n, note, bought}
+  let registerCards = () => {};   // set in the player section
+  let paintSetButton = () => {};
+  let renderSet = null;           // set on the Set crate page // set further down: loads your votes once the PIN is known
 
   function say(text) { if (status) status.textContent = text; }
 
@@ -216,6 +220,8 @@
   function showFrame(ref, why) {
     audio.pause();
     box.hidden = true;
+    tracks = [];
+    paintSet();
     const embed = embedFor(ref);
     const frame = document.createElement("iframe");
     frame.src = embed.src;
@@ -238,6 +244,7 @@
     trackNo = n;
     const t = tracks[n];
     audio.src = t.url;
+    setTimeout(paintSet, 0);
     audio.play().catch(() => paintToggle());
     const artist = document.getElementById("pl-artist").textContent;
     document.getElementById("au-name").textContent = (tracks.length > 1 ? (n + 1) + "/" + tracks.length + " · " : "") +
@@ -265,9 +272,12 @@
     else loadTrack(trackNo - 1);
   }
 
+  let currentRef = "";
   function play(card) {
     if (!bar || !card) return;
     const ref = card.querySelector("button.play").dataset.player;
+    const startAt = Number(card.dataset.track || 0); // set crate entries start at their own track
+    currentRef = ref;
     const load = ++loading;
     if (current) current.classList.remove("playing");
     current = card;
@@ -300,7 +310,7 @@
         if (load !== loading) return;
         if (!data.tracks || !data.tracks.length) throw new Error("no tracks");
         tracks = data.tracks;
-        loadTrack(0);
+        loadTrack(Math.max(0, Math.min(startAt, tracks.length - 1)));
       })
       .catch((e) => { if (load === loading) showFrame(ref, "couldn't get the tracks (" + e.message + ")"); });
   }
@@ -329,10 +339,60 @@
     }
   }
 
-  playable.forEach((c) => c.querySelector("button.play").addEventListener("click", () => {
-    if (scope && !scope.contains(c)) scope = null; // a record outside the playlist: play on through the page
-    play(c);
-  }));
+  function hookPlay(c) {
+    c.querySelector("button.play").addEventListener("click", () => {
+      if (scope && !scope.contains(c)) scope = null; // a record outside the playlist: play on through the page
+      play(c);
+    });
+  }
+  playable.forEach(hookPlay);
+  // Cards made after the page loads (the set crate) join the player here.
+  registerCards = (list) => {
+    for (let i = playable.length - 1; i >= 0; i--) if (!playable[i].isConnected) playable.splice(i, 1);
+    list.forEach((c) => { playable.push(c); hookPlay(c); });
+  };
+
+  // --- + Set: save the track that's playing to the set crate ------------
+  function setId() { return currentRef + ":" + trackNo; }
+  function paintSet() {
+    const b = document.getElementById("pl-set");
+    if (!b) return;
+    b.hidden = !tracks.length || !currentRef.startsWith("bc:");
+    const inSet = Boolean(setItems[setId()]);
+    b.textContent = inSet ? "✓ In set" : "+ Set";
+    b.setAttribute("aria-pressed", String(inSet));
+  }
+  paintSetButton = paintSet;
+  async function toggleSet() {
+    if (!tracks.length || !current) return;
+    if (!worker) { say("The set crate isn't set up yet."); return; }
+    if (!pin && !(await askPin())) return;
+    const id = setId();
+    const t = tracks[trackNo];
+    try {
+      if (setItems[id]) {
+        await call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) });
+        delete setItems[id];
+        say("Taken out of your set crate");
+      } else {
+        const link = current.querySelector("a.btn.bc");
+        const artist = document.getElementById("pl-artist").textContent;
+        const r = await call("/set", { method: "POST", body: JSON.stringify({
+          id: id, title: t.title, artist: t.artist || artist,
+          release: current.dataset.release || document.getElementById("pl-title").textContent,
+          rkey: current.dataset.key || "", url: link ? link.href : (current.dataset.url || ""), n: trackNo }) });
+        setItems[id] = r.item;
+        say("Added to your set crate: " + t.title);
+      }
+      paintSet();
+      if (renderSet) renderSet();
+    } catch (e) {
+      if (e.message === "pin") { pin = null; say("PIN needed again — tap again to enter it."); }
+      else say("Couldn't change the set crate — has the vote server been updated?");
+    }
+  }
+  const setButton = document.getElementById("pl-set");
+  if (setButton) setButton.addEventListener("click", toggleSet);
   document.querySelectorAll("button.play-all").forEach((b) => b.addEventListener("click", (e) => {
     e.preventDefault(); // it sits in the section's heading: don't fold or unfold it
     e.stopPropagation();
@@ -401,6 +461,102 @@
       on("nexttrack", () => (tracks.length ? nextTrack() : step(1)));
       on("seekto", (d) => { if (tracks.length) audio.currentTime = d.seekTime; });
     }
+  }
+
+  // --- Set crate page ----------------------------------------------------
+  const setList = document.getElementById("set-list");
+  if (setList) {
+    let analysis = {};
+    const el = (tag, cls, text) => {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text !== undefined) e.textContent = text;
+      return e;
+    };
+    const camelotOrder = (c) => (c ? parseInt(c, 10) * 2 + (c.endsWith("B") ? 1 : 0) : 999);
+    const price = (s) => { const m = /([£€$])\s?([\d.]+)/.exec(s || ""); return m ? [m[1], Number(m[2])] : null; };
+    const save = (id, fields) => call("/set", { method: "POST", body: JSON.stringify(Object.assign({ id: id }, fields)) })
+      .then((r) => { setItems[id] = r.item; renderSet(); })
+      .catch(() => say("Couldn't save that — try again."));
+
+    renderSet = () => {
+      const sort = document.getElementById("set-sort").value;
+      const show = document.getElementById("set-show").value;
+      let ids = Object.keys(setItems);
+      const a = (id) => analysis[id] || {};
+      if (sort === "bpm") ids.sort((x, y) => (a(x).bpm || 999) - (a(y).bpm || 999));
+      else if (sort === "key") ids.sort((x, y) => camelotOrder(a(x).camelot) - camelotOrder(a(y).camelot) || (a(x).bpm || 0) - (a(y).bpm || 0));
+      else ids.sort((x, y) => (setItems[y].at || "").localeCompare(setItems[x].at || ""));
+      const toBuy = ids.filter((id) => !setItems[id].bought);
+      const sums = {};
+      toBuy.forEach((id) => { const p = price(a(id).digital); if (p) sums[p[0]] = (sums[p[0]] || 0) + p[1]; });
+      document.getElementById("set-total").textContent = ids.length + " tracks · " + toBuy.length + " to buy" +
+        (Object.keys(sums).length ? " · about " + Object.entries(sums).map(([c, v]) => c + v.toFixed(2)).join(" + ") + " digital" : "");
+      if (show === "tobuy") ids = toBuy;
+      if (show === "bought") ids = ids.filter((id) => setItems[id].bought);
+      setList.innerHTML = "";
+      if (!ids.length) {
+        setList.appendChild(el("p", "none", Object.keys(setItems).length ? "Nothing here with this filter."
+          : pin ? "Empty so far: play a Bandcamp record and tap + Set on the track you want."
+          : "Tap here to enter your PIN and see your set crate."));
+        if (!pin) setList.firstChild.addEventListener("click", () => askPin());
+      }
+      const made = [];
+      ids.forEach((id) => {
+        const item = setItems[id], info = a(id);
+        const ref = id.split(":").slice(0, 3).join(":");
+        const card = el("article", "card set-item");
+        card.dataset.key = item.rkey || "";
+        card.dataset.track = String(item.n || 0);
+        card.dataset.url = item.url || "";
+        card.dataset.release = item.release || "";
+        const body = el("div", "body");
+        body.appendChild(el("h3", "", item.title));
+        body.appendChild(el("p", "artist", item.artist));
+        body.appendChild(el("p", "meta", "from " + (item.release || "")));
+        body.appendChild(el("p", "dj", info.bpm ? Math.round(info.bpm) + " BPM · " + info.camelot + " (" + info.key + ")"
+          : "Tempo and key: at the next hourly update"));
+        const formats = [info.digital ? "Digital " + info.digital : ""].concat(info.formats || []).filter(Boolean);
+        if (formats.length) body.appendChild(el("p", "buy", formats.join(" · ")));
+        const links = el("div", "links");
+        const playBtn = el("button", "btn play", "▶ Play");
+        playBtn.type = "button";
+        playBtn.dataset.player = ref;
+        links.appendChild(playBtn);
+        if (item.url) {
+          const buy = el("a", "btn bc", item.bought ? "Bandcamp" : "Buy on Bandcamp");
+          buy.href = item.url; buy.target = "_blank"; buy.rel = "noopener";
+          links.appendChild(buy);
+        }
+        body.appendChild(links);
+        const row = el("div", "set-row");
+        const bought = el("label", "bought");
+        const tick = el("input");
+        tick.type = "checkbox";
+        tick.checked = Boolean(item.bought);
+        tick.addEventListener("change", () => save(id, { bought: tick.checked }));
+        bought.append(tick, " Bought");
+        const note = el("input", "note");
+        note.type = "text";
+        note.maxLength = 200;
+        note.placeholder = "Note, e.g. opener, into the dub";
+        note.value = item.note || "";
+        note.addEventListener("change", () => save(id, { note: note.value }));
+        const remove = el("button", "btn remove", "Remove");
+        remove.type = "button";
+        remove.addEventListener("click", () => call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) })
+          .then(() => { delete setItems[id]; renderSet(); paintSetButton(); }).catch(() => say("Couldn't remove that.")));
+        row.append(bought, note, remove);
+        body.appendChild(row);
+        card.appendChild(body);
+        setList.appendChild(card);
+        made.push(card);
+      });
+      registerCards(made);
+    };
+    ["set-sort", "set-show"].forEach((x) => document.getElementById(x).addEventListener("change", renderSet));
+    fetch("set-data.json?v=" + Date.now()).then((r) => (r.ok ? r.json() : {})).then((d) => { analysis = d; renderSet(); })
+      .catch(() => renderSet());
   }
 
   // Labels page: find a label by name.
@@ -494,6 +650,11 @@
       Object.assign(saved, all);
       paintSaves();
       renderSavedList();
+    }).catch(() => {});
+    call("/set").then((all) => {
+      Object.assign(setItems, all);
+      paintSetButton();
+      if (renderSet) renderSet();
     }).catch(() => {});
   }
   onPin = loadMine;

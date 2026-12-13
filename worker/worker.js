@@ -8,6 +8,9 @@
 //   GET  /saved  -> {"bc:somelabel": {"name": "...", "url": "...", "kind": "label", "at": "..."}, ...}
 //   POST /save   {"key": "bc:somelabel", "name": "...", "url": "https://...", "kind": "label" | "artist",
 //                 "save": true | false}
+//   GET  /set    -> {"bc:album:123:2": {"title", "artist", "release", "rkey", "url", "n", "at", "note", "bought"}, ...}
+//   POST /set    {"id": "bc:album:123:2", "remove": true} or {"id": ..., "title", "artist", "release", "rkey",
+//                 "url", "n", "note", "bought"} (a set crate of single tracks; posting again updates it)
 //   GET  /tracks?ref=bc:album:123  -> {"tracks": [{"title", "artist", "duration", "url"}, ...]}
 //        No PIN needed. Looks up a Bandcamp release's audio links for the site's own player;
 //        Bandcamp's links expire after about a day, so they are fetched when you press play.
@@ -70,6 +73,34 @@ export default {
       const meta = { name: String(name || key).slice(0, 200), url, kind, at: new Date().toISOString() };
       await env.VOTES.put("s:" + key, "", { metadata: meta });
       return reply({ ok: true });
+    }
+
+    if (path === "/set" && request.method === "GET") return reply(await listAll("t:"));
+
+    if (path === "/set" && request.method === "POST") {
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const b = body || {};
+      if (typeof b.id !== "string" || !/^bc:(album|track):\d{1,15}:\d{1,3}$/.test(b.id)) {
+        return reply({ error: "bad id" }, 400);
+      }
+      if (b.remove) {
+        await env.VOTES.delete("t:" + b.id);
+        return reply({ ok: true });
+      }
+      const old = (await env.VOTES.getWithMetadata("t:" + b.id)).metadata || {};
+      const text = (v, n, fallback) => (typeof v === "string" ? v.slice(0, n) : fallback);
+      const meta = {
+        title: text(b.title, 120, old.title || ""), artist: text(b.artist, 80, old.artist || ""),
+        release: text(b.release, 100, old.release || ""), rkey: text(b.rkey, 40, old.rkey || ""),
+        url: typeof b.url === "string" && /^https:\/\/[^\s"<>]{1,200}$/.test(b.url) ? b.url : (old.url || ""),
+        n: Number.isInteger(b.n) ? b.n : (old.n || 0),
+        note: text(b.note, 200, old.note || ""),
+        bought: typeof b.bought === "boolean" ? b.bought : Boolean(old.bought),
+        at: old.at || new Date().toISOString(),
+      };
+      await env.VOTES.put("t:" + b.id, "", { metadata: meta });
+      return reply({ ok: true, item: meta });
     }
 
     if (path === "/vote" && request.method === "POST") {

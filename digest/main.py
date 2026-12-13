@@ -1,5 +1,6 @@
 """Weekly run: gather new releases, filter, pick, find on Spotify, publish the page."""
 import argparse
+import json
 import logging
 import os
 import re
@@ -829,6 +830,31 @@ class Run:
                 f.write(f"## Digest {self.week}\n\n" + "\n".join(f"- {n}" for n in self.notes) + "\n")
 
 
+def analyse_set(cfg):
+    """Tempo, key, price and formats for the tracks in your set crate; new ones first, a few
+    per run. Results go to data/set_analysis.json and, for the page, docs/set-data.json."""
+    crate = votes.sync_set(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
+    done = load_json("set_analysis.json", {})
+    todo = [i for i in crate if i not in done or not done[i].get("bpm")]
+    stale = (date.today() - timedelta(days=14)).isoformat()
+    reprice = [i for i in crate if i in done and done[i].get("bpm") and done[i].get("checked", "") < stale]
+    cap = cfg.get("set", {}).get("max_per_run", 15)
+    if todo or reprice:
+        from .analyse import Analyser
+        analyser = Analyser(cfg["bandcamp"]["delay_seconds"])
+        for item_id in todo[:cap]:
+            ref, n = item_id.rsplit(":", 1)
+            done[item_id] = dict(analyser.analyse(ref, int(n), crate[item_id].get("url")), checked=date.today().isoformat())
+            log.info("Set crate: %s -> %s", crate[item_id].get("title"), done[item_id])
+        for item_id in reprice[:cap]:
+            try:
+                done[item_id].update(analyser.buying(crate[item_id]["url"]), checked=date.today().isoformat())
+            except Exception as exc:
+                log.warning("Price for %s failed: %s", item_id, exc)
+        save_json("set_analysis.json", done)
+    (render.DOCS / "set-data.json").write_text(json.dumps({i: done[i] for i in crate if i in done}), encoding="utf-8")
+
+
 def rebuild(cfg):
     """Re-render the latest saved digest with the current page design (no fetching)."""
     digests = load_digests()
@@ -852,6 +878,10 @@ def rebuild(cfg):
         save_json("spotify_cache.json", run.spotify_cache)
         save_json("state.json", run.state)
     render.write_site(cfg, week, saved["label"], saved["releases"], playlists, digests, saved_labels, all_votes)
+    try:
+        analyse_set(cfg)
+    except Exception as exc:
+        log.warning("Set crate analysis failed: %s", exc)
     log.info("Rebuilt page for %s", week)
 
 
