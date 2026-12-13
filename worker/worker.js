@@ -11,7 +11,8 @@
 //   GET  /set    -> {"bc:album:123:2": {"title", "artist", "release", "rkey", "url", "n", "at", "note", "bought"}, ...}
 //   POST /set    {"id": "bc:album:123:2", "remove": true} or {"id": ..., "title", "artist", "release", "rkey",
 //                 "url", "n", "note", "bought"} (a set crate of single tracks; posting again updates it)
-//   GET  /tracks?ref=bc:album:123  -> {"tracks": [{"title", "artist", "duration", "url"}, ...]}
+//   GET  /tracks?ref=bc:album:123  -> {"tracks": [{"title", "artist", "duration", "url"}, ...], "formats": [...],
+//                                      "link": release page, "art": large artwork}
 //        No PIN needed. Looks up a Bandcamp release's audio links for the site's own player;
 //        Bandcamp's links expire after about a day, so they are fetched when you press play.
 
@@ -137,7 +138,8 @@ async function bandcampTracks(ref) {
   const tracks = (data.tracks || [])
     .filter((t) => t.file && t.file["mp3-128"])
     .map((t) => ({ title: t.title || "", artist: t.artist || "", duration: t.duration || 0, url: t.file["mp3-128"] }));
-  return { tracks };
+  const formats = [...new Set((data.packages || []).map((p) => p.type_name).filter(Boolean))];
+  return { tracks, formats, link: data.linkback || "", art: data.album_art_lg || "" };
 }
 
 function unescapeHtml(text) {

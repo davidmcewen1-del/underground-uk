@@ -1,5 +1,6 @@
 """Static HTML for GitHub Pages: docs/index.html, docs/digests/<week>.html, docs/archive.html."""
 import hashlib
+import json
 import shutil
 from collections import Counter
 from html import escape
@@ -138,7 +139,7 @@ def _card(rel, prefix=""):
  data-city="{escape(rel.get('city') or '')}" data-pick="{escape(rel.get('pick') or '')}">
  <div class="art">{art}{pick}</div>
  <div class="body">
-  <h3>{escape(rel['title'])}</h3>
+  <h3><a class="more" href="{prefix}release.html?k={escape(rel['key'])}">{escape(rel['title'])}</a></h3>
   <p class="artist">{escape(rel['artist'])}</p>
   <p class="meta">{label} · {escape(rel.get('city') or 'UK')} · {escape(rel.get('release_date') or '')}</p>
   <ul class="tags">{tags}</ul>
@@ -357,6 +358,40 @@ def tag_playlists(releases, min_size=3, limit=30):
             groups.setdefault(name, []).append(rel)
     names = sorted((n for n in groups if len(groups[n]) >= min_size), key=lambda n: (-len(groups[n]), n))[:limit]
     return {n: groups[n] for n in names}
+
+
+def release_data(digests):
+    """Every release in the digests, for the record pages (newest week wins)."""
+    cache = load_json("spotify_cache.json", {})
+    out = {}
+    for week in sorted(digests):
+        for r in digests[week]:
+            spotify = r.get("spotify_url") or (cache.get(r["key"]) or {}).get("album")
+            target = save_target(r)
+            out[r["key"]] = {
+                "title": r.get("title"), "artist": r.get("artist"), "label": clean_name(r.get("label")) or None,
+                "label_page": f"labels/{label_slug(r['label_key'])}.html" if r.get("label") and r.get("label_key") else None,
+                "save": list(target) if target else None,
+                "city": r.get("city"), "date": r.get("release_date"), "art": r.get("artwork"),
+                "tags": r.get("tags") or [], "playlists": playlist_tags(r), "section": _genre(r),
+                "radio": r.get("radio"), "crate": bool(r.get("crate")), "week": week, "pick": r.get("pick"),
+                "bandcamp": r.get("bandcamp_url") or (r.get("bandcamp_match") or {}).get("url"),
+                "discogs": r.get("discogs_url"), "spotify": spotify,
+                "player": _player_ref(dict(r, spotify_url=spotify)),
+            }
+    return out
+
+
+def release_page(cfg):
+    """One page for any record (release.html?k=<key>): filled in by the page script."""
+    body = f"""<header class="top">
+ <div><h1>Record</h1></div>
+ <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="liked.html">👍 Liked</a><a class="btn" href="set.html">Set crate</a></nav>
+</header>
+<main class="record" id="record"><p class="none">Loading…</p></main>
+<span id="vote-status" class="status" role="status"></span>
+{PLAYER}"""
+    return _page("Record", body, "", cfg["votes"]["worker_url"])
 
 
 def set_page(cfg):
@@ -611,6 +646,16 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "backlog.html").write_text(backlog_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "set.html").write_text(set_page(cfg), encoding="utf-8")
+    (DOCS / "release.html").write_text(release_page(cfg), encoding="utf-8")
+    # Record data in 100 small files by the key's last two characters, so a record page
+    # loads about 35 KB instead of everything.
+    shards = {}
+    for key, rec in release_data(digests).items():
+        shards.setdefault(key[-2:], {})[key] = rec
+    folder = DOCS / "data" / "r"
+    folder.mkdir(parents=True, exist_ok=True)
+    for name, part in shards.items():
+        (folder / f"{name}.json").write_text(json.dumps(part, separators=(",", ":")), encoding="utf-8")
     (DOCS / "mixes.html").write_text(mixes_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "taste.html").write_text(taste_page(cfg, all_votes or {}, saved or {}, digests), encoding="utf-8")
     write_labels(cfg, load_json("labels.json", {}) if labels is None else labels, digests, saved or {}, all_votes or {})

@@ -877,6 +877,18 @@ def rebuild(cfg):
         run.spotify(liked)
         save_json("spotify_cache.json", run.spotify_cache)
         save_json("state.json", run.state)
+    # Records from older weeks were never searched on Bandcamp, so they played from Spotify:
+    # search a batch each rebuild (your likes first, then the newest weeks) and use what's found.
+    run.notes = getattr(run, "notes", [])
+    liked_set = run.liked_keys()
+    every = [r for w in sorted(digests, reverse=True) for r in digests[w]]
+    every.sort(key=lambda r: r["key"] not in liked_set)
+    run.cfg = dict(cfg, bandcamp=dict(cfg["bandcamp"], max_search_minutes=cfg["bandcamp"].get("rebuild_search_minutes", 12)))
+    try:
+        run.match_on_bandcamp(Bandcamp(cfg["bandcamp"]), every)
+    except Exception as exc:
+        log.warning("Bandcamp search of older weeks failed: %s", exc)
+    save_json("bandcamp_cache.json", run.bandcamp_cache)
     render.write_site(cfg, week, saved["label"], saved["releases"], playlists, digests, saved_labels, all_votes)
     try:
         analyse_set(cfg)
