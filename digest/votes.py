@@ -46,14 +46,34 @@ def sync_saved(worker_url, vote_key):
     return saved
 
 
+# A thumbs down means "not this one", not "no more of this style": it counts a quarter as much
+# as a thumbs up, and a style (or label) only counts against you once you've disliked it several
+# times without liking it at all.
+DOWN_WEIGHT = 0.25
+STYLE_DISLIKES_TO_COUNT = 5
+LABEL_DISLIKES_TO_COUNT = 3
+
+
+def _weigh(up, down, dislikes_to_count):
+    value = {}
+    for name in set(up) | set(down):
+        v = up[name] - DOWN_WEIGHT * down[name]
+        if v < 0 and not (up[name] == 0 and down[name] >= dislikes_to_count):
+            v = 0
+        value[name] = v
+    return value
+
+
 def preference_model(votes):
-    labels, tags = Counter(), Counter()
+    up_labels, down_labels, up_tags, down_tags = Counter(), Counter(), Counter(), Counter()
     for v in votes.values():
+        labels, tags = (up_labels, up_tags) if v["vote"] > 0 else (down_labels, down_tags)
         if v.get("label"):
-            labels[norm(v["label"])] += v["vote"]
-        for t in v.get("tags") or []:
-            tags[norm(t)] += v["vote"]
-    return labels, tags
+            labels[norm(v["label"])] += 1
+        for t in set(norm(t) for t in v.get("tags") or []):
+            tags[t] += 1
+    return (_weigh(up_labels, down_labels, LABEL_DISLIKES_TO_COUNT),
+            _weigh(up_tags, down_tags, STYLE_DISLIKES_TO_COUNT))
 
 
 def score(rel, labels, tags):
