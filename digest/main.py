@@ -802,8 +802,10 @@ def rebuild(cfg):
     week = max(digests)
     saved = load_json(f"digests/{week}.json", {})
     playlists = saved.get("playlists") or ({"all": saved["playlist_url"]} if saved.get("playlist_url") else {})
-    render.write_site(cfg, week, saved["label"], saved["releases"], playlists, digests,
-                      load_json("saved.json", {}), load_json("votes.json", {}))
+    # Fetch the latest votes and saved labels, so the Liked page and suggestions are up to date.
+    all_votes = votes.sync(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
+    saved_labels = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
+    render.write_site(cfg, week, saved["label"], saved["releases"], playlists, digests, saved_labels, all_votes)
     log.info("Rebuilt page for %s", week)
 
 

@@ -98,7 +98,8 @@
     let visible = 0;
     cards.forEach((c) => {
       const ok = (!city.value || c.dataset.city === city.value) &&
-        (!show.value || (show.value === "unvoted" ? !votes[c.dataset.key] : c.dataset.pick === show.value));
+        (!show || !show.value || (show.value === "unvoted" ? !votes[c.dataset.key]
+          : show.value === "liked" ? votes[c.dataset.key] === 1 : c.dataset.pick === show.value));
       c.hidden = !ok;
       if (ok) visible++;
     });

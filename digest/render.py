@@ -214,13 +214,13 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
   <h1>{escape(cfg['digest']['title'])}</h1>
   <p class="sub">{escape(label)} · {len(releases)} new releases {what}</p>
  </div>
- <nav>{playlist}<a class="btn" href="{prefix}backlog.html">Still to listen</a><a class="btn" href="{prefix}labels.html">Labels</a><a class="btn" href="{prefix}saved.html">My labels</a><a class="btn" href="{prefix}taste.html">My taste</a><a class="btn" href="{prefix}archive.html">Archive</a></nav>
+ <nav>{playlist}<a class="btn" href="{prefix}liked.html">👍 Liked</a><a class="btn" href="{prefix}backlog.html">Still to listen</a><a class="btn" href="{prefix}labels.html">Labels</a><a class="btn" href="{prefix}saved.html">My labels</a><a class="btn" href="{prefix}taste.html">My taste</a><a class="btn" href="{prefix}archive.html">Archive</a></nav>
 </header>
 <nav class="tabs" aria-label="Digest pages">{tabs}</nav>
 <nav class="jump" aria-label="Genres">{jump}</nav>
 <section class="filters" aria-label="Filters">
  <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
- <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option>
+ <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
   <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
  <div class="view" role="group" aria-label="View">
   <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
@@ -264,7 +264,7 @@ def backlog_page(cfg, week, digests, all_votes):
 <nav class="jump" aria-label="Genres">{jump}</nav>
 <section class="filters" aria-label="Filters">
  <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
- <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option>
+ <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
   <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
  <div class="view" role="group" aria-label="View">
   <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
@@ -277,6 +277,39 @@ def backlog_page(cfg, week, digests, all_votes):
 <p class="empty" hidden>Nothing left to listen to — all caught up.</p>
 {PLAYER}"""
     return _page("Still to listen", body, "", cfg["votes"]["worker_url"])
+
+
+def liked_page(cfg, digests, all_votes):
+    """Every release you've given a thumbs up, newest vote first, with the player: press play
+    on the first and it carries on through the rest. Made at each run and rebuild."""
+    meta = {}
+    for week in sorted(digests):
+        for r in digests[week]:
+            meta[r["key"]] = r
+    liked = sorted((k for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta),
+                   key=lambda k: all_votes[k].get("at") or "", reverse=True)
+    releases = [meta[k] for k in liked]
+    playable = sum(1 for r in releases if _player_ref(r))
+    cards = "".join(_card(r) for r in releases) or '<p class="none">Nothing liked yet: tap 👍 on a release you love.</p>'
+    body = f"""<header class="top">
+ <div>
+  <h1>👍 Liked</h1>
+  <p class="sub">{len(releases)} releases you've liked, newest first ({playable} playable here).
+  Press ▶ on the first and it plays on through the rest. Likes since the last update appear at the next one.</p>
+ </div>
+ <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="saved.html">My labels</a><a class="btn" href="taste.html">My taste</a></nav>
+</header>
+<section class="filters" aria-label="Filters">
+ <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
+ <div class="view" role="group" aria-label="View">
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
+ </div>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres liked"><div class="grid">{cards}</div></main>
+<p class="empty" hidden>No releases match these filters.</p>
+{PLAYER}"""
+    return _page("Liked", body, "", cfg["votes"]["worker_url"])
 
 
 def label_suggestions(cfg, saved, digests, all_votes, labels):
@@ -384,6 +417,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     suggestions = label_suggestions(cfg, saved or {}, digests, all_votes or {}, labels_now)
     (DOCS / "saved.html").write_text(saved_page(cfg, saved or {}, suggestions), encoding="utf-8")
     (DOCS / "backlog.html").write_text(backlog_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
+    (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "taste.html").write_text(taste_page(cfg, all_votes or {}, saved or {}, digests), encoding="utf-8")
     write_labels(cfg, load_json("labels.json", {}) if labels is None else labels, digests, saved or {}, all_votes or {})
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
