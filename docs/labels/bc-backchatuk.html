@@ -37,12 +37,27 @@ demosubmissions@backchat.info👂🏼</p><div class="links"><a class="btn bc" hr
 </main>
 <div id="player" class="player" hidden>
  <div class="player-head">
-  <button type="button" id="pl-prev" class="pl-btn" aria-label="Previous release">⏮</button>
+  <button type="button" id="pl-prev" class="pl-btn pl-rel" aria-label="Previous release">‹ Release</button>
   <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
-  <button type="button" id="pl-next" class="pl-btn" aria-label="Next release">⏭</button>
+  <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
+ </div>
+ <div id="pl-audio" class="au" hidden>
+  <div class="au-row">
+   <button type="button" id="au-prev" class="pl-btn" aria-label="Previous track">⏮</button>
+   <button type="button" id="au-toggle" class="pl-btn au-main" aria-label="Pause">⏸</button>
+   <button type="button" id="au-next" class="pl-btn" aria-label="Next track">⏭</button>
+   <div class="au-info">
+    <div id="au-name" class="au-name"></div>
+    <div class="au-seek-row">
+     <span id="au-at" class="au-time">0:00</span>
+     <input id="au-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Position in track">
+     <span id="au-len" class="au-time">0:00</span>
+    </div>
+   </div>
+  </div>
  </div>
  <div id="pl-frame"></div>
 </div>

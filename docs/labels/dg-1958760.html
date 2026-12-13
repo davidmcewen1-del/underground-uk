@@ -21,7 +21,7 @@
   <p class="artist">Meridian, Nekaybaw Afrika</p>
   <p class="meta"><a class="label-link" href="../labels/dg-1958760.html">The Disco Express</a> · UK · 2026-12-04</p>
   <ul class="tags"><li>house</li><li>nu-disco</li><li>electronic</li></ul>
-  <div class="links"><a class="btn dg" href="https://www.discogs.com/release/39265989-Meridian-47-Ft-Nekaybaw-Afrika-Cant-Have-U" target="_blank" rel="noopener">Discogs</a></div>
+  <div class="links"><button type="button" class="btn play" data-player="sp:album:4qt1JbaECyn9WlmdGnUSPo" aria-label="Play Can&#x27;t Have U">▶ Play</button><a class="btn dg" href="https://www.discogs.com/release/39265989-Meridian-47-Ft-Nekaybaw-Afrika-Cant-Have-U" target="_blank" rel="noopener">Discogs</a><a class="btn sp" href="https://open.spotify.com/album/4qt1JbaECyn9WlmdGnUSPo" target="_blank" rel="noopener">Spotify</a></div>
   <div class="vote" role="group" aria-label="Rate this release">
    <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
    <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
@@ -36,7 +36,7 @@
   <p class="artist">Various</p>
   <p class="meta"><a class="label-link" href="../labels/dg-1958760.html">The Disco Express</a> · UK · 2026-10-22</p>
   <ul class="tags"><li>nu-disco</li><li>house</li><li>latin</li><li>electronic</li></ul>
-  <div class="links"><a class="btn dg" href="https://www.discogs.com/release/38794266-Various-Best-Of-2026" target="_blank" rel="noopener">Discogs</a></div>
+  <div class="links"><button type="button" class="btn play" data-player="sp:album:2pIvggB52XzddeupDGMneQ" aria-label="Play Best Of 2026">▶ Play</button><a class="btn dg" href="https://www.discogs.com/release/38794266-Various-Best-Of-2026" target="_blank" rel="noopener">Discogs</a><a class="btn sp" href="https://open.spotify.com/album/2pIvggB52XzddeupDGMneQ" target="_blank" rel="noopener">Spotify</a></div>
   <div class="vote" role="group" aria-label="Rate this release">
    <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
    <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
@@ -63,12 +63,27 @@
 </main>
 <div id="player" class="player" hidden>
  <div class="player-head">
-  <button type="button" id="pl-prev" class="pl-btn" aria-label="Previous release">⏮</button>
+  <button type="button" id="pl-prev" class="pl-btn pl-rel" aria-label="Previous release">‹ Release</button>
   <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
-  <button type="button" id="pl-next" class="pl-btn" aria-label="Next release">⏭</button>
+  <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
+ </div>
+ <div id="pl-audio" class="au" hidden>
+  <div class="au-row">
+   <button type="button" id="au-prev" class="pl-btn" aria-label="Previous track">⏮</button>
+   <button type="button" id="au-toggle" class="pl-btn au-main" aria-label="Pause">⏸</button>
+   <button type="button" id="au-next" class="pl-btn" aria-label="Next track">⏭</button>
+   <div class="au-info">
+    <div id="au-name" class="au-name"></div>
+    <div class="au-seek-row">
+     <span id="au-at" class="au-time">0:00</span>
+     <input id="au-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Position in track">
+     <span id="au-len" class="au-time">0:00</span>
+    </div>
+   </div>
+  </div>
  </div>
  <div id="pl-frame"></div>
 </div>

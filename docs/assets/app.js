@@ -133,12 +133,35 @@
   try { if (viewButtons.length && localStorage.getItem("view") === "list") setView("list"); } catch (e) { /* default: cards */ }
 
   // --- Player bar ------------------------------------------------------
-  // ▶ on a card loads Bandcamp's (or Spotify's) own player into a bar fixed to the bottom
-  // of the page, with previous/next release and voting. iPads need one tap on the
-  // player's own play button each time, because pages can't start sound by themselves.
+  // ▶ on a card opens a bar fixed to the bottom of the page, with previous/next release
+  // and voting. Bandcamp releases play in the site's own player: one tap starts the sound,
+  // the position bar can be dragged, ⏮ ⏭ skip tracks, and the last track runs on into the
+  // next release. The audio links come from the vote server (/tracks), because Bandcamp's
+  // expire after about a day. If that fails, and for Spotify, the service's own player is
+  // loaded instead; iPads need one tap on its play button, as pages can't start it.
   const bar = document.getElementById("player");
+  const box = document.getElementById("pl-audio");
+  const seek = document.getElementById("au-seek");
+  const audio = new Audio();
+  audio.preload = "auto";
   let current = null;
+  let tracks = [];
+  let trackNo = 0;
+  let loading = 0;   // counts loads, so a slow answer for an old release is ignored
+  let dragging = false;
   const playable = cards.filter((c) => c.querySelector("button.play"));
+
+  // A tenth of a second of silence. Playing it during the tap unlocks this audio element
+  // on iPads, so the real track (which arrives a moment later) can start by itself.
+  const silence = (function () {
+    const n = 800, b = new Uint8Array(44 + n), v = new DataView(b.buffer);
+    const text = (at, t) => { for (let i = 0; i < 4; i++) b[at + i] = t.charCodeAt(i); };
+    text(0, "RIFF"); v.setUint32(4, 36 + n, true); text(8, "WAVE"); text(12, "fmt ");
+    v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true);
+    v.setUint16(34, 8, true); text(36, "data"); v.setUint32(40, n, true); b.fill(128, 44);
+    return URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
+  })();
 
   function dark() {
     try { return window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) { return false; }
@@ -154,6 +177,11 @@
     return { src: "https://open.spotify.com/embed/" + kind + "/" + id + "?theme=" + (dark() ? "0" : "1"), height: 152 };
   }
 
+  function clock(t) {
+    t = Math.max(0, Math.floor(t || 0));
+    return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0");
+  }
+
   function paintBar() {
     if (!current) return;
     const v = votes[current.dataset.key] || 0;
@@ -161,9 +189,27 @@
     document.getElementById("pl-down").setAttribute("aria-pressed", String(v === -1));
   }
 
-  function play(card) {
-    if (!bar || !card) return;
-    const ref = card.querySelector("button.play").dataset.player;
+  function paintToggle() {
+    const button = document.getElementById("au-toggle");
+    button.textContent = audio.paused ? "▶" : "⏸";
+    button.setAttribute("aria-label", audio.paused ? "Play" : "Pause");
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = audio.paused ? "paused" : "playing";
+  }
+
+  function paintTime() {
+    const length = isFinite(audio.duration) ? audio.duration : (tracks[trackNo] || {}).duration || 0;
+    seek.max = String(length);
+    document.getElementById("au-len").textContent = clock(length);
+    if (!dragging) {
+      seek.value = String(audio.currentTime || 0);
+      document.getElementById("au-at").textContent = clock(audio.currentTime);
+    }
+    seek.style.setProperty("--done", (length ? (Number(seek.value) / length) * 100 : 0) + "%");
+  }
+
+  function showFrame(ref) {
+    audio.pause();
+    box.hidden = true;
     const embed = embedFor(ref);
     const frame = document.createElement("iframe");
     frame.src = embed.src;
@@ -174,6 +220,43 @@
     const holder = document.getElementById("pl-frame");
     holder.innerHTML = "";
     holder.appendChild(frame);
+  }
+
+  function loadTrack(n) {
+    trackNo = n;
+    const t = tracks[n];
+    audio.src = t.url;
+    audio.play().catch(() => paintToggle());
+    const artist = document.getElementById("pl-artist").textContent;
+    document.getElementById("au-name").textContent = (tracks.length > 1 ? (n + 1) + "/" + tracks.length + " · " : "") +
+      t.title + (t.artist && t.artist !== artist ? " — " + t.artist : "");
+    document.getElementById("au-prev").disabled = false;
+    document.getElementById("au-next").disabled = false;
+    paintTime();
+    if ("mediaSession" in navigator && window.MediaMetadata) {
+      const img = current && current.querySelector("img");
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: t.title, artist: t.artist || artist,
+        album: current ? current.querySelector("h3").textContent : "",
+        artwork: img ? [{ src: img.src }] : [],
+      });
+    }
+  }
+
+  function nextTrack() {
+    if (trackNo + 1 < tracks.length) loadTrack(trackNo + 1);
+    else step(1);
+  }
+
+  function prevTrack() {
+    if (audio.currentTime > 3 || trackNo === 0) { audio.currentTime = 0; audio.play().catch(() => {}); }
+    else loadTrack(trackNo - 1);
+  }
+
+  function play(card) {
+    if (!bar || !card) return;
+    const ref = card.querySelector("button.play").dataset.player;
+    const load = ++loading;
     if (current) current.classList.remove("playing");
     current = card;
     card.classList.add("playing");
@@ -188,6 +271,26 @@
     if (section) section.open = true;
     card.scrollIntoView({ behavior: "smooth", block: "nearest" });
     paintBar();
+
+    if (!ref.startsWith("bc:") || !worker) { showFrame(ref); return; }
+    // Bandcamp: the site's own player.
+    document.getElementById("pl-frame").innerHTML = "";
+    box.hidden = false;
+    tracks = [];
+    audio.src = silence;
+    audio.play().catch(() => {}); // must happen during the tap itself
+    document.getElementById("au-name").textContent = "Loading…";
+    document.getElementById("au-prev").disabled = true;
+    document.getElementById("au-next").disabled = true;
+    fetch(worker + "/tracks?ref=" + encodeURIComponent(ref))
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error("http " + res.status))))
+      .then((data) => {
+        if (load !== loading) return;
+        if (!data.tracks || !data.tracks.length) throw new Error("no tracks");
+        tracks = data.tracks;
+        loadTrack(0);
+      })
+      .catch(() => { if (load === loading) showFrame(ref); });
   }
 
   function step(direction) {
@@ -206,12 +309,50 @@
     document.getElementById("pl-up").addEventListener("click", () => current && vote(current, 1).then(paintBar));
     document.getElementById("pl-down").addEventListener("click", () => current && vote(current, -1).then(paintBar));
     document.getElementById("pl-close").addEventListener("click", () => {
+      loading++;
+      audio.pause();
       document.getElementById("pl-frame").innerHTML = "";
       bar.hidden = true;
       document.body.classList.remove("player-open");
       if (current) current.classList.remove("playing");
       current = null;
     });
+
+    document.getElementById("au-toggle").addEventListener("click", () => {
+      if (!tracks.length) return;
+      if (audio.paused) audio.play().catch(() => {}); else audio.pause();
+    });
+    document.getElementById("au-prev").addEventListener("click", prevTrack);
+    document.getElementById("au-next").addEventListener("click", nextTrack);
+    // Dragging only moves the bar; the jump happens when you let go.
+    seek.addEventListener("input", () => {
+      dragging = true;
+      document.getElementById("au-at").textContent = clock(Number(seek.value));
+      paintTime();
+    });
+    seek.addEventListener("change", () => {
+      dragging = false;
+      if (tracks.length) audio.currentTime = Number(seek.value);
+    });
+    audio.addEventListener("timeupdate", paintTime);
+    audio.addEventListener("durationchange", paintTime);
+    audio.addEventListener("play", paintToggle);
+    audio.addEventListener("pause", paintToggle);
+    audio.addEventListener("ended", () => { if (tracks.length) nextTrack(); });
+    audio.addEventListener("error", () => {
+      // A link that no longer works: fall back to Bandcamp's own player for this release.
+      if (tracks.length && current) { tracks = []; showFrame(current.querySelector("button.play").dataset.player); }
+    });
+
+    // Lock screen and Control Centre buttons on the iPad.
+    if ("mediaSession" in navigator) {
+      const on = (action, fn) => { try { navigator.mediaSession.setActionHandler(action, fn); } catch (e) { /* not supported */ } };
+      on("play", () => audio.play().catch(() => {}));
+      on("pause", () => audio.pause());
+      on("previoustrack", () => tracks.length && prevTrack());
+      on("nexttrack", () => (tracks.length ? nextTrack() : step(1)));
+      on("seekto", (d) => { if (tracks.length) audio.currentTime = d.seekTime; });
+    }
   }
 
   // Labels page: find a label by name.
