@@ -309,6 +309,55 @@ def backlog_page(cfg, week, digests, all_votes):
     return _page("Still to listen", body, "", cfg["votes"]["worker_url"])
 
 
+# Playlists by the style tags on each record. Tags that mean the same sound are merged under one
+# name; catch-all tags that don't make a useful playlist are left out.
+PLAYLIST_TAGS = {
+    "soul": ["soul", "funk / soul"], "r&b": ["r&b", "rnb", "r-b", "r&b/soul", "neo-soul", "neo soul"],
+    "funk": ["funk", "jazz-funk", "jazz funk", "p.funk", "funky"], "rare groove": ["rare groove", "rare-groove"],
+    "disco & boogie": ["disco", "nu-disco", "nu disco", "boogie", "italo-disco", "post-disco"],
+    "jazz": ["jazz", "spiritual jazz", "crossover jazz", "jazz fusion", "fusion", "contemporary jazz", "jazz rock",
+             "smooth jazz", "free jazz", "uk jazz"],
+    "broken beat": ["broken beat", "broken-beat", "bruk"],
+    "house": ["house", "deep house", "soulful house", "garage house", "tech house", "afro house", "acid house"],
+    "uk garage": ["uk garage", "garage", "speed garage", "ukg", "2-step", "2 step", "uk funky", "bassline"],
+    "dubstep & 140": ["dubstep", "140", "grime", "bass music", "uk bass"],
+    "drum & bass & jungle": ["drum & bass", "drum n bass", "drum and bass", "dnb", "jungle", "minimal drum & bass"],
+    "breaks": ["breaks", "breakbeat", "breaks and breakbeat", "big beat"],
+    "techno & electro": ["techno", "electro", "acid", "minimal", "dub techno"],
+    "reggae": ["reggae", "roots reggae", "lovers rock", "funky reggae", "dancehall", "rocksteady", "ska"],
+    "dub": ["dub", "dub reggae"],
+    "afro": ["afrobeat", "afro", "african", "afrobeats", "highlife", "afro-cuban"],
+    "latin & brazil": ["latin", "salsa", "cumbia", "brazilian", "bossa nova", "samba", "mpb", "latin jazz"],
+    "hip hop": ["hip hop", "hip-hop", "hip-hop/rap", "rap", "boom bap", "instrumental hip hop", "beats"],
+    "ambient & downtempo": ["ambient", "downtempo", "drone", "chillout", "trip hop", "balearic"],
+    "folk": ["folk"], "world": ["world"],
+}
+_TAG_PLAYLIST = {raw: name for name, raws in PLAYLIST_TAGS.items() for raw in raws}
+NOT_A_PLAYLIST = {"electronic", "electronica", "dance", "alternative", "experimental", "pop", "rock", "indie",
+                  "united kingdom", "uk", "england", "london", "music", "bass", "refix", "queer", "other"}
+
+
+def playlist_tags(rel):
+    """The playlists a record belongs to, from its style tags (merged; catch-alls left out)."""
+    names = []
+    for t in rel.get("tags") or []:
+        t = t.lower().strip()
+        name = _TAG_PLAYLIST.get(t, t)
+        if name not in NOT_A_PLAYLIST and name not in names:
+            names.append(name)
+    return names
+
+
+def tag_playlists(releases, min_size=3, limit=30):
+    """{playlist name: [releases]} for each tag shared by at least `min_size` releases, biggest first."""
+    groups = {}
+    for rel in releases:
+        for name in playlist_tags(rel):
+            groups.setdefault(name, []).append(rel)
+    names = sorted((n for n in groups if len(groups[n]) >= min_size), key=lambda n: (-len(groups[n]), n))[:limit]
+    return {n: groups[n] for n in names}
+
+
 def liked_page(cfg, digests, all_votes):
     """Every release you've given a thumbs up, newest vote first, with the player: press play
     on the first and it carries on through the rest. Made at each run and rebuild."""
@@ -320,13 +369,23 @@ def liked_page(cfg, digests, all_votes):
                    key=lambda k: all_votes[k].get("at") or "", reverse=True)
     releases = [meta[k] for k in liked]
     playable = sum(1 for r in releases if _player_ref(r))
-    jump, sections = _sections(releases, play_all=True)
+    groups = {"all likes": releases}
+    groups.update(tag_playlists(releases))
+    # Every liked record goes in at least one style playlist: ones whose styles are one-offs
+    # join a playlist named after their genre (radio and crate records by their own genre).
+    placed = {r["key"] for name, g in groups.items() if name != "all likes" for r in g}
+    for rel in releases:
+        if rel["key"] not in placed:
+            genre = _genre({k: v for k, v in rel.items() if k not in ("radio", "crate")})
+            groups.setdefault(genre, []).append(rel)
+    jump, sections = _sections([], play_all=True, groups=groups)
     sections = sections or '<p class="none">Nothing liked yet: tap 👍 on a release you love.</p>'
     body = f"""<header class="top">
  <div>
   <h1>👍 Liked</h1>
-  <p class="sub">{len(releases)} releases you've liked, newest first, as a playlist per style ({playable} playable here).
-  ▶ Play all plays one playlist straight through. Likes since the last update appear at the next one.</p>
+  <p class="sub">{len(releases)} releases you've liked ({playable} playable here), newest first: all of them, then a
+  playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through.
+  Updated every hour from 8am to midnight.</p>
  </div>
  <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="mixes.html">Mixes</a><a class="btn" href="saved.html">My labels</a><a class="btn" href="taste.html">My taste</a></nav>
 </header>
@@ -360,15 +419,14 @@ def mixes_page(cfg, week, digests, all_votes):
                 keys.add(r["key"])
                 pool.append(r)
     scored = sorted(((score(r, labels, tags), r) for r in pool), key=lambda sr: -sr[0])
-    liked_sections = Counter(v.get("section") for v in all_votes.values() if v.get("vote", 0) > 0 and v.get("section"))
+    meta = {r["key"]: r for w in digests.values() for r in w}
+    liked = [meta[k] for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta]
     per_mix = cfg["digest"].get("mix_size", 25)
     groups, used = {}, set()
-    for section, n in liked_sections.most_common():
-        if n < 2:
-            continue
-        picks = [r for s, r in scored if s > 0 and _genre(r) == section and r["key"] not in used][:per_mix]
+    for name in list(tag_playlists(liked, min_size=3, limit=cfg["digest"].get("mix_count", 10))):
+        picks = [r for s, r in scored if s > 0 and name in playlist_tags(r) and r["key"] not in used][:per_mix]
         used.update(r["key"] for r in picks)
-        groups[f"{section} mix"] = picks
+        groups[f"more {name}"] = picks
     groups["best of the rest"] = [r for s, r in scored if s > 0 and r["key"] not in used][:per_mix + 15]
     jump, sections = _sections([], play_all=True, groups=groups)
     count = sum(len(v) for v in groups.values())
@@ -376,7 +434,7 @@ def mixes_page(cfg, week, digests, all_votes):
  <div>
   <h1>Mixes</h1>
   <p class="sub">{count} records from the last {len(weeks)} weeks you haven't voted on, picked to match your likes:
-  a mix for each style you've liked at least twice. ▶ Play all plays one mix through. Your votes shape the next ones.</p>
+  a mix for each of your top styles (tags on 3 or more of your likes). ▶ Play all plays one mix through. Your votes shape the next ones.</p>
  </div>
  <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="liked.html">👍 Liked</a><a class="btn" href="taste.html">My taste</a></nav>
 </header>

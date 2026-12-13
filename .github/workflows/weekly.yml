@@ -6,6 +6,8 @@ on:
       timezone: "Europe/London"
     - cron: "0 13 * * 5,6"       # Fridays and Saturdays at 13:00: more Spotify lookups and the playlists
       timezone: "Europe/London"
+    - cron: "17 8-23 * * *"      # every hour 08:17-23:17: fetch your latest votes and remake Liked and Mixes
+      timezone: "Europe/London"
   workflow_dispatch:              # "Run workflow" button for running it by hand
     inputs:
       rebuild_only:
@@ -56,7 +58,7 @@ jobs:
           VOTE_KEY: ${{ secrets.VOTE_KEY }}
           WORKER_URL: ${{ vars.WORKER_URL }}
         run: |
-          if [ "${{ inputs.rebuild_only }}" = "true" ]; then
+          if [ "${{ inputs.rebuild_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "17 8-23 * * *" ]; then
             python -m digest.main --rebuild
           elif [ "${{ inputs.crate_only }}" = "true" ]; then
             python -m digest.main --crate
