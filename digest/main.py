@@ -46,6 +46,7 @@ class Run:
         self.pending = load_json("pending.json", {})
         self.saved = load_json("saved.json", {})
         self.spotify_cache = load_json("spotify_cache.json", {})
+        self.bandcamp_cache = load_json("bandcamp_cache.json", {})
         self.load_follows()
         iso = date.today().isocalendar()
         self.week = f"{iso.year}-W{iso.week:02d}"
@@ -78,7 +79,7 @@ class Run:
     def load_follows(self):
         """Register followed labels/artists: [labels] follow in config.toml plus those saved on the page."""
         keys = set()
-        wanted = [(raw, "label") for raw in self.cfg["labels"].get("follow", [])]
+        wanted = [(raw, "label") for raw in self.cfg["labels"].get("follow", []) + self.crate_labels()]
         wanted += [(v["url"], v.get("kind", "label")) for v in self.saved.values() if v.get("url")]
         for raw, kind in wanted:
             raw = raw.strip()
@@ -108,6 +109,16 @@ class Run:
             if entry.get("followed") and key not in keys:
                 entry["followed"] = False
         self.follow_count = len(keys)
+
+    def crate_labels(self):
+        return list(self.cfg.get("crate", {}).get("labels", []))
+
+    def mark_crate(self, releases):
+        """Releases from the crate-digging labels go in that section too."""
+        keys = {label_key(site_root(u)) for u in self.crate_labels()}
+        for rel in releases:
+            if rel.get("label_key") in keys or (rel.get("label_url") and label_key(rel["label_url"]) in keys):
+                rel["crate"] = True
 
     def is_followed(self, rel):
         keys = [rel.get("label_key") or ""]
@@ -367,7 +378,7 @@ class Run:
             self.reopen_week(digests.get(self.week, []))
         self.from_bandcamp(bc)
         token = os.environ.get("DISCOGS_TOKEN")
-        dg = Discogs(cfg["discogs"], token) if token else None
+        dg = Discogs(dict(cfg["discogs"], crate_styles=cfg.get("crate", {}).get("styles", [])), token) if token else None
         if dg:
             self.from_discogs(dg)
             # Classify every Discogs label behind a candidate (majors out) and fill in its city.
@@ -417,6 +428,8 @@ class Run:
         order = {"followed": 0, "for-you": 1}
         releases.sort(key=lambda r: (order.get(r["pick"], 2), r.get("genre") or "", r["artist"].lower()))
 
+        self.mark_crate(releases)
+        self.match_on_bandcamp(bc, releases)
         playlists = self.spotify(releases)
         d = date.today()
         label = f"Week {self.week.split('-W')[1]} · {d.day} {d:%b %Y}"
@@ -436,7 +449,40 @@ class Run:
             save_json("shown.json", self.shown)
             save_json("pending.json", self.pending)
             save_json("spotify_cache.json", self.spotify_cache)
+            save_json("bandcamp_cache.json", self.bandcamp_cache)
         self.summary()
+
+    def match_on_bandcamp(self, bc, releases):
+        """Look up Discogs releases on Bandcamp, so the page can play them in its own player
+        (one tap, full tracks) instead of Spotify's. Misses are tried again after 14 days."""
+        cfg = self.cfg["bandcamp"]
+        stop_at = time.monotonic() + 60 * cfg.get("max_search_minutes", 25)
+        retry_misses_before = (date.today() - timedelta(days=14)).isoformat()
+        searched = failures = left = 0
+        for rel in releases:
+            if rel["source"] != "discogs":
+                continue
+            hit = self.bandcamp_cache.get(rel["key"])
+            if not hit or (not hit.get("url") and hit.get("checked", "") < retry_misses_before):
+                if time.monotonic() > stop_at or failures >= 10:
+                    left += 1
+                    continue
+                try:
+                    found = bc.search_release(rel["artist"], rel["title"])
+                except Exception as exc:
+                    log.warning("Bandcamp search failed for %s: %s", rel["title"], exc)
+                    failures += 1
+                    continue
+                searched += 1
+                hit = dict(found or {}, checked=self.today)
+                self.bandcamp_cache[rel["key"]] = hit
+            if hit.get("url"):
+                rel["bandcamp_match"] = {k: hit[k] for k in ("url", "kind", "id")}
+        found = sum(1 for r in releases if r.get("bandcamp_match"))
+        discogs = sum(1 for r in releases if r["source"] == "discogs")
+        self.note(f"Bandcamp search: {found} of {discogs} Discogs releases found on Bandcamp ({searched} new searches)")
+        if left:
+            self.note(f"Bandcamp search: {left} still to look up; the next run carries on")
 
     def previous_playlists(self):
         return load_json(f"digests/{self.week}.json", {}).get("playlists", {}) if self.redo else {}
@@ -590,7 +636,8 @@ def rebuild(cfg):
 
 
 def playlists_only(cfg):
-    """Look up more of the latest digest on Spotify and (re)make its playlists. Gathers nothing new."""
+    """Look up more of the latest digest on Bandcamp and Spotify and (re)make its playlists.
+    Gathers nothing new."""
     digests = load_digests()
     if not digests:
         log.info("No digest yet")
@@ -604,12 +651,14 @@ def playlists_only(cfg):
     run.all_votes = votes.sync(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
     run.saved = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
     releases = saved["releases"]
+    run.match_on_bandcamp(Bandcamp(cfg["bandcamp"]), releases)
     playlists = run.spotify(releases)
     if playlists is None:
         playlists = saved.get("playlists") or {}
     saved["playlists"] = playlists
     save_json(f"digests/{week}.json", saved)
     save_json("spotify_cache.json", run.spotify_cache)
+    save_json("bandcamp_cache.json", run.bandcamp_cache)
     save_json("state.json", run.state)
     render.write_site(cfg, week, saved["label"], releases, playlists, digests, run.saved, run.all_votes)
     run.summary()

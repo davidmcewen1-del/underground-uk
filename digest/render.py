@@ -34,7 +34,12 @@ def label_link(rel, prefix):
     return name
 
 
+CRATE = "crate digging"
+
+
 def _genre(rel):
+    if rel.get("crate"):
+        return CRATE
     tag_genre = next((t for t in rel.get("tags") or [] if t in BANDCAMP_GENRES), None)
     return genre_name(rel.get("genre")) or tag_genre or "other"
 
@@ -48,7 +53,7 @@ def _sections(releases, prefix=""):
     groups = {}
     for rel in releases:
         groups.setdefault(_genre(rel), []).append(rel)
-    names = sorted(groups, key=lambda g: (g == "other", g))
+    names = sorted(groups, key=lambda g: (g != CRATE, g == "other", g))  # Crate digging first, "other" last
     jump = "".join(f'<a class="chip" href="#g-{_slug(g)}" data-target="g-{_slug(g)}">{escape(g)} '
                    f'<span class="n">{len(groups[g])}</span></a>' for g in names)
     sections = "".join(
@@ -64,10 +69,12 @@ def _link(url, text, cls):
 
 
 def _player_ref(rel):
-    """What the player bar should load: Bandcamp's player first, else Spotify's, else nothing."""
+    """What the player bar should load: Bandcamp first (its own or a match found by search), else Spotify."""
     if rel.get("bandcamp_url") and rel["key"].startswith("bc:"):
         kind = "track" if "/track/" in rel["bandcamp_url"] else "album"
         return f"bc:{kind}:{rel['key'][3:]}"
+    if rel.get("bandcamp_match"):  # a Discogs release found on Bandcamp
+        return f"bc:{rel['bandcamp_match']['kind']}:{rel['bandcamp_match']['id']}"
     if rel.get("spotify_url") and "/album/" in rel["spotify_url"]:
         return "sp:album:" + rel["spotify_url"].rstrip("/").split("/")[-1].split("?")[0]
     return None
@@ -99,7 +106,7 @@ def _card(rel, prefix=""):
   <p class="artist">{escape(rel['artist'])}</p>
   <p class="meta">{label} · {escape(rel.get('city') or 'UK')} · {escape(rel.get('release_date') or '')}</p>
   <ul class="tags">{tags}</ul>
-  <div class="links">{play}{_link(rel.get('bandcamp_url'), 'Bandcamp', 'bc')}{_link(rel.get('discogs_url'), 'Discogs', 'dg')}{_link(rel.get('spotify_url'), 'Spotify', 'sp')}</div>
+  <div class="links">{play}{_link(rel.get('bandcamp_url') or (rel.get('bandcamp_match') or {}).get('url'), 'Bandcamp', 'bc')}{_link(rel.get('discogs_url'), 'Discogs', 'dg')}{_link(rel.get('spotify_url'), 'Spotify', 'sp')}</div>
   <div class="vote" role="group" aria-label="Rate this release">
    <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
    <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
@@ -285,6 +292,10 @@ Updated every Friday.</p></div>
 def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_votes=None, labels=None):
     (DOCS / "digests").mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "static", DOCS / "assets", dirs_exist_ok=True)
+    if cfg["digest"].get("only_playable", True):
+        # Leave off releases with nothing to play. They stay in the digest's data, so one found on
+        # Bandcamp or Spotify later (the Friday/Saturday lookups) appears when the page is next made.
+        releases = [r for r in releases if _player_ref(r)]
     parts = split_releases(releases)
     for prefix, folder, names in (("", DOCS, {"labels": "index.html", "self-released": "self-released.html"}),
                                   ("../", DOCS / "digests", {"labels": f"{week}.html",

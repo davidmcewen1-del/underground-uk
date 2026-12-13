@@ -12,6 +12,7 @@ from urllib.parse import urljoin, urlsplit
 from .util import PoliteSession, log, norm
 
 DISCOVER = "https://bandcamp.com/api/discover/1/discover_web"
+SEARCH = "https://bandcamp.com/api/bcsearch_public_api/1/autocomplete_elastic"  # the site's own search box
 GENRES = {
     1: "acoustic", 2: "alternative", 3: "ambient", 4: "blues", 5: "classical", 6: "comedy",
     7: "country", 9: "devotional", 10: "electronic", 11: "experimental", 12: "folk", 13: "funk",
@@ -111,6 +112,28 @@ class Bandcamp:
     def __init__(self, cfg):
         self.cfg = cfg
         self.http = PoliteSession(cfg["delay_seconds"], {"Content-Type": "application/json"})
+
+    # --- Search: find a Discogs release on Bandcamp ------------------------
+    def search_release(self, artist, title):
+        """{"url", "kind", "id"} for the Bandcamp album or track matching artist and title, or None."""
+        from .spotify import VARIOUS, similar, title_core  # same matching rules as Spotify
+        various = norm(artist) in VARIOUS
+        query = title if various else f"{artist} {title}"
+        data = self.http.post(SEARCH, json={"search_text": query, "search_filter": "", "full_page": False,
+                                            "fan_id": None}).json()
+        wanted_title, wanted_artist = title_core(title), norm(artist)
+        for item in data.get("auto", {}).get("results", []):
+            if item.get("type") not in ("a", "t") or not item.get("id") or not item.get("item_url_path"):
+                continue
+            if similar(title_core(item.get("name", "")), wanted_title) < (0.9 if various else 0.85):
+                continue
+            band = norm(item.get("band_name", ""))
+            if not various and not (similar(band, wanted_artist) >= 0.85 or (band and band in wanted_artist)
+                                    or (wanted_artist and wanted_artist in band)):
+                continue
+            return {"url": clean_url(item["item_url_path"]), "kind": "album" if item["type"] == "a" else "track",
+                    "id": int(item["id"])}
+        return None
 
     # --- Discover feed -------------------------------------------------
     def discover_city(self, city, since, today):

@@ -76,6 +76,11 @@ class Discogs:
         skip = {s.lower() for s in self.cfg["skip_formats"]}
         return any(str(f).lower() in skip for f in formats)
 
+    def _crate(self, styles):
+        """True if any of these Discogs styles/genres is a crate-digging one (reissues let in)."""
+        wanted = {s.lower() for s in self.cfg.get("crate_styles", [])}
+        return any(str(s).lower() in wanted for s in styles or [])
+
     # --- Search ---------------------------------------------------------
     def search_new(self, year, since, min_id):
         """Newly added UK releases for `year`; returns (releases, highest id seen)."""
@@ -85,7 +90,10 @@ class Discogs:
                              per_page=100, page=page, sort="date_added", sort_order="desc")
             results = data.get("results", [])
             for r in results:
-                if r["id"] <= min_id or self._skip_format(r.get("format", [])):
+                if r["id"] <= min_id:
+                    continue
+                if self._skip_format(r.get("format", [])) and \
+                        not self._crate((r.get("style") or []) + (r.get("genre") or [])):
                     continue
                 if lookups >= self.cfg["max_release_lookups"]:
                     break
@@ -110,7 +118,10 @@ class Discogs:
         for f in d.get("formats") or []:
             formats.append(f.get("name", ""))
             formats.extend(f.get("descriptions") or [])
-        if self._skip_format(formats):
+        styles = (d.get("styles") or []) + (d.get("genres") or [])
+        crate = self._crate(styles)
+        reissue = self._skip_format(formats)
+        if reissue and not crate:
             return None
         if year and str(d.get("year")) != str(year):
             return None
@@ -139,6 +150,7 @@ class Discogs:
             "discogs_url": d.get("uri"),
             "spotify_url": None,
             "enriched": True,
+            "crate": bool(reissue and crate),  # an old record reissued: goes in Crate digging
         }
 
     # --- Labels ---------------------------------------------------------
