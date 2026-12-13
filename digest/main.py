@@ -197,6 +197,25 @@ class Run:
             n += len(found)
             log.info("Bandcamp %s: %d", city["name"], len(found))
         self.note(f"Bandcamp city feeds: {n} releases (incl. upcoming)")
+        # Style feeds: this week's UK releases in the styles you're after, whatever the city.
+        bcfg = self.cfg["bandcamp"]
+        uk = {"name": "UK", "geoname_id": bcfg.get("uk_geoname_id", 2635167)}
+        styled = set()
+        for tag in bcfg.get("styles", []):
+            try:
+                found = bc.discover_city(uk, self.since, self.today, tag=tag, pages=bcfg.get("pages_per_style", 3))
+            except Exception as exc:
+                log.warning("Bandcamp style %s failed: %s", tag, exc)
+                continue
+            for rel in found:
+                self.track_label(rel)
+                self.add(rel)
+                styled.add(rel["key"])
+            log.info("Bandcamp style %s: %d", tag, len(found))
+        for key in styled:
+            if key in self.candidates:
+                self.candidates[key]["styled"] = True
+        self.note(f"Bandcamp style feeds: {len(styled)} releases in your styles")
 
     def check_bandcamp_labels(self, bc):
         todo = self.label_todo("bandcamp", self.cfg["labels"]["max_bandcamp_checks_per_run"])
@@ -416,8 +435,16 @@ class Run:
         others = [r for r in pool if not self.is_followed(r)]
         # Pick extra: some turn out to have nothing to play, and are swapped for playable ones below.
         wanted = round(size * cfg["digest"].get("pick_extra", 1.6))
-        picked = followed + votes.choose(others, all_votes, max(0, wanted - len(followed)),
-                                         cfg["digest"]["random_share"], cfg["digest"]["max_per_label"])
+        # A share of the page is kept for the style feeds (your styles), chosen by your taste;
+        # the rest comes from everything, as before.
+        styled = [r for r in others if r.get("styled")]
+        n_styled = min(len(styled), round(size * cfg["bandcamp"].get("style_share", 0.4)))
+        from_styles = votes.choose(styled, all_votes, n_styled, 0, cfg["digest"]["max_per_label"])
+        taken = {r["key"] for r in from_styles}
+        rest = [r for r in others if r["key"] not in taken]
+        picked = followed + from_styles + votes.choose(rest, all_votes, max(0, wanted - len(followed) - len(from_styles)),
+                                                       cfg["digest"]["random_share"], cfg["digest"]["max_per_label"])
+        self.note(f"Style feeds: {len(from_styles)} picked of {len(styled)}")
         self.note(f"Followed labels: {self.follow_count}, {len(followed)} new releases from them")
         releases = []
         for rel in picked:
@@ -600,6 +627,8 @@ class Run:
                 self.note(f"Radio: {show['name']} failed ({exc})")
                 continue
             for artist, title in tracks:
+                # "Rescue Me ft. The Creativ..." -> "Rescue Me": featured names spoil the matching
+                title = re.sub(r"\s+[\(\[]?(ft\.?|feat\.?|featuring)\s.*$", "", title, flags=re.I).strip() or title
                 sig = signature({"artist": artist, "title": title})
                 item = played.setdefault(sig, [artist, title, []])
                 if show["name"] not in item[2]:

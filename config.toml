@@ -42,6 +42,14 @@ never_exclude = []            # label names never to treat as major
 [bandcamp]
 delay_seconds = 2.0           # pause between requests to Bandcamp
 pages_per_city = 8            # 60 releases per page
+# Style feeds: new UK releases with these Bandcamp tags, whatever the city. They get a share
+# of the page (style_share), picked by your taste. Tags as in bandcamp.com/discover/<tag>.
+styles = ["soul", "funk", "jazz", "disco", "broken-beat", "neo-soul", "boogie", "soulful-house", "deep-house",
+          "afrobeat", "afro-house", "latin", "jazz-funk", "rare-groove", "spiritual-jazz", "nu-disco", "r-b",
+          "uk-funky", "reggae"]
+pages_per_style = 3
+style_share = 0.4
+uk_geoname_id = 2635167
 max_search_minutes = 25       # time limit for finding Discogs releases on Bandcamp (playable on the page)
 cities = [
   { name = "London",     geoname_id = 2643743 },
@@ -117,6 +125,7 @@ shows = [
   { name = "Touching Bass",        nts = "touching-bass", days = 35 },      # NTS monthly
   { name = "Carolina Soul",        nts = "carolinasoul", days = 35 },       # NTS, rare soul records
   { name = "Floating Points",      nts = "floating-points", days = 35 },    # NTS, when he's on
+  { name = "Mi-Soul",              misoul = "https://mi-soul.com/playlist/" },   # the station's current playlist
 ]
 
 [discogs]

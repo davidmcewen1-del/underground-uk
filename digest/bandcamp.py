@@ -46,6 +46,14 @@ def clean_url(url):
     return url.split("?")[0]
 
 
+def _snake(obj):
+    """{"itemUrl": .., "primaryImage": {"imageId": ..}} -> {"item_url": .., "primary_image": {"image_id": ..}}.
+    Names already in snake_case are left as they are, so both feed formats work."""
+    if isinstance(obj, dict):
+        return {re.sub(r"(?<=[a-z0-9])([A-Z])", r"_\1", k).lower(): _snake(v) for k, v in obj.items()}
+    return obj
+
+
 def posted_by_label(account_name, album_artist):
     """A release posted by an account that isn't the artist is treated as a label release."""
     if not album_artist:
@@ -136,11 +144,12 @@ class Bandcamp:
         return None
 
     # --- Discover feed -------------------------------------------------
-    def discover_city(self, city, since, today):
-        """Releases from one city dated since `since`, plus upcoming ones (flagged)."""
+    def discover_city(self, city, since, today, tag=None, pages=None):
+        """Releases from one place dated since `since`, plus upcoming ones (flagged). With `tag`,
+        only releases with that style tag (e.g. "soul" across the whole UK)."""
         found, cursor, quiet_pages = [], "*", 0
-        for _ in range(self.cfg["pages_per_city"]):
-            body = {"category_id": 0, "tag_norm_names": [], "geoname_id": city["geoname_id"],
+        for _ in range(pages or self.cfg["pages_per_city"]):
+            body = {"category_id": 0, "tag_norm_names": [tag] if tag else [], "geoname_id": city["geoname_id"],
                     "slice": "new", "time_facet_id": None, "cursor": cursor, "size": 60,
                     "include_result_types": ["a"]}
             data = self.http.post(DISCOVER, data=json.dumps(body)).json()
@@ -159,6 +168,7 @@ class Bandcamp:
         return found
 
     def _from_discover(self, item, city_name):
+        item = _snake(item)  # Bandcamp switched the feed to camelCase names (itemUrl...) in late 2026
         if not item.get("item_url") or not item.get("release_date"):
             return None
         genre = GENRES.get(item.get("band_genre_id"))

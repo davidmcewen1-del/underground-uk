@@ -2,8 +2,11 @@
 
 BBC shows ("brand" in config) come from the public BBC Sounds catalogue (rms.api.bbc.co.uk):
 a show's latest episodes, then each episode's "music played" list. NTS shows ("nts") come from
-NTS's own API, which the nts.live site uses. Tracks are then looked up on Bandcamp by the run.
+NTS's own API, which the nts.live site uses. Mi-Soul ("misoul") publishes its current
+playlist as a page. Tracks are then looked up on Bandcamp by the run.
 """
+import html
+import re
 from datetime import datetime, timedelta, timezone
 
 from .util import PoliteSession, log
@@ -23,6 +26,8 @@ class Radio:
         since = (datetime.now(timezone.utc) - timedelta(days=show.get("days", days))).isoformat()
         if show.get("nts"):
             return self._nts(show, since)
+        if show.get("misoul"):
+            return self._misoul(show)
         data = self.http.get(f"{API}/programmes/playable", params={
             "container": show["brand"], "sort": "-release_date", "type": "episode", "limit": 4}).json()
         tracks = []
@@ -40,6 +45,14 @@ class Radio:
                 if seg.get("segment_type") == "music" and titles.get("primary") and titles.get("secondary"):
                     tracks.append((titles["primary"], titles["secondary"]))
         return tracks
+
+    def _misoul(self, show):
+        """Mi-Soul's playlist page: the station's current rotation (it changes every week or two)."""
+        page = self.http.get(show["misoul"]).text
+        pairs = re.findall(r'cus_track-title"><h3>(.*?)</h3></div><div class="[^"]*cus_artist-name">(.*?)</div>',
+                           page, re.S)
+        clean = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+        return [(clean(a), clean(t)) for a, t in pairs if clean(a) and clean(t)]
 
     def _nts(self, show, since):
         alias = show["nts"]
