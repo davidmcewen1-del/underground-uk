@@ -13,6 +13,7 @@
     } catch (e) { return null; }
   }
   let pin = store(true);
+  let onPin = () => {}; // set further down: loads your votes once the PIN is known
 
   function say(text) { if (status) status.textContent = text; }
 
@@ -39,6 +40,8 @@
     try {
       await call("/check");
       store(false, pin);
+      say("PIN saved on this device.");
+      onPin(); // fetch your votes now, so ones you've already voted on drop out
       return true;
     } catch (e) {
       pin = null;
@@ -443,7 +446,8 @@
     });
   }
 
-  if (worker && pin) {
+  // Load your votes and saved labels from the vote server (needs the PIN).
+  function loadMine() {
     if (cards.length) {
       call("/votes").then((all) => {
         Object.keys(all).forEach((k) => (votes[k] = all[k].vote));
@@ -456,6 +460,12 @@
       paintSaves();
       renderSavedList();
     }).catch(() => {});
+  }
+  onPin = loadMine;
+
+  if (worker && pin) loadMine();
+  else if (worker && cards.some((c) => c.querySelector(".vote"))) {
+    say("This device doesn't know your PIN yet, so releases you've voted on still show. Tap any 👍 or 👎 to enter it.");
   } else if (document.getElementById("saved-label")) {
     say("Enter your PIN on the digest page (tap any thumb) to see changes made since Friday.");
   }
