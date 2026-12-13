@@ -367,8 +367,17 @@ def liked_page(cfg, digests, all_votes):
             meta[r["key"]] = r
     liked = sorted((k for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta),
                    key=lambda k: all_votes[k].get("at") or "", reverse=True)
-    releases = [meta[k] for k in liked]
+    cache = load_json("spotify_cache.json", {})
+    releases = []
+    for k in liked:  # note which are on Spotify (looked up for every like)
+        rel = dict(meta[k])
+        album = (cache.get(k) or {}).get("album")
+        if album and not rel.get("spotify_url"):
+            rel["spotify_url"] = album
+        releases.append(rel)
     playable = sum(1 for r in releases if _player_ref(r))
+    on_spotify = sum(1 for r in releases if r.get("spotify_url"))
+    unchecked = sum(1 for r in releases if not r.get("spotify_url") and r["key"] not in cache)
     groups = {"all likes": releases}
     groups.update(tag_playlists(releases))
     # Every liked record goes in at least one style playlist: ones whose styles are one-offs
@@ -383,6 +392,8 @@ def liked_page(cfg, digests, all_votes):
     body = f"""<header class="top">
  <div>
   <h1>👍 Liked</h1>
+  <p class="sub"><strong>{on_spotify} of {len(releases)} are on Spotify</strong> (tap Spotify on a record to hear it in
+  better quality in the app){f"; {unchecked} still to look up" if unchecked else ""}.</p>
   <p class="sub">{len(releases)} releases you've liked ({playable} playable here), newest first: all of them, then a
   playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through.
   Updated every hour from 8am to midnight.</p>

@@ -684,6 +684,9 @@ class Run:
     def previous_playlists(self):
         return load_json(f"digests/{self.week}.json", {}).get("playlists", {}) if self.redo else {}
 
+    def liked_keys(self):
+        return {k for k, v in (getattr(self, "all_votes", None) or {}).items() if v.get("vote", 0) > 0}
+
     def spotify(self, releases):
         sc = self.cfg["spotify"]
         needed = ("SPOTIFY_CLIENT_ID", "SPOTIFY_CLIENT_SECRET", "SPOTIFY_REFRESH_TOKEN")
@@ -705,13 +708,17 @@ class Run:
         window = (now - timedelta(hours=22)).isoformat()
         recent = [r for r in self.state.get("spotify_searches", []) if r["at"] > window]
         budget = max(0, sc.get("max_searches_per_day", 200) - sum(r["n"] for r in recent))
-        priority = sorted(releases, key=lambda r: (r["pick"] != "followed", r["pick"] != "for-you", not r.get("label")))
+        liked = self.liked_keys()
+        # Your likes first (so the Liked page can say which are on Spotify), then followed and
+        # "for you" picks, then releases on labels.
+        priority = sorted(releases, key=lambda r: (r["key"] not in liked, r.get("pick") != "followed",
+                                                   r.get("pick") != "for-you", not r.get("label")))
         retry_misses_before = (date.today() - timedelta(days=14)).isoformat()
         failures = searched = left = 0
         blocked = False
         for rel in priority:
-            if (render._player_ref(rel) or "").startswith("bc:"):
-                continue  # plays from Bandcamp already: no need to spend a Spotify search
+            if rel["key"] not in liked and (render._player_ref(rel) or "").startswith("bc:"):
+                continue  # plays from Bandcamp already: no need to spend a Spotify search (unless liked)
             hit = self.spotify_cache.get(rel["key"])
             if hit and (hit.get("album") or hit.get("checked", "") >= retry_misses_before):
                 continue
@@ -834,6 +841,16 @@ def rebuild(cfg):
     # Fetch the latest votes and saved labels, so the Liked page and suggestions are up to date.
     all_votes = votes.sync(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
     saved_labels = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
+    # Look up any new likes on Spotify (a few each time, within the daily search allowance).
+    run = Run(cfg)
+    run.state = load_json("state.json", {})
+    run.week, run.redo, run.all_votes = week, True, all_votes
+    meta = {r["key"]: r for w in digests.values() for r in w}
+    liked = [dict(meta[k], pick=meta[k].get("pick") or "") for k in run.liked_keys() if k in meta]
+    if liked:
+        run.spotify(liked)
+        save_json("spotify_cache.json", run.spotify_cache)
+        save_json("state.json", run.state)
     render.write_site(cfg, week, saved["label"], saved["releases"], playlists, digests, saved_labels, all_votes)
     log.info("Rebuilt page for %s", week)
 
