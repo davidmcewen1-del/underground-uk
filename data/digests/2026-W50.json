@@ -1,9 +1,6 @@
 {
  "label": "Week 50 · 12 Dec 2026",
- "playlists": {
-  "labels": "https://open.spotify.com/playlist/63jmwRM8xdevyFTsjFlU85",
-  "liked": "https://open.spotify.com/playlist/3IcuFgpEcjYaJM2vBHRzsK"
- },
+ "playlists": {},
  "releases": [
   {
    "artist": "Anvo",
@@ -14875,6 +14872,6936 @@
     "electronic"
    ],
    "title": "Barbra Streisand"
+  },
+  {
+   "artist": "Roland Haynes & Phenix",
+   "artwork": "https://f4.bcbits.com/img/a1771652688_2.jpg",
+   "bandcamp_url": "https://aotns.bandcamp.com/album/mind-games-1",
+   "city": "Edinburgh, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3295384264",
+   "label": "Athens Of The North",
+   "label_key": "bc:aotns",
+   "label_url": "https://aotns.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-01-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "disco",
+    "r&b",
+    "soul"
+   ],
+   "title": "Mind Games"
+  },
+  {
+   "artist": "Black Axess",
+   "artwork": "https://f4.bcbits.com/img/a4035578693_2.jpg",
+   "bandcamp_url": "https://aotns.bandcamp.com/album/the-golden-seal",
+   "city": "Edinburgh, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:713421913",
+   "label": "Athens Of The North",
+   "label_key": "bc:aotns",
+   "label_url": "https://aotns.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-11-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funk",
+    "r&b",
+    "soul"
+   ],
+   "title": "The Golden Seal"
+  },
+  {
+   "artist": "Kenneth Jordan",
+   "artwork": "https://f4.bcbits.com/img/a1094180871_2.jpg",
+   "bandcamp_url": "https://aotns.bandcamp.com/album/excitement",
+   "city": "Edinburgh, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:4016210013",
+   "label": "Athens Of The North",
+   "label_key": "bc:aotns",
+   "label_url": "https://aotns.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-11-21",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "disco",
+    "r&b",
+    "soul"
+   ],
+   "title": "Excitement"
+  },
+  {
+   "artist": "Roy Ayers",
+   "artwork": "https://f4.bcbits.com/img/a0615421712_2.jpg",
+   "bandcamp_url": "https://delfonic030.bandcamp.com/album/delfonic-reworked-2",
+   "city": "Berlin, Germany",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3561879977",
+   "label": "BBE",
+   "label_key": "bc:bbemusic",
+   "label_url": "https://bbemusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "afro",
+    "disco",
+    "fusion",
+    "soulful"
+   ],
+   "title": "Delfonic Reworked #2"
+  },
+  {
+   "artist": "The Fantastics!",
+   "artwork": "https://f4.bcbits.com/img/a2531917543_2.jpg",
+   "bandcamp_url": "https://thefantastics.bandcamp.com/album/mighty-righteous-deluxe-edition",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:1644999211",
+   "label": "BBE",
+   "label_key": "bc:bbemusic",
+   "label_url": "https://bbemusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funk",
+    "afrobeat",
+    "deep funk",
+    "funk",
+    "hammond",
+    "jazz",
+    "jazz-funk",
+    "northern soul"
+   ],
+   "title": "Mighty Righteous (Deluxe Edition)"
+  },
+  {
+   "artist": "Finn Rees",
+   "artwork": "https://f4.bcbits.com/img/a1009838628_2.jpg",
+   "bandcamp_url": "https://finnrees.bandcamp.com/album/feel-the-sun",
+   "city": "Melbourne, Australia",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:2622405906",
+   "label": "MR BONGO",
+   "label_key": "bc:mrbongo",
+   "label_url": "https://mrbongo.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "broken beat",
+    "jazz",
+    "jazz fusion",
+    "cinematic",
+    "jazz",
+    "spiritual jazz"
+   ],
+   "title": "Feel The Sun"
+  },
+  {
+   "artist": "Gabor Szabo",
+   "artwork": "https://f4.bcbits.com/img/a0431816310_2.jpg",
+   "bandcamp_url": "https://mrbongo.bandcamp.com/album/dreams",
+   "city": "UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3412374688",
+   "label": "MR BONGO",
+   "label_key": "bc:mrbongo",
+   "label_url": "https://mrbongo.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "fusion",
+    "instrumental",
+    "psychedelic",
+    "united kingdom"
+   ],
+   "title": "Dreams"
+  },
+  {
+   "artist": "Don Glori",
+   "artwork": "https://f4.bcbits.com/img/a1919096791_2.jpg",
+   "bandcamp_url": "https://donglori.bandcamp.com/track/canton-strut",
+   "city": "Melbourne, Australia",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:410327192",
+   "label": "MR BONGO",
+   "label_key": "bc:mrbongo",
+   "label_url": "https://mrbongo.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "house",
+    "jazz",
+    "soul",
+    "cosmic",
+    "funk",
+    "soul-jazz"
+   ],
+   "title": "Canton Strut"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a0009711488_2.jpg",
+   "bandcamp_url": "https://mrbongo.bandcamp.com/album/jamz-supernova-presents-dance-around-the-world",
+   "city": "UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2680674465",
+   "label": "MR BONGO",
+   "label_key": "bc:mrbongo",
+   "label_url": "https://mrbongo.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "latin",
+    "afro",
+    "bass",
+    "jazz soul",
+    "mr bongo",
+    "united kingdom"
+   ],
+   "title": "Jamz Supernova presents Dance Around The World"
+  },
+  {
+   "artist": "Ella Thompson",
+   "artwork": "https://f4.bcbits.com/img/a1391727075_2.jpg",
+   "bandcamp_url": "https://ellathompson.bandcamp.com/album/triumph-sadness",
+   "city": "Melbourne, Australia",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:523246600",
+   "label": "MR BONGO",
+   "label_key": "bc:mrbongo",
+   "label_url": "https://mrbongo.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b",
+    "r&b/soul",
+    "soul",
+    "cinematic",
+    "cinematic soul",
+    "college of knowledge",
+    "ella thompson",
+    "mr bongo"
+   ],
+   "title": "Triumph & Sadness"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a1810395229_2.jpg",
+   "bandcamp_url": "https://greasymike.bandcamp.com/album/greasy-mikes-lost-lonely-ladies",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3047617469",
+   "label": "Jazzman Records",
+   "label_key": "bc:jazzmanrecords",
+   "label_url": "https://jazzmanrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2023-11-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "blues",
+    "jazz",
+    "popcorn",
+    "vocal jazz"
+   ],
+   "title": "Greasy Mike's Lost & Lonely Ladies"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a3179829171_2.jpg",
+   "bandcamp_url": "https://greasymike.bandcamp.com/album/greasy-mikes-chinese-takeaway",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:2170307753",
+   "label": "Jazzman Records",
+   "label_key": "bc:jazzmanrecords",
+   "label_url": "https://jazzmanrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2023-09-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz"
+   ],
+   "title": "Greasy Mike's Chinese Takeaway"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a4145471823_2.jpg",
+   "bandcamp_url": "https://spiritualjazz.bandcamp.com/album/spiritual-jazz-14-private",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3747959317",
+   "label": "Jazzman Records",
+   "label_key": "bc:jazzmanrecords",
+   "label_url": "https://jazzmanrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2023-09-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "modal jazz",
+    "spiritual jazz"
+   ],
+   "title": "Spiritual Jazz 14: PRIVATE"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a1912744541_2.jpg",
+   "bandcamp_url": "https://greasymike.bandcamp.com/album/greasy-mike-gets-the-giggles",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:2041986500",
+   "label": "Jazzman Records",
+   "label_key": "bc:jazzmanrecords",
+   "label_url": "https://jazzmanrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2023-07-24",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "60's garage",
+    "instrumental",
+    "jazz",
+    "oddities",
+    "popcorn",
+    "rock n roll",
+    "tittyshakers",
+    "weird"
+   ],
+   "title": "Greasy Mike Gets the Giggles"
+  },
+  {
+   "artist": "Erni Clark",
+   "artwork": "https://f4.bcbits.com/img/a1237791045_2.jpg",
+   "bandcamp_url": "https://jazzmanrecords.bandcamp.com/album/erni-clark",
+   "city": "Henley On Thames, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:2785608425",
+   "label": "Jazzman Records",
+   "label_key": "bc:jazzmanrecords",
+   "label_url": "https://jazzmanrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2023-07-06",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "soul",
+    "jazz",
+    "spiritual jazz",
+    "sweet soul"
+   ],
+   "title": "Erni Clark"
+  },
+  {
+   "artist": "The Al Tanner Quintet",
+   "artwork": "https://f4.bcbits.com/img/a3426942129_2.jpg",
+   "bandcamp_url": "https://jazzmanholygrailseries.bandcamp.com/album/happiness-is-takin-care-of-natural-business-dig-2",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:3454930472",
+   "label": "Jazzman Records",
+   "label_key": "bc:jazzmanrecords",
+   "label_url": "https://jazzmanrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2023-06-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funk",
+    "jazz",
+    "modal jazz",
+    "soul",
+    "spiritual jazz"
+   ],
+   "title": "Happiness Is... Takin' Care Of Natural Business... Dig?"
+  },
+  {
+   "artist": "The Lafayette Afro-Rock Band",
+   "artwork": "https://f4.bcbits.com/img/a2197509138_2.jpg",
+   "bandcamp_url": "https://lafayetteafrorockband.bandcamp.com/album/darkest-light-hihache",
+   "city": "UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "blues",
+   "key": "bc:3296341395",
+   "label": "Strut",
+   "label_key": "bc:strut",
+   "label_url": "https://strut.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-11-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "blues",
+    "r&b",
+    "soul",
+    "united kingdom"
+   ],
+   "title": "Darkest Light / Hihache"
+  },
+  {
+   "artist": "Orchestra Baobab",
+   "artwork": "https://f4.bcbits.com/img/a2310490894_2.jpg",
+   "bandcamp_url": "https://strut.bandcamp.com/album/made-in-senegal",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:110661766",
+   "label": "Strut",
+   "label_key": "bc:strut",
+   "label_url": "https://strut.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "world"
+   ],
+   "title": "Made In Senegal"
+  },
+  {
+   "artist": "Marla Kether",
+   "artwork": "https://f4.bcbits.com/img/a1512396140_2.jpg",
+   "bandcamp_url": "https://marlakether.bandcamp.com/album/luso",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:504521610",
+   "label": "Strut",
+   "label_key": "bc:strut",
+   "label_url": "https://strut.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afro house",
+    "broken beat",
+    "deep house",
+    "electronic",
+    "latin house"
+   ],
+   "title": "Luso"
+  },
+  {
+   "artist": "Nubiyan Twist",
+   "artwork": "https://f4.bcbits.com/img/a1598375606_2.jpg",
+   "bandcamp_url": "https://nubiyantwist.bandcamp.com/album/homecoming",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3411856066",
+   "label": "Strut",
+   "label_key": "bc:strut",
+   "label_url": "https://strut.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-02",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "rnb",
+    "soul",
+    "uk jazz"
+   ],
+   "title": "Homecoming"
+  },
+  {
+   "artist": "Brian Auger",
+   "artwork": "https://f4.bcbits.com/img/a0087252521_2.jpg",
+   "bandcamp_url": "https://brianauger.bandcamp.com/album/befour-remastered",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:4047958192",
+   "label": "Strut",
+   "label_key": "bc:strut",
+   "label_url": "https://strut.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-09-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "funk",
+    "fusion",
+    "jazz",
+    "rock"
+   ],
+   "title": "Befour (Remastered)"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a2523349028_2.jpg",
+   "bandcamp_url": "https://strut.bandcamp.com/album/malcolm-catto-presents-quatermass-sound-lab",
+   "city": "London, UK",
+   "crate": true,
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:3896494109",
+   "label": "Strut",
+   "label_key": "bc:strut",
+   "label_url": "https://strut.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-09-18",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "rock"
+   ],
+   "title": "Malcolm Catto Presents: Quatermass Sound Lab"
+  },
+  {
+   "artist": "Louie Vega",
+   "artwork": "https://f4.bcbits.com/img/a1040871638_2.jpg",
+   "bandcamp_url": "https://brownswoodremixeditions.bandcamp.com/album/brownswood-remix-editions-011-louie-vega-the-elements-of-life",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1149633748",
+   "label": "Brownswood Recordings",
+   "label_key": "bc:brownswoodrecordings",
+   "label_url": "https://brownswoodrecordings.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "broken beat",
+    "dance",
+    "house",
+    "techno"
+   ],
+   "title": "Brownswood Remix Editions 011 - Louie Vega & The Elements Of Life"
+  },
+  {
+   "artist": "Brownswood Recordings",
+   "artwork": "https://f4.bcbits.com/img/a2736519449_2.jpg",
+   "bandcamp_url": "https://brownswoodrecordings.bandcamp.com/album/brownswood-recordings-best-of-2026",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:532840869",
+   "label": "Brownswood Recordings",
+   "label_key": "bc:brownswoodrecordings",
+   "label_url": "https://brownswoodrecordings.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Brownswood Recordings Best of 2026"
+  },
+  {
+   "artist": "Bel Cobain",
+   "artwork": "https://f4.bcbits.com/img/a0364431938_2.jpg",
+   "bandcamp_url": "https://belcobain.bandcamp.com/album/kizzy-deluxe",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:3873459463",
+   "label": "Brownswood Recordings",
+   "label_key": "bc:brownswoodrecordings",
+   "label_url": "https://brownswoodrecordings.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-11-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "r&b and neo-soul",
+    "hiphop rap",
+    "jazz-fusion",
+    "singer-songwriter",
+    "trip-hop"
+   ],
+   "title": "Kizzy (Deluxe)"
+  },
+  {
+   "artist": "P Wavey",
+   "artwork": "https://f4.bcbits.com/img/a0755610575_2.jpg",
+   "bandcamp_url": "https://pwavey.bandcamp.com/track/osondi-owendi",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:2650683505",
+   "label": "Brownswood Recordings",
+   "label_key": "bc:brownswoodrecordings",
+   "label_url": "https://brownswoodrecordings.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-11-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative"
+   ],
+   "title": "Osondi Owendi"
+  },
+  {
+   "artist": "Brownswood Recordings Test Pressings",
+   "artwork": "https://f4.bcbits.com/img/a2205171607_2.jpg",
+   "bandcamp_url": "https://brownswoodtestpressings.bandcamp.com/album/bokani-dyer-radio-sechaba",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3987507867",
+   "label": "Brownswood Recordings",
+   "label_key": "bc:brownswoodrecordings",
+   "label_url": "https://brownswoodrecordings.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-02",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz"
+   ],
+   "title": "Bokani Dyer - Radio Sechaba"
+  },
+  {
+   "artist": "Tomoki Sanders",
+   "artwork": "https://f4.bcbits.com/img/a1105666080_2.jpg",
+   "bandcamp_url": "https://tomokisanders1.bandcamp.com/track/jazz-is-just-a-game-feat-nicholas-payton-m-lanie-charles",
+   "city": "New York, New York",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:4008943899",
+   "label": "Brownswood Recordings",
+   "label_key": "bc:brownswoodrecordings",
+   "label_url": "https://brownswoodrecordings.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-09-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "black classical music",
+    "jazz",
+    "spiritual jazz"
+   ],
+   "title": "Jazz Is Just A Game (feat. Nicholas Payton & Mélanie Charles)"
+  },
+  {
+   "artist": "Sola",
+   "artwork": "https://f4.bcbits.com/img/a2289605084_2.jpg",
+   "bandcamp_url": "https://sola.bandcamp.com/track/symptoms-of-a-broken-heart",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2463902463",
+   "label": "Future Bounce",
+   "label_key": "bc:futurebounce",
+   "label_url": "https://futurebounce.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-05-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "r&b",
+    "soul"
+   ],
+   "title": "Symptoms of a Broken Heart"
+  },
+  {
+   "artist": "twofold",
+   "artwork": "https://f4.bcbits.com/img/a1265242392_2.jpg",
+   "bandcamp_url": "https://2xtwofold.bandcamp.com/album/free-air",
+   "city": "Atlanta, Georgia",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:570848420",
+   "label": "Future Bounce",
+   "label_key": "bc:futurebounce",
+   "label_url": "https://futurebounce.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-04-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deconstructed club",
+    "electronic",
+    "experimental",
+    "gorge",
+    "hard drum",
+    "industrial",
+    "percussive",
+    "experimental"
+   ],
+   "title": "Free Air"
+  },
+  {
+   "artist": "Obeka",
+   "artwork": "https://f4.bcbits.com/img/a3764036877_2.jpg",
+   "bandcamp_url": "https://djobeka-music.bandcamp.com/album/kingdom-is-rising",
+   "city": "Manchester, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:687781507",
+   "label": "Future Bounce",
+   "label_key": "bc:futurebounce",
+   "label_url": "https://futurebounce.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-02-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "african",
+    "afrobeat",
+    "electronic",
+    "experimental",
+    "future bass",
+    "gqom",
+    "bass",
+    "batida"
+   ],
+   "title": "Kingdom Is Rising"
+  },
+  {
+   "artist": "Bikôkô",
+   "artwork": "https://f4.bcbits.com/img/a2112225920_2.jpg",
+   "bandcamp_url": "https://bikoko.bandcamp.com/album/a-1-is-better-than-a-0-remixes",
+   "city": "Barcelona, Spain",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:4019548275",
+   "label": "Future Bounce",
+   "label_key": "bc:futurebounce",
+   "label_url": "https://futurebounce.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-02-21",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "neo-soul",
+    "r&b",
+    "r&b/soul",
+    "west africa",
+    "djembe",
+    "world fusion"
+   ],
+   "title": "A 1 IS BETTER THAN A 0 (Remixes)"
+  },
+  {
+   "artist": "Sola",
+   "artwork": "https://f4.bcbits.com/img/a2452430860_2.jpg",
+   "bandcamp_url": "https://sola.bandcamp.com/album/warped-soul-live-2",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "acoustic",
+   "key": "bc:1906675461",
+   "label": "Future Bounce",
+   "label_key": "bc:futurebounce",
+   "label_url": "https://futurebounce.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-01-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "acoustic",
+    "electronic",
+    "r&b",
+    "soul"
+   ],
+   "title": "Warped Soul (Live)"
+  },
+  {
+   "artist": "yourboykiran",
+   "artwork": "https://f4.bcbits.com/img/a3414478146_2.jpg",
+   "bandcamp_url": "https://yourboykiran.bandcamp.com/album/out-of-control",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2872088314",
+   "label": "Future Bounce",
+   "label_key": "bc:futurebounce",
+   "label_url": "https://futurebounce.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-10-31",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "140",
+    "electronic",
+    "club edit",
+    "flip",
+    "jersey club"
+   ],
+   "title": "Out Of Control"
+  },
+  {
+   "artist": "William Kiss",
+   "artwork": "https://f4.bcbits.com/img/a3392550915_2.jpg",
+   "bandcamp_url": "https://williamkiss.bandcamp.com/album/sticky",
+   "city": "Melbourne, Australia",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2603590429",
+   "label": "Rhythm Section International",
+   "label_key": "bc:wearerhythmsection",
+   "label_url": "https://wearerhythmsection.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "tech house",
+    "club",
+    "dance",
+    "techno"
+   ],
+   "title": "Sticky"
+  },
+  {
+   "artist": "Serenda",
+   "artwork": "https://f4.bcbits.com/img/a0102057993_2.jpg",
+   "bandcamp_url": "https://serenda.bandcamp.com/album/hive-mind-primitive-body-dub-2",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2186419534",
+   "label": "Rhythm Section International",
+   "label_key": "bc:wearerhythmsection",
+   "label_url": "https://wearerhythmsection.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-11-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "Hive Mind (Primitive Body Dub)"
+  },
+  {
+   "artist": "Z Lovecraft",
+   "artwork": "https://f4.bcbits.com/img/a1425037531_2.jpg",
+   "bandcamp_url": "https://zlovecraft.bandcamp.com/album/rs-sample-pack-xix-bristol-x-berlin",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "ambient",
+   "key": "bc:1090948488",
+   "label": "Rhythm Section International",
+   "label_key": "bc:wearerhythmsection",
+   "label_url": "https://wearerhythmsection.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-11-05",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "ambient",
+    "beats",
+    "bristol",
+    "electronic",
+    "house",
+    "techno",
+    "berlin",
+    "bristol"
+   ],
+   "title": "RS Sample Pack XIX: Bristol X Berlin"
+  },
+  {
+   "artist": "Will Hofbauer",
+   "artwork": "https://f4.bcbits.com/img/a2546548262_2.jpg",
+   "bandcamp_url": "https://willhofbauer.bandcamp.com/album/rs-sample-pack-xviii",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2363044464",
+   "label": "Rhythm Section International",
+   "label_key": "bc:wearerhythmsection",
+   "label_url": "https://wearerhythmsection.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-09-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "loops",
+    "production tools",
+    "sample pack",
+    "sample pack techno",
+    "sample packs",
+    "samples"
+   ],
+   "title": "RS Sample Pack XVIII"
+  },
+  {
+   "artist": "Rhythm Section International",
+   "artwork": "https://f4.bcbits.com/img/a1887205664_2.jpg",
+   "bandcamp_url": "https://wearerhythmsection.bandcamp.com/album/moods-volume-x-peak-summer",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:2149978037",
+   "label": "Rhythm Section International",
+   "label_key": "bc:wearerhythmsection",
+   "label_url": "https://wearerhythmsection.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-08-06",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "bradley zero",
+    "club",
+    "festival",
+    "house",
+    "peak time",
+    "peckham",
+    "rave",
+    "rhythm section"
+   ],
+   "title": "Moods Volume X: Peak Summer"
+  },
+  {
+   "artist": "Sam Goku",
+   "artwork": "https://f4.bcbits.com/img/a2365705306_2.jpg",
+   "bandcamp_url": "https://samgoku.bandcamp.com/album/interrelation",
+   "city": "Munich, Germany",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2134672468",
+   "label": "Rhythm Section International",
+   "label_key": "bc:wearerhythmsection",
+   "label_url": "https://wearerhythmsection.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-07-10",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "ambient techno",
+    "breaks",
+    "deep house",
+    "electronic",
+    "house",
+    "leftfield house",
+    "progressive house"
+   ],
+   "title": "Interrelation"
+  },
+  {
+   "artist": "SLICKnBOBBY",
+   "artwork": "https://f4.bcbits.com/img/a2101982035_2.jpg",
+   "bandcamp_url": "https://slicknbobby.bandcamp.com/album/alpha-dub-jimmy-dubbers",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:4098419573",
+   "label": "Touching Bass",
+   "label_key": "bc:touching-bass",
+   "label_url": "https://touching-bass.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-08-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "dub",
+    "experimental",
+    "grime",
+    "hip-hop",
+    "jazz",
+    "reggae"
+   ],
+   "title": "Alpha Dub / Jimmy Dubbers"
+  },
+  {
+   "artist": "Shy One",
+   "artwork": "https://f4.bcbits.com/img/a4248684693_2.jpg",
+   "bandcamp_url": "https://shyone.bandcamp.com/album/mali",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:794848405",
+   "label": "Touching Bass",
+   "label_key": "bc:touching-bass",
+   "label_url": "https://touching-bass.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-03-12",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "touching bass",
+    "bass",
+    "black music",
+    "broken beat",
+    "dance",
+    "electronica",
+    "grime"
+   ],
+   "title": "Mali"
+  },
+  {
+   "artist": "Shy One",
+   "artwork": "https://f4.bcbits.com/img/a1753717083_2.jpg",
+   "bandcamp_url": "https://shyone.bandcamp.com/track/nort-wess",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:291883287",
+   "label": "Touching Bass",
+   "label_key": "bc:touching-bass",
+   "label_url": "https://touching-bass.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-11-19",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "black music",
+    "electronic",
+    "house",
+    "uk funky",
+    "bass",
+    "broken beat",
+    "dance",
+    "electronica"
+   ],
+   "title": "Nort Wess"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a0667995749_2.jpg",
+   "bandcamp_url": "https://touching-bass.bandcamp.com/album/rachel-jones-gated-canyons-a-sonic-response",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "ambient",
+   "key": "bc:2060148002",
+   "label": "Touching Bass",
+   "label_key": "bc:touching-bass",
+   "label_url": "https://touching-bass.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-10-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "ambient",
+    "experimental",
+    "spoken word",
+    "touching bass",
+    "electronic"
+   ],
+   "title": "Rachel Jones: Gated Canyons - A Sonic Response"
+  },
+  {
+   "artist": "SLICKnBOBBY & Liam Bailey",
+   "artwork": "https://f4.bcbits.com/img/a1299462363_2.jpg",
+   "bandcamp_url": "https://slicknbobby.bandcamp.com/album/dance-affi-nice-juicy-bubble-2",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:4161806280",
+   "label": "Touching Bass",
+   "label_key": "bc:touching-bass",
+   "label_url": "https://touching-bass.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-08-06",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "dub",
+    "experimental",
+    "grime",
+    "hip-hop",
+    "jazz",
+    "reggae"
+   ],
+   "title": "Dance Affi Nice / Juicy Bubble"
+  },
+  {
+   "artist": "Barney Keen",
+   "artwork": "https://f4.bcbits.com/img/a2133304651_2.jpg",
+   "bandcamp_url": "https://barneykeen.bandcamp.com/album/harbinger",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "folk",
+   "key": "bc:1169842397",
+   "label": "Touching Bass",
+   "label_key": "bc:touching-bass",
+   "label_url": "https://touching-bass.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-05-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative indie",
+    "contemporary soul",
+    "folk",
+    "brazilian mpb",
+    "folk",
+    "indie folk",
+    "indie pop",
+    "soul"
+   ],
+   "title": "Harbinger"
+  },
+  {
+   "artist": "Horatio Luna",
+   "artwork": "https://f4.bcbits.com/img/a4068376661_2.jpg",
+   "bandcamp_url": "https://22amusic.bandcamp.com/album/ciccin",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3089113363",
+   "label": "22a",
+   "label_key": "bc:22amusic",
+   "label_url": "https://22amusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-10-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Ciccin"
+  },
+  {
+   "artist": "Tenderlonious",
+   "artwork": "https://f4.bcbits.com/img/a1598742171_2.jpg",
+   "bandcamp_url": "https://tenderlonious.bandcamp.com/album/africa-brass-live",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:1837957516",
+   "label": "22a",
+   "label_key": "bc:22amusic",
+   "label_url": "https://22amusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-07-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "jazz",
+    "post bop",
+    "deep house",
+    "electronic",
+    "jazz",
+    "modal jazz",
+    "spiritual jazz"
+   ],
+   "title": "Africa/Brass Live"
+  },
+  {
+   "artist": "Ruby Rushton",
+   "artwork": "https://f4.bcbits.com/img/a1103197657_2.jpg",
+   "bandcamp_url": "https://rubyrushton.bandcamp.com/album/legacy",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:24348903",
+   "label": "22a",
+   "label_key": "bc:22amusic",
+   "label_url": "https://22amusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-10-10",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "jazz",
+    "soul"
+   ],
+   "title": "Legacy!"
+  },
+  {
+   "artist": "Ruby Rushton",
+   "artwork": "https://f4.bcbits.com/img/a4193737342_2.jpg",
+   "bandcamp_url": "https://rubyrushton.bandcamp.com/album/stapodia",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:798288857",
+   "label": "22a",
+   "label_key": "bc:22amusic",
+   "label_url": "https://22amusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-12-06",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "jazz",
+    "soul"
+   ],
+   "title": "STAPODIA"
+  },
+  {
+   "artist": "Tenderlonious",
+   "artwork": "https://f4.bcbits.com/img/a0092819338_2.jpg",
+   "bandcamp_url": "https://tenderlonious.bandcamp.com/album/underworld",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:4047854076",
+   "label": "22a",
+   "label_key": "bc:22amusic",
+   "label_url": "https://22amusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-11-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "electronic",
+    "experimental",
+    "deep house",
+    "electronic",
+    "jazz",
+    "techno"
+   ],
+   "title": "Underworld"
+  },
+  {
+   "artist": "Tenderlonious",
+   "artwork": "https://f4.bcbits.com/img/a2543598465_2.jpg",
+   "bandcamp_url": "https://tenderlonious.bandcamp.com/album/on-flute",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:3228220727",
+   "label": "22a",
+   "label_key": "bc:22amusic",
+   "label_url": "https://22amusic.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-03-22",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "22a",
+    "afrobeat",
+    "experimental",
+    "house",
+    "deep house",
+    "electronic",
+    "funk",
+    "jazz"
+   ],
+   "title": "On Flute"
+  },
+  {
+   "artist": "LOX",
+   "artwork": "https://f4.bcbits.com/img/a2925698023_2.jpg",
+   "bandcamp_url": "https://loxdrums.bandcamp.com/album/the-eight-gates",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3095230135",
+   "label": "jazz re:freshed",
+   "label_key": "bc:jazzrefreshed",
+   "label_url": "https://jazzrefreshed.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2026-06-26",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "jazz fusion",
+    "jazz",
+    "jazz fusion",
+    "london jazz",
+    "nu-jazz",
+    "uk jazz"
+   ],
+   "title": "The Eight Gates"
+  },
+  {
+   "artist": "COLECTIVA",
+   "artwork": "https://f4.bcbits.com/img/a1496026442_2.jpg",
+   "bandcamp_url": "https://colectiva.bandcamp.com/album/colectiva",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "latin",
+   "key": "bc:3370368633",
+   "label": "jazz re:freshed",
+   "label_key": "bc:jazzrefreshed",
+   "label_url": "https://jazzrefreshed.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-12-12",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afro-latin",
+    "jazz fusion",
+    "latin",
+    "afro-latin",
+    "jazz fusion",
+    "latin",
+    "world",
+    "world music"
+   ],
+   "title": "Colectiva"
+  },
+  {
+   "artist": "DoomCannon",
+   "artwork": "https://f4.bcbits.com/img/a3351683986_2.jpg",
+   "bandcamp_url": "https://doomcannon.bandcamp.com/album/somewhere-in-between",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3472146326",
+   "label": "jazz re:freshed",
+   "label_key": "bc:jazzrefreshed",
+   "label_url": "https://jazzrefreshed.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-11-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "jazz fusion",
+    "neo-soul",
+    "r&b",
+    "soul",
+    "alternative",
+    "free jazz",
+    "jazz"
+   ],
+   "title": "Somewhere In Between"
+  },
+  {
+   "artist": "Alex Cosmo Blake",
+   "artwork": "https://f4.bcbits.com/img/a1923608122_2.jpg",
+   "bandcamp_url": "https://alexcosmoblake.bandcamp.com/album/for-no-one-else",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:1490462827",
+   "label": "jazz re:freshed",
+   "label_key": "bc:jazzrefreshed",
+   "label_url": "https://jazzrefreshed.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-10-24",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "jazz fusion",
+    "chill",
+    "fusion",
+    "jazz",
+    "lo-fi",
+    "lofi",
+    "uk jazz"
+   ],
+   "title": "For No One Else"
+  },
+  {
+   "artist": "Balimaya Project meets Discos Pacifico All-Stars",
+   "artwork": "https://f4.bcbits.com/img/a3652963942_2.jpg",
+   "bandcamp_url": "https://jazzrefreshed.bandcamp.com/album/calima",
+   "city": "Greater London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:1877832186",
+   "label": "jazz re:freshed",
+   "label_key": "bc:jazzrefreshed",
+   "label_url": "https://jazzrefreshed.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-09-15",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "west african music",
+    "colombian music",
+    "jazz",
+    "uk jazz",
+    "united kingdom"
+   ],
+   "title": "Calima"
+  },
+  {
+   "artist": "DoomCannon",
+   "artwork": "https://f4.bcbits.com/img/a2980192482_2.jpg",
+   "bandcamp_url": "https://doomcannon.bandcamp.com/track/the-truth-2",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3458681267",
+   "label": "jazz re:freshed",
+   "label_key": "bc:jazzrefreshed",
+   "label_url": "https://jazzrefreshed.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-07-26",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "jazz fusion",
+    "alternative",
+    "free jazz",
+    "jazz",
+    "london jazz",
+    "nu-jazz",
+    "uk jazz"
+   ],
+   "title": "The Truth"
+  },
+  {
+   "artist": "Champagne Dub",
+   "artwork": "https://f4.bcbits.com/img/a2843291285_2.jpg",
+   "bandcamp_url": "https://champagnedub.bandcamp.com/album/thuggin-ep",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:2674790999",
+   "label": "On the Corner",
+   "label_key": "bc:onthecornerrecords",
+   "label_url": "https://onthecornerrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2025-01-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "dub",
+    "folk punk",
+    "improv",
+    "performance-art"
+   ],
+   "title": "Thuggin EP"
+  },
+  {
+   "artist": "Tryp Tych Tryo",
+   "artwork": "https://f4.bcbits.com/img/a3130187017_2.jpg",
+   "bandcamp_url": "https://tryptychtryoootc.bandcamp.com/album/warsaw-conjunction",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:655304400",
+   "label": "On the Corner",
+   "label_key": "bc:onthecornerrecords",
+   "label_url": "https://onthecornerrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-06-21",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "ambient jazz",
+    "groove",
+    "improvised",
+    "improvised jazz",
+    "jazz",
+    "spiritual jazz"
+   ],
+   "title": "Warsaw Conjunction"
+  },
+  {
+   "artist": "Tryp Tych Tryo",
+   "artwork": "https://f4.bcbits.com/img/a3653562282_2.jpg",
+   "bandcamp_url": "https://tryptychtryoootc.bandcamp.com/track/tributaries-confluence-flow-live-at-club-spatif",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:1930563890",
+   "label": "On the Corner",
+   "label_key": "bc:onthecornerrecords",
+   "label_url": "https://onthecornerrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-05-02",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "ambient jazz",
+    "groove",
+    "improvised",
+    "jazz",
+    "spiritual jazz"
+   ],
+   "title": "Tributaries Confluence Flow - [Live at Club Spatif]"
+  },
+  {
+   "artist": "BCUC",
+   "artwork": "https://f4.bcbits.com/img/a0975174799_2.jpg",
+   "bandcamp_url": "https://bcuc.bandcamp.com/album/elektronikalizer",
+   "city": "Soweto, South Africa",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:3484156119",
+   "label": "On the Corner",
+   "label_key": "bc:onthecornerrecords",
+   "label_url": "https://onthecornerrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-03-15",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "african",
+    "south african hip hop",
+    "world",
+    "african",
+    "cosmic",
+    "electronic",
+    "experimental",
+    "jazz"
+   ],
+   "title": "Elektronikalizer"
+  },
+  {
+   "artist": "On the Corner",
+   "artwork": "https://f4.bcbits.com/img/a0886701520_2.jpg",
+   "bandcamp_url": "https://onthecornerrecords.bandcamp.com/album/interstellar-door-to-the-cosmos-ii",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3236863921",
+   "label": "On the Corner",
+   "label_key": "bc:onthecornerrecords",
+   "label_url": "https://onthecornerrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-02-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afro house",
+    "cosmic disco",
+    "jazz",
+    "post-punk",
+    "rhumba",
+    "roots"
+   ],
+   "title": "Interstellar - Door to the Cosmos ii"
+  },
+  {
+   "artist": "Champagne Dub",
+   "artwork": "https://f4.bcbits.com/img/a1832060835_2.jpg",
+   "bandcamp_url": "https://champagnedub.bandcamp.com/album/rainbow",
+   "city": "London, UK",
+   "crate": false,
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:535049500",
+   "label": "On the Corner",
+   "label_key": "bc:onthecornerrecords",
+   "label_url": "https://onthecornerrecords.bandcamp.com",
+   "pick": "followed",
+   "release_date": "2024-02-08",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "cosmic funk",
+    "dub",
+    "folk punk",
+    "improv",
+    "performance-art",
+    "post-punk",
+    "pysche jazz"
+   ],
+   "title": "Rainbow"
+  },
+  {
+   "artist": "Prince",
+   "artwork": "https://i.discogs.com/pgAnd5scMw9on_BwYw37G_prbqi5Qs5UWoBFQbD705I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDE1/MjAxLTE3OTcxNDU4/MzItNjgxMy5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Europe",
+   "crate": true,
+   "discogs_label_id": 23773,
+   "discogs_url": "https://www.discogs.com/release/39415201-Prince-3121",
+   "genre": "electronic",
+   "have": 18,
+   "key": "dg:39415201",
+   "label": "NPG Records",
+   "label_key": "dg:23773",
+   "pick": "crate",
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "electro",
+    "downtempo",
+    "latin",
+    "funk",
+    "synth-pop",
+    "electronic",
+    "latin",
+    "funk / soul"
+   ],
+   "title": "3121"
+  },
+  {
+   "artist": "Mon Laferte",
+   "artwork": "https://i.discogs.com/OIXDE8yc3PddwVHzPSNUxwRP_IGtV6vmtnEnBQ5BYtI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDEw/NDQzLTE3OTcxMDMy/NDItOTM5OS5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Mexico",
+   "crate": true,
+   "discogs_label_id": 953308,
+   "discogs_url": "https://www.discogs.com/release/39410443-Mon-Laferte-La-Trenza",
+   "genre": "latin",
+   "have": 1,
+   "key": "dg:39410443",
+   "label": "Discos Valiente",
+   "label_key": "dg:953308",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "latin",
+    "pop"
+   ],
+   "title": "La Trenza"
+  },
+  {
+   "artist": "The Volture",
+   "artwork": "https://i.discogs.com/X2BPF9fEJElzu3fdBVZtzY1hNLIt5MwPIhgGGXKmwT8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDEw/MDk1LTE3OTcxMDIx/MjgtOTY3Mi5qcGVn.jpeg",
+   "bandcamp_match": {
+    "id": 4203846959,
+    "kind": "album",
+    "url": "https://thevolture.bandcamp.com/album/the-volture"
+   },
+   "bandcamp_url": null,
+   "city": "Mexico",
+   "crate": true,
+   "discogs_label_id": 4059455,
+   "discogs_url": "https://www.discogs.com/release/39410095-The-Volture-The-Volture",
+   "genre": "rock",
+   "have": 2,
+   "key": "dg:39410095",
+   "label": "Las Dunas Records",
+   "label_key": "dg:4059455",
+   "pick": "crate",
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "alternative rock",
+    "hard rock",
+    "rock",
+    "latin"
+   ],
+   "title": "The Volture"
+  },
+  {
+   "artist": "Rio 65 Trio",
+   "artwork": "https://i.discogs.com/Y6PccqX2ydF8tsgg20Jc8A75gsIz6cx2XtUjrIVzzks/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDA5/OTkwLTE3OTcxMDA1/NzQtNTI5OS5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Italy",
+   "crate": true,
+   "discogs_label_id": 1922096,
+   "discogs_url": "https://www.discogs.com/release/39409990-Rio-65-Trio-Rio-65-Trio",
+   "genre": "jazz",
+   "have": 1,
+   "key": "dg:39409990",
+   "label": "Sowing Records",
+   "label_key": "dg:1922096",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "bossa nova",
+    "jazz"
+   ],
+   "title": "Rio 65 Trio"
+  },
+  {
+   "artist": "Willie Hutch",
+   "artwork": "https://i.discogs.com/-Ue04v1oebIaBHexL_jg2nPBd7KZ9kVB1SD48w7YhOg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDA0/NjI5LTE3OTcwNjA5/NzItNTE3NC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Japan",
+   "crate": true,
+   "discogs_label_id": 1017105,
+   "discogs_url": "https://www.discogs.com/release/39404629-Willie-Hutch-Soul-Portrait",
+   "genre": "r&b/soul",
+   "have": 1,
+   "key": "dg:39404629",
+   "label": "Oldays Records",
+   "label_key": "dg:1017105",
+   "pick": "crate",
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "funk / soul"
+   ],
+   "title": "Soul Portrait"
+  },
+  {
+   "artist": "Bros",
+   "artwork": "https://i.discogs.com/ZuNe_pe-j0K9ia2glTl0LO20pNU2biZENP4YoSi7Nz0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDAy/MDczLTE3OTcwMjk5/MzQtOTI0Ny5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Worldwide",
+   "crate": true,
+   "discogs_label_id": 3863201,
+   "discogs_url": "https://www.discogs.com/release/39402073-Bros-4-Vol-1",
+   "genre": "rock",
+   "have": 2,
+   "key": "dg:39402073",
+   "label": "Right On Records",
+   "label_key": "dg:3863201",
+   "pick": "crate",
+   "release_date": "2026-10-30",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "folk rock",
+    "southern rock",
+    "rock & roll",
+    "funk",
+    "soul",
+    "blues rock",
+    "rock",
+    "funk / soul"
+   ],
+   "title": "Vol. 1"
+  },
+  {
+   "artist": "Junior Mendes",
+   "artwork": null,
+   "bandcamp_match": {
+    "id": 3660750536,
+    "kind": "track",
+    "url": "https://tooslowtodisco.bandcamp.com/track/copacabana-sadia"
+   },
+   "bandcamp_url": null,
+   "city": "Brazil",
+   "crate": true,
+   "discogs_label_id": 4174000,
+   "discogs_url": "https://www.discogs.com/release/39401881-Junior-Mendes-Copacabana-Sadia",
+   "genre": "latin",
+   "have": 0,
+   "key": "dg:39401881",
+   "label": "Fábrica Rocinante",
+   "label_key": "dg:4174000",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "boogie",
+    "soul",
+    "funk",
+    "mpb",
+    "latin",
+    "funk / soul"
+   ],
+   "title": "Copacabana Sadia"
+  },
+  {
+   "artist": "Dinosaur L",
+   "artwork": "https://i.discogs.com/XBb3sB0BJwBl3ekwqqlxMRJjZ3uUyU5bvMe9QZv65EU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDAx/MDg5LTE3OTcwMjIw/ODEtMjkwOC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "US",
+   "crate": true,
+   "discogs_label_id": 3379,
+   "discogs_url": "https://www.discogs.com/release/39401089-Dinosaur-L-2424-Music",
+   "genre": "electronic",
+   "have": 1,
+   "key": "dg:39401089",
+   "label": "Sleeping Bag Records",
+   "label_key": "dg:3379",
+   "pick": "crate",
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "leftfield",
+    "abstract",
+    "experimental",
+    "disco",
+    "electronic",
+    "funk / soul"
+   ],
+   "title": "24→24 Music"
+  },
+  {
+   "artist": "Van Morrison",
+   "artwork": "https://i.discogs.com/dF9u2NwajpA1xOgE1x2-Ai8NiTM6YJ2qqW5Em6xle_c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzk2/OTY3LTE3OTY5OTYz/MTAtMjQwOC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Worldwide",
+   "crate": true,
+   "discogs_label_id": 31037,
+   "discogs_url": "https://www.discogs.com/release/39396967-Van-Morrison-The-Best-Of-Van-Morrison",
+   "genre": "rock",
+   "have": 58,
+   "key": "dg:39396967",
+   "label": "Exile",
+   "label_key": "dg:31037",
+   "pick": "crate",
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "blues rock",
+    "folk rock",
+    "acoustic",
+    "rock",
+    "funk / soul",
+    "blues"
+   ],
+   "title": "The Best Of Van Morrison"
+  },
+  {
+   "artist": "Tanda",
+   "artwork": "https://i.discogs.com/KgQlQfyNgYcwh-CWQQb0ZrvEf8KZcPl7HI45gfOdsdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzk2/NzcyLTE3OTY5OTMx/NjctMjk0My5qcGVn.jpeg",
+   "bandcamp_match": {
+    "id": 2526416630,
+    "kind": "album",
+    "url": "https://tanda.bandcamp.com/album/mf-doom-x-tatsuro-yamashita"
+   },
+   "bandcamp_url": null,
+   "city": "US",
+   "crate": true,
+   "discogs_label_id": null,
+   "discogs_url": "https://www.discogs.com/release/39396772-Tanda-MF-DOOM-X-TATSURO-YAMASHITA",
+   "genre": "hip-hop/rap",
+   "have": 2,
+   "key": "dg:39396772",
+   "label": null,
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": true,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "conscious",
+    "jazzy hip-hop",
+    "j-pop",
+    "city pop",
+    "funk",
+    "hip hop",
+    "jazz",
+    "funk / soul"
+   ],
+   "title": "MF DOOM X TATSURO YAMASHITA"
+  },
+  {
+   "artist": "D.J.Bobo James, D.L",
+   "artwork": "https://i.discogs.com/aGV58Z9kGWoD24mkpPijNKCsJq7uY7ZDKB-t53qKj-U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzk1/MDIwLTE3OTY5ODEx/NTItNDk3Mi5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Japan",
+   "crate": true,
+   "discogs_label_id": 50948,
+   "discogs_url": "https://www.discogs.com/release/39395020-DJBobo-James-AKA-DL-Hi-Records-Old-Gold",
+   "genre": "r&b/soul",
+   "have": 0,
+   "key": "dg:39395020",
+   "label": "Hi Records",
+   "label_key": "dg:50948",
+   "pick": "crate",
+   "release_date": "2026-12-09",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "funk / soul"
+   ],
+   "title": "Hi Records \"Old Gold\""
+  },
+  {
+   "artist": "Dev Large, Bobo James",
+   "artwork": "https://i.discogs.com/0zcirqBswhy0Kyv_SyEF1Vi-xLWNnRDEGjCasSTcJ7M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzkz/Mzc5LTE3OTY5NTcw/NTMtNzM1NS5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Japan",
+   "crate": true,
+   "discogs_label_id": 522460,
+   "discogs_url": "https://www.discogs.com/release/39393379-Dev-Large-AKA-Bobo-James-Soul-Travelling-Brunswick-DJ-Mix-By-Dev-Large-AKA-Bobo-James",
+   "genre": "r&b/soul",
+   "have": 1,
+   "key": "dg:39393379",
+   "label": "Ultra-Vybe",
+   "label_key": "dg:522460",
+   "pick": "crate",
+   "release_date": "2026-12-09",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "funk / soul"
+   ],
+   "title": "Soul Travelling - Brunswick DJ Mix By Dev Large A.K.A. Bobo James"
+  },
+  {
+   "artist": "D.J. Bobo James, D.L",
+   "artwork": "https://i.discogs.com/rEOPQOX85gSmFVjbjRxCquUihTlKB0KAdfzsY1eZIt4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzkz/MDU4LTE3OTY5NTQy/NzAtMzc3Ni5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Japan",
+   "crate": true,
+   "discogs_label_id": 50948,
+   "discogs_url": "https://www.discogs.com/release/39393058-DJ-Bobo-James-AKA-DL-High-Tide-Selected-By-DJ-Bobo-James-AKA-DL",
+   "genre": "hip-hop/rap",
+   "have": 0,
+   "key": "dg:39393058",
+   "label": "Hi Records",
+   "label_key": "dg:50948",
+   "pick": "crate",
+   "release_date": "2026-12-09",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "hip hop",
+    "funk / soul"
+   ],
+   "title": "High-Tide - Selected By D.J. Bobo James A.K.A. D.L"
+  },
+  {
+   "artist": "Pimp C",
+   "artwork": "https://i.discogs.com/n7PtkIAEc1va3VwIfU9N2EeWMoeMVLibJxgIuRnKF8U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjk1/NDUzLTE3OTY5MDA3/MTgtODc2NS5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Worldwide",
+   "crate": true,
+   "discogs_label_id": 19735,
+   "discogs_url": "https://www.discogs.com/release/39295453-Pimp-C-Pimpalation-The-Pimp-Is-Free",
+   "genre": "hip-hop/rap",
+   "have": 4,
+   "key": "dg:39295453",
+   "label": "Rap-A-Lot Records",
+   "label_key": "dg:19735",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "gangsta",
+    "hip hop",
+    "funk / soul"
+   ],
+   "title": "Pimpalation (The Pimp Is Free!)"
+  },
+  {
+   "artist": "I&I",
+   "artwork": "https://i.discogs.com/-JyO3DbrUrvg7z1rHWYdTIwwUm41t18w-V9aRjgbyls/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjg5/ODc0LTE3OTY4NDQz/NDMtNzI5MC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Czech Republic",
+   "crate": true,
+   "discogs_label_id": 260399,
+   "discogs_url": "https://www.discogs.com/release/39289874-II-3-Miłość-Nie-Kończy-Się",
+   "genre": "electronic",
+   "have": 0,
+   "key": "dg:39289874",
+   "label": "Snake's Music Czech",
+   "label_key": "dg:260399",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "eurodance",
+    "euro house",
+    "electronic",
+    "reggae"
+   ],
+   "title": "Miłość Nie Kończy Się"
+  },
+  {
+   "artist": "Wayne Wade",
+   "artwork": "https://i.discogs.com/NZacKv0URtBgqHOu-Iz1qx8h5pDJe8RXBVAHg5OXsrg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjg3/NjA2LTE3OTY4Mjg3/MzYtOTY4MS5qcGVn.jpeg",
+   "bandcamp_match": {
+    "id": 548279438,
+    "kind": "track",
+    "url": "https://easystarrecords.bandcamp.com/track/poor-humble"
+   },
+   "bandcamp_url": null,
+   "city": "Spain",
+   "crate": true,
+   "discogs_label_id": 4155874,
+   "discogs_url": "https://www.discogs.com/release/39287606-Wayne-Wade-Poor-Humble",
+   "genre": "reggae",
+   "have": 6,
+   "key": "dg:39287606",
+   "label": "Thompson Sound",
+   "label_key": "dg:4155874",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "roots reggae",
+    "reggae"
+   ],
+   "title": "Poor & Humble"
+  },
+  {
+   "artist": "Cartola",
+   "artwork": "https://i.discogs.com/LIhG0kJTcfuT398kIudhbBh2K1Ei4EpflOIP0RPvi0U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjg0/ODEwLTE3OTY4MDcz/NzMtNzExNi5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Europe",
+   "crate": true,
+   "discogs_label_id": 4790751,
+   "discogs_url": "https://www.discogs.com/release/39284810-Cartola-Cartola",
+   "genre": "latin",
+   "have": 5,
+   "key": "dg:39284810",
+   "label": "Tamba Records",
+   "label_key": "dg:4790751",
+   "pick": "crate",
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "samba",
+    "samba-canção",
+    "latin"
+   ],
+   "title": "Cartola"
+  },
+  {
+   "artist": "Gregory Isaacs",
+   "artwork": null,
+   "bandcamp_url": null,
+   "city": "Netherlands",
+   "crate": true,
+   "discogs_label_id": 422174,
+   "discogs_url": "https://www.discogs.com/release/39284663-Gregory-Isaacs-In-Person",
+   "genre": "reggae",
+   "have": 0,
+   "key": "dg:39284663",
+   "label": "Aggrobeat",
+   "label_key": "dg:422174",
+   "pick": "crate",
+   "release_date": "2026-12-00",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "roots reggae",
+    "reggae"
+   ],
+   "title": "In Person"
+  },
+  {
+   "artist": "Freddie McKay",
+   "artwork": "https://i.discogs.com/PMr_aXV-ZKFXNeH5Bcm1MDXcKWoIqCkHdNctesvl7qg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjg0/MjczLTE3OTY4MDI5/MzEtMTk5OC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Spain",
+   "crate": true,
+   "discogs_label_id": 4155874,
+   "discogs_url": "https://www.discogs.com/release/39284273-Freddie-McKay-Open-Up-Your-Eyes",
+   "genre": "reggae",
+   "have": 5,
+   "key": "dg:39284273",
+   "label": "Thompson Sound",
+   "label_key": "dg:4155874",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "roots reggae",
+    "dub",
+    "reggae"
+   ],
+   "title": "Open Up Your Eyes"
+  },
+  {
+   "artist": "Rupa",
+   "artwork": null,
+   "bandcamp_match": {
+    "id": 4095204016,
+    "kind": "album",
+    "url": "https://800line.bandcamp.com/album/disco-jazz"
+   },
+   "bandcamp_url": null,
+   "city": "US",
+   "crate": true,
+   "discogs_label_id": 62008,
+   "discogs_url": "https://www.discogs.com/release/39283850-Rupa-Disco-Jazz",
+   "genre": "jazz",
+   "have": 2,
+   "key": "dg:39283850",
+   "label": "Numero Group",
+   "label_key": "dg:62008",
+   "pick": "crate",
+   "release_date": "2026-12-00",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "disco",
+    "jazz",
+    "funk / soul",
+    "folk, world, & country"
+   ],
+   "title": "Disco Jazz"
+  },
+  {
+   "artist": "JoJo",
+   "artwork": "https://i.discogs.com/_0HkDV8wfJzgegRObA9ie7XOtO8epv--OcDXARJM9go/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgz/NDkwLTE3OTY3OTEy/NTctODc0NC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "USA & Canada",
+   "crate": true,
+   "discogs_label_id": 950885,
+   "discogs_url": "https://www.discogs.com/release/39283490-JoJo-3-The-High-Road-20th-Anniversary-Edition",
+   "genre": "r&b/soul",
+   "have": 2,
+   "key": "dg:39283490",
+   "label": "Seeker Music",
+   "label_key": "dg:950885",
+   "pick": "crate",
+   "release_date": "2026-11-13",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "contemporary r&b",
+    "funk / soul",
+    "pop"
+   ],
+   "title": "The High Road (20th Anniversary Edition)"
+  },
+  {
+   "artist": "Rolling Stones",
+   "artwork": "https://i.discogs.com/gjMQ6bGcMKmJtpS0tUXfUjtOobEJSNivhHh43wBQLFc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgy/ODUxLTE3OTY3ODIx/NDItODE4My5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Japan",
+   "crate": true,
+   "discogs_label_id": 33962,
+   "discogs_url": "https://www.discogs.com/release/39282851-Rolling-Stones-Foreign-Tongues-Loose-Lips",
+   "genre": "rock",
+   "have": 17,
+   "key": "dg:39282851",
+   "label": "Rolling Stones Records",
+   "label_key": "dg:33962",
+   "pick": "crate",
+   "release_date": "2026-12-09",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "rock & roll",
+    "blues rock",
+    "pop rock",
+    "rhythm & blues",
+    "country rock",
+    "rock",
+    "funk / soul",
+    "pop"
+   ],
+   "title": "Foreign Tongues, Loose Lips"
+  },
+  {
+   "artist": "Mutantes",
+   "artwork": "https://i.discogs.com/ZMiebm2GvAIHvSCW-_XJoyP2DKyHXW5skgkmxe1B5RU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgy/NjIwLTE3OTY3Nzk3/MDYtOTQ5OC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Brazil",
+   "crate": true,
+   "discogs_label_id": 212821,
+   "discogs_url": "https://www.discogs.com/release/39282620-Mutantes-Jardim-Elétrico",
+   "genre": "rock",
+   "have": 1,
+   "key": "dg:39282620",
+   "label": "Polysom",
+   "label_key": "dg:212821",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "psychedelic rock",
+    "rock",
+    "latin"
+   ],
+   "title": "Jardim Elétrico"
+  },
+  {
+   "artist": "Milton Nascimento",
+   "artwork": "https://i.discogs.com/8fa4K2mW3LB5evcQ9kk5OoTQpgMr-1JJZZp2n-bHTZc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgy/NjE3LTE3OTY3Nzk0/NzUtOTAyOC5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Europe",
+   "crate": true,
+   "discogs_label_id": 58690,
+   "discogs_url": "https://www.discogs.com/release/39282617-Milton-Nascimento-Courage",
+   "genre": "latin",
+   "have": 5,
+   "key": "dg:39282617",
+   "label": "Elemental Music",
+   "label_key": "dg:58690",
+   "pick": "crate",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "mpb",
+    "bossanova",
+    "latin",
+    "folk, world, & country"
+   ],
+   "title": "Courage"
+  },
+  {
+   "artist": "The Soul Seven",
+   "artwork": "https://i.discogs.com/GPBfm9tkn-4O5EOMgZGFmHqJ_mK8-9GrAmI1hniDe-w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgx/OTM2LTE3OTY3NzI5/NTYtODg0OS5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "US",
+   "crate": true,
+   "discogs_label_id": 37062,
+   "discogs_url": "https://www.discogs.com/release/39281936-The-Soul-Seven-Mr-Chicken-The-Cissys-Thang",
+   "genre": "r&b/soul",
+   "have": 6,
+   "key": "dg:39281936",
+   "label": "Vampi Soul",
+   "label_key": "dg:37062",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "funk",
+    "funk / soul"
+   ],
+   "title": "Mr. Chicken---- / The Cissy's Thang"
+  },
+  {
+   "artist": "Alina Baraz",
+   "artwork": "https://i.discogs.com/J854LjEzW0VAVzo_GYhg0eaNdv_QdGOLcu94ICyClOA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgx/NzQ0LTE3OTY3NzI4/NjQtNzg5NC5qcGVn.jpeg",
+   "bandcamp_match": {
+    "id": 248186756,
+    "kind": "album",
+    "url": "https://djspaceflight.bandcamp.com/album/the-color-of-you-chopped-screwed"
+   },
+   "bandcamp_url": null,
+   "city": "US",
+   "crate": true,
+   "discogs_label_id": 194365,
+   "discogs_url": "https://www.discogs.com/release/39281744-Alina-Baraz-The-Color-Of-You",
+   "genre": "r&b/soul",
+   "have": 65,
+   "key": "dg:39281744",
+   "label": "Mom + Pop",
+   "label_key": "dg:194365",
+   "pick": "crate",
+   "release_date": "2026-12-02",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "contemporary r&b",
+    "soul",
+    "downtempo",
+    "funk / soul",
+    "pop"
+   ],
+   "title": "The Color Of You"
+  },
+  {
+   "artist": "Alina Baraz",
+   "artwork": "https://i.discogs.com/Gzq-IRKHRRLoKeNeUZ3oDDlxL7-h-pRMisFQoH8R0EI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgx/Mjk1LTE3OTY3NzEw/ODAtMzU3OS5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "US",
+   "crate": true,
+   "discogs_label_id": 194365,
+   "discogs_url": "https://www.discogs.com/release/39281295-Alina-Baraz-It-Was-Divine",
+   "genre": "r&b/soul",
+   "have": 62,
+   "key": "dg:39281295",
+   "label": "Mom + Pop",
+   "label_key": "dg:194365",
+   "pick": "crate",
+   "release_date": "2026-12-02",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "contemporary r&b",
+    "downtempo",
+    "funk / soul",
+    "pop"
+   ],
+   "title": "It Was Divine"
+  },
+  {
+   "artist": "standing on the corner",
+   "artwork": "https://f4.bcbits.com/img/a0823658442_2.jpg",
+   "bandcamp_url": "https://standingonthecorner.bandcamp.com/track/the-word",
+   "city": "New York",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:1268511534",
+   "label": "standing on the corner",
+   "label_url": "https://standingonthecorner.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-09-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "experimental"
+   ],
+   "title": "The word"
+  },
+  {
+   "artist": "Julion De'Angelo",
+   "artwork": "https://f4.bcbits.com/img/a2528182050_2.jpg",
+   "bandcamp_url": "https://jdeangles.bandcamp.com/track/karma",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:2776338472",
+   "label": "Julion De'Angelo",
+   "label_url": "https://jdeangles.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-08-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funk",
+    "future funk"
+   ],
+   "title": "Karma"
+  },
+  {
+   "artist": "Jameszoo",
+   "artwork": "https://f4.bcbits.com/img/a2693141107_2.jpg",
+   "bandcamp_url": "https://jameszoo.bandcamp.com/track/part-1",
+   "city": "'S Hertogenbosch, Netherlands",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2808312097",
+   "label": "Jameszoo",
+   "label_url": "https://jameszoo.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2027-01-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "Part 1"
+  },
+  {
+   "artist": "LeRoy Hutson",
+   "artwork": "https://f4.bcbits.com/img/a3989763280_2.jpg",
+   "bandcamp_url": "https://leroyhutson.bandcamp.com/track/betting-on-my-love-radio-edit-2",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:461250777",
+   "label": "LeRoy Hutson",
+   "label_url": "https://leroyhutson.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-10-09",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "chicago",
+    "r&b",
+    "r&b/soul",
+    "rare groove",
+    "soul",
+    "united states"
+   ],
+   "title": "Betting On My Love (radio edit)"
+  },
+  {
+   "artist": "standing on the corner",
+   "artwork": "https://f4.bcbits.com/img/a0823658442_2.jpg",
+   "bandcamp_url": "https://standingonthecorner.bandcamp.com/track/baby-oh-baby",
+   "city": "New York",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:4129608131",
+   "label": "standing on the corner",
+   "label_url": "https://standingonthecorner.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-09-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "experimental"
+   ],
+   "title": "Baby! oh baby"
+  },
+  {
+   "artist": "J Dilla",
+   "artwork": "https://f4.bcbits.com/img/a3193518945_2.jpg",
+   "bandcamp_url": "https://dilla.bandcamp.com/track/workinonit-2",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "hip-hop/rap",
+   "key": "bc:3452547472",
+   "label": "J Dilla",
+   "label_url": "https://dilla.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2006-02-07",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "hip-hop/rap"
+   ],
+   "title": "Workinonit"
+  },
+  {
+   "artist": "Talking Heads",
+   "artwork": "https://f4.bcbits.com/img/a4137797522_2.jpg",
+   "bandcamp_url": "https://retrowavenostalgiarecords.bandcamp.com/track/this-must-be-the-place-naive-melody-2005-remaster",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "pop",
+   "key": "bc:2745106513",
+   "label": "RetroWave Nostalgia Records",
+   "label_url": "https://retrowavenostalgiarecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2019-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "70s electronic",
+    "ambiant electronic",
+    "chill wave",
+    "dance electronic",
+    "darkwave",
+    "pop"
+   ],
+   "title": "This Must Be the Place (Naive Melody) (2005 remaster)"
+  },
+  {
+   "artist": "Alex Attias Productions",
+   "artwork": "https://f4.bcbits.com/img/a0693219438_2.jpg",
+   "bandcamp_url": "https://alexattiasproductions.bandcamp.com/track/moody-feat-tarah-petersen",
+   "city": "Lausanne, Switzerland",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1534433975",
+   "label": "Alex Attias Productions",
+   "label_url": "https://alexattiasproductions.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "disco house boogie jazz funk"
+   ],
+   "title": "Moody feat. Tarah Petersen"
+  },
+  {
+   "artist": "Lovellious",
+   "artwork": "https://f4.bcbits.com/img/a1154400849_2.jpg",
+   "bandcamp_url": "https://lovellious1.bandcamp.com/track/hard-boiled-bounce",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:749422867",
+   "label": "Lovellious",
+   "label_url": "https://lovellious1.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-12-08",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "2-step",
+    "breaks",
+    "electronic",
+    "jungle",
+    "soulful",
+    "united kingdom"
+   ],
+   "title": "Hard-Boiled Bounce"
+  },
+  {
+   "artist": "Lee Ritenour",
+   "artwork": "https://f4.bcbits.com/img/a1507074640_2.jpg",
+   "bandcamp_url": "https://leeritenour.bandcamp.com/track/cravo-e-canela-cloves-cinnamon",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:1009597854",
+   "label": "Lee Ritenour",
+   "label_url": "https://leeritenour.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2024-05-31",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "crossover jazz",
+    "jazz fusion",
+    "jazz rock",
+    "smooth jazz"
+   ],
+   "title": "Cravo E Canela (Cloves & Cinnamon)"
+  },
+  {
+   "artist": "Carrie Cleveland",
+   "artwork": "https://f4.bcbits.com/img/a2110014592_2.jpg",
+   "bandcamp_url": "https://kalitarecords.bandcamp.com/album/love-will-set-you-free",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:667212096",
+   "label": "Kalita Records",
+   "label_url": "https://kalitarecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2023-02-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "african",
+    "r&b/soul",
+    "soul",
+    "boogie",
+    "disco",
+    "world music"
+   ],
+   "title": "Love Will Set You Free"
+  },
+  {
+   "artist": "Tulei",
+   "artwork": "https://f4.bcbits.com/img/a0434191528_2.jpg",
+   "bandcamp_url": "https://tulei.bandcamp.com/track/volo",
+   "city": "Milan, Italy",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3663868170",
+   "label": "Tulei",
+   "label_url": "https://tulei.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-11-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "cinematic ambient",
+    "minimalism",
+    "spiritual jazz"
+   ],
+   "title": "Volo"
+  },
+  {
+   "artist": "Khun Narin",
+   "artwork": "https://f4.bcbits.com/img/a1897645249_2.jpg",
+   "bandcamp_url": "https://khunnarin.bandcamp.com/track/lam-sing",
+   "city": "Thailand",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:1659234730",
+   "label": "Khun Narin",
+   "label_url": "https://khunnarin.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-05-15",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "world"
+   ],
+   "title": "Lam Sing (ลำซิ่ง)"
+  },
+  {
+   "artist": "Ginger Baker",
+   "artwork": "https://f4.bcbits.com/img/a2844625285_2.jpg",
+   "bandcamp_url": "https://bbemusic.bandcamp.com/track/nkon-kini-nkon-nkon",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3954506034",
+   "label": "BBE",
+   "label_url": "https://bbemusic.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2025-02-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "N'Kon Kini N'Kon N'Kon"
+  },
+  {
+   "artist": "The Astral Synth Transmitters",
+   "artwork": "https://f4.bcbits.com/img/a4216472556_2.jpg",
+   "bandcamp_url": "https://astralsynthtransmitters.bandcamp.com/track/myhaka-mousso",
+   "city": "Brussels, Belgium",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2148435995",
+   "label": "The Astral Synth Transmitters",
+   "label_url": "https://astralsynthtransmitters.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "african",
+    "free",
+    "left field"
+   ],
+   "title": "Myhaka Mousso"
+  },
+  {
+   "artist": "Nídia & Valentina",
+   "artwork": "https://f4.bcbits.com/img/a2357321684_2.jpg",
+   "bandcamp_url": "https://nidiavalentina.bandcamp.com/track/rapido",
+   "city": "Lisbon, Portugal",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3200140046",
+   "label": "Nídia & Valentina",
+   "label_url": "https://nidiavalentina.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2024-08-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "Rapido"
+  },
+  {
+   "artist": "Gwenno",
+   "artwork": "https://f4.bcbits.com/img/a0187029694_2.jpg",
+   "bandcamp_url": "https://gwenno.bandcamp.com/track/anima",
+   "city": "Cardiff, UK",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:2326117384",
+   "label": "Gwenno",
+   "label_url": "https://gwenno.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2022-07-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "kernewek",
+    "ambient electronic",
+    "cymraeg",
+    "electronic",
+    "experimental electronic"
+   ],
+   "title": "Anima"
+  },
+  {
+   "artist": "Oren Ambarchi",
+   "artwork": "https://f4.bcbits.com/img/a1782989988_2.jpg",
+   "bandcamp_url": "https://orenambarchi.bandcamp.com/track/ept",
+   "city": "Australia",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:2581813543",
+   "label": "Oren Ambarchi",
+   "label_url": "https://orenambarchi.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2027-01-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "experimental",
+    "electronics",
+    "guitar"
+   ],
+   "title": "Eptá"
+  },
+  {
+   "artist": "Mauskovic Dance Band",
+   "artwork": "https://f4.bcbits.com/img/a3803720875_2.jpg",
+   "bandcamp_url": "https://themauskovicdanceband.bandcamp.com/track/boca-del-cielo",
+   "city": "Amsterdam, Netherlands",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:1531657512",
+   "label": "Mauskovic Dance Band",
+   "label_url": "https://themauskovicdanceband.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-12-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "world"
+   ],
+   "title": "Boca del Cielo"
+  },
+  {
+   "artist": "Rim Kwaku",
+   "artwork": "https://f4.bcbits.com/img/a1449229080_2.jpg",
+   "bandcamp_url": "https://rimkwaku.bandcamp.com/track/love-me-for-real-nik-weston-edit",
+   "city": "Ghana",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:2425966174",
+   "label": "Rim Kwaku",
+   "label_url": "https://rimkwaku.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2016-05-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "world"
+   ],
+   "title": "Love Me For Real (Nik Weston Edit)"
+  },
+  {
+   "artist": "Nídia & Valentina",
+   "artwork": "https://f4.bcbits.com/img/a1094731379_2.jpg",
+   "bandcamp_url": "https://nidiavalentina.bandcamp.com/album/estradas-versions-2",
+   "city": "Lisbon, Portugal",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2181245878",
+   "label": "Nídia & Valentina",
+   "label_url": "https://nidiavalentina.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2025-06-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "latin",
+    "baile funk",
+    "club",
+    "dance",
+    "dance music",
+    "deep",
+    "dub"
+   ],
+   "title": "Estradas (Versions)"
+  },
+  {
+   "artist": "Romaal Kultan",
+   "artwork": "https://f4.bcbits.com/img/a2876265152_2.jpg",
+   "bandcamp_url": "https://romaalkultan.bandcamp.com/track/untitled",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:342473729",
+   "label": "Romaal Kultan",
+   "label_url": "https://romaalkultan.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-11-13",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "acid",
+    "breakbeat",
+    "broken beat",
+    "electronic",
+    "hip hop",
+    "ambient"
+   ],
+   "title": "Untitled"
+  },
+  {
+   "artist": "L'Rain",
+   "artwork": "https://f4.bcbits.com/img/a2180407821_2.jpg",
+   "bandcamp_url": "https://lrain.bandcamp.com/track/elmyra",
+   "city": "Brooklyn, New York",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:3510651303",
+   "label": "L'Rain",
+   "label_url": "https://lrain.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2026-08-14",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "not jazz",
+    "soulful"
+   ],
+   "title": "elmyra"
+  },
+  {
+   "artist": "Kenny Larkin",
+   "artwork": "https://f4.bcbits.com/img/a1587013443_2.jpg",
+   "bandcamp_url": "https://aboveboardprojects.bandcamp.com/album/azimuth-expanded-edition",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3264571582",
+   "label": "Above Board Projects",
+   "label_url": "https://aboveboardprojects.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2021-01-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "detroit techno",
+    "techno"
+   ],
+   "title": "Azimuth (Expanded Edition)"
+  },
+  {
+   "artist": "RAMP",
+   "artwork": "https://f4.bcbits.com/img/a2196857798_2.jpg",
+   "bandcamp_url": "https://ramp.bandcamp.com/track/the-old-one-two",
+   "city": "Cincinnati, Ohio",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2593692256",
+   "label": "RAMP",
+   "label_url": "https://ramp.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Gilles Peterson"
+   ],
+   "release_date": "2019-04-12",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "jazz",
+    "jazz funk",
+    "rare groove",
+    "roy ayers",
+    "soul jazz"
+   ],
+   "title": "The Old One Two"
+  },
+  {
+   "artist": "Otis Mensah",
+   "artwork": "https://f4.bcbits.com/img/a2405387836_2.jpg",
+   "bandcamp_url": "https://otismensah.bandcamp.com/track/the-night-was-wet-and-enduring-feat-lie-ning",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": "hip-hop/rap",
+   "key": "bc:66823130",
+   "label": "Otis Mensah",
+   "label_url": "https://otismensah.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-09-17",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternarap",
+    "hip-hop/rap",
+    "indie hip-hop",
+    "rap",
+    "alternative hip-hop",
+    "underground hip-hop"
+   ],
+   "title": "the night was wet and enduring (feat. LIE NING)"
+  },
+  {
+   "artist": "Mobéy Lola Irizarry",
+   "artwork": "https://f4.bcbits.com/img/a1296732729_2.jpg",
+   "bandcamp_url": "https://lolamachine.bandcamp.com/track/el-mundo-se-acab-feat-machiran",
+   "city": "Brooklyn, New York",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:1396022528",
+   "label": "Mobéy Lola Irizarry",
+   "label_url": "https://lolamachine.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "latinx",
+    "queer",
+    "spanglish"
+   ],
+   "title": "El Mundo Se Acabó (feat. MACHIRAN)"
+  },
+  {
+   "artist": "BBE",
+   "artwork": "https://f4.bcbits.com/img/a0866681334_2.jpg",
+   "bandcamp_url": "https://bbemusic.bandcamp.com/track/tuas-obras-te-coroam-joyful-joyful",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:821543605",
+   "label": "BBE",
+   "label_url": "https://bbemusic.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2024-04-26",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Tuas Obras Te Coroam (Joyful, Joyful)"
+  },
+  {
+   "artist": "Domingo Cura",
+   "artwork": "https://f4.bcbits.com/img/a0326662651_2.jpg",
+   "bandcamp_url": "https://bbemusic.bandcamp.com/track/mincura",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3127674194",
+   "label": "BBE",
+   "label_url": "https://bbemusic.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-05-15",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Mincura"
+  },
+  {
+   "artist": "The Voodoos",
+   "artwork": "https://f4.bcbits.com/img/a3279719779_2.jpg",
+   "bandcamp_url": "https://analogafrica.bandcamp.com/track/sana-lwam",
+   "city": "Germany",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:1222978274",
+   "label": "Analog Africa",
+   "label_url": "https://analogafrica.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "africa",
+    "afrobeat",
+    "afrofunk",
+    "cumbia",
+    "tropical",
+    "world"
+   ],
+   "title": "Sana Lwam"
+  },
+  {
+   "artist": "Rocafort Records",
+   "artwork": "https://f4.bcbits.com/img/a3666372279_2.jpg",
+   "bandcamp_url": "https://rocafortrecords.bandcamp.com/track/hey-lalango",
+   "city": "Barcelona, Spain",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:4138098926",
+   "label": "Rocafort Records",
+   "label_url": "https://rocafortrecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "boogaloo",
+    "funk",
+    "jazz",
+    "latin",
+    "r&b",
+    "soul"
+   ],
+   "title": "Hey! Lalango"
+  },
+  {
+   "artist": "Seo",
+   "artwork": "https://f4.bcbits.com/img/a1339624221_2.jpg",
+   "bandcamp_url": "https://seothesuperstar.bandcamp.com/track/tobasco",
+   "city": "Lagos, Nigeria",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:4195374500",
+   "label": "Seo",
+   "label_url": "https://seothesuperstar.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-02-27",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afrotech",
+    "afrofusion",
+    "alternative",
+    "electronic",
+    "indie",
+    "music",
+    "world",
+    "alt rap"
+   ],
+   "title": "Tobasco"
+  },
+  {
+   "artist": "Louie Vega presents Funki Cadets",
+   "artwork": "https://f4.bcbits.com/img/a2134193823_2.jpg",
+   "bandcamp_url": "https://louievega.bandcamp.com/album/work-it-to-the-bone",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2911392382",
+   "label": "Louie Vega",
+   "label_url": "https://louievega.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-06",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "disco",
+    "house",
+    "latin",
+    "soulful house",
+    "world music"
+   ],
+   "title": "Work It To The Bone"
+  },
+  {
+   "artist": "Deetron",
+   "artwork": "https://f4.bcbits.com/img/a1936613060_2.jpg",
+   "bandcamp_url": "https://deetron.bandcamp.com/track/photon-1",
+   "city": "Bern, Switzerland",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:339697196",
+   "label": "Deetron",
+   "label_url": "https://deetron.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-05-15",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "90s house",
+    "electronic",
+    "soul",
+    "club house",
+    "dance",
+    "deep house",
+    "groove house",
+    "house"
+   ],
+   "title": "Photon"
+  },
+  {
+   "artist": "Ossie",
+   "artwork": "https://f4.bcbits.com/img/a2480198130_2.jpg",
+   "bandcamp_url": "https://ossieonline.bandcamp.com/track/dont-stop",
+   "city": "London",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:4220908780",
+   "label": "Ossie",
+   "label_url": "https://ossieonline.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-10-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "bass",
+    "dance",
+    "electronic",
+    "house",
+    "ossie",
+    "supercali"
+   ],
+   "title": "Don't Stop"
+  },
+  {
+   "artist": "The Trip",
+   "artwork": "https://f4.bcbits.com/img/a2948197705_2.jpg",
+   "bandcamp_url": "https://thetriplondon.bandcamp.com/track/eternity",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2388630175",
+   "label": "The Trip",
+   "label_url": "https://thetriplondon.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-10-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "tech house"
+   ],
+   "title": "Eternity"
+  },
+  {
+   "artist": "Marina Trench",
+   "artwork": "https://f4.bcbits.com/img/a0628240904_2.jpg",
+   "bandcamp_url": "https://marinatrench.bandcamp.com/track/get-high-if-youre-looking-4-love",
+   "city": "Paris, France",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1968605492",
+   "label": "Marina Trench",
+   "label_url": "https://marinatrench.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-05-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "electronic",
+    "house",
+    "soulful house",
+    "house music",
+    "nineties house"
+   ],
+   "title": "Get High (If You're Looking 4 Love)"
+  },
+  {
+   "artist": "DJ AKEE",
+   "artwork": "https://f4.bcbits.com/img/a3370469233_2.jpg",
+   "bandcamp_url": "https://akimusic2.bandcamp.com/track/blue-shift",
+   "city": "Kazakhstan",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3817786028",
+   "label": "DJ AKEE",
+   "label_url": "https://akimusic2.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-24",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "electronic",
+    "house",
+    "acid house",
+    "baile funk"
+   ],
+   "title": "Blue Shift"
+  },
+  {
+   "artist": "Ife Ogunjobi",
+   "artwork": "https://f4.bcbits.com/img/a3937512159_2.jpg",
+   "bandcamp_url": "https://ifeogunjobi.bandcamp.com/track/face-your-front",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:2550238113",
+   "label": "Ife Ogunjobi",
+   "label_url": "https://ifeogunjobi.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-18",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afrobeat",
+    "afrobeats",
+    "hip hop",
+    "jazz",
+    "uk jazz",
+    "worldwide",
+    "afrobeats",
+    "nigerian music"
+   ],
+   "title": "Face Your Front"
+  },
+  {
+   "artist": "Selva Discos",
+   "artwork": "https://f4.bcbits.com/img/a1129389391_2.jpg",
+   "bandcamp_url": "https://selvadiscos.bandcamp.com/track/tobina-voilaaa-remix",
+   "city": "São Paulo, Brazil",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2414073189",
+   "label": "Selva Discos",
+   "label_url": "https://selvadiscos.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-12-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "brazil",
+    "electronic",
+    "world",
+    "folk"
+   ],
+   "title": "Tobina (Voilaaa Remix)"
+  },
+  {
+   "artist": "Vampisoul",
+   "artwork": "https://f4.bcbits.com/img/a0781214313_2.jpg",
+   "bandcamp_url": "https://vampisoul.bandcamp.com/track/hapiness-is-a-warm-pussin",
+   "city": "Madrid, Spain",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:3231160420",
+   "label": "Vampisoul",
+   "label_url": "https://vampisoul.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-12-02",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afrobeat",
+    "world",
+    "cumbia",
+    "funk",
+    "salsa",
+    "soul"
+   ],
+   "title": "HAPINESS IS A WARM PUSSIN"
+  },
+  {
+   "artist": "Roland Brival",
+   "artwork": "https://f4.bcbits.com/img/a0878435986_2.jpg",
+   "bandcamp_url": "https://rolandbrival.bandcamp.com/album/cr-ole-gypsy",
+   "city": "Martinique",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:577825419",
+   "label": "Roland Brival",
+   "label_url": "https://rolandbrival.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-03-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "biguine",
+    "caribbean",
+    "jazz",
+    "soul"
+   ],
+   "title": "Créole Gypsy"
+  },
+  {
+   "artist": "Oriana Ikomo",
+   "artwork": "https://f4.bcbits.com/img/a0742097002_2.jpg",
+   "bandcamp_url": "https://orianaikomo.bandcamp.com/track/whats-on-your-mind",
+   "city": "Brussels, Belgium",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2164982312",
+   "label": "Oriana Ikomo",
+   "label_url": "https://orianaikomo.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2027-02-12",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative r&b",
+    "r&b/soul",
+    "ambient electronic",
+    "hip hop soul",
+    "jazz",
+    "pop"
+   ],
+   "title": "WHAT'S ON YOUR MIND"
+  },
+  {
+   "artist": "Cleo Reed",
+   "artwork": "https://f4.bcbits.com/img/a4267701340_2.jpg",
+   "bandcamp_url": "https://cleoforshort.bandcamp.com/track/i-been-out-here-hustlin",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:3261458784",
+   "label": "Cleo Reed",
+   "label_url": "https://cleoforshort.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2025-07-17",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "alternative",
+    "americana",
+    "blues",
+    "country",
+    "electronic",
+    "folk",
+    "hip-hop"
+   ],
+   "title": "I Been Out Here Hustlin'"
+  },
+  {
+   "artist": "Cleo Reed",
+   "artwork": "https://f4.bcbits.com/img/a3209091942_2.jpg",
+   "bandcamp_url": "https://cleoforshort.bandcamp.com/track/american-dream",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:177740208",
+   "label": "Cleo Reed",
+   "label_url": "https://cleoforshort.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-06",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "american dream"
+  },
+  {
+   "artist": "Cleo Reed",
+   "artwork": "https://f4.bcbits.com/img/a3209091942_2.jpg",
+   "bandcamp_url": "https://cleoforshort.bandcamp.com/track/rubber",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:513870391",
+   "label": "Cleo Reed",
+   "label_url": "https://cleoforshort.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "rubber"
+  },
+  {
+   "artist": "Cleo Reed",
+   "artwork": "https://f4.bcbits.com/img/a0900046930_2.jpg",
+   "bandcamp_url": "https://cleoforshort.bandcamp.com/track/women-at-war-live",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2089197162",
+   "label": "Cleo Reed",
+   "label_url": "https://cleoforshort.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-05-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "Women At War (Live)"
+  },
+  {
+   "artist": "Cerrero y la Marea",
+   "artwork": "https://f4.bcbits.com/img/a2883896411_2.jpg",
+   "bandcamp_url": "https://lloronarecords.bandcamp.com/album/baj-n",
+   "city": "Bogotá, Colombia",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2286875319",
+   "label": "Llorona Records",
+   "label_url": "https://lloronarecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "amapiano",
+    "electronic",
+    "gqom",
+    "world",
+    "cumbia",
+    "currulao",
+    "dub",
+    "electronic"
+   ],
+   "title": "Bajón"
+  },
+  {
+   "artist": "GiGi FM",
+   "artwork": "https://f4.bcbits.com/img/a1695880785_2.jpg",
+   "bandcamp_url": "https://gigifm.bandcamp.com/track/la-verit-2",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:4247183401",
+   "label": "GiGi FM",
+   "label_url": "https://gigifm.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-17",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "experimental",
+    "ambient",
+    "dub techno",
+    "techno"
+   ],
+   "title": "La Verità"
+  },
+  {
+   "artist": "DJ Ram",
+   "artwork": "https://f4.bcbits.com/img/a4264710779_2.jpg",
+   "bandcamp_url": "https://baalti.bandcamp.com/track/saat-samundar-old-hindi-road-show-dance-mix",
+   "city": "Brooklyn, New York",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:954887190",
+   "label": "Baalti",
+   "label_url": "https://baalti.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "leftfield bass",
+    "bass",
+    "competition sound",
+    "deconstructed club",
+    "dek bass",
+    "dub",
+    "dubstep"
+   ],
+   "title": "Saat Samundar (Old Hindi Road Show Dance Mix)"
+  },
+  {
+   "artist": "Will Ho Ho Hofbauer",
+   "artwork": "https://f4.bcbits.com/img/a0589768877_2.jpg",
+   "bandcamp_url": "https://willhofbauer.bandcamp.com/track/glepp-the-halls",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2296017362",
+   "label": "Will Hofbauer",
+   "label_url": "https://willhofbauer.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "christmas",
+    "electronic",
+    "christmas music",
+    "glepp"
+   ],
+   "title": "Glepp the Halls"
+  },
+  {
+   "artist": "NIKS",
+   "artwork": "https://f4.bcbits.com/img/a1504772724_2.jpg",
+   "bandcamp_url": "https://niks.bandcamp.com/track/dura",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1597291294",
+   "label": "NIKS",
+   "label_url": "https://niks.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "techno",
+    "united kingdom"
+   ],
+   "title": "Dura"
+  },
+  {
+   "artist": "Cameo Blush",
+   "artwork": "https://f4.bcbits.com/img/a2318593588_2.jpg",
+   "bandcamp_url": "https://cameoblush.bandcamp.com/track/drip",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:389381728",
+   "label": "Cameo Blush",
+   "label_url": "https://cameoblush.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "Drip"
+  },
+  {
+   "artist": "De Grandi & RONI",
+   "artwork": "https://f4.bcbits.com/img/a2377099544_2.jpg",
+   "bandcamp_url": "https://roni.bandcamp.com/album/grandiosa",
+   "city": "Paris, France",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1018617714",
+   "label": "RONI",
+   "label_url": "https://roni.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-12-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "bass",
+    "breaks",
+    "techno"
+   ],
+   "title": "Grandiosa"
+  },
+  {
+   "artist": "BLUMITSU",
+   "artwork": "https://f4.bcbits.com/img/a1937739924_2.jpg",
+   "bandcamp_url": "https://blumitsu.bandcamp.com/track/professional",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:247268681",
+   "label": "BLUMITSU",
+   "label_url": "https://blumitsu.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "electro",
+    "ghettotech",
+    "techno",
+    "uk electro"
+   ],
+   "title": "Professional"
+  },
+  {
+   "artist": "CARISTA",
+   "artwork": "https://f4.bcbits.com/img/a1080692033_2.jpg",
+   "bandcamp_url": "https://carista.bandcamp.com/track/everything-is-better-with-you-instrumental",
+   "city": "Utrecht, Netherlands",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:427260031",
+   "label": "CARISTA",
+   "label_url": "https://carista.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "experimental",
+    "house",
+    "techno",
+    "dance music"
+   ],
+   "title": "Everything Is Better With You (Instrumental)"
+  },
+  {
+   "artist": "Fracture",
+   "artwork": "https://f4.bcbits.com/img/a0754854356_2.jpg",
+   "bandcamp_url": "https://fracture.bandcamp.com/track/bad-operation",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:105082205",
+   "label": "Fracture",
+   "label_url": "https://fracture.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "astrophonica",
+    "drum and bass",
+    "footwork",
+    "jungle"
+   ],
+   "title": "Bad Operation"
+  },
+  {
+   "artist": "Capiuz",
+   "artwork": "https://f4.bcbits.com/img/a3388072406_2.jpg",
+   "bandcamp_url": "https://capiuz.bandcamp.com/track/bendable",
+   "city": "Italy",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2944068716",
+   "label": "Capiuz",
+   "label_url": "https://capiuz.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-12-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "berlin",
+    "elastic sound",
+    "electronic",
+    "experimental",
+    "feveram",
+    "house",
+    "milan",
+    "mutant techno"
+   ],
+   "title": "Bendable"
+  },
+  {
+   "artist": "Lenna Bahule & Ben Jacov",
+   "artwork": "https://f4.bcbits.com/img/a2530210416_2.jpg",
+   "bandcamp_url": "https://lennabahulebenjacov.bandcamp.com/track/derege-2",
+   "city": "São Paulo, Brazil",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3567158875",
+   "label": "Lenna Bahule & Ben Jacov",
+   "label_url": "https://lennabahulebenjacov.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Jamz Supernova"
+   ],
+   "release_date": "2026-06-26",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "bailefunk",
+    "berlin",
+    "electronic",
+    "afrofuturism",
+    "mocambique"
+   ],
+   "title": "Derege"
+  },
+  {
+   "artist": "Michelle David & The True-tones",
+   "artwork": "https://f4.bcbits.com/img/a2949000432_2.jpg",
+   "bandcamp_url": "https://michelledavidandthetruetones.bandcamp.com/track/youll-never-know",
+   "city": "Amsterdam, Netherlands",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2429724117",
+   "label": "Michelle David & The True-tones",
+   "label_url": "https://michelledavidandthetruetones.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-02-27",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "michelledavidandthetruetones",
+    "soul"
+   ],
+   "title": "You'll Never Know"
+  },
+  {
+   "artist": "Tiwayo",
+   "artwork": "https://f4.bcbits.com/img/a2936972183_2.jpg",
+   "bandcamp_url": "https://tiwayo.bandcamp.com/track/up-for-soul-2",
+   "city": "Paris, France",
+   "discogs_url": null,
+   "genre": "folk",
+   "key": "bc:1201890749",
+   "label": "Tiwayo",
+   "label_url": "https://tiwayo.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-02-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    " folkmusic",
+    "folk",
+    "blues",
+    "songwriter",
+    "songwriting",
+    "soul"
+   ],
+   "title": "Up For Soul"
+  },
+  {
+   "artist": "The Flying Hats",
+   "artwork": "https://f4.bcbits.com/img/a2500559967_2.jpg",
+   "bandcamp_url": "https://theflyinghats.bandcamp.com/track/stout",
+   "city": "Leeds, UK",
+   "discogs_url": null,
+   "genre": "reggae",
+   "key": "bc:1072519319",
+   "label": "The Flying Hats",
+   "label_url": "https://theflyinghats.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-09-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funky reggae",
+    "reggae",
+    "dub"
+   ],
+   "title": "Stout"
+  },
+  {
+   "artist": "Yufu",
+   "artwork": "https://f4.bcbits.com/img/a0345392019_2.jpg",
+   "bandcamp_url": "https://yufu.bandcamp.com/album/side-effects-may-include",
+   "city": "Japan",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2062228578",
+   "label": "Yufu",
+   "label_url": "https://yufu.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-10-06",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "classic soul",
+    "crossover soul",
+    "r&b/soul",
+    "soul",
+    "retro soul",
+    "vintage soul"
+   ],
+   "title": "Side Effects May Include"
+  },
+  {
+   "artist": "The Allergies",
+   "artwork": "https://f4.bcbits.com/img/a1450337278_2.jpg",
+   "bandcamp_url": "https://theallergies.bandcamp.com/track/save-all-that-for-another-day",
+   "city": "Bristol, UK",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:1406193785",
+   "label": "The Allergies",
+   "label_url": "https://theallergies.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-10-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "beats",
+    "breakbeat",
+    "funk",
+    "hip hop",
+    "hip-hop/rap",
+    "soul"
+   ],
+   "title": "Save All That For Another Day"
+  },
+  {
+   "artist": "The Juks",
+   "artwork": "https://f4.bcbits.com/img/a3539176027_2.jpg",
+   "bandcamp_url": "https://thejuks.bandcamp.com/track/move-your-hand-feat-nathan-austin-thomas",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "reggae",
+   "key": "bc:4213465725",
+   "label": "The Juks",
+   "label_url": "https://thejuks.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-07-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "reggae",
+    "spiritual jazz",
+    "dub",
+    "rocksteady",
+    "ska"
+   ],
+   "title": "Move Your Hand (feat Nathan Austin Thomas)"
+  },
+  {
+   "artist": "Victor Davies",
+   "artwork": "https://f4.bcbits.com/img/a2994932135_2.jpg",
+   "bandcamp_url": "https://victordavies.bandcamp.com/track/be-the-one-acoustic",
+   "city": "Warsaw, Poland",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:3928931212",
+   "label": "Victor Davies",
+   "label_url": "https://victordavies.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-08-26",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "world"
+   ],
+   "title": "Be The One (Acoustic)"
+  },
+  {
+   "artist": "Epitome of Sound",
+   "artwork": "https://f4.bcbits.com/img/a2561580780_2.jpg",
+   "bandcamp_url": "https://backbeatsmagazine.bandcamp.com/track/you-don-t-love-me",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:868779348",
+   "label": "Backbeats Magazine",
+   "label_url": "https://backbeatsmagazine.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2010-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alt-soul",
+    "heavy soul",
+    "modernsoul",
+    "newsoul",
+    "philly club",
+    "r&b/soul"
+   ],
+   "title": "You Don’t Love Me"
+  },
+  {
+   "artist": "Felice Taylor",
+   "artwork": "https://f4.bcbits.com/img/a2194611489_2.jpg",
+   "bandcamp_url": "https://acemusics.bandcamp.com/track/i-can-feel-your-love",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:1161250530",
+   "label": "Ace Music",
+   "label_url": "https://acemusics.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "1982-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funky soul",
+    "hip hop soul",
+    "nusoul",
+    "r&b/soul",
+    "trapsoul",
+    "world soul"
+   ],
+   "title": "I Can Feel Your Love"
+  },
+  {
+   "artist": "The Valentines",
+   "artwork": "https://f4.bcbits.com/img/a0148822850_2.jpg",
+   "bandcamp_url": "https://backbeatsmagazine.bandcamp.com/track/breakaway",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2697883190",
+   "label": "Backbeats Magazine",
+   "label_url": "https://backbeatsmagazine.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2011-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afrosoul",
+    "gospel soul",
+    "hiphop soul",
+    "r&b/soul",
+    "unissued soul",
+    "yacht soul"
+   ],
+   "title": "Breakaway"
+  },
+  {
+   "artist": "Junior Dell & The D-Lites",
+   "artwork": "https://f4.bcbits.com/img/a1719063901_2.jpg",
+   "bandcamp_url": "https://originalgravityrecords.bandcamp.com/track/i-second-that-emotion",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "latin",
+   "key": "bc:386756277",
+   "label": "Original Gravity",
+   "label_url": "https://originalgravityrecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2025-12-12",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "latin",
+    "r&b/soul",
+    "reggae",
+    "boss reggae",
+    "early reggae",
+    "funk",
+    "ska",
+    "skinhead reggae"
+   ],
+   "title": "I Second That Emotion"
+  },
+  {
+   "artist": "Monsieur Van Pratt",
+   "artwork": "https://f4.bcbits.com/img/a3976429470_2.jpg",
+   "bandcamp_url": "https://monsieurvanpratt.bandcamp.com/track/make-love-to-you",
+   "city": "Mexico City, Mexico",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3417557036",
+   "label": "Monsieur Van Pratt",
+   "label_url": "https://monsieurvanpratt.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-04-15",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "nu-disco",
+    "disco",
+    "funk"
+   ],
+   "title": "Make Love To You"
+  },
+  {
+   "artist": "Nia Wyn",
+   "artwork": "https://f4.bcbits.com/img/a1790012508_2.jpg",
+   "bandcamp_url": "https://niawyn.bandcamp.com/track/two-steps-back",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:1292942110",
+   "label": "Nia Wyn",
+   "label_url": "https://niawyn.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-02-27",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "soul",
+    "retro soul"
+   ],
+   "title": "Two Steps Back"
+  },
+  {
+   "artist": "Thee Sinseers",
+   "artwork": "https://f4.bcbits.com/img/a4082435385_2.jpg",
+   "bandcamp_url": "https://theesinseers.bandcamp.com/track/did-ya-know",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:1883359355",
+   "label": "Thee Sinseers",
+   "label_url": "https://theesinseers.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-09-18",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "Did Ya Know?"
+  },
+  {
+   "artist": "The Womack Sisters",
+   "artwork": "https://f4.bcbits.com/img/a4248693769_2.jpg",
+   "bandcamp_url": "https://thewomacksisters.bandcamp.com/track/if-i-let-you",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:4180398672",
+   "label": "The Womack Sisters",
+   "label_url": "https://thewomacksisters.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-08-14",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "If I Let You"
+  },
+  {
+   "artist": "The Womack Sisters",
+   "artwork": "https://f4.bcbits.com/img/a4248693769_2.jpg",
+   "bandcamp_url": "https://thewomacksisters.bandcamp.com/track/if-you-want-me-2",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:3364054093",
+   "label": "The Womack Sisters",
+   "label_url": "https://thewomacksisters.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-08-14",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "If You Want Me"
+  },
+  {
+   "artist": "The Womack Sisters",
+   "artwork": "https://f4.bcbits.com/img/a4248693769_2.jpg",
+   "bandcamp_url": "https://thewomacksisters.bandcamp.com/track/laughter-and-tears",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:244323493",
+   "label": "The Womack Sisters",
+   "label_url": "https://thewomacksisters.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-08-14",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "Laughter and Tears"
+  },
+  {
+   "artist": "The Womack Sisters",
+   "artwork": "https://f4.bcbits.com/img/a4248693769_2.jpg",
+   "bandcamp_url": "https://thewomacksisters.bandcamp.com/track/chauffeur",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:716403166",
+   "label": "The Womack Sisters",
+   "label_url": "https://thewomacksisters.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-08-14",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b",
+    "r&b/soul",
+    "soul"
+   ],
+   "title": "Chauffeur"
+  },
+  {
+   "artist": "The Womack Sisters",
+   "artwork": "https://f4.bcbits.com/img/a4248693769_2.jpg",
+   "bandcamp_url": "https://thewomacksisters.bandcamp.com/track/you-went-away-too-long",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:3891547507",
+   "label": "The Womack Sisters",
+   "label_url": "https://thewomacksisters.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-08-14",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul"
+   ],
+   "title": "You Went Away Too Long"
+  },
+  {
+   "artist": "Crackazat",
+   "artwork": "https://f4.bcbits.com/img/a2033486896_2.jpg",
+   "bandcamp_url": "https://crackazat.bandcamp.com/track/watchu-say-2",
+   "city": "Sweden",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3217510737",
+   "label": "Crackazat",
+   "label_url": "https://crackazat.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-05-15",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "jazz"
+   ],
+   "title": "Watchu Say"
+  },
+  {
+   "artist": "LRK Records",
+   "artwork": "https://f4.bcbits.com/img/a3187797012_2.jpg",
+   "bandcamp_url": "https://lrkrecords.bandcamp.com/track/i-want-you-i-need-you-feat-yemi-bolatiwa",
+   "city": "Cambridge, UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:1719237850",
+   "label": "LRK Records",
+   "label_url": "https://lrkrecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-08-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "funk",
+    "retro",
+    "soul",
+    "soulful"
+   ],
+   "title": "I Want You, I Need You (feat. Yemi Bolatiwa)"
+  },
+  {
+   "artist": "Lance Ferguson",
+   "artwork": "https://f4.bcbits.com/img/a0435989598_2.jpg",
+   "bandcamp_url": "https://lanceferguson.bandcamp.com/track/cold-bear-2",
+   "city": "Melbourne, Australia",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:3317660410",
+   "label": "Lance Ferguson",
+   "label_url": "https://lanceferguson.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-02-27",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "australia",
+    "funk",
+    "soul"
+   ],
+   "title": "Cold Bear"
+  },
+  {
+   "artist": "Jalen Ngonda",
+   "artwork": "https://f4.bcbits.com/img/a2080013128_2.jpg",
+   "bandcamp_url": "https://jalenngonda.bandcamp.com/track/doctrine-of-love",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:3239087534",
+   "label": "Jalen Ngonda",
+   "label_url": "https://jalenngonda.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-06-05",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "70s soul",
+    "r&b/soul",
+    "neo soul",
+    "r&b",
+    "rnb",
+    "soul"
+   ],
+   "title": "Doctrine of Love"
+  },
+  {
+   "artist": "AGBEKO",
+   "artwork": "https://f4.bcbits.com/img/a0949794840_2.jpg",
+   "bandcamp_url": "https://agbeko.bandcamp.com/track/know-how",
+   "city": "Manchester, UK",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:563042151",
+   "label": "AGBEKO",
+   "label_url": "https://agbeko.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-07-21",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afrobeat",
+    "afrofunk",
+    "ethiojazz",
+    "jazz",
+    "world"
+   ],
+   "title": "Know How"
+  },
+  {
+   "artist": "Malcolm Strachan",
+   "artwork": "https://f4.bcbits.com/img/a2301025541_2.jpg",
+   "bandcamp_url": "https://malcolmstrachan.bandcamp.com/track/let-love-lead-the-way",
+   "city": "Leeds, UK",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:2799228686",
+   "label": "Malcolm Strachan",
+   "label_url": "https://malcolmstrachan.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-05-22",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "bluenote",
+    "jazz",
+    "latin jazz",
+    "soul-jazz",
+    "soundtrack"
+   ],
+   "title": "Let Love Lead The Way"
+  },
+  {
+   "artist": "Ghost Funk Orchestra",
+   "artwork": "https://f4.bcbits.com/img/a0562840644_2.jpg",
+   "bandcamp_url": "https://ghostfunkorchestra.bandcamp.com/track/king-of-the-lower-east-side",
+   "city": "New York",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:485073297",
+   "label": "Ghost Funk Orchestra",
+   "label_url": "https://ghostfunkorchestra.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep funk",
+    "funk",
+    "jazz-funk",
+    "lounge",
+    "psychedelic soul"
+   ],
+   "title": "King Of The Lower East Side"
+  },
+  {
+   "artist": "War",
+   "artwork": "https://f4.bcbits.com/img/a0107857968_2.jpg",
+   "bandcamp_url": "https://nu-dj-edits.bandcamp.com/track/war-you-got-the-power-crs-disco-house-rework",
+   "city": "Hanover, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1807053085",
+   "label": "NU-DJ-EDITS",
+   "label_url": "https://nu-dj-edits.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2025-05-08",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "disco house",
+    "electronic",
+    "house",
+    "nu disco",
+    "disco"
+   ],
+   "title": "War - You Got The Power (CR's Disco House Rework)"
+  },
+  {
+   "artist": "BurningSoleRecords",
+   "artwork": "https://f4.bcbits.com/img/a3579770995_2.jpg",
+   "bandcamp_url": "https://burningsolerecords.bandcamp.com/track/don-t-kiss-me-with-a-lie",
+   "city": "Basel, Switzerland",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:1761446884",
+   "label": "BurningSoleRecords",
+   "label_url": "https://burningsolerecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-11-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funk"
+   ],
+   "title": "DON’T KISS ME WITH A LIE"
+  },
+  {
+   "artist": "Taylor Williams",
+   "artwork": "https://f4.bcbits.com/img/a2619436004_2.jpg",
+   "bandcamp_url": "https://tayloraaronparkerwilliams.bandcamp.com/album/this-aint-love",
+   "city": "Greensboro, North Carolina",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2703295892",
+   "label": "Taylor Williams",
+   "label_url": "https://tayloraaronparkerwilliams.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-12-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b",
+    "r&b/soul",
+    "soul",
+    "synthpop"
+   ],
+   "title": "This Ain't Love"
+  },
+  {
+   "artist": "The Dramatics",
+   "artwork": "https://f4.bcbits.com/img/a2749524575_2.jpg",
+   "bandcamp_url": "https://thedramatics.bandcamp.com/track/get-up-and-get-down-3",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:105544958",
+   "label": "The Dramatics",
+   "label_url": "https://thedramatics.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2007-07-17",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "funk",
+    "r&b",
+    "soul"
+   ],
+   "title": "Get Up And Get Down"
+  },
+  {
+   "artist": "Voyage",
+   "artwork": "https://f4.bcbits.com/img/a2806711627_2.jpg",
+   "bandcamp_url": "https://strut.bandcamp.com/track/lady-america",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:1093513018",
+   "label": "Strut",
+   "label_url": "https://strut.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2010-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Lady America"
+  },
+  {
+   "artist": "KADE MONROE",
+   "artwork": "https://f4.bcbits.com/img/a0608618243_2.jpg",
+   "bandcamp_url": "https://kademonroe.bandcamp.com/track/hold-on",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2784945991",
+   "label": "KADE MONROE",
+   "label_url": "https://kademonroe.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2025-11-21",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "alternative r&b",
+    "contemporary r&b",
+    "neo soul",
+    "r&b",
+    "soul"
+   ],
+   "title": "Hold on"
+  },
+  {
+   "artist": "Ray Barretto",
+   "artwork": "https://f4.bcbits.com/img/a1153718366_2.jpg",
+   "bandcamp_url": "https://raybarretto.bandcamp.com/album/hard-hands-remastered-2026",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "latin",
+   "key": "bc:2536569872",
+   "label": "Ray Barretto",
+   "label_url": "https://raybarretto.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-04-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "latin",
+    "tropical",
+    "jazz",
+    "latin jazz",
+    "percussion"
+   ],
+   "title": "Hard Hands (Remastered 2026)"
+  },
+  {
+   "artist": "Yufu",
+   "artwork": "https://f4.bcbits.com/img/a3008775404_2.jpg",
+   "bandcamp_url": "https://yufu.bandcamp.com/track/a-scorpio-affair-2",
+   "city": "Japan",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:4219592761",
+   "label": "Yufu",
+   "label_url": "https://yufu.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-11-10",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afro-cuban",
+    "boogaloo soul",
+    "classic soul",
+    "crossover soul",
+    "latin soul",
+    "r&b/soul",
+    "soul",
+    "retro soul"
+   ],
+   "title": "A Scorpio Affair"
+  },
+  {
+   "artist": "Nao",
+   "artwork": "https://f4.bcbits.com/img/a4263647911_2.jpg",
+   "bandcamp_url": "https://thisnao.bandcamp.com/track/eugene",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:678047812",
+   "label": "Nao",
+   "label_url": "https://thisnao.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-09-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funk",
+    "jazz",
+    "r&b/soul",
+    "rnb",
+    "soul",
+    "indie"
+   ],
+   "title": "Eugene"
+  },
+  {
+   "artist": "Roland Haynes Jr. & Phenix",
+   "artwork": "https://f4.bcbits.com/img/a2789690367_2.jpg",
+   "bandcamp_url": "https://aotns.bandcamp.com/album/mind-games",
+   "city": "Edinburgh, UK",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:54435843",
+   "label": "Athens Of The North",
+   "label_url": "https://aotns.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2024-10-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "soul jazz"
+   ],
+   "title": "Mind Games"
+  },
+  {
+   "artist": "East Coast Love Affair",
+   "artwork": "https://f4.bcbits.com/img/a3813362144_2.jpg",
+   "bandcamp_url": "https://aotns.bandcamp.com/album/chicago",
+   "city": "Edinburgh, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:1627691448",
+   "label": "Athens Of The North",
+   "label_url": "https://aotns.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2022-04-22",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "dance",
+    "electronica",
+    "house"
+   ],
+   "title": "Chicago"
+  },
+  {
+   "artist": "Charly Records",
+   "artwork": "https://f4.bcbits.com/img/a0602592179_2.jpg",
+   "bandcamp_url": "https://charlyrecords.bandcamp.com/track/got-to-getcha",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:1533533108",
+   "label": "Charly Records",
+   "label_url": "https://charlyrecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2026-01-09",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Got To Getcha"
+  },
+  {
+   "artist": "Maceo Parker",
+   "artwork": "https://f4.bcbits.com/img/a2596234364_2.jpg",
+   "bandcamp_url": "https://maceoparker.bandcamp.com/track/uptown-up",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:3808064735",
+   "label": "Maceo Parker",
+   "label_url": "https://maceoparker.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Craig Charles"
+   ],
+   "release_date": "2020-10-02",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "funk",
+    "funk.",
+    "jazz",
+    "united states"
+   ],
+   "title": "Uptown Up"
+  },
+  {
+   "artist": "Dub Syndicate",
+   "artwork": "https://f4.bcbits.com/img/a3940705987_2.jpg",
+   "bandcamp_url": "https://dubsyndicate.bandcamp.com/track/roots-commandment-1",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "reggae",
+   "key": "bc:1495987744",
+   "label": "Dub Syndicate",
+   "label_url": "https://dubsyndicate.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2025-02-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "reggae",
+    "dub",
+    "experimental"
+   ],
+   "title": "Roots Commandment"
+  },
+  {
+   "artist": "Graham Coxon",
+   "artwork": "https://f4.bcbits.com/img/a1530643415_2.jpg",
+   "bandcamp_url": "https://grahamcoxon.bandcamp.com/track/you-i-2",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:1448257145",
+   "label": "Graham Coxon",
+   "label_url": "https://grahamcoxon.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2006-03-13",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "rock",
+    "alternative",
+    "folk",
+    "indie rock"
+   ],
+   "title": "You & I"
+  },
+  {
+   "artist": "The Groovers",
+   "artwork": "https://f4.bcbits.com/img/a3279719779_2.jpg",
+   "bandcamp_url": "https://analogafrica.bandcamp.com/track/got-to-give-it-up",
+   "city": "Germany",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:1940198890",
+   "label": "Analog Africa",
+   "label_url": "https://analogafrica.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "africa",
+    "afrobeat",
+    "afrofunk",
+    "cumbia",
+    "tropical",
+    "world"
+   ],
+   "title": "Got To Give It Up"
+  },
+  {
+   "artist": "Canned Heat",
+   "artwork": "https://f4.bcbits.com/img/a2090118693_2.jpg",
+   "bandcamp_url": "https://thisis1960-1979.bandcamp.com/track/lets-work-together",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "pop",
+   "key": "bc:3696215056",
+   "label": "This Is... 1960 - 1979",
+   "label_url": "https://thisis1960-1979.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "1970-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "cumbia pop",
+    "dark synth pop",
+    "pop",
+    "seattle pop",
+    "space-age-pop",
+    "tecnopop"
+   ],
+   "title": "Let's Work Together"
+  },
+  {
+   "artist": "David Walters",
+   "artwork": "https://f4.bcbits.com/img/a1219386256_2.jpg",
+   "bandcamp_url": "https://davidwaltersplay.bandcamp.com/track/bam-bam-boogie",
+   "city": "Marseille, France",
+   "discogs_url": null,
+   "genre": "pop",
+   "key": "bc:719673748",
+   "label": "David Walters",
+   "label_url": "https://davidwaltersplay.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "latin hip hop",
+    "pop",
+    "world"
+   ],
+   "title": "Bam Bam Boogie"
+  },
+  {
+   "artist": "Radiohead",
+   "artwork": "https://f4.bcbits.com/img/a0552435637_2.jpg",
+   "bandcamp_url": "https://radiohead.bandcamp.com/track/house-of-cards",
+   "city": "Oxford, UK",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:83352163",
+   "label": "Radiohead",
+   "label_url": "https://radiohead.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2007-12-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative"
+   ],
+   "title": "House Of Cards"
+  },
+  {
+   "artist": "Amo Amo & Nico Georis",
+   "artwork": "https://f4.bcbits.com/img/a1967392095_2.jpg",
+   "bandcamp_url": "https://amoamonicogeoris.bandcamp.com/track/wildwife-wildlife",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "ambient",
+   "key": "bc:1212507113",
+   "label": "Amo Amo & Nico Georis",
+   "label_url": "https://amoamonicogeoris.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2027-02-26",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "ambient"
+   ],
+   "title": "Wildwife Wildlife"
+  },
+  {
+   "artist": "Nico",
+   "artwork": "https://f4.bcbits.com/img/a2753619146_2.jpg",
+   "bandcamp_url": "https://latenighttales.bandcamp.com/track/these-days",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3555181303",
+   "label": "Late Night Tales",
+   "label_url": "https://latenighttales.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2011-03-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "late night tales",
+    "midlake"
+   ],
+   "title": "These Days"
+  },
+  {
+   "artist": "Kurt Vile",
+   "artwork": "https://f4.bcbits.com/img/a0280643196_2.jpg",
+   "bandcamp_url": "https://kurtvile.bandcamp.com/track/lost-my-head-there",
+   "city": "Philadelphia, Pennsylvania",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:3993578880",
+   "label": "Kurt Vile",
+   "label_url": "https://kurtvile.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2015-09-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "rock",
+    "lo-fi",
+    "songwriter"
+   ],
+   "title": "Lost my Head there"
+  },
+  {
+   "artist": "Shabazz Palaces",
+   "artwork": "https://f4.bcbits.com/img/a1888523396_2.jpg",
+   "bandcamp_url": "https://shabazzpalaces.bandcamp.com/track/jheri-curl-jump-1",
+   "city": "Seattle, Washington",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:1304892175",
+   "label": "Shabazz Palaces",
+   "label_url": "https://shabazzpalaces.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2026-10-23",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "electronic",
+    "experimental",
+    "hip hop",
+    "hip-hop/rap",
+    "rap",
+    "sub pop",
+    "hip-hop"
+   ],
+   "title": "Jheri Curl Jump"
+  },
+  {
+   "artist": "Horace Andy",
+   "artwork": "https://f4.bcbits.com/img/a1086326370_2.jpg",
+   "bandcamp_url": "https://sheitan666.bandcamp.com/track/spying-glass-heitan-spying-fuck-edit",
+   "city": "France",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:489266897",
+   "label": "$heitan",
+   "label_url": "https://sheitan666.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2014-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "noise"
+   ],
+   "title": "Spying Glass ($heitan Spying Fuck Edit)"
+  },
+  {
+   "artist": "Charlotte Adigéry & Bolis Pupul",
+   "artwork": "https://f4.bcbits.com/img/a0143816701_2.jpg",
+   "bandcamp_url": "https://charlotteandbolis.bandcamp.com/track/cursed-and-cussed",
+   "city": "Ghent, Belgium",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1051303041",
+   "label": "Charlotte Adigéry & Bolis Pupul",
+   "label_url": "https://charlotteandbolis.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2019-02-08",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "charlotte adigéry",
+    "cursed and cussed",
+    "deewee",
+    "electronic",
+    "pop",
+    "wwwater",
+    "zandoli",
+    "balearic"
+   ],
+   "title": "Cursed And Cussed"
+  },
+  {
+   "artist": "Riddim Chango Records",
+   "artwork": "https://f4.bcbits.com/img/a2079863379_2.jpg",
+   "bandcamp_url": "https://riddimchango.bandcamp.com/track/eye-of-the-monolith",
+   "city": "Japan",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:3821261850",
+   "label": "Riddim Chango Records",
+   "label_url": "https://riddimchango.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2026-11-19",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "dub",
+    "stepper"
+   ],
+   "title": "Eye of the Monolith"
+  },
+  {
+   "artist": "BEAK>",
+   "artwork": "https://f4.bcbits.com/img/a2214999634_2.jpg",
+   "bandcamp_url": "https://beak.bandcamp.com/track/brean-down-3",
+   "city": "Bristol",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:55181583",
+   "label": "BEAK>",
+   "label_url": "https://beak.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2025-09-26",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "postrock",
+    "analog",
+    "drone",
+    "electronic music",
+    "krautrock"
+   ],
+   "title": "Brean Down"
+  },
+  {
+   "artist": "Renegade Soundwave x Dreadzone",
+   "artwork": "https://f4.bcbits.com/img/a3088044553_2.jpg",
+   "bandcamp_url": "https://jacksaidwhat.bandcamp.com/track/underground-chemist-dreadzone-rewire",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:315740527",
+   "label": "Jack Said What",
+   "label_url": "https://jacksaidwhat.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "united kingdom"
+   ],
+   "title": "Underground Chemist (Dreadzone Rewire)"
+  },
+  {
+   "artist": "Barry Adamson",
+   "artwork": "https://f4.bcbits.com/img/a3465700693_2.jpg",
+   "bandcamp_url": "https://barryadamson.bandcamp.com/track/was-it-a-dream",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "devotional",
+   "key": "bc:1127067477",
+   "label": "Barry Adamson",
+   "label_url": "https://barryadamson.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2024-05-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "devotional",
+    "pop",
+    "rock n roll",
+    "soul"
+   ],
+   "title": "Was It A Dream?"
+  },
+  {
+   "artist": "The Umlauts",
+   "artwork": "https://f4.bcbits.com/img/a3229949239_2.jpg",
+   "bandcamp_url": "https://theumlauts.bandcamp.com/track/boiler-suits-combat-boots",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:558760108",
+   "label": "The Umlauts",
+   "label_url": "https://theumlauts.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2021-06-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative"
+   ],
+   "title": "Boiler Suits & Combat Boots"
+  },
+  {
+   "artist": "RBTS WIN",
+   "artwork": "https://f4.bcbits.com/img/a3566135893_2.jpg",
+   "bandcamp_url": "https://bernie2016.bandcamp.com/track/so-celebrate",
+   "city": "Durham, North Carolina",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:4231244686",
+   "label": "bernie",
+   "label_url": "https://bernie2016.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2016-02-24",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "metal",
+    "pop",
+    "pop punk",
+    "jam",
+    "synthpop"
+   ],
+   "title": "So Celebrate"
+  },
+  {
+   "artist": "The Temptations",
+   "artwork": "https://f4.bcbits.com/img/a2993605955_2.jpg",
+   "bandcamp_url": "https://ultimatesoulplaylist.bandcamp.com/track/just-my-imagination-running-away-with-me",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:2747313119",
+   "label": "Ultimate Soul Playlist",
+   "label_url": "https://ultimatesoulplaylist.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2008-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "cinematic soul",
+    "classic soul",
+    "global soul",
+    "psychedelic-soul",
+    "r&b/soul",
+    "r&b neo soul"
+   ],
+   "title": "Just My Imagination (Running Away With Me)"
+  },
+  {
+   "artist": "Reginald Omas Mamode IV",
+   "artwork": "https://f4.bcbits.com/img/a0613840424_2.jpg",
+   "bandcamp_url": "https://reginaldomasmamodeiv.bandcamp.com/track/in-search-of-balance",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "hip-hop/rap",
+   "key": "bc:3712864105",
+   "label": "Reginald Omas Mamode IV",
+   "label_url": "https://reginaldomasmamodeiv.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2019-05-10",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "hip-hop/rap",
+    "hip hop",
+    "instrumental",
+    "r&b"
+   ],
+   "title": "In Search Of Balance"
+  },
+  {
+   "artist": "Ren Harvieu",
+   "artwork": "https://f4.bcbits.com/img/a2759336348_2.jpg",
+   "bandcamp_url": "https://renharvieu.bandcamp.com/track/teenage-mascara",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "pop",
+   "key": "bc:353713456",
+   "label": "Ren Harvieu",
+   "label_url": "https://renharvieu.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2020-04-03",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "pop",
+    "altenative pop",
+    "female vocals",
+    "indie pop",
+    "singer-songwriter"
+   ],
+   "title": "Teenage Mascara"
+  },
+  {
+   "artist": "Todd Rundgren",
+   "artwork": "https://f4.bcbits.com/img/a1717211838_2.jpg",
+   "bandcamp_url": "https://toddrundgren.bandcamp.com/track/real-man-3",
+   "city": "Philadelphia, Pennsylvania",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:3436130884",
+   "label": "Todd Rundgren",
+   "label_url": "https://toddrundgren.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2023-11-10",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "pop rock",
+    "prog rock",
+    "prog-rock art rock",
+    "rock",
+    "psychedelia",
+    "psychedelic rock"
+   ],
+   "title": "Real Man"
+  },
+  {
+   "artist": "Tenor Saw",
+   "artwork": "https://f4.bcbits.com/img/a1051696126_2.jpg",
+   "bandcamp_url": "https://commongroundinternational.bandcamp.com/album/golden-hen",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "reggae",
+   "key": "bc:2491970012",
+   "label": "Common Ground International",
+   "label_url": "https://commongroundinternational.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Don Letts"
+   ],
+   "release_date": "2024-06-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "reggae",
+    "conscious",
+    "dancehall",
+    "digital reggae",
+    "dub",
+    "reggae",
+    "roots",
+    "rub a dub"
+   ],
+   "title": "Golden Hen"
+  },
+  {
+   "artist": "Eddie Kendricks",
+   "artwork": "https://f4.bcbits.com/img/a3625424530_2.jpg",
+   "bandcamp_url": "https://zrecords.bandcamp.com/track/going-up-in-smoke-joey-negro-big-smoke-mix",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2713215766",
+   "label": "Z Records",
+   "label_url": "https://zrecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2019-01-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "disco",
+    "electronic",
+    "house",
+    "soul",
+    "soulful house"
+   ],
+   "title": "Going Up In Smoke (Joey Negro Big Smoke Mix)"
+  },
+  {
+   "artist": "PAURRO",
+   "artwork": "https://f4.bcbits.com/img/a1486002434_2.jpg",
+   "bandcamp_url": "https://paurro.bandcamp.com/track/go-berry",
+   "city": "Mexico City, Mexico",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1870249745",
+   "label": "PAURRO",
+   "label_url": "https://paurro.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "breakbeat",
+    "house",
+    "techno",
+    "uk garage"
+   ],
+   "title": "Go Berry"
+  },
+  {
+   "artist": "Sam Goku",
+   "artwork": "https://f4.bcbits.com/img/a4273297066_2.jpg",
+   "bandcamp_url": "https://samgoku.bandcamp.com/track/x-plor14-gardens",
+   "city": "Munich, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1967948089",
+   "label": "Sam Goku",
+   "label_url": "https://samgoku.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "x-plor14 (gardens)"
+  },
+  {
+   "artist": "Jorg Kuning",
+   "artwork": "https://f4.bcbits.com/img/a0456607465_2.jpg",
+   "bandcamp_url": "https://jorgkuning.bandcamp.com/track/bitzers-cello",
+   "city": "Welshpool, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:149254450",
+   "label": "Jorg Kuning",
+   "label_url": "https://jorgkuning.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2027-02-05",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "techno electro house dance"
+   ],
+   "title": "Bitzer's Cello"
+  },
+  {
+   "artist": "Donato Dozzy",
+   "artwork": "https://f4.bcbits.com/img/a3622820286_2.jpg",
+   "bandcamp_url": "https://donaotodozzy.bandcamp.com/track/astro",
+   "city": "Rome, Italy",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3801798920",
+   "label": "Donato Dozzy",
+   "label_url": "https://donaotodozzy.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "experimental",
+    "acid",
+    "ambient",
+    "psychedelic",
+    "techno"
+   ],
+   "title": "Astro"
+  },
+  {
+   "artist": "Dog on Acid",
+   "artwork": "https://f4.bcbits.com/img/a2590001405_2.jpg",
+   "bandcamp_url": "https://thedogpound.bandcamp.com/track/i-hate-who-i-am-but-i-can-learn-to-live-with-it",
+   "city": "Sweden",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:251913297",
+   "label": "Dog on Acid",
+   "label_url": "https://thedogpound.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "dog on acid",
+    "minimal",
+    "minimal techno",
+    "nina kraviz",
+    "techno",
+    "trip",
+    "trip recordings"
+   ],
+   "title": "i hate who i am, but i can learn to live with it"
+  },
+  {
+   "artist": "Fantastic Man",
+   "artwork": "https://f4.bcbits.com/img/a1071381781_2.jpg",
+   "bandcamp_url": "https://fantasticman.bandcamp.com/track/genesis-dub-26",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:111260296",
+   "label": "Fantastic Man",
+   "label_url": "https://fantasticman.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-04-16",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "Genesis (Dub 26')"
+  },
+  {
+   "artist": "Maryos Syawish",
+   "artwork": "https://f4.bcbits.com/img/a3630704428_2.jpg",
+   "bandcamp_url": "https://msyawish.bandcamp.com/track/mother-tongue",
+   "city": "Melbourne, Australia",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1068553623",
+   "label": "Maryos Syawish",
+   "label_url": "https://msyawish.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-11-13",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "experimental",
+    "ambient",
+    "downtempo",
+    "folk",
+    "middle eastern"
+   ],
+   "title": "Mother Tongue"
+  },
+  {
+   "artist": "Stones Taro",
+   "artwork": "https://f4.bcbits.com/img/a3641554609_2.jpg",
+   "bandcamp_url": "https://stonestaro.bandcamp.com/track/acid-fog-ritual",
+   "city": "Kyoto, Japan",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2961673503",
+   "label": "Stones Taro",
+   "label_url": "https://stonestaro.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-10-09",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "jungle",
+    "techno",
+    "uk garage",
+    "breakbeats"
+   ],
+   "title": "Acid Fog Ritual"
+  },
+  {
+   "artist": "Alexander Skancke",
+   "artwork": "https://f4.bcbits.com/img/a3311831875_2.jpg",
+   "bandcamp_url": "https://alexanderskancke.bandcamp.com/track/piri-piri",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1805188720",
+   "label": "Alexander Skancke",
+   "label_url": "https://alexanderskancke.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2023-06-05",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "minimal",
+    "techno",
+    "henriku",
+    "mr underground",
+    "new york popcorn",
+    "norway"
+   ],
+   "title": "Piri Piri"
+  },
+  {
+   "artist": "Phonica Records",
+   "artwork": "https://f4.bcbits.com/img/a2967163966_2.jpg",
+   "bandcamp_url": "https://phonicarecords.bandcamp.com/track/thinkin-about-it",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:2516464049",
+   "label": "Phonica Records",
+   "label_url": "https://phonicarecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-12-18",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Thinkin' About It"
+  },
+  {
+   "artist": "R+R, Roland Leesker, Ricardo Villalobos",
+   "artwork": "https://f4.bcbits.com/img/a3402416101_2.jpg",
+   "bandcamp_url": "https://secretweaponrecords.bandcamp.com/album/lessentiel",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3486591602",
+   "label": "Secret Weapon Records",
+   "label_url": "https://secretweaponrecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "dub techno",
+    "electronica",
+    "techno"
+   ],
+   "title": "L'essentiel"
+  },
+  {
+   "artist": "David Lynch",
+   "artwork": "https://f4.bcbits.com/img/a3606701275_2.jpg",
+   "bandcamp_url": "https://davidlynch.bandcamp.com/track/good-day-today-underworld-classic-remix",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3900007600",
+   "label": "David Lynch",
+   "label_url": "https://davidlynch.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Bradley Zero"
+   ],
+   "release_date": "2011-01-31",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "blues",
+    "experimental music",
+    "soundscapes",
+    "soundtrack"
+   ],
+   "title": "Good Day Today (Underworld Classic Remix)"
+  },
+  {
+   "artist": "Silhouette Brown",
+   "artwork": "https://f4.bcbits.com/img/a3879718278_2.jpg",
+   "bandcamp_url": "https://silhouettebrown.bandcamp.com/track/check-it-calling-you",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "r&b/soul",
+   "key": "bc:1606132969",
+   "label": "Silhouette Brown",
+   "label_url": "https://silhouettebrown.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2005-02-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "r&b/soul",
+    "neo-soul",
+    "nu-jazz"
+   ],
+   "title": "Check It (Calling You)"
+  },
+  {
+   "artist": "DJ Spivey",
+   "artwork": "https://f4.bcbits.com/img/a3421989260_2.jpg",
+   "bandcamp_url": "https://djspivey.bandcamp.com/track/nights-over-egypt-spiveys-4am-rework",
+   "city": "Miami, Florida",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1665918322",
+   "label": "DJ Spivey",
+   "label_url": "https://djspivey.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2025-09-13",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "electronic",
+    "nudisco",
+    "soul",
+    "soulful house"
+   ],
+   "title": "\"Nights Over Egypt\" (Spivey's 4am ReWork)"
+  },
+  {
+   "artist": "Miquifaye Music aka Anthony Nicholson",
+   "artwork": "https://f4.bcbits.com/img/a0557251091_2.jpg",
+   "bandcamp_url": "https://miquifayemusic.bandcamp.com/track/welcome-2-my-dubb",
+   "city": "Chicago, Illinois",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:4167528481",
+   "label": "Miquifaye Music aka Anthony Nicholson",
+   "label_url": "https://miquifayemusic.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2026-06-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "house",
+    "soul",
+    "electronic music",
+    "fusion",
+    "jazz"
+   ],
+   "title": "Welcome 2 My Dubb"
+  },
+  {
+   "artist": "Jay Sound",
+   "artwork": "https://f4.bcbits.com/img/a2244445742_2.jpg",
+   "bandcamp_url": "https://jaysound.bandcamp.com/track/what-if-original-mix",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3189137411",
+   "label": "Jay Sound",
+   "label_url": "https://jaysound.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2025-10-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "What If (Original Mix)"
+  },
+  {
+   "artist": "Sound Signature",
+   "artwork": "https://f4.bcbits.com/img/a1627111987_2.jpg",
+   "bandcamp_url": "https://soundsignature.bandcamp.com/track/a-i-can-take-it",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:985382619",
+   "label": "Sound Signature",
+   "label_url": "https://soundsignature.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2001-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "A – I Can Take It"
+  },
+  {
+   "artist": "Clone Royal Oak",
+   "artwork": "https://f4.bcbits.com/img/a3343136967_2.jpg",
+   "bandcamp_url": "https://cloneroyaloak.bandcamp.com/track/you-got-it-arttu-remix",
+   "city": "Netherlands",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3148990195",
+   "label": "Clone Royal Oak",
+   "label_url": "https://cloneroyaloak.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2018-03-22",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "uk house"
+   ],
+   "title": "You Got It (Arttu Remix)"
+  },
+  {
+   "artist": "kléo",
+   "artwork": "https://f4.bcbits.com/img/a3756548607_2.jpg",
+   "bandcamp_url": "https://kleomusic4.bandcamp.com/track/sand-waves-d-j-deckwitz-remix",
+   "city": "Amsterdam, Netherlands",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3199065818",
+   "label": "kléo",
+   "label_url": "https://kleomusic4.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2025-07-11",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house"
+   ],
+   "title": "Sand Waves (D.J. Deckwitz Remix)"
+  },
+  {
+   "artist": "™Shall I Bruk It",
+   "artwork": "https://f4.bcbits.com/img/a4167951502_2.jpg",
+   "bandcamp_url": "https://tmshallibrukit.bandcamp.com/track/eat-sleep-ish-brukt",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3575230034",
+   "label": "™Shall I Bruk It",
+   "label_url": "https://tmshallibrukit.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2026-08-24",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "broken beat",
+    "bruk",
+    "electronic",
+    "house",
+    "jazz"
+   ],
+   "title": "Eat Sleep ish!  Brukt"
+  },
+  {
+   "artist": "Barbara Recordings",
+   "artwork": "https://f4.bcbits.com/img/a1686791035_2.jpg",
+   "bandcamp_url": "https://barbara.bandcamp.com/track/beautiful-truths",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:786213610",
+   "label": "Barbara Recordings",
+   "label_url": "https://barbara.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2023-04-28",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "broken beat",
+    "deep house",
+    "downtempo",
+    "electronic",
+    "neo-soul",
+    "jazzdance"
+   ],
+   "title": "Beautiful Truths"
+  },
+  {
+   "artist": "Papa Records",
+   "artwork": "https://f4.bcbits.com/img/a3096065666_2.jpg",
+   "bandcamp_url": "https://paparecords.bandcamp.com/track/microboards",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:2651342878",
+   "label": "Papa Records",
+   "label_url": "https://paparecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2004-08-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Microboards"
+  },
+  {
+   "artist": "Kyle Hall",
+   "artwork": "https://f4.bcbits.com/img/a2885068649_2.jpg",
+   "bandcamp_url": "https://kylehall.bandcamp.com/track/mysterious-lake",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1390863345",
+   "label": "Kyle Hall",
+   "label_url": "https://kylehall.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2015-12-18",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "electronic",
+    "techno"
+   ],
+   "title": "Mysterious Lake"
+  },
+  {
+   "artist": "Ron Trent",
+   "artwork": "https://f4.bcbits.com/img/a4011681724_2.jpg",
+   "bandcamp_url": "https://sacredmedicine.bandcamp.com/album/sensual",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3832538639",
+   "label": "Sacred Medicine",
+   "label_url": "https://sacredmedicine.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2025-11-21",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Sensual"
+  },
+  {
+   "artist": "Nina Simone",
+   "artwork": "https://f4.bcbits.com/img/a0672862927_2.jpg",
+   "bandcamp_url": "https://barriogrooverecords.bandcamp.com/track/see-line-woman",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "latin",
+   "key": "bc:1653402022",
+   "label": "Barrio Groove Records",
+   "label_url": "https://barriogrooverecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Touching Bass"
+   ],
+   "release_date": "2003-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afro latin house",
+    "latin",
+    "latin bass",
+    "latin club",
+    "latin rock",
+    "salsoul"
+   ],
+   "title": "See Line Woman"
+  },
+  {
+   "artist": "Abdur Razzaq & Rafiyq",
+   "artwork": "https://f4.bcbits.com/img/a3041842875_2.jpg",
+   "bandcamp_url": "https://abdur-razzaq-rafiyq.bandcamp.com/track/reflections-from-the-grave",
+   "city": "New Jersey",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1625842161",
+   "label": "Abdur Razzaq & Rafiyq",
+   "label_url": "https://abdur-razzaq-rafiyq.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2023-05-05",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "devotional",
+    "electronic jazz",
+    "islamic music",
+    "spiritual jazz",
+    "spoken word"
+   ],
+   "title": "Reflections From The Grave"
+  },
+  {
+   "artist": "Yusef Lateef",
+   "artwork": "https://f4.bcbits.com/img/a1463544974_2.jpg",
+   "bandcamp_url": "https://yuseflateef.bandcamp.com/track/the-plum-blossom",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:654160980",
+   "label": "Yusef Lateef",
+   "label_url": "https://yuseflateef.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1962-04-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "avant-garde",
+    "free jazz",
+    "spiritual jazz"
+   ],
+   "title": "The Plum Blossom"
+  },
+  {
+   "artist": "Paul Jeffrey",
+   "artwork": "https://f4.bcbits.com/img/a3317186294_2.jpg",
+   "bandcamp_url": "https://pauljeffrey.bandcamp.com/track/serenity",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:3984036197",
+   "label": "Paul Jeffrey",
+   "label_url": "https://pauljeffrey.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1973-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "contemporary jazz",
+    "post bop"
+   ],
+   "title": "Serenity"
+  },
+  {
+   "artist": "Bill Evans",
+   "artwork": "https://f4.bcbits.com/img/a2587436502_2.jpg",
+   "bandcamp_url": "https://latenighttales.bandcamp.com/track/peace-piece-2",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:1927477033",
+   "label": "Late Night Tales",
+   "label_url": "https://latenighttales.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2013-11-17",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "bonobo",
+    "late night tales"
+   ],
+   "title": "Peace Piece"
+  },
+  {
+   "artist": "Frank Foster",
+   "artwork": "https://f4.bcbits.com/img/a2746014823_2.jpg",
+   "bandcamp_url": "https://frankfoster.bandcamp.com/track/e-w-beautiful-people",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "jazz",
+   "key": "bc:944430697",
+   "label": "Frank Foster",
+   "label_url": "https://frankfoster.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1972-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "jazz",
+    "big band",
+    "fusion",
+    "modal",
+    "soul jazz"
+   ],
+   "title": "E.W. Beautiful People"
+  },
+  {
+   "artist": "Grouper",
+   "artwork": "https://f4.bcbits.com/img/a2871919162_2.jpg",
+   "bandcamp_url": "https://fulllifeallstars.bandcamp.com/track/he-knows-live-in-christchurch",
+   "city": "Portland, Oregon",
+   "discogs_url": null,
+   "genre": "pop",
+   "key": "bc:4267764407",
+   "label": "FULL LIFE ALL STARS",
+   "label_url": "https://fulllifeallstars.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2011-01-25",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "pop"
+   ],
+   "title": "He Knows (Live in Christchurch)"
+  },
+  {
+   "artist": "Smog",
+   "artwork": "https://f4.bcbits.com/img/a3577208976_2.jpg",
+   "bandcamp_url": "https://smog.bandcamp.com/track/red-apples",
+   "city": "Austin, Texas",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:3703879608",
+   "label": "Smog",
+   "label_url": "https://smog.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1997-05-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "alternative rock",
+    "singer-songwriter",
+    "avant",
+    "bill callahan",
+    "drag city",
+    "rock",
+    "singer-songwriter"
+   ],
+   "title": "Red Apples"
+  },
+  {
+   "artist": "Black Tambourine",
+   "artwork": "https://f4.bcbits.com/img/a1441174325_2.jpg",
+   "bandcamp_url": "https://blacktambourine.bandcamp.com/track/for-ex-lovers-only",
+   "city": "Silver Spring, Maryland",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:3043069187",
+   "label": "Black Tambourine",
+   "label_url": "https://blacktambourine.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2010-03-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "noisy pop",
+    "shoegaze"
+   ],
+   "title": "For Ex-Lovers Only"
+  },
+  {
+   "artist": "Rasputina",
+   "artwork": "https://f4.bcbits.com/img/a1646147453_2.jpg",
+   "bandcamp_url": "https://rasputina2.bandcamp.com/track/the-vaulted-eel",
+   "city": "New York",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:1921000418",
+   "label": "Rasputina",
+   "label_url": "https://rasputina2.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2026-06-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "chamber folk",
+    "cello-rock",
+    "singing cellist",
+    "steam-goth"
+   ],
+   "title": "The Vaulted Eel"
+  },
+  {
+   "artist": "CAN",
+   "artwork": "https://f4.bcbits.com/img/a2633506694_2.jpg",
+   "bandcamp_url": "https://canofficial.bandcamp.com/track/moonshake",
+   "city": "Germany",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:3290309828",
+   "label": "CAN",
+   "label_url": "https://canofficial.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1973-08-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "rock",
+    "german rock",
+    "krautrock"
+   ],
+   "title": "Moonshake"
+  },
+  {
+   "artist": "Sonic Youth",
+   "artwork": "https://f4.bcbits.com/img/a2393675000_2.jpg",
+   "bandcamp_url": "https://sonicyouth.bandcamp.com/track/into-the-groove-y",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:3104685846",
+   "label": "Sonic Youth",
+   "label_url": "https://sonicyouth.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1988-04-05",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "rock",
+    "alternative rock",
+    "experimental",
+    "indie rock",
+    "noise rock"
+   ],
+   "title": "Into The Groove(y)"
+  },
+  {
+   "artist": "The Dream Syndicate",
+   "artwork": "https://f4.bcbits.com/img/a0237048500_2.jpg",
+   "bandcamp_url": "https://thedreamsyndicatefire.bandcamp.com/track/low-rider",
+   "city": "Los Angeles, California",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:3500172202",
+   "label": "The Dream Syndicate",
+   "label_url": "https://thedreamsyndicatefire.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2022-01-14",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "rock",
+    "psychedelic rock"
+   ],
+   "title": "Low Rider"
+  },
+  {
+   "artist": "Bella Union",
+   "artwork": "https://f4.bcbits.com/img/a1563781533_2.jpg",
+   "bandcamp_url": "https://bellaunion.bandcamp.com/track/psykick-dancehall-live",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:1613152002",
+   "label": "Bella Union",
+   "label_url": "https://bellaunion.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2025-05-09",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Psykick Dancehall (Live)"
+  },
+  {
+   "artist": "Meat Puppets",
+   "artwork": "https://f4.bcbits.com/img/a1497048544_2.jpg",
+   "bandcamp_url": "https://meatpuppets.bandcamp.com/track/out-in-the-gardner",
+   "city": "Phoenix, Arizona",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:4210034925",
+   "label": "Meat Puppets",
+   "label_url": "https://meatpuppets.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2024-09-13",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "punk",
+    "rock",
+    "alt-country",
+    "alternative rock"
+   ],
+   "title": "Out In The Gardner"
+  },
+  {
+   "artist": "Abduction",
+   "artwork": "https://f4.bcbits.com/img/a0007285450_2.jpg",
+   "bandcamp_url": "https://suncitygirls.bandcamp.com/track/souvenirs-from-jangare",
+   "city": "Seattle, Washington",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:1722387443",
+   "label": "Abduction",
+   "label_url": "https://suncitygirls.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2015-03-19",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "rock"
+   ],
+   "title": "Souvenirs from Jangare"
+  },
+  {
+   "artist": "Polvo",
+   "artwork": "https://f4.bcbits.com/img/a2704574549_2.jpg",
+   "bandcamp_url": "https://polvonc.bandcamp.com/track/vibracobra-2",
+   "city": "Chapel Hill, North Carolina",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:1285595821",
+   "label": "Polvo",
+   "label_url": "https://polvonc.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1996-04-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative"
+   ],
+   "title": "Vibracobra"
+  },
+  {
+   "artist": "Kleenex/LiLiPUT",
+   "artwork": "https://f4.bcbits.com/img/a1017797639_2.jpg",
+   "bandcamp_url": "https://kleenexliliput.bandcamp.com/track/you",
+   "city": "Zurich, Switzerland",
+   "discogs_url": null,
+   "genre": "punk",
+   "key": "bc:2342127577",
+   "label": "Kleenex/LiLiPUT",
+   "label_url": "https://kleenexliliput.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2001-02-20",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "punk",
+    "mediafire",
+    "rapidshare",
+    "rar",
+    "torrent",
+    "zip"
+   ],
+   "title": "You"
+  },
+  {
+   "artist": "Gang of Four",
+   "artwork": "https://f4.bcbits.com/img/a2457003265_2.jpg",
+   "bandcamp_url": "https://gangoffour.bandcamp.com/track/what-we-all-want-2",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:56166812",
+   "label": "Gang of Four",
+   "label_url": "https://gangoffour.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2016-09-09",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "rock",
+    "alternative rock",
+    "post-punk"
+   ],
+   "title": "What We All Want"
+  },
+  {
+   "artist": "Teenage Fanclub",
+   "artwork": "https://f4.bcbits.com/img/a0358163485_2.jpg",
+   "bandcamp_url": "https://teenagefanclub.bandcamp.com/track/primary-education",
+   "city": "Bellshill, UK",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:561047967",
+   "label": "Teenage Fanclub",
+   "label_url": "https://teenagefanclub.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2011-08-29",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "90s",
+    "alternative",
+    "indie",
+    "indie pop",
+    "indie rock",
+    "pop"
+   ],
+   "title": "Primary Education"
+  },
+  {
+   "artist": "Sonic Youth Archive",
+   "artwork": "https://f4.bcbits.com/img/a0989828766_2.jpg",
+   "bandcamp_url": "https://sonicyoutharchive.bandcamp.com/track/death-valley-69-with-lydia-lunch",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:2180259326",
+   "label": "Sonic Youth Archive",
+   "label_url": "https://sonicyoutharchive.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1984-12-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "Death Valley '69 (with Lydia Lunch)"
+  },
+  {
+   "artist": "Silver Jews",
+   "artwork": "https://f4.bcbits.com/img/a0259261634_2.jpg",
+   "bandcamp_url": "https://silverjews.bandcamp.com/track/the-walnut-falcon",
+   "city": "Nashville, Tennessee",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:360495542",
+   "label": "Silver Jews",
+   "label_url": "https://silverjews.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2012-06-19",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative rock",
+    "rock",
+    "country",
+    "folk",
+    "genius",
+    "indie rock",
+    "pop"
+   ],
+   "title": "The Walnut Falcon"
+  },
+  {
+   "artist": "Guided By Voices",
+   "artwork": "https://f4.bcbits.com/img/a3515445560_2.jpg",
+   "bandcamp_url": "https://guidedbyvoices.bandcamp.com/track/ill-get-over-it",
+   "city": "Dayton, Ohio",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:230938789",
+   "label": "Guided By Voices",
+   "label_url": "https://guidedbyvoices.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "1993-01-01",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "rock",
+    "indie rock"
+   ],
+   "title": "I'll Get Over It"
+  },
+  {
+   "artist": "Treepeople",
+   "artwork": "https://f4.bcbits.com/img/a1156788385_2.jpg",
+   "bandcamp_url": "https://treepeoplek.bandcamp.com/track/in-my-head",
+   "city": "Seattle, Washington",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:3301928068",
+   "label": "Treepeople",
+   "label_url": "https://treepeoplek.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2023-05-05",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "grunge",
+    "indie rock"
+   ],
+   "title": "In My Head"
+  },
+  {
+   "artist": "Nirvana",
+   "artwork": "https://f4.bcbits.com/img/a2972394337_2.jpg",
+   "bandcamp_url": "https://yoanh.bandcamp.com/track/oh-the-guilt-feat-yoanh-on-vocals",
+   "city": "Mexico City, Mexico",
+   "discogs_url": null,
+   "genre": "rock",
+   "key": "bc:2094265458",
+   "label": "Yoanh",
+   "label_url": "https://yoanh.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2014-09-24",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "grunge",
+    "nirvana",
+    "rock",
+    "yoanh",
+    "cobain",
+    "davegrohl",
+    "guitar",
+    "kristnovoselic"
+   ],
+   "title": "Oh the guilt (feat. Yoanh on vocals)"
+  },
+  {
+   "artist": "The Adverts ",
+   "artwork": "https://f4.bcbits.com/img/a1872001162_2.jpg",
+   "bandcamp_url": "https://theadvertsmusic.bandcamp.com/track/one-chord-wonders-2",
+   "city": "England, UK",
+   "discogs_url": null,
+   "genre": "punk",
+   "key": "bc:3721626682",
+   "label": "The Adverts ",
+   "label_url": "https://theadvertsmusic.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2011-09-12",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "punk",
+    "rock",
+    "united kingdom"
+   ],
+   "title": "One Chord Wonders"
+  },
+  {
+   "artist": "The Damned",
+   "artwork": "https://f4.bcbits.com/img/a1985240630_2.jpg",
+   "bandcamp_url": "https://thedamnedmusic.bandcamp.com/album/love-song",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "alternative",
+   "key": "bc:3510856877",
+   "label": "The Damned",
+   "label_url": "https://thedamnedmusic.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2026-10-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "alternative",
+    "goth punk",
+    "gothic rock",
+    "post-punk",
+    "psychedelic pop rock",
+    "punk rock"
+   ],
+   "title": "Love Song"
+  },
+  {
+   "artist": "Alex Chilton",
+   "artwork": "https://f4.bcbits.com/img/a2213187463_2.jpg",
+   "bandcamp_url": "https://orkrecords.bandcamp.com/track/the-singer-not-the-song",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "punk",
+   "key": "bc:2792570176",
+   "label": "Ork Records",
+   "label_url": "https://orkrecords.bandcamp.com",
+   "pick": "radio",
+   "radio": [
+    "Carolina Soul"
+   ],
+   "release_date": "2015-10-30",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "punk"
+   ],
+   "title": "The Singer Not the Song"
   }
  ]
 }

@@ -14,6 +14,36 @@
   ],
   "vote": -1
  },
+ "bc:1085301429": {
+  "at": "2026-12-13T14:26:55.394Z",
+  "label": "MR BONGO",
+  "tags": [
+   "electronic",
+   "folk",
+   "house",
+   "jazz",
+   "r&b",
+   "soul",
+   "boogie",
+   "united kingdom"
+  ],
+  "vote": 1
+ },
+ "bc:1140581392": {
+  "at": "2026-12-13T14:25:42.272Z",
+  "label": "BBE",
+  "tags": [
+   "funk",
+   "afrobeat",
+   "boogie",
+   "brazilian",
+   "disco",
+   "funk",
+   "jazz fusion",
+   "jazz-funk"
+  ],
+  "vote": -1
+ },
  "bc:1154987934": {
   "at": "2026-12-13T13:22:02.179Z",
   "label": "Shore Dive Records",
@@ -41,6 +71,15 @@
   ],
   "vote": 1
  },
+ "bc:1295347200": {
+  "at": "2026-12-13T14:21:02.335Z",
+  "label": "Athens Of The North",
+  "tags": [
+   "r&b",
+   "soul"
+  ],
+  "vote": 1
+ },
  "bc:1422642431": {
   "at": "2026-12-13T13:23:00.503Z",
   "label": "beauty and disgust recordings",
@@ -50,6 +89,29 @@
    "experimental",
    "pop",
    "underground"
+  ],
+  "vote": -1
+ },
+ "bc:1533786304": {
+  "at": "2026-12-13T14:27:52.636Z",
+  "label": "Jazzman Records",
+  "tags": [
+   "jazz",
+   "ethnic jazz",
+   "ethno-jazz",
+   "modal jazz",
+   "spiritual jazz",
+   "world-jazz",
+   "united kingdom"
+  ],
+  "vote": -1
+ },
+ "bc:1576124662": {
+  "at": "2026-12-13T14:21:42.423Z",
+  "label": "Athens Of The North",
+  "tags": [
+   "r&b",
+   "soul"
   ],
   "vote": -1
  },
@@ -81,6 +143,48 @@
   ],
   "vote": 1
  },
+ "bc:1929038712": {
+  "at": "2026-12-13T14:28:22.610Z",
+  "label": "Jazzman Records",
+  "tags": [
+   "jazz",
+   "blues",
+   "jazz",
+   "popcorn",
+   "popcorn soul",
+   "rnb instrumental",
+   "vocal jazz"
+  ],
+  "vote": -1
+ },
+ "bc:2047232926": {
+  "at": "2026-12-13T14:26:33.233Z",
+  "label": "MR BONGO",
+  "tags": [
+   "big band",
+   "jazz",
+   "latin",
+   "salsa",
+   "big band",
+   "brass",
+   "latin",
+   "latin jazz"
+  ],
+  "vote": 1
+ },
+ "bc:2195011202": {
+  "at": "2026-12-13T14:28:15.066Z",
+  "label": "Jazzman Records",
+  "tags": [
+   "jazz",
+   "soul",
+   "funk",
+   "latin",
+   "r&b",
+   "soul"
+  ],
+  "vote": 1
+ },
  "bc:2236585292": {
   "at": "2026-12-13T14:06:07.043Z",
   "label": "The Druids Of Dub",
@@ -105,6 +209,21 @@
   ],
   "vote": 1
  },
+ "bc:2291281416": {
+  "at": "2026-12-13T14:19:37.887Z",
+  "label": "Athens Of The North",
+  "tags": [
+   "alternative",
+   "indie",
+   "indie rock",
+   "pop",
+   "rock",
+   "folk",
+   "psychedelic",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:2305765673": {
   "at": "2026-12-13T13:25:43.498Z",
   "label": "Unlawful Beats",
@@ -112,6 +231,15 @@
    "electronic",
    "uk garage",
    "speed garage"
+  ],
+  "vote": -1
+ },
+ "bc:2332929846": {
+  "at": "2026-12-13T14:25:44.444Z",
+  "label": "BBE",
+  "tags": [
+   "cover",
+   "radiohead"
   ],
   "vote": -1
  },
@@ -182,6 +310,18 @@
   ],
   "vote": -1
  },
+ "bc:2501006952": {
+  "at": "2026-12-13T14:23:06.403Z",
+  "label": "BBE",
+  "tags": [
+   "house",
+   "south africa",
+   "afro",
+   "afrohouse",
+   "southafricanhouse"
+  ],
+  "vote": 1
+ },
  "bc:2563992294": {
   "at": "2026-12-13T13:42:43.745Z",
   "label": "third ear recordings",
@@ -251,6 +391,28 @@
   ],
   "vote": -1
  },
+ "bc:3041723074": {
+  "at": "2026-12-13T14:27:10.415Z",
+  "label": "MR BONGO",
+  "tags": [
+   "funk",
+   "gospel",
+   "soul",
+   "disco",
+   "mr bongo",
+   "united kingdom"
+  ],
+  "vote": -1
+ },
+ "bc:3093005057": {
+  "at": "2026-12-13T14:21:54.557Z",
+  "label": "Athens Of The North",
+  "tags": [
+   "brazil",
+   "latin"
+  ],
+  "vote": -1
+ },
  "bc:3135049798": {
   "at": "2026-12-13T13:37:14.953Z",
   "label": "scatterArchive",
@@ -278,6 +440,19 @@
   ],
   "vote": -1
  },
+ "bc:3367091013": {
+  "at": "2026-12-13T14:28:10.838Z",
+  "label": "Jazzman Records",
+  "tags": [
+   "jazz",
+   "modal jazz",
+   "spiritual jazz",
+   "jazz",
+   "modal jazz",
+   "spiritual jazz"
+  ],
+  "vote": 1
+ },
  "bc:3398513380": {
   "at": "2026-12-13T13:50:08.249Z",
   "label": "Profound Sound",
@@ -293,6 +468,21 @@
   ],
   "vote": 1
  },
+ "bc:3401948659": {
+  "at": "2026-12-13T14:12:06.379Z",
+  "label": "Tantrum Records",
+  "tags": [
+   "8hz",
+   "clstrfck",
+   "cardiff",
+   "electronic",
+   "my bad sister",
+   "tantrum records",
+   "wales",
+   "breaks"
+  ],
+  "vote": -1
+ },
  "bc:3460728800": {
   "at": "2026-12-13T14:00:00.967Z",
   "label": "Tantrum Records",
@@ -305,6 +495,16 @@
    "house",
    "rave",
    "trance"
+  ],
+  "vote": -1
+ },
+ "bc:3652663148": {
+  "at": "2026-12-13T14:28:28.638Z",
+  "label": "Jazzman Records",
+  "tags": [
+   "jazz",
+   "modal jazz",
+   "spiritual jazz"
   ],
   "vote": -1
  },
@@ -355,6 +555,36 @@
   ],
   "vote": -1
  },
+ "bc:541506524": {
+  "at": "2026-12-13T14:24:21.158Z",
+  "label": "BBE",
+  "tags": [
+   "12\"",
+   "african",
+   "afro disco",
+   "afrobeat",
+   "afro",
+   "dancefloor",
+   "disco",
+   "vinyl"
+  ],
+  "vote": 1
+ },
+ "bc:743107798": {
+  "at": "2026-12-13T14:28:00.859Z",
+  "label": "Jazzman Records",
+  "tags": [
+   "jazz",
+   "ethnic jazz",
+   "ethno-jazz",
+   "jazz",
+   "modal jazz",
+   "modern jazz",
+   "spiritual jazz",
+   "world-jazz"
+  ],
+  "vote": -1
+ },
  "dg:38697546": {
   "at": "2026-12-13T13:50:32.478Z",
   "label": "Z Records",
@@ -366,6 +596,37 @@
    "funk / soul"
   ],
   "vote": 1
+ },
+ "dg:39076985": {
+  "at": "2026-12-13T14:33:31.945Z",
+  "label": "Peacefrog Records",
+  "tags": [
+   "gospel",
+   "deep house",
+   "disco",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39193569": {
+  "at": "2026-12-13T14:32:02.239Z",
+  "label": "Ariwa",
+  "tags": [
+   "cumbia",
+   "reggae",
+   "latin",
+   "funk / soul"
+  ],
+  "vote": 1
+ },
+ "dg:39203025": {
+  "at": "2026-12-13T14:31:15.532Z",
+  "label": "Expansion",
+  "tags": [
+   "soul",
+   "funk / soul"
+  ],
+  "vote": -1
  },
  "dg:39212964": {
   "at": "2026-12-13T13:47:43.966Z",
@@ -391,6 +652,15 @@
   "label": "Vicious Circle Recordings",
   "tags": [
    "hard house",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39232179": {
+  "at": "2026-12-13T14:12:20.106Z",
+  "label": "Blueprint",
+  "tags": [
+   "techno",
    "electronic"
   ],
   "vote": -1
@@ -452,6 +722,17 @@
    "classical"
   ],
   "vote": -1
+ },
+ "dg:39233211": {
+  "at": "2026-12-13T14:30:54.686Z",
+  "label": "Touched Music",
+  "tags": [
+   "dub",
+   "idm",
+   "ambient",
+   "electronic"
+  ],
+  "vote": 1
  },
  "dg:39234927": {
   "at": "2026-12-13T13:58:59.248Z",
@@ -529,11 +810,29 @@
   ],
   "vote": -1
  },
+ "dg:39242991": {
+  "at": "2026-12-13T14:12:31.888Z",
+  "label": "Joof Recordings",
+  "tags": [
+   "trance",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39244683": {
   "at": "2026-12-13T13:59:09.584Z",
   "label": "AVA Recordings",
   "tags": [
    "progressive trance",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39245727": {
+  "at": "2026-12-13T14:12:25.496Z",
+  "label": "OneSeventy",
+  "tags": [
+   "happy hardcore",
    "electronic"
   ],
   "vote": -1
@@ -594,6 +893,17 @@
    "tech house",
    "uk garage",
    "speed garage",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39254433": {
+  "at": "2026-12-13T14:12:42.031Z",
+  "label": "Hydrogen Dukebox",
+  "tags": [
+   "idm",
+   "ambient",
+   "techno",
    "electronic"
   ],
   "vote": -1
@@ -754,6 +1064,27 @@
   ],
   "vote": -1
  },
+ "dg:39275061": {
+  "at": "2026-12-13T14:11:59.363Z",
+  "label": "Tartelet Records",
+  "tags": [
+   "deep house",
+   "downtempo",
+   "balearic",
+   "ambient",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39276174": {
+  "at": "2026-12-13T14:29:53.787Z",
+  "label": "Steppas",
+  "tags": [
+   "dub",
+   "reggae"
+  ],
+  "vote": -1
+ },
  "dg:39276381": {
   "at": "2026-12-13T13:28:19.905Z",
   "label": "Spinny Nights",
@@ -811,6 +1142,24 @@
   ],
   "vote": -1
  },
+ "dg:39280515": {
+  "at": "2026-12-13T14:10:48.448Z",
+  "label": "Murmurations.Label",
+  "tags": [
+   "deep house",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39281460": {
+  "at": "2026-12-13T14:11:30.476Z",
+  "label": "Forever Days",
+  "tags": [
+   "house",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39285347": {
   "at": "2026-12-13T14:02:12.350Z",
   "label": "Anjunabeats",
@@ -837,6 +1186,15 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "dg:39288605": {
+  "at": "2026-12-13T14:29:17.576Z",
+  "label": "Ariwa",
+  "tags": [
+   "dub",
+   "reggae"
+  ],
+  "vote": 1
  },
  "dg:39289364": {
   "at": "2026-12-13T14:05:42.894Z",
@@ -874,6 +1232,17 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "dg:39294664": {
+  "at": "2026-12-13T14:11:24.325Z",
+  "label": "Anjunadeep Explorations",
+  "tags": [
+   "deep house",
+   "progressive house",
+   "tech house",
+   "electronic"
+  ],
+  "vote": 1
  },
  "dg:39294697": {
   "at": "2026-12-13T13:40:11.370Z",
@@ -1052,6 +1421,28 @@
   ],
   "vote": -1
  },
+ "dg:39396436": {
+  "at": "2026-12-13T14:12:14.627Z",
+  "label": "Katpis Tapes",
+  "tags": [
+   "witch house",
+   "hardcore",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39398221": {
+  "at": "2026-12-13T14:29:02.507Z",
+  "label": "Rocket Recordings",
+  "tags": [
+   "art rock",
+   "avantgarde",
+   "rock",
+   "funk / soul",
+   "folk, world, & country"
+  ],
+  "vote": 1
+ },
  "dg:39398539": {
   "at": "2026-12-13T13:59:12.854Z",
   "label": "DiN",
@@ -1060,6 +1451,16 @@
    "berlin-school",
    "idm",
    "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39399529": {
+  "at": "2026-12-13T14:10:14.718Z",
+  "label": "Punk Art Records",
+  "tags": [
+   "electro house",
+   "electronic",
+   "rock"
   ],
   "vote": -1
  },
