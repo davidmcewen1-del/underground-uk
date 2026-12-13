@@ -176,6 +176,32 @@ body.player-open { padding-bottom: 200px; }
 .au { max-width: 900px; margin: 0 auto; }
 .au[hidden] { display: none; }
 summary .play-all { margin-left: auto; min-height: 40px; padding: 0 14px; }
+.set-list { display: grid; gap: 12px; padding: 4px 0 24px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.set-item .body { padding: 14px; }
+.set-item .dj { font-weight: 700; font-variant-numeric: tabular-nums; margin: 4px 0; }
+.set-item .buy { color: var(--muted); font-size: 0.85rem; margin: 4px 0; }
+.set-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.set-row .bought { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; font-weight: 600; }
+.set-row .bought input { width: 22px; height: 22px; }
+.set-row .note { flex: 1; min-width: 140px; min-height: 40px; padding: 0 10px; border: 1px solid var(--line);
+  border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 0.9rem; }
+#pl-set[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.card h3 a.more { color: inherit; text-decoration: none; }
+.card h3 a.more:hover { text-decoration: underline; }
+.record { max-width: 900px; margin: 0 auto; padding: 0 20px 40px; }
+.record-card { display: grid; grid-template-columns: minmax(200px, 320px) 1fr; gap: 20px; align-items: start; }
+.record-card .art img { width: 100%; border-radius: 12px; display: block; }
+.record-card h3 { font-size: 1.6rem; margin: 0 0 4px; }
+.record-notes { color: var(--muted); font-size: 0.9rem; }
+.tracklist h2 { font-size: 1.1rem; margin: 18px 0 8px; }
+.tracklist ol.tracks { list-style: none; padding: 0; margin: 0; }
+.tracklist li { display: flex; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid var(--line); }
+.tracklist .t-name { flex: 1; min-width: 0; }
+.tracklist .t-len { color: var(--muted); font-variant-numeric: tabular-nums; }
+.tracklist .btn.play { min-width: 44px; min-height: 40px; }
+.tracklist .t-set { min-height: 40px; font-weight: 600; cursor: pointer; }
+.tracklist .formats { color: var(--muted); margin: 12px 0 8px; }
+@media (max-width: 640px) { .record-card { grid-template-columns: 1fr; } }
 .au-note { margin: 0 0 4px; font-size: 0.8rem; color: var(--muted); }
 .au-row { display: flex; align-items: center; gap: 6px; }
 .au-main { min-width: 56px; font-size: 1.3rem; border-color: var(--accent); color: var(--accent); }

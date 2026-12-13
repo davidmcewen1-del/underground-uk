@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Z Records</title>
-<link rel="stylesheet" href="../assets/style.css?v=2f44054a">
+<link rel="stylesheet" href="../assets/style.css?v=5883b9b9">
 </head>
 <body data-worker="https://underground-votes.davidmcewen1.workers.dev">
 <header class="top"><div><p class="crumb"><a href="../labels.html">← All labels</a></p>
@@ -17,7 +17,7 @@
  data-city="London, UK" data-pick="random">
  <div class="art"><img src="https://i.discogs.com/YRpDqR8wNmC49VwXKxMN63h8PVymRfyRXBT7_NUf26M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjU5/NTUxLTE3OTY1ODIx/MDUtMzkxOC5qcGVn.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Dave &#x27;Love&#x27; Lee&#x27;s 2026 Essentials</h3>
+  <h3><a class="more" href="../release.html?k=dg:39259551">Dave &#x27;Love&#x27; Lee&#x27;s 2026 Essentials</a></h3>
   <p class="artist">Dave &#x27;Love&#x27; Lee</p>
   <p class="meta"><a class="label-link" href="../labels/dg-1832.html">Z Records</a> · London, UK · 2026-12-04</p>
   <ul class="tags"><li>house</li><li>garage house</li><li>disco</li><li>jazz-funk</li><li>hip hop</li><li>boogie</li><li>funk</li><li>electronic</li></ul>
@@ -32,7 +32,7 @@
  data-city="London, UK" data-pick="random">
  <div class="art"><img src="https://i.discogs.com/068ga_xty88_qUE79kwNa4nDNahsBnKn0u7JYxBC6h8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjc3/ODk5LTE3OTY3NDYw/NjAtNTgyMS5qcGVn.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Unreleased &amp; Unavailable</h3>
+  <h3><a class="more" href="../release.html?k=dg:39277899">Unreleased &amp; Unavailable</a></h3>
   <p class="artist">Dave &#x27;Love&#x27; Lee</p>
   <p class="meta"><a class="label-link" href="../labels/dg-1832.html">Z Records</a> · London, UK · 2026-12-04</p>
   <ul class="tags"><li>deep house</li><li>disco</li><li>house</li><li>soul</li><li>electronic</li><li>funk / soul</li></ul>
@@ -47,7 +47,7 @@
  data-city="London, UK" data-pick="random">
  <div class="art"><img src="https://i.discogs.com/61_vpqIvgJAM53oFH-f5i8eUdJhDuIkQkkxLYP2-RvY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njk3/NTQ2LTE3OTE3OTU4/MjUtNjYxNy5qcGVn.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Lookin&#x27; Good (Dave &#x27;Love&#x27; Lee Mixes)</h3>
+  <h3><a class="more" href="../release.html?k=dg:38697546">Lookin&#x27; Good (Dave &#x27;Love&#x27; Lee Mixes)</a></h3>
   <p class="artist">Eddie Cheeba</p>
   <p class="meta"><a class="label-link" href="../labels/dg-1832.html">Z Records</a> · London, UK · 2026-10-23</p>
   <ul class="tags"><li>disco</li><li>hip hop</li><li>electronic</li><li>hip hop</li><li>funk / soul</li></ul>
@@ -62,7 +62,7 @@
  data-city="London, UK" data-pick="random">
  <div class="art"><img src="https://i.discogs.com/uoQtJ3a4PyANqYiCvGfBh_62juXIO2UYIkheHMLM4t4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Nzk3/MjQyLTE3OTI3MDIy/MjQtOTc1OC5qcGVn.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Weekend / Summer Groove (Remixes)</h3>
+  <h3><a class="more" href="../release.html?k=dg:38797242">Weekend / Summer Groove (Remixes)</a></h3>
   <p class="artist">DJ Friction, Fibre Foundation, Dave Lee, The Joneses</p>
   <p class="meta"><a class="label-link" href="../labels/dg-1832.html">Z Records</a> · London, UK · 2026-10-02</p>
   <ul class="tags"><li>disco</li><li>funk / soul</li></ul>
@@ -82,6 +82,7 @@
   <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
   <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
  </div>
@@ -102,6 +103,6 @@
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="../assets/app.js?v=2f44054a"></script>
+<script src="../assets/app.js?v=5883b9b9"></script>
 </body>
 </html>

@@ -1933,6 +1933,20 @@
   ],
   "vote": -1
  },
+ "bc:2713215766": {
+  "at": "2026-12-13T16:42:19.176Z",
+  "label": "Z Records",
+  "section": "on the radio",
+  "tags": [
+   "deep house",
+   "disco",
+   "electronic",
+   "house",
+   "soul",
+   "soulful house"
+  ],
+  "vote": -1
+ },
  "bc:2743389610": {
   "at": "2026-12-13T14:00:41.256Z",
   "label": "HARDLINE",
@@ -2412,6 +2426,22 @@
   ],
   "vote": 1
  },
+ "bc:3228220727": {
+  "at": "2026-12-13T16:44:00.601Z",
+  "label": "22a",
+  "section": "experimental",
+  "tags": [
+   "22a",
+   "afrobeat",
+   "experimental",
+   "house",
+   "deep house",
+   "electronic",
+   "funk",
+   "jazz"
+  ],
+  "vote": 1
+ },
  "bc:3231160420": {
   "at": "2026-12-13T16:02:28.943Z",
   "label": "Vampisoul",
@@ -2815,6 +2845,20 @@
   ],
   "vote": -1
  },
+ "bc:3561879977": {
+  "at": "2026-12-13T16:42:07.122Z",
+  "label": "BBE",
+  "section": "crate digging",
+  "tags": [
+   "electronic",
+   "house",
+   "afro",
+   "disco",
+   "fusion",
+   "soulful"
+  ],
+  "vote": -1
+ },
  "bc:3567158875": {
   "at": "2026-12-13T16:04:13.399Z",
   "label": "Lenna Bahule & Ben Jacov",
@@ -2825,6 +2869,19 @@
    "electronic",
    "afrofuturism",
    "mocambique"
+  ],
+  "vote": -1
+ },
+ "bc:3575230034": {
+  "at": "2026-12-13T16:42:31.904Z",
+  "label": "™Shall I Bruk It",
+  "section": "on the radio",
+  "tags": [
+   "broken beat",
+   "bruk",
+   "electronic",
+   "house",
+   "jazz"
   ],
   "vote": -1
  },
@@ -3278,6 +3335,20 @@
   ],
   "vote": -1
  },
+ "bc:410327192": {
+  "at": "2026-12-13T16:41:51.997Z",
+  "label": "MR BONGO",
+  "section": "crate digging",
+  "tags": [
+   "house",
+   "jazz",
+   "soul",
+   "cosmic",
+   "funk",
+   "soul-jazz"
+  ],
+  "vote": 1
+ },
  "bc:4103292459": {
   "at": "2026-12-13T13:42:10.589Z",
   "label": "CHESTERPERRY",
@@ -3291,6 +3362,21 @@
    "liquid riddim",
    "riddim",
    "techno"
+  ],
+  "vote": -1
+ },
+ "bc:4116417723": {
+  "at": "2026-12-13T16:41:59.657Z",
+  "label": "BBE",
+  "section": "crate digging",
+  "tags": [
+   "bbe music",
+   "compilation",
+   "electronic",
+   "funk",
+   "house",
+   "jazz",
+   "soul"
   ],
   "vote": -1
  },
@@ -3348,6 +3434,20 @@
    "nujazz",
    "remix",
    "remixes"
+  ],
+  "vote": -1
+ },
+ "bc:4167528481": {
+  "at": "2026-12-13T16:42:37.909Z",
+  "label": "Miquifaye Music aka Anthony Nicholson",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "house",
+   "soul",
+   "electronic music",
+   "fusion",
+   "jazz"
   ],
   "vote": -1
  },
@@ -3868,6 +3968,22 @@
   ],
   "vote": -1
  },
+ "bc:728503744": {
+  "at": "2026-12-13T16:42:02.576Z",
+  "label": "BBE",
+  "section": "crate digging",
+  "tags": [
+   "bbe",
+   "brian jackson",
+   "jazz",
+   "london",
+   "masters at work",
+   "deep house",
+   "fusion",
+   "house"
+  ],
+  "vote": -1
+ },
  "bc:735891053": {
   "at": "2026-12-13T15:37:52.637Z",
   "label": null,
@@ -4262,6 +4378,18 @@
   "tags": [
    "soul",
    "funk / soul"
+  ],
+  "vote": -1
+ },
+ "dg:39174531": {
+  "at": "2026-12-13T16:44:12.851Z",
+  "label": "Anjunadeep Explorations",
+  "section": "breaks",
+  "tags": [
+   "breakbeat",
+   "uk garage",
+   "house",
+   "electronic"
   ],
   "vote": -1
  },
@@ -4999,6 +5127,20 @@
   ],
   "vote": -1
  },
+ "dg:39277899": {
+  "at": "2026-12-13T16:42:14.194Z",
+  "label": "Z Records",
+  "section": "house & disco",
+  "tags": [
+   "deep house",
+   "disco",
+   "house",
+   "soul",
+   "electronic",
+   "funk / soul"
+  ],
+  "vote": -1
+ },
  "dg:39277962": {
   "at": "2026-12-13T14:04:20.801Z",
   "label": "Siyal Music",
@@ -5058,6 +5200,19 @@
   "tags": [
    "progressive house",
    "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39287111": {
+  "at": "2026-12-13T16:42:09.691Z",
+  "label": "BBE Music",
+  "section": "house & disco",
+  "tags": [
+   "house",
+   "funk",
+   "electronic",
+   "jazz",
+   "funk / soul"
   ],
   "vote": -1
  },

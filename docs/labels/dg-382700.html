@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Three Stripe Records</title>
-<link rel="stylesheet" href="../assets/style.css?v=2f44054a">
+<link rel="stylesheet" href="../assets/style.css?v=5883b9b9">
 </head>
 <body data-worker="https://underground-votes.davidmcewen1.workers.dev">
 <header class="top"><div><p class="crumb"><a href="../labels.html">← All labels</a></p>
@@ -18,7 +18,7 @@ Independent record label founded in 1987 originally based in the St Pauls distri
  data-city="UK" data-pick="random">
  <div class="art"><img src="https://i.discogs.com/LhsscLFq34nNOowm32In2evh3L-OMnTuEmtluoBpjZc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTgw/MjQ0LTE3OTQyMjAy/NDAtNDQ5OC5qcGVn.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Shadow</h3>
+  <h3><a class="more" href="../release.html?k=dg:38980244">Shadow</a></h3>
   <p class="artist">Smith &amp; Mighty, Tammy Payne</p>
   <p class="meta"><a class="label-link" href="../labels/dg-382700.html">Three Stripe Records</a> · UK · 2026-11-09</p>
   <ul class="tags"><li>soul</li><li>dub</li><li>reggae</li><li>funk / soul</li></ul>
@@ -33,7 +33,7 @@ Independent record label founded in 1987 originally based in the St Pauls distri
  data-city="Bristol, UK" data-pick="random">
  <div class="art"><img src="https://f4.bcbits.com/img/a0989572911_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Brain Scan</h3>
+  <h3><a class="more" href="../release.html?k=bc:1682643896">Brain Scan</a></h3>
   <p class="artist">Smith &amp; Mighty</p>
   <p class="meta"><a class="label-link" href="../labels/bc-threestriperecords.html">Three Stripe Records</a> · Bristol, UK · 2026-11-04</p>
   <ul class="tags"><li>electronic</li><li>breakbeat</li><li>breakbeat dub</li><li>breaks</li><li>dub</li><li>hip hop</li><li>reggae</li><li>tokyo</li></ul>
@@ -48,7 +48,7 @@ Independent record label founded in 1987 originally based in the St Pauls distri
  data-city="Bristol, UK" data-pick="random">
  <div class="art"><img src="https://f4.bcbits.com/img/a0086775645_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Walk On / Different Chapter</h3>
+  <h3><a class="more" href="../release.html?k=bc:4075701670">Walk On / Different Chapter</a></h3>
   <p class="artist">Smith &amp; Mighty</p>
   <p class="meta"><a class="label-link" href="../labels/bc-threestriperecords.html">Three Stripe Records</a> · Bristol, UK · 2026-11-03</p>
   <ul class="tags"><li>electronic</li><li>breakbeat</li><li>breakbeat dub</li><li>dub</li><li>hip hop</li><li>lovers rock</li><li>reggae</li><li>breakbeat</li></ul>
@@ -63,7 +63,7 @@ Independent record label founded in 1987 originally based in the St Pauls distri
  data-city="Bristol, UK" data-pick="random">
  <div class="art"><img src="https://f4.bcbits.com/img/a1079500419_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Acid Off A Way / Some Good</h3>
+  <h3><a class="more" href="../release.html?k=bc:804552944">Acid Off A Way / Some Good</a></h3>
   <p class="artist">R+R</p>
   <p class="meta"><a class="label-link" href="../labels/bc-threestriperecords.html">Three Stripe Records</a> · Bristol, UK · 2026-11-02</p>
   <ul class="tags"><li>electronic</li><li>breakbeat</li><li>dub</li><li>hip hop</li><li>house</li><li>reggae</li><li>acid</li><li>breakbeat</li></ul>
@@ -78,7 +78,7 @@ Independent record label founded in 1987 originally based in the St Pauls distri
  data-city="Bristol, UK" data-pick="random">
  <div class="art"><img src="https://f4.bcbits.com/img/a4029676157_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
  <div class="body">
-  <h3>Anyone / The Dark House</h3>
+  <h3><a class="more" href="../release.html?k=bc:1638913197">Anyone / The Dark House</a></h3>
   <p class="artist">Smith &amp; Mighty</p>
   <p class="meta"><a class="label-link" href="../labels/bc-threestriperecords.html">Three Stripe Records</a> · Bristol, UK · 2026-11-01</p>
   <ul class="tags"><li>electronic</li><li>breakbeat</li><li>breakbeat dub</li><li>dub</li><li>hip hop</li><li>house</li><li>lovers rock</li><li>reggae</li></ul>
@@ -98,6 +98,7 @@ Independent record label founded in 1987 originally based in the St Pauls distri
   <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
   <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
  </div>
@@ -118,6 +119,6 @@ Independent record label founded in 1987 originally based in the St Pauls distri
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="../assets/app.js?v=2f44054a"></script>
+<script src="../assets/app.js?v=5883b9b9"></script>
 </body>
 </html>

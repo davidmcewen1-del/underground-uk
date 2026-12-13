@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Future Bounce</title>
-<link rel="stylesheet" href="../assets/style.css?v=2f44054a">
+<link rel="stylesheet" href="../assets/style.css?v=5883b9b9">
 </head>
 <body data-worker="https://underground-votes.davidmcewen1.workers.dev">
 <header class="top"><div><p class="crumb"><a href="../labels.html">← All labels</a></p>
@@ -17,7 +17,7 @@
  data-city="London, UK" data-pick="followed">
  <div class="art"><img src="https://f4.bcbits.com/img/a2289605084_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge fl">Following</span></div>
  <div class="body">
-  <h3>Symptoms of a Broken Heart</h3>
+  <h3><a class="more" href="../release.html?k=bc:2463902463">Symptoms of a Broken Heart</a></h3>
   <p class="artist">Sola</p>
   <p class="meta"><a class="label-link" href="../labels/bc-futurebounce.html">Future Bounce</a> · London, UK · 2025-05-28</p>
   <ul class="tags"><li>electronic</li><li>r&amp;b</li><li>soul</li></ul>
@@ -32,7 +32,7 @@
  data-city="Atlanta, Georgia" data-pick="followed">
  <div class="art"><img src="https://f4.bcbits.com/img/a1265242392_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge fl">Following</span></div>
  <div class="body">
-  <h3>Free Air</h3>
+  <h3><a class="more" href="../release.html?k=bc:570848420">Free Air</a></h3>
   <p class="artist">twofold</p>
   <p class="meta"><a class="label-link" href="../labels/bc-futurebounce.html">Future Bounce</a> · Atlanta, Georgia · 2025-04-03</p>
   <ul class="tags"><li>deconstructed club</li><li>electronic</li><li>experimental</li><li>gorge</li><li>hard drum</li><li>industrial</li><li>percussive</li><li>experimental</li></ul>
@@ -47,7 +47,7 @@
  data-city="Manchester, UK" data-pick="followed">
  <div class="art"><img src="https://f4.bcbits.com/img/a3764036877_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge fl">Following</span></div>
  <div class="body">
-  <h3>Kingdom Is Rising</h3>
+  <h3><a class="more" href="../release.html?k=bc:687781507">Kingdom Is Rising</a></h3>
   <p class="artist">Obeka</p>
   <p class="meta"><a class="label-link" href="../labels/bc-futurebounce.html">Future Bounce</a> · Manchester, UK · 2025-02-28</p>
   <ul class="tags"><li>african</li><li>afrobeat</li><li>electronic</li><li>experimental</li><li>future bass</li><li>gqom</li><li>bass</li><li>batida</li></ul>
@@ -62,7 +62,7 @@
  data-city="Barcelona, Spain" data-pick="followed">
  <div class="art"><img src="https://f4.bcbits.com/img/a2112225920_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge fl">Following</span></div>
  <div class="body">
-  <h3>A 1 IS BETTER THAN A 0 (Remixes)</h3>
+  <h3><a class="more" href="../release.html?k=bc:4019548275">A 1 IS BETTER THAN A 0 (Remixes)</a></h3>
   <p class="artist">Bikôkô</p>
   <p class="meta"><a class="label-link" href="../labels/bc-futurebounce.html">Future Bounce</a> · Barcelona, Spain · 2025-02-21</p>
   <ul class="tags"><li>neo-soul</li><li>r&amp;b</li><li>r&amp;b/soul</li><li>west africa</li><li>djembe</li><li>world fusion</li></ul>
@@ -77,7 +77,7 @@
  data-city="London, UK" data-pick="followed">
  <div class="art"><img src="https://f4.bcbits.com/img/a2452430860_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge fl">Following</span></div>
  <div class="body">
-  <h3>Warped Soul (Live)</h3>
+  <h3><a class="more" href="../release.html?k=bc:1906675461">Warped Soul (Live)</a></h3>
   <p class="artist">Sola</p>
   <p class="meta"><a class="label-link" href="../labels/bc-futurebounce.html">Future Bounce</a> · London, UK · 2025-01-29</p>
   <ul class="tags"><li>acoustic</li><li>electronic</li><li>r&amp;b</li><li>soul</li></ul>
@@ -92,7 +92,7 @@
  data-city="London, UK" data-pick="followed">
  <div class="art"><img src="https://f4.bcbits.com/img/a3414478146_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge fl">Following</span></div>
  <div class="body">
-  <h3>Out Of Control</h3>
+  <h3><a class="more" href="../release.html?k=bc:2872088314">Out Of Control</a></h3>
   <p class="artist">yourboykiran</p>
   <p class="meta"><a class="label-link" href="../labels/bc-futurebounce.html">Future Bounce</a> · London, UK · 2024-10-31</p>
   <ul class="tags"><li>140</li><li>electronic</li><li>club edit</li><li>flip</li><li>jersey club</li></ul>
@@ -568,6 +568,7 @@
   <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
   <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
  </div>
@@ -588,6 +589,6 @@
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="../assets/app.js?v=2f44054a"></script>
+<script src="../assets/app.js?v=5883b9b9"></script>
 </body>
 </html>
