@@ -175,6 +175,7 @@ body.player-open { padding-bottom: 200px; }
 .pl-btn:disabled { opacity: 0.4; cursor: default; }
 .au { max-width: 900px; margin: 0 auto; }
 .au[hidden] { display: none; }
+.au-note { margin: 0 0 4px; font-size: 0.8rem; color: var(--muted); }
 .au-row { display: flex; align-items: center; gap: 6px; }
 .au-main { min-width: 56px; font-size: 1.3rem; border-color: var(--accent); color: var(--accent); }
 .au-info { flex: 1; min-width: 0; padding-left: 6px; }
