@@ -8,7 +8,9 @@ random_share = 0.2            # share of each digest picked at random, ignoring 
 max_per_label = 4             # stops one busy label filling the page
 include_self_released = true  # artists releasing without a label
 include_preorders = false     # only music that is already out
-only_playable = true          # the page leaves off releases with nothing to play (no Bandcamp or Spotify)
+pick_extra = 1.6              # picks this many times `size`, then keeps the first `size` that can play
+only_playable = true
+backlog_weeks = 3             # "Still to listen" keeps unvoted releases from this many earlier weeks          # the page leaves off releases with nothing to play (no Bandcamp or Spotify)
 first_run_lookback_days = 7   # how far back the very first digest looks
 max_collect_minutes = 75      # after this, skip optional label checks so the run finishes
 
@@ -98,10 +100,12 @@ latest_per_label = 6          # the "dig crates" button adds up to this many of 
 max_reissue_lookups = 120     # the "dig crates" button reads up to this many Discogs reissues
 
 [radio]
-# "On the radio": tracks these BBC shows played in the past week, where they're on Bandcamp.
-# brand = the show's id in its BBC Sounds address (bbc.co.uk/sounds/brand/<id>).
+# "On the radio": tracks these shows played recently, where they're on Bandcamp.
+# BBC: brand = the show's id in its BBC Sounds address (bbc.co.uk/sounds/brand/<id>).
+# NTS: nts = the show's name in its address (nts.live/shows/<name>). days = how far back to look
+# for that show (monthly shows need longer); tracks already shown are never repeated.
 days = 8
-max_minutes = 20              # time limit for looking the tracks up on Bandcamp
+max_minutes = 30              # time limit for looking the tracks up on Bandcamp
 delay_seconds = 1.0
 shows = [
   { name = "Gilles Peterson",      brand = "b01fm4ss" },   # 6 Music
@@ -109,6 +113,10 @@ shows = [
   { name = "Craig Charles",        brand = "b0072ky7" },   # 6 Music Funk and Soul Show
   { name = "Don Letts",            brand = "b0072pzt" },   # 6 Music Culture Clash Radio
   { name = "Benji B",              brand = "b00v4tv3" },   # Radio 1
+  { name = "Bradley Zero",         nts = "rhythmsection", days = 35 },      # NTS, Rhythm Section's boss
+  { name = "Touching Bass",        nts = "touching-bass", days = 35 },      # NTS monthly
+  { name = "Carolina Soul",        nts = "carolinasoul", days = 35 },       # NTS, rare soul records
+  { name = "Floating Points",      nts = "floating-points", days = 35 },    # NTS, when he's on
 ]
 
 [discogs]
@@ -119,6 +127,7 @@ skip_formats = ["Reissue", "Repress", "Remastered", "Unofficial Release"]
 
 [spotify]
 enabled = true
+make_playlists = false        # only look releases up (for the player); no weekly playlists
 tracks_per_release = 1        # 0 = add whole releases
 max_searches_per_day = 200    # Spotify blocks the app for a day if we search too much
 public = false

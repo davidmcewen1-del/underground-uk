@@ -414,7 +414,9 @@ class Run:
         for rel in followed:
             rel["pick"] = "followed"
         others = [r for r in pool if not self.is_followed(r)]
-        picked = followed + votes.choose(others, all_votes, max(0, round(size * 1.1) - len(followed)),
+        # Pick extra: some turn out to have nothing to play, and are swapped for playable ones below.
+        wanted = round(size * cfg["digest"].get("pick_extra", 1.6))
+        picked = followed + votes.choose(others, all_votes, max(0, wanted - len(followed)),
                                          cfg["digest"]["random_share"], cfg["digest"]["max_per_label"])
         self.note(f"Followed labels: {self.follow_count}, {len(followed)} new releases from them")
         releases = []
@@ -424,16 +426,17 @@ class Run:
                 if self.excluded(rel):
                     continue
             releases.append(rel)
-            if len(releases) >= size:
+            if len(releases) >= wanted:
                 break
-        order = {"followed": 0, "for-you": 1}
-        releases.sort(key=lambda r: (order.get(r["pick"], 2), r.get("genre") or "", r["artist"].lower()))
 
         seen = self.seen(releases)
-        releases.extend(self.crate_reissues(dg, seen) + self.from_radio(bc, seen))
-        self.mark_crate(releases)
-        self.match_on_bandcamp(bc, releases)
-        playlists = self.spotify(releases)
+        extras = self.crate_reissues(dg, seen) + self.from_radio(bc, seen)
+        self.mark_crate(releases + extras)
+        self.match_on_bandcamp(bc, releases + extras)
+        playlists = self.spotify(releases + extras)
+        releases = self.trim_to_playable(releases, size) + extras
+        order = {"followed": 0, "for-you": 1}
+        releases.sort(key=lambda r: (order.get(r["pick"], 2), r.get("genre") or "", r["artist"].lower()))
         d = date.today()
         label = f"Week {self.week.split('-W')[1]} · {d.day} {d:%b %Y}"
         clean = [{k: v for k, v in r.items() if k not in ("enriched", "upcoming", "added")} for r in releases]
@@ -630,10 +633,24 @@ class Run:
             if not rel or not self._take(rel, seen):
                 continue
             seen.add(sig)
-            rel.update(radio=names, pick="radio")
+            rel.update(radio=names, pick="radio", label_url=rel.get("label_url") or site_root(hit["url"]))
             new.append(rel)
         self.note(f"Radio: {len(played)} different tracks, {len(new)} found on Bandcamp ({searched} new searches)")
         return new
+
+    def trim_to_playable(self, releases, size):
+        """Keep `size` releases in pick order, passing over ones known to have nothing to play:
+        not on Bandcamp, and Spotify has looked and not found them. Ones Spotify hasn't looked
+        up yet are kept, as the Friday/Saturday lookups may still find them."""
+        keep = []
+        for rel in releases:
+            if len(keep) >= size:
+                break
+            if render._player_ref(rel) or not (self.spotify_cache.get(rel["key"]) or {}).get("checked"):
+                keep.append(rel)
+        self.note(f"Kept {len(keep)} releases with something to play (or still to look up) "
+                  f"out of {len(releases)} picked")
+        return keep
 
     def previous_playlists(self):
         return load_json(f"digests/{self.week}.json", {}).get("playlists", {}) if self.redo else {}
@@ -664,6 +681,8 @@ class Run:
         failures = searched = left = 0
         blocked = False
         for rel in priority:
+            if (render._player_ref(rel) or "").startswith("bc:"):
+                continue  # plays from Bandcamp already: no need to spend a Spotify search
             hit = self.spotify_cache.get(rel["key"])
             if hit and (hit.get("album") or hit.get("checked", "") >= retry_misses_before):
                 continue
@@ -709,6 +728,8 @@ class Run:
             self.note(f"Spotify: {left} releases still to look up (limit {sc.get('max_searches_per_day', 200)} "
                       "searches a day); the next run carries on")
         if self.dry_run:
+            return {}
+        if not sc.get("make_playlists", True):
             return {}
         previous = self.previous_playlists()
         if blocked:

@@ -256,7 +256,7 @@
 
   function nextTrack() {
     if (trackNo + 1 < tracks.length) loadTrack(trackNo + 1);
-    else step(1);
+    else step(1, true);
   }
 
   function prevTrack() {
@@ -305,14 +305,21 @@
   }
 
   // Voting on the release that's playing moves on to the next one (not when clearing a vote).
-  votedOn = (card, v) => { if (v && card === current) step(1); };
+  votedOn = (card, v) => { if (v && card === current) step(1, true); };
 
-  function step(direction) {
+  // Moves to the next (or previous) release that's showing. When the player moves on by
+  // itself (a release ended, or you voted), Spotify releases are passed over: they'd stop and
+  // wait for a tap, and only give previews on the iPad.
+  function step(direction, auto) {
     if (!current) return;
     let i = playable.indexOf(current);
     for (let n = 0; n < playable.length; n++) {
       i = (i + direction + playable.length) % playable.length;
-      if (!playable[i].hidden && !playable[i].closest(".genre[hidden]")) { play(playable[i]); return; }
+      const card = playable[i];
+      if (card.hidden || card.closest(".genre[hidden]")) continue;
+      if (auto && !card.querySelector("button.play").dataset.player.startsWith("bc:")) continue;
+      play(card);
+      return;
     }
   }
 

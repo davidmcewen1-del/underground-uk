@@ -214,7 +214,7 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
   <h1>{escape(cfg['digest']['title'])}</h1>
   <p class="sub">{escape(label)} · {len(releases)} new releases {what}</p>
  </div>
- <nav>{playlist}<a class="btn" href="{prefix}labels.html">Labels</a><a class="btn" href="{prefix}saved.html">My labels</a><a class="btn" href="{prefix}taste.html">My taste</a><a class="btn" href="{prefix}archive.html">Archive</a></nav>
+ <nav>{playlist}<a class="btn" href="{prefix}backlog.html">Still to listen</a><a class="btn" href="{prefix}labels.html">Labels</a><a class="btn" href="{prefix}saved.html">My labels</a><a class="btn" href="{prefix}taste.html">My taste</a><a class="btn" href="{prefix}archive.html">Archive</a></nav>
 </header>
 <nav class="tabs" aria-label="Digest pages">{tabs}</nav>
 <nav class="jump" aria-label="Genres">{jump}</nav>
@@ -247,17 +247,86 @@ def archive_page(cfg, digests):
     return _page(f"{cfg['digest']['title']} archive", body, "", cfg["votes"]["worker_url"])
 
 
-def saved_page(cfg, saved):
+def backlog_page(cfg, week, digests, all_votes):
+    """Still to listen: playable releases from recent weeks before this one that haven't had a
+    vote. The page script also hides any voted on since the page was made."""
+    weeks = sorted((w for w in digests if w < week), reverse=True)[:cfg["digest"].get("backlog_weeks", 3)]
+    releases = [r for w in weeks for r in digests[w] if r["key"] not in all_votes and _player_ref(r)]
+    jump, sections = _sections(releases)
+    body = f"""<header class="top">
+ <div>
+  <h1>Still to listen</h1>
+  <p class="sub">{len(releases)} releases from the {len(weeks)} weeks before this one that you haven't voted on yet.
+  Vote and they drop off.</p>
+ </div>
+ <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="saved.html">My labels</a><a class="btn" href="archive.html">Archive</a></nav>
+</header>
+<nav class="jump" aria-label="Genres">{jump}</nav>
+<section class="filters" aria-label="Filters">
+ <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
+ <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option>
+  <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
+ <div class="view" role="group" aria-label="View">
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
+ </div>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres">
+{sections}
+</main>
+<p class="empty" hidden>Nothing left to listen to — all caught up.</p>
+{PLAYER}"""
+    return _page("Still to listen", body, "", cfg["votes"]["worker_url"])
+
+
+def label_suggestions(cfg, saved, digests, all_votes, labels):
+    """Labels worth following: ones whose releases you've liked at least twice (more likes than
+    dislikes), or that the radio shows played at least twice. Not ones already followed or saved."""
+    followed = {k for k, v in (labels or {}).items() if v.get("followed")} | set(saved)
+    score = {}
+    for week in digests.values():
+        for rel in week:
+            target = save_target(rel)
+            if not target or target[3] != "label" or target[0] in followed:
+                continue
+            s = score.setdefault(target[0], {"target": target, "up": 0, "down": 0, "radio": 0})
+            vote = (all_votes.get(rel["key"]) or {}).get("vote", 0)
+            s["up"] += vote > 0
+            s["down"] += vote < 0
+            s["radio"] += len(rel.get("radio") or [])
+    picks = [s for s in score.values() if (s["up"] >= 2 and s["up"] > s["down"]) or s["radio"] >= 2]
+    picks.sort(key=lambda s: (-(s["up"] - s["down"] + s["radio"]), s["target"][1].lower()))
+    return picks[:20]
+
+
+def saved_page(cfg, saved, suggestions=()):
     """Catalogue of saved labels and artists. Built weekly; the page script refreshes it live."""
     def rows(kind):
         items = sorted(((k, v) for k, v in saved.items() if v.get("kind") == kind), key=lambda kv: kv[1]["name"].lower())
         return "".join(f'<li data-save-key="{escape(k)}"><a href="{escape(v["url"])}" target="_blank" rel="noopener">'
                        f'{escape(v["name"])}</a> <span class="when">saved {escape((v.get("at") or "")[:10])}</span></li>'
                        for k, v in items) or '<li class="none">Nothing saved yet.</li>'
+    def why(s):
+        parts = []
+        if s["up"]:
+            parts.append(f"you liked {s['up']}")
+        if s["radio"]:
+            parts.append(f"played on the radio {s['radio']} time{'s' if s['radio'] > 1 else ''}")
+        return ", ".join(parts)
+
+    def suggestion(s):
+        key, name, url, kind = s["target"]
+        return (f'<li><a href="{escape(url)}" target="_blank" rel="noopener">{escape(name)}</a> '
+                f'<span class="when">{escape(why(s))}</span> '
+                f'<button type="button" class="save" data-save-key="{escape(key)}" data-save-name="{escape(name)}"'
+                f' data-save-url="{escape(url)}" data-save-kind="{kind}" aria-pressed="false">'
+                f'<span class="star" aria-hidden="true">☆</span> Save label</button></li>')
+    suggest = "".join(suggestion(s) for s in suggestions) or '<li class="none">None yet: they come from your 👍 votes and the radio shows.</li>'
     body = f"""<header class="top"><div><h1>My labels</h1>
 <p class="sub">Labels and artists you've saved. They're checked every week, and their new releases always make the digest.</p></div>
 <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="archive.html">Archive</a></nav></header>
 <main class="archive saved-list">
+ <h2>Labels you might follow</h2><ul class="suggest">{suggest}</ul>
  <h2>Labels</h2><ul id="saved-label">{rows("label")}</ul>
  <h2>Artists</h2><ul id="saved-artist">{rows("artist")}</ul>
  <p class="status" id="vote-status" role="status"></p>
@@ -311,7 +380,10 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
             (folder / names[kind]).write_text(
                 digest_page(cfg, week, label, parts[kind], playlists, prefix, kind, pages), encoding="utf-8")
     (DOCS / "archive.html").write_text(archive_page(cfg, digests), encoding="utf-8")
-    (DOCS / "saved.html").write_text(saved_page(cfg, saved or {}), encoding="utf-8")
+    labels_now = load_json("labels.json", {}) if labels is None else labels
+    suggestions = label_suggestions(cfg, saved or {}, digests, all_votes or {}, labels_now)
+    (DOCS / "saved.html").write_text(saved_page(cfg, saved or {}, suggestions), encoding="utf-8")
+    (DOCS / "backlog.html").write_text(backlog_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "taste.html").write_text(taste_page(cfg, all_votes or {}, saved or {}, digests), encoding="utf-8")
     write_labels(cfg, load_json("labels.json", {}) if labels is None else labels, digests, saved or {}, all_votes or {})
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
