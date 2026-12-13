@@ -13,6 +13,7 @@
     } catch (e) { return null; }
   }
   let pin = store(true);
+  let votedOn = () => {}; // set in the player section: a vote on the playing release moves on
   let onPin = () => {}; // set further down: loads your votes once the PIN is known
 
   function say(text) { if (status) status.textContent = text; }
@@ -63,6 +64,7 @@
       paint(card);
       say("Saved");
       applyFilters();
+      return next;
     } catch (e) {
       if (e.message === "pin") { pin = null; say("PIN needed again — tap a thumb to enter it."); }
       else say("Couldn't save that vote — try again.");
@@ -73,7 +75,7 @@
 
   cards.forEach((card) => {
     card.querySelectorAll(".vote button").forEach((b) => {
-      b.addEventListener("click", () => vote(card, Number(b.dataset.vote)));
+      b.addEventListener("click", () => vote(card, Number(b.dataset.vote)).then((v) => votedOn(card, v)));
     });
   });
 
@@ -302,6 +304,9 @@
       .catch((e) => { if (load === loading) showFrame(ref, "couldn't get the tracks (" + e.message + ")"); });
   }
 
+  // Voting on the release that's playing moves on to the next one (not when clearing a vote).
+  votedOn = (card, v) => { if (v && card === current) step(1); };
+
   function step(direction) {
     if (!current) return;
     let i = playable.indexOf(current);
@@ -315,8 +320,12 @@
   if (bar) {
     document.getElementById("pl-prev").addEventListener("click", () => step(-1));
     document.getElementById("pl-next").addEventListener("click", () => step(1));
-    document.getElementById("pl-up").addEventListener("click", () => current && vote(current, 1).then(paintBar));
-    document.getElementById("pl-down").addEventListener("click", () => current && vote(current, -1).then(paintBar));
+    const voteNow = (value) => {
+      const card = current;
+      if (card) vote(card, value).then((v) => { paintBar(); votedOn(card, v); });
+    };
+    document.getElementById("pl-up").addEventListener("click", () => voteNow(1));
+    document.getElementById("pl-down").addEventListener("click", () => voteNow(-1));
     document.getElementById("pl-close").addEventListener("click", () => {
       loading++;
       audio.pause();
