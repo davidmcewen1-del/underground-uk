@@ -38,13 +38,37 @@ CRATE = "crate digging"
 RADIO = "on the radio"
 
 
+# "Electronic" is most of the digest, so it's split by each release's main style: the first of
+# its style tags (Discogs lists the main style first) that belongs to one of these groups.
+ELECTRONIC_GROUPS = {
+    "house & disco": ["house", "deep house", "tech house", "progressive house", "garage house", "soulful house",
+                      "afro house", "funky house", "disco", "nu-disco", "italo-disco", "italo house", "acid house"],
+    "techno & electro": ["techno", "acid", "electro", "minimal", "minimal techno", "dub techno", "industrial",
+                         "ebm", "hard techno"],
+    "drum & bass": ["drum n bass", "drum & bass", "drum and bass", "dnb", "jungle", "liquid funk", "neurofunk"],
+    "garage & bass": ["uk garage", "speed garage", "garage", "2-step", "dubstep", "bass music", "grime", "uk funky",
+                      "bassline", "footwork", "juke", "uk bass", "140"],
+    "breaks": ["breaks", "breakbeat", "big beat", "broken beat", "nu skool breaks"],
+    "ambient & downtempo": ["ambient", "downtempo", "idm", "chillout", "trip hop", "leftfield", "abstract",
+                            "drone", "experimental", "dub", "balearic"],
+    "trance & hardcore": ["trance", "progressive trance", "psy-trance", "goa trance", "hardcore", "happy hardcore",
+                          "hard house", "hardstyle", "gabber", "makina"],
+}
+_STYLE_GROUP = {style: group for group, styles in ELECTRONIC_GROUPS.items() for style in styles}
+
+
 def _genre(rel):
     if rel.get("radio"):
         return RADIO
     if rel.get("crate"):
         return CRATE
     tag_genre = next((t for t in rel.get("tags") or [] if t in BANDCAMP_GENRES), None)
-    return genre_name(rel.get("genre")) or tag_genre or "other"
+    genre = genre_name(rel.get("genre")) or tag_genre or "other"
+    if genre == "electronic":
+        genre = next((_STYLE_GROUP[t] for t in (rel.get("tags") or []) if t in _STYLE_GROUP), genre)
+    if genre == "ambient":
+        genre = "ambient & downtempo"
+    return genre
 
 
 def _slug(text):
