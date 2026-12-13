@@ -94,11 +94,12 @@
   const show = document.getElementById("f-show");
   const empty = document.querySelector(".empty");
   function applyFilters() {
-    if (!city) return;
+    if (!city && !show) return;
     let visible = 0;
     cards.forEach((c) => {
-      const ok = (!city.value || c.dataset.city === city.value) &&
-        (!show.value || (show.value === "unvoted" ? !votes[c.dataset.key] : c.dataset.pick === show.value));
+      const ok = (!city || !city.value || c.dataset.city === city.value) &&
+        (!show || !show.value || (show.value === "unvoted" ? !votes[c.dataset.key]
+          : show.value === "liked" ? votes[c.dataset.key] === 1 : c.dataset.pick === show.value));
       c.hidden = !ok;
       if (ok) visible++;
     });
@@ -310,12 +311,17 @@
   // Moves to the next (or previous) release that's showing. When the player moves on by
   // itself (a release ended, or you voted), Spotify releases are passed over: they'd stop and
   // wait for a tap, and only give previews on the iPad.
+  // ▶ Play all on a section plays just that section (a playlist or mix) and stops at its end.
+  let scope = null;
+
   function step(direction, auto) {
     if (!current) return;
-    let i = playable.indexOf(current);
-    for (let n = 0; n < playable.length; n++) {
-      i = (i + direction + playable.length) % playable.length;
-      const card = playable[i];
+    const list = scope ? playable.filter((c) => scope.contains(c)) : playable;
+    let i = list.indexOf(current);
+    for (let n = 0; n < list.length; n++) {
+      if (scope && auto && i + direction >= list.length) return; // end of the playlist
+      i = (i + direction + list.length) % list.length;
+      const card = list[i];
       if (card.hidden || card.closest(".genre[hidden]")) continue;
       if (auto && !card.querySelector("button.play").dataset.player.startsWith("bc:")) continue;
       play(card);
@@ -323,7 +329,20 @@
     }
   }
 
-  playable.forEach((c) => c.querySelector("button.play").addEventListener("click", () => play(c)));
+  playable.forEach((c) => c.querySelector("button.play").addEventListener("click", () => {
+    if (scope && !scope.contains(c)) scope = null; // a record outside the playlist: play on through the page
+    play(c);
+  }));
+  document.querySelectorAll("button.play-all").forEach((b) => b.addEventListener("click", (e) => {
+    e.preventDefault(); // it sits in the section's heading: don't fold or unfold it
+    e.stopPropagation();
+    const section = b.closest("details");
+    const first = playable.find((c) => section.contains(c) && !c.hidden);
+    if (!first) return;
+    scope = section;
+    section.open = true;
+    play(first);
+  }));
   if (bar) {
     document.getElementById("pl-prev").addEventListener("click", () => step(-1));
     document.getElementById("pl-next").addEventListener("click", () => step(1));
