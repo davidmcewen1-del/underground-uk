@@ -72,6 +72,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data docs
           git diff --cached --quiet || git commit -m "Digest for $(date +%G-W%V)"
+          git pull --rebase   # code changes pushed during the run would otherwise make this fail
           git push
 
       - uses: actions/configure-pages@v6
