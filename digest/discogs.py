@@ -111,6 +111,36 @@ class Discogs:
                 break
         return found, top_id
 
+    def search_crate(self, year, limit, skip_keys):
+        """This year's UK reissues in the crate-digging styles, newest additions first."""
+        found, lookups = [], 0
+        for fmt in ("Reissue", None):  # filter by format if Discogs allows it, else check each result
+            for page in range(1, 6):
+                params = dict(type="release", country="UK", year=year, per_page=100, page=page,
+                              sort="date_added", sort_order="desc")
+                if fmt:
+                    params["format"] = fmt
+                data = self._get("/database/search", **params)
+                results = data.get("results", [])
+                for r in results:
+                    if f"dg:{r['id']}" in skip_keys or \
+                            not self._crate((r.get("style") or []) + (r.get("genre") or [])):
+                        continue
+                    if not self._skip_format(r.get("format", [])):
+                        continue  # not a reissue or repress
+                    if lookups >= limit:
+                        return found
+                    lookups += 1
+                    skip_keys.add(f"dg:{r['id']}")
+                    rel = self.release(r["id"])
+                    if rel and rel.get("crate"):
+                        found.append(rel)
+                if not results or page >= data.get("pagination", {}).get("pages", 0):
+                    break
+            if found:
+                break
+        return found
+
     def release(self, release_id, year=None):
         """Full release record as a digest release dict, or None if it doesn't qualify."""
         d = self._get(f"/releases/{release_id}")

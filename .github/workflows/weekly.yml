@@ -16,6 +16,10 @@ on:
         description: "Only do Spotify (look up more releases and make the playlists)"
         type: boolean
         default: false
+      crate_only:
+        description: "Only dig crates (add the crate labels' latest releases and new reissues to this week)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write                 # commit the updated data/ and docs/ folders
@@ -54,6 +58,8 @@ jobs:
         run: |
           if [ "${{ inputs.rebuild_only }}" = "true" ]; then
             python -m digest.main --rebuild
+          elif [ "${{ inputs.crate_only }}" = "true" ]; then
+            python -m digest.main --crate
           elif [ "${{ inputs.playlists_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "0 13 * * 5,6" ]; then
             python -m digest.main --playlists
           else

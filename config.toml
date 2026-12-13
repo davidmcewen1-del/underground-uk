@@ -80,10 +80,12 @@ styles = ["disco", "boogie", "funk", "soul", "jazz-funk", "p.funk", "northern so
 labels = [
   "https://aotns.bandcamp.com",             # Athens Of The North, Edinburgh
   "https://bbemusic.bandcamp.com",          # BBE, London
-  "https://souljazzrecords.bandcamp.com",   # Soul Jazz Records, London
   "https://mrbongo.bandcamp.com",           # Mr Bongo, Brighton
   "https://jazzmanrecords.bandcamp.com",    # Jazzman Records
 ]
+# (Soul Jazz Records' Bandcamp page is empty; their reissues can still come in through Discogs.)
+latest_per_label = 6          # the "dig crates" button adds up to this many of each label's latest releases
+max_reissue_lookups = 120     # the "dig crates" button reads up to this many Discogs reissues
 
 [discogs]
 delay_seconds = 1.1           # Discogs allows 60 requests a minute
