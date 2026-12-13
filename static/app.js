@@ -207,7 +207,7 @@
     seek.style.setProperty("--done", (length ? (Number(seek.value) / length) * 100 : 0) + "%");
   }
 
-  function showFrame(ref) {
+  function showFrame(ref, why) {
     audio.pause();
     box.hidden = true;
     const embed = embedFor(ref);
@@ -219,6 +219,12 @@
     frame.setAttribute("loading", "eager");
     const holder = document.getElementById("pl-frame");
     holder.innerHTML = "";
+    if (why) { // say why the site's own player wasn't used, so a problem is easy to report
+      const note = document.createElement("p");
+      note.className = "au-note";
+      note.textContent = "Using Bandcamp's player: " + why;
+      holder.appendChild(note);
+    }
     holder.appendChild(frame);
   }
 
@@ -290,7 +296,7 @@
         tracks = data.tracks;
         loadTrack(0);
       })
-      .catch(() => { if (load === loading) showFrame(ref); });
+      .catch((e) => { if (load === loading) showFrame(ref, "couldn't get the tracks (" + e.message + ")"); });
   }
 
   function step(direction) {
@@ -341,7 +347,11 @@
     audio.addEventListener("ended", () => { if (tracks.length) nextTrack(); });
     audio.addEventListener("error", () => {
       // A link that no longer works: fall back to Bandcamp's own player for this release.
-      if (tracks.length && current) { tracks = []; showFrame(current.querySelector("button.play").dataset.player); }
+      if (tracks.length && current) {
+        const code = audio.error ? audio.error.code : "?";
+        tracks = [];
+        showFrame(current.querySelector("button.play").dataset.player, "the track wouldn't play (error " + code + ")");
+      }
     });
 
     // Lock screen and Control Centre buttons on the iPad.

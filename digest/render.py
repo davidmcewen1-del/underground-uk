@@ -1,4 +1,5 @@
 """Static HTML for GitHub Pages: docs/index.html, docs/digests/<week>.html, docs/archive.html."""
+import hashlib
 import shutil
 from collections import Counter
 from html import escape
@@ -113,18 +114,28 @@ def _options(values):
                    for v, n in sorted(Counter(v for v in values if v).items()))
 
 
+def _asset_version():
+    """A short fingerprint of the script and styles. Added to their links so browsers (Safari
+    on the iPad especially) fetch them again whenever they change, instead of a kept copy."""
+    digest = hashlib.sha1()
+    for name in ("app.js", "style.css"):
+        digest.update((ROOT / "static" / name).read_bytes())
+    return digest.hexdigest()[:8]
+
+
 def _page(title, body, prefix, worker_url):
+    v = _asset_version()
     return f"""<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>
-<link rel="stylesheet" href="{prefix}assets/style.css">
+<link rel="stylesheet" href="{prefix}assets/style.css?v={v}">
 </head>
 <body data-worker="{escape(worker_url)}">
 {body}
-<script src="{prefix}assets/app.js"></script>
+<script src="{prefix}assets/app.js?v={v}"></script>
 </body>
 </html>
 """
