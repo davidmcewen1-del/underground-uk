@@ -1,4 +1,58 @@
 {
+ "bc:1009597854": {
+  "at": "2026-12-13T15:54:04.989Z",
+  "label": "Lee Ritenour",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "crossover jazz",
+   "jazz fusion",
+   "jazz rock",
+   "smooth jazz"
+  ],
+  "vote": 1
+ },
+ "bc:1014421141": {
+  "at": "2026-12-13T15:44:16.621Z",
+  "label": "Shaolin Records",
+  "section": "reggae",
+  "tags": [
+   "dancehall",
+   "dub",
+   "reggae",
+   "rocksteady",
+   "roots",
+   "roots reggae",
+   "rubadub",
+   "steppas"
+  ],
+  "vote": -1
+ },
+ "bc:1018617714": {
+  "at": "2026-12-13T16:03:48.973Z",
+  "label": "RONI",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "bass",
+   "breaks",
+   "techno"
+  ],
+  "vote": -1
+ },
+ "bc:105082205": {
+  "at": "2026-12-13T16:04:01.710Z",
+  "label": "Fracture",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "astrophonica",
+   "drum and bass",
+   "footwork",
+   "jungle"
+  ],
+  "vote": -1
+ },
  "bc:1059165017": {
   "at": "2026-12-13T13:33:47.109Z",
   "label": "Aconito Records",
@@ -15,6 +69,30 @@
   ],
   "vote": -1
  },
+ "bc:1072519319": {
+  "at": "2026-12-13T16:04:49.534Z",
+  "label": "The Flying Hats",
+  "section": "on the radio",
+  "tags": [
+   "funky reggae",
+   "reggae",
+   "dub"
+  ],
+  "vote": 1
+ },
+ "bc:1080439932": {
+  "at": "2026-12-13T15:47:43.098Z",
+  "label": "CrannBethadh/Triskelion",
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "experimental",
+   "dark ambient",
+   "drone",
+   "field recordings"
+  ],
+  "vote": -1
+ },
  "bc:1085301429": {
   "at": "2026-12-13T14:26:55.394Z",
   "label": "MR BONGO",
@@ -28,6 +106,39 @@
    "soul",
    "boogie",
    "united kingdom"
+  ],
+  "vote": 1
+ },
+ "bc:1087354857": {
+  "at": "2026-12-13T15:44:25.137Z",
+  "label": null,
+  "section": "rock",
+  "tags": [
+   "rock",
+   "dreamo",
+   "emo",
+   "nostalgiacore",
+   "nu-metal",
+   "nugaze"
+  ],
+  "vote": -1
+ },
+ "bc:1093513018": {
+  "at": "2026-12-13T16:08:59.250Z",
+  "label": "Strut",
+  "section": "on the radio",
+  "tags": [],
+  "vote": -1
+ },
+ "bc:111829762": {
+  "at": "2026-12-13T15:36:07.835Z",
+  "label": "G.A.M.M. Enterprises",
+  "section": "funk",
+  "tags": [
+   "funk",
+   "hip hop",
+   "jazz",
+   "rare groove"
   ],
   "vote": 1
  },
@@ -61,6 +172,129 @@
   ],
   "vote": -1
  },
+ "bc:1164910889": {
+  "at": "2026-12-13T15:20:48.155Z",
+  "label": null,
+  "section": "devotional",
+  "tags": [
+   "devotional"
+  ],
+  "vote": -1
+ },
+ "bc:1173303875": {
+  "at": "2026-12-13T15:25:47.632Z",
+  "label": "Tasty Recordings",
+  "section": "house & disco",
+  "tags": [
+   "disco house",
+   "disco pop",
+   "electronic",
+   "funky house",
+   "house",
+   "nu disco",
+   "pop",
+   "r&b"
+  ],
+  "vote": -1
+ },
+ "bc:1182960144": {
+  "at": "2026-12-13T15:26:51.178Z",
+  "label": "Transparent Audio",
+  "section": "drum & bass",
+  "tags": [
+   "d&b",
+   "deep drum & bass",
+   "dnb",
+   "drum & bass",
+   "electronic",
+   "jungle"
+  ],
+  "vote": -1
+ },
+ "bc:1201890749": {
+  "at": "2026-12-13T16:04:36.650Z",
+  "label": "Tiwayo",
+  "section": "on the radio",
+  "tags": [
+   " folkmusic",
+   "folk",
+   "blues",
+   "songwriter",
+   "songwriting",
+   "soul"
+  ],
+  "vote": -1
+ },
+ "bc:1214607233": {
+  "at": "2026-12-13T15:35:42.083Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk",
+   "gaelic song",
+   "singer-songwriter"
+  ],
+  "vote": 1
+ },
+ "bc:1222978274": {
+  "at": "2026-12-13T16:00:22.512Z",
+  "label": "Analog Africa",
+  "section": "on the radio",
+  "tags": [
+   "africa",
+   "afrobeat",
+   "afrofunk",
+   "cumbia",
+   "tropical",
+   "world"
+  ],
+  "vote": -1
+ },
+ "bc:1234411130": {
+  "at": "2026-12-13T15:25:41.337Z",
+  "label": "third ear recordings",
+  "section": "electronic",
+  "tags": [
+   "#ambient",
+   "#darkwave #bruk",
+   "#experimental-electronic",
+   "#house",
+   "#techno",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "bc:1262498643": {
+  "at": "2026-12-13T15:44:46.504Z",
+  "label": "Dispatch Recordings",
+  "section": "other",
+  "tags": [
+   "dispatch recordings",
+   "drex174",
+   "d'n'b",
+   "dnb",
+   "drum & bass",
+   "drum and bass",
+   "drum n bass"
+  ],
+  "vote": -1
+ },
+ "bc:1269548002": {
+  "at": "2026-12-13T15:46:25.458Z",
+  "label": "The Get Down Records",
+  "section": "other",
+  "tags": [
+   "hip-hop",
+   "instrumental hip-hop",
+   "mixtape rap",
+   "beat-tape",
+   "boom-bap",
+   "cassette",
+   "underground hip-hop",
+   "vinyl"
+  ],
+  "vote": -1
+ },
  "bc:1276247787": {
   "at": "2026-12-13T13:41:10.497Z",
   "label": "CHESTERPERRY",
@@ -76,6 +310,17 @@
   ],
   "vote": 1
  },
+ "bc:1292942110": {
+  "at": "2026-12-13T16:06:17.804Z",
+  "label": "Nia Wyn",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "soul",
+   "retro soul"
+  ],
+  "vote": -1
+ },
  "bc:1295347200": {
   "at": "2026-12-13T14:21:02.335Z",
   "label": "Athens Of The North",
@@ -85,6 +330,120 @@
    "soul"
   ],
   "vote": 1
+ },
+ "bc:130593456": {
+  "at": "2026-12-13T15:45:46.480Z",
+  "label": "Dansu Discs",
+  "section": "other",
+  "tags": [],
+  "vote": -1
+ },
+ "bc:1312458824": {
+  "at": "2026-12-13T15:28:06.610Z",
+  "label": null,
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "barcelona",
+   "experimental",
+   "turntablism",
+   "afrofuturism",
+   "ambient",
+   "bass",
+   "experimental electronic"
+  ],
+  "vote": -1
+ },
+ "bc:1349540844": {
+  "at": "2026-12-13T15:25:35.291Z",
+  "label": "Critical Music",
+  "section": "drum & bass",
+  "tags": [
+   "critical music",
+   "d&b",
+   "drum & bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "bc:1364332774": {
+  "at": "2026-12-13T15:47:07.611Z",
+  "label": "Flexout Audio",
+  "section": "other",
+  "tags": [
+   "minimal drum & bass"
+  ],
+  "vote": 1
+ },
+ "bc:1391825742": {
+  "at": "2026-12-13T15:26:35.534Z",
+  "label": "Hospital Records",
+  "section": "drum & bass",
+  "tags": [
+   "dance",
+   "drum & bass",
+   "electronic",
+   "d&b",
+   "dacefloor dnb",
+   "dacefloor drum & bass",
+   "dnb",
+   "drum and bass"
+  ],
+  "vote": -1
+ },
+ "bc:1396022528": {
+  "at": "2026-12-13T15:58:47.018Z",
+  "label": "Mobéy Lola Irizarry",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "latinx",
+   "queer",
+   "spanglish"
+  ],
+  "vote": 1
+ },
+ "bc:1396768797": {
+  "at": "2026-12-13T15:25:14.668Z",
+  "label": null,
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "140",
+   "uk bass",
+   "breakbeat",
+   "breaks",
+   "club",
+   "dubstep",
+   "grime"
+  ],
+  "vote": -1
+ },
+ "bc:1406193785": {
+  "at": "2026-12-13T16:05:11.279Z",
+  "label": "The Allergies",
+  "section": "on the radio",
+  "tags": [
+   "beats",
+   "breakbeat",
+   "funk",
+   "hip hop",
+   "hip-hop/rap",
+   "soul"
+  ],
+  "vote": -1
+ },
+ "bc:1415001777": {
+  "at": "2026-12-13T15:24:46.666Z",
+  "label": "Mood Supplier Records",
+  "section": "techno & electro",
+  "tags": [
+   "electronic",
+   "hardgroove",
+   "raw techno",
+   "techno"
+  ],
+  "vote": -1
  },
  "bc:1422642431": {
   "at": "2026-12-13T13:23:00.503Z",
@@ -98,6 +457,91 @@
    "underground"
   ],
   "vote": -1
+ },
+ "bc:1423183624": {
+  "at": "2026-12-13T15:20:22.971Z",
+  "label": "NOOX",
+  "section": "classical",
+  "tags": [
+   "classical",
+   "ambient",
+   "avant-garde",
+   "folk",
+   "jazz"
+  ],
+  "vote": -1
+ },
+ "bc:1463356125": {
+  "at": "2026-12-13T15:46:50.088Z",
+  "label": "Dansu Discs",
+  "section": "other",
+  "tags": [],
+  "vote": -1
+ },
+ "bc:147170243": {
+  "at": "2026-12-13T15:39:55.331Z",
+  "label": null,
+  "section": "pop",
+  "tags": [
+   "pop",
+   "electronic",
+   "nottingham music",
+   "synth-pop",
+   "balearic pop",
+   "electronic pop",
+   "synthpop"
+  ],
+  "vote": 1
+ },
+ "bc:1479362302": {
+  "at": "2026-12-13T15:34:09.611Z",
+  "label": "John George Davidson",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "ambient",
+   "avant garde",
+   "drone",
+   "dungeon synth",
+   "noise"
+  ],
+  "vote": -1
+ },
+ "bc:1487916231": {
+  "at": "2026-12-13T15:48:22.675Z",
+  "label": "Ocean in a bottle",
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "poetry",
+   "poetry and music"
+  ],
+  "vote": 1
+ },
+ "bc:1531082308": {
+  "at": "2026-12-13T15:23:12.580Z",
+  "label": "Paisley Dark Records",
+  "section": "house & disco",
+  "tags": [
+   "cosmic",
+   "chug",
+   "dark disco",
+   "disco punk",
+   "electronic",
+   "house",
+   "indie dance",
+   "indie disco"
+  ],
+  "vote": -1
+ },
+ "bc:1531657512": {
+  "at": "2026-12-13T15:56:30.575Z",
+  "label": "Mauskovic Dance Band",
+  "section": "on the radio",
+  "tags": [
+   "world"
+  ],
+  "vote": 1
  },
  "bc:1533786304": {
   "at": "2026-12-13T14:27:52.636Z",
@@ -113,6 +557,32 @@
    "united kingdom"
   ],
   "vote": -1
+ },
+ "bc:1534433975": {
+  "at": "2026-12-13T15:53:30.215Z",
+  "label": "Alex Attias Productions",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "disco house boogie jazz funk"
+  ],
+  "vote": 1
+ },
+ "bc:1535390727": {
+  "at": "2026-12-13T15:38:50.609Z",
+  "label": "Eggy Tapes",
+  "section": "metal",
+  "tags": [
+   "metal",
+   "digital hardcore",
+   "grime",
+   "harsh noise",
+   "indistrial",
+   "noise",
+   "noise rap",
+   "post-industrial"
+  ],
+  "vote": 1
  },
  "bc:1539236600": {
   "at": "2026-12-13T15:04:54.118Z",
@@ -151,6 +621,185 @@
   ],
   "vote": -1
  },
+ "bc:1597291294": {
+  "at": "2026-12-13T16:03:41.284Z",
+  "label": "NIKS",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "techno",
+   "united kingdom"
+  ],
+  "vote": -1
+ },
+ "bc:1627691448": {
+  "at": "2026-12-13T16:09:38.575Z",
+  "label": "Athens Of The North",
+  "section": "on the radio",
+  "tags": [
+   "dance",
+   "electronica",
+   "house"
+  ],
+  "vote": 1
+ },
+ "bc:1651537798": {
+  "at": "2026-12-13T15:32:10.002Z",
+  "label": "NUKG 24/7",
+  "section": "garage & bass",
+  "tags": [
+   "2-step",
+   "electronic",
+   "garage house",
+   "nukg",
+   "uk garage",
+   "speed garage"
+  ],
+  "vote": -1
+ },
+ "bc:1659234730": {
+  "at": "2026-12-13T15:54:45.512Z",
+  "label": "Khun Narin",
+  "section": "on the radio",
+  "tags": [
+   "world"
+  ],
+  "vote": 1
+ },
+ "bc:1660336972": {
+  "at": "2026-12-13T15:28:00.294Z",
+  "label": "Not Applicable",
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "experimental",
+   "abstract",
+   "improvisation",
+   "live electronics",
+   "modular synth"
+  ],
+  "vote": -1
+ },
+ "bc:1684709973": {
+  "at": "2026-12-13T15:33:52.119Z",
+  "label": "scatterArchive",
+  "section": "experimental",
+  "tags": [
+   "dick higgins",
+   "experimental",
+   "livio tragtenberg",
+   "risonanze festival",
+   "são paulo",
+   "zuleika zebra",
+   "fluxus",
+   "free improvisation"
+  ],
+  "vote": -1
+ },
+ "bc:1690414633": {
+  "at": "2026-12-13T15:28:58.303Z",
+  "label": "FatBelly",
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "tech house",
+   "uk garage",
+   "garage"
+  ],
+  "vote": 1
+ },
+ "bc:1703172511": {
+  "at": "2026-12-13T15:42:51.945Z",
+  "label": "LRK Records",
+  "section": "r&b/soul",
+  "tags": [
+   "r&b/soul",
+   "funk",
+   "retro",
+   "soul",
+   "soulful"
+  ],
+  "vote": -1
+ },
+ "bc:1719237850": {
+  "at": "2026-12-13T16:07:22.610Z",
+  "label": "LRK Records",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "funk",
+   "retro",
+   "soul",
+   "soulful"
+  ],
+  "vote": -1
+ },
+ "bc:1723657856": {
+  "at": "2026-12-13T15:35:12.669Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk",
+   "alternative indie",
+   "folk pop rock",
+   "folk pop.",
+   "indie pop",
+   "indie rock",
+   "singer-songwriter",
+   "singersongwriter"
+  ],
+  "vote": -1
+ },
+ "bc:1724992795": {
+  "at": "2026-12-13T15:46:29.795Z",
+  "label": "Carouse",
+  "section": "other",
+  "tags": [],
+  "vote": -1
+ },
+ "bc:174579212": {
+  "at": "2026-12-13T15:30:40.124Z",
+  "label": "Young Echo Records",
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "alternative pop",
+   "bristol sound",
+   "strings"
+  ],
+  "vote": -1
+ },
+ "bc:1761446884": {
+  "at": "2026-12-13T16:08:31.549Z",
+  "label": "BurningSoleRecords",
+  "section": "on the radio",
+  "tags": [
+   "funk"
+  ],
+  "vote": -1
+ },
+ "bc:1775269396": {
+  "at": "2026-12-13T15:46:14.744Z",
+  "label": "Viper Recordings",
+  "section": "other",
+  "tags": [
+   "dnb",
+   "dnbnation",
+   "drum and bass"
+  ],
+  "vote": -1
+ },
+ "bc:177740208": {
+  "at": "2026-12-13T16:02:49.035Z",
+  "label": "Cleo Reed",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
  "bc:1804361967": {
   "at": "2026-12-13T13:32:32.396Z",
   "label": "G.A.M.M. Enterprises",
@@ -162,6 +811,35 @@
    "soul",
    "disco",
    "house"
+  ],
+  "vote": -1
+ },
+ "bc:180679375": {
+  "at": "2026-12-13T15:27:08.662Z",
+  "label": "BNA Sounds",
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "dub",
+   "experimental",
+   "experimental beats",
+   "grime",
+   "illbient",
+   "trap"
+  ],
+  "vote": -1
+ },
+ "bc:1807053085": {
+  "at": "2026-12-13T16:08:26.092Z",
+  "label": "NU-DJ-EDITS",
+  "section": "on the radio",
+  "tags": [
+   "deep house",
+   "disco house",
+   "electronic",
+   "house",
+   "nu disco",
+   "disco"
   ],
   "vote": -1
  },
@@ -181,6 +859,36 @@
   ],
   "vote": -1
  },
+ "bc:1827391191": {
+  "at": "2026-12-13T15:33:20.399Z",
+  "label": "Collapsing Drums",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "avant-garde",
+   "drone",
+   "electronic",
+   "musique concrete",
+   "post-punk",
+   "spoken word",
+   "techno"
+  ],
+  "vote": 1
+ },
+ "bc:1828839614": {
+  "at": "2026-12-13T15:21:49.923Z",
+  "label": null,
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "2step",
+   "bass",
+   "dprrecordings",
+   "groove chronicles",
+   "uk garage"
+  ],
+  "vote": -1
+ },
  "bc:1832650262": {
   "at": "2026-12-13T13:35:42.227Z",
   "label": "NUKG 24/7",
@@ -194,6 +902,72 @@
    "breakbeat",
    "breakbeat garage",
    "breakstep"
+  ],
+  "vote": 1
+ },
+ "bc:1845298511": {
+  "at": "2026-12-13T15:21:16.673Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "80s music",
+   "dance",
+   "new wave",
+   "synth",
+   "synthpop"
+  ],
+  "vote": -1
+ },
+ "bc:1873128510": {
+  "at": "2026-12-13T15:42:56.427Z",
+  "label": null,
+  "section": "reggae",
+  "tags": [
+   "reggae",
+   "dub",
+   "ska"
+  ],
+  "vote": -1
+ },
+ "bc:1879357074": {
+  "at": "2026-12-13T15:31:18.424Z",
+  "label": null,
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "140",
+   "drum & bass",
+   "drumandbass",
+   "ukg",
+   "deep dubstep",
+   "dnb",
+   "dubstep"
+  ],
+  "vote": -1
+ },
+ "bc:1883359355": {
+  "at": "2026-12-13T16:06:29.225Z",
+  "label": "Thee Sinseers",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
+ "bc:1883453905": {
+  "at": "2026-12-13T15:33:09.898Z",
+  "label": "Hospital Records",
+  "section": "drum & bass",
+  "tags": [
+   "dance",
+   "drum & bass",
+   "electronic",
+   "broken beat",
+   "dnb",
+   "drum and bass",
+   "drum&bass",
+   "electronic"
   ],
   "vote": 1
  },
@@ -225,6 +999,78 @@
   ],
   "vote": -1
  },
+ "bc:1968605492": {
+  "at": "2026-12-13T16:01:23.223Z",
+  "label": "Marina Trench",
+  "section": "on the radio",
+  "tags": [
+   "deep house",
+   "electronic",
+   "house",
+   "soulful house",
+   "house music",
+   "nineties house"
+  ],
+  "vote": -1
+ },
+ "bc:1970268976": {
+  "at": "2026-12-13T15:25:29.361Z",
+  "label": "Sneaker Social Club",
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "mo lei tau"
+  ],
+  "vote": 1
+ },
+ "bc:1996153660": {
+  "at": "2026-12-13T15:46:44.418Z",
+  "label": "Dispatch Recordings",
+  "section": "other",
+  "tags": [
+   "brain",
+   "dispatch recordings",
+   "gui",
+   "leks",
+   "spel",
+   "d'n'b",
+   "dnb",
+   "drum & bass"
+  ],
+  "vote": -1
+ },
+ "bc:1996949639": {
+  "at": "2026-12-13T15:30:10.192Z",
+  "label": "Audiodeep Records",
+  "section": "drum & bass",
+  "tags": [
+   "drum & bass",
+   "electronic",
+   "experimental",
+   "future garage",
+   "idm",
+   "ambient",
+   "atmospheric",
+   "electronica"
+  ],
+  "vote": -1
+ },
+ "bc:2004120403": {
+  "at": "2026-12-13T15:44:36.948Z",
+  "label": "Laced Records",
+  "section": "soundtrack",
+  "tags": [
+   "games music",
+   "warhammer",
+   "warhammer 40k music",
+   "warhammer 40k",
+   "warhammer metal",
+   "game",
+   "soundtrack",
+   "video game"
+  ],
+  "vote": -1
+ },
  "bc:2021596179": {
   "at": "2026-12-13T15:06:18.485Z",
   "label": "Shore Dive Records",
@@ -237,6 +1083,32 @@
    "chile",
    "dreampop",
    "shoegaze"
+  ],
+  "vote": 1
+ },
+ "bc:2023441377": {
+  "at": "2026-12-13T15:48:32.975Z",
+  "label": "KIA",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "industrial"
+  ],
+  "vote": -1
+ },
+ "bc:203386439": {
+  "at": "2026-12-13T15:39:03.318Z",
+  "label": "Tir Na Nog Production",
+  "section": "metal",
+  "tags": [
+   "black metal",
+   "metal",
+   "old school dungeon synth",
+   "raw black metal",
+   "dark dungeon synth",
+   "dungeon synth",
+   "kvlt",
+   "trve kvlt"
   ],
   "vote": 1
  },
@@ -269,6 +1141,15 @@
   ],
   "vote": 1
  },
+ "bc:2089197162": {
+  "at": "2026-12-13T16:02:58.287Z",
+  "label": "Cleo Reed",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
  "bc:2109722423": {
   "at": "2026-12-13T15:07:39.984Z",
   "label": null,
@@ -283,6 +1164,19 @@
   ],
   "vote": 1
  },
+ "bc:2126492224": {
+  "at": "2026-12-13T15:43:16.475Z",
+  "label": "blackliondubsuk",
+  "section": "reggae",
+  "tags": [
+   "reggae",
+   "trap beats",
+   "dnb.dubstep & electronic",
+   "dub",
+   "reggae"
+  ],
+  "vote": -1
+ },
  "bc:214063710": {
   "at": "2026-12-13T15:08:29.770Z",
   "label": null,
@@ -295,6 +1189,34 @@
    "indie rock",
    "jangle pop",
    "jangle rock"
+  ],
+  "vote": -1
+ },
+ "bc:2148435995": {
+  "at": "2026-12-13T15:55:08.171Z",
+  "label": "The Astral Synth Transmitters",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "african",
+   "free",
+   "left field"
+  ],
+  "vote": 1
+ },
+ "bc:2158004009": {
+  "at": "2026-12-13T15:29:03.688Z",
+  "label": "Yamatai Records",
+  "section": "drum & bass",
+  "tags": [
+   "drum & bass",
+   "electronic",
+   "dnb",
+   "dnbmusic",
+   "dnbnation",
+   "drum and bass",
+   "drum n bass",
+   "music"
   ],
   "vote": -1
  },
@@ -314,6 +1236,50 @@
   ],
   "vote": -1
  },
+ "bc:2164982312": {
+  "at": "2026-12-13T16:02:40.757Z",
+  "label": "Oriana Ikomo",
+  "section": "on the radio",
+  "tags": [
+   "alternative r&b",
+   "r&b/soul",
+   "ambient electronic",
+   "hip hop soul",
+   "jazz",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "bc:2179773404": {
+  "at": "2026-12-13T15:43:28.621Z",
+  "label": "blackliondubsuk",
+  "section": "reggae",
+  "tags": [
+   "reggae dub roots world",
+   "reggae",
+   "trap beats",
+   "dnb.dubstep & electronic",
+   "electronic music",
+   "reggae"
+  ],
+  "vote": -1
+ },
+ "bc:2181245878": {
+  "at": "2026-12-13T15:57:11.845Z",
+  "label": "Nídia & Valentina",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "latin",
+   "baile funk",
+   "club",
+   "dance",
+   "dance music",
+   "deep",
+   "dub"
+  ],
+  "vote": -1
+ },
  "bc:2195011202": {
   "at": "2026-12-13T14:28:15.066Z",
   "label": "Jazzman Records",
@@ -327,6 +1293,30 @@
    "soul"
   ],
   "vote": 1
+ },
+ "bc:2215254648": {
+  "at": "2026-12-13T15:47:11.586Z",
+  "label": "Viper Recordings",
+  "section": "other",
+  "tags": [
+   "dnb",
+   "dnbnation",
+   "drum and bass"
+  ],
+  "vote": -1
+ },
+ "bc:2235135854": {
+  "at": "2026-12-13T15:27:38.712Z",
+  "label": "Flexout Audio",
+  "section": "drum & bass",
+  "tags": [
+   "drum & bass",
+   "electronic",
+   "soulful house",
+   "liquid dnb",
+   "soulful dnb"
+  ],
+  "vote": -1
  },
  "bc:2236585292": {
   "at": "2026-12-13T14:06:07.043Z",
@@ -354,6 +1344,22 @@
   ],
   "vote": 1
  },
+ "bc:2286875319": {
+  "at": "2026-12-13T16:03:06.381Z",
+  "label": "Llorona Records",
+  "section": "on the radio",
+  "tags": [
+   "amapiano",
+   "electronic",
+   "gqom",
+   "world",
+   "cumbia",
+   "currulao",
+   "dub",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "bc:2291281416": {
   "at": "2026-12-13T14:19:37.887Z",
   "label": "Athens Of The North",
@@ -370,6 +1376,34 @@
   ],
   "vote": -1
  },
+ "bc:2296017362": {
+  "at": "2026-12-13T16:03:37.129Z",
+  "label": "Will Hofbauer",
+  "section": "on the radio",
+  "tags": [
+   "christmas",
+   "electronic",
+   "christmas music",
+   "glepp"
+  ],
+  "vote": -1
+ },
+ "bc:229777751": {
+  "at": "2026-12-13T15:38:25.752Z",
+  "label": null,
+  "section": "metal",
+  "tags": [
+   "metal",
+   "female fronted metal",
+   "cinematic",
+   "cinematic metal",
+   "female fronted",
+   "prog metal",
+   "prog rock",
+   "progressive metal"
+  ],
+  "vote": -1
+ },
  "bc:2305765673": {
   "at": "2026-12-13T13:25:43.498Z",
   "label": "Unlawful Beats",
@@ -381,6 +1415,32 @@
   ],
   "vote": -1
  },
+ "bc:2306320960": {
+  "at": "2026-12-13T15:38:29.181Z",
+  "label": "Tir Na Nog Production",
+  "section": "metal",
+  "tags": [
+   "black metal",
+   "metal",
+   "raw black metal",
+   "dungeon synth"
+  ],
+  "vote": -1
+ },
+ "bc:2326117384": {
+  "at": "2026-12-13T15:55:50.975Z",
+  "label": "Gwenno",
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "kernewek",
+   "ambient electronic",
+   "cymraeg",
+   "electronic",
+   "experimental electronic"
+  ],
+  "vote": -1
+ },
  "bc:2332929846": {
   "at": "2026-12-13T14:25:44.444Z",
   "label": "BBE",
@@ -388,6 +1448,21 @@
   "tags": [
    "cover",
    "radiohead"
+  ],
+  "vote": -1
+ },
+ "bc:2333070395": {
+  "at": "2026-12-13T15:38:18.806Z",
+  "label": null,
+  "section": "jazz",
+  "tags": [
+   "jazz",
+   "ambient",
+   "folk",
+   "acoustic-guitar",
+   "ambient",
+   "contemporary-jazz",
+   "gondwana records"
   ],
   "vote": -1
  },
@@ -404,6 +1479,34 @@
    "indie rock"
   ],
   "vote": -1
+ },
+ "bc:2350290568": {
+  "at": "2026-12-13T15:48:01.711Z",
+  "label": null,
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "drone",
+   "electroacoustic",
+   "electronica",
+   "minimal",
+   "sound art"
+  ],
+  "vote": 1
+ },
+ "bc:2351703539": {
+  "at": "2026-12-13T15:30:53.837Z",
+  "label": "FatBelly",
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "garage house",
+   "house",
+   "tech house",
+   "uk garage",
+   "garage"
+  ],
+  "vote": 1
  },
  "bc:2371560243": {
   "at": "2026-12-13T15:04:39.851Z",
@@ -432,6 +1535,30 @@
    "hardcore",
    "techno",
    "terror"
+  ],
+  "vote": -1
+ },
+ "bc:2384787497": {
+  "at": "2026-12-13T15:46:57.948Z",
+  "label": "Sofa Sound",
+  "section": "other",
+  "tags": [
+   "zero t",
+   "freddy b",
+   "kublai",
+   "sofa sound",
+   "sofa sound bristol"
+  ],
+  "vote": -1
+ },
+ "bc:2388630175": {
+  "at": "2026-12-13T16:01:17.777Z",
+  "label": "The Trip",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "tech house"
   ],
   "vote": -1
  },
@@ -467,6 +1594,17 @@
   ],
   "vote": -1
  },
+ "bc:2407330183": {
+  "at": "2026-12-13T15:23:15.456Z",
+  "label": "Neptune Discs",
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "progressive house",
+   "trance"
+  ],
+  "vote": -1
+ },
  "bc:2407364181": {
   "at": "2026-12-13T13:47:09.567Z",
   "label": "de Velden",
@@ -477,6 +1615,66 @@
    "dnb",
    "haphazardcore",
    "techno"
+  ],
+  "vote": -1
+ },
+ "bc:2414073189": {
+  "at": "2026-12-13T16:01:41.009Z",
+  "label": "Selva Discos",
+  "section": "on the radio",
+  "tags": [
+   "brazil",
+   "electronic",
+   "world",
+   "folk"
+  ],
+  "vote": -1
+ },
+ "bc:2424899498": {
+  "at": "2026-12-13T15:38:29.756Z",
+  "label": "Eggy Tapes",
+  "section": "metal",
+  "tags": [
+   "metal",
+   "anti-jazz. jazzgrind",
+   "free jazz",
+   "grindcore",
+   "harsh noise",
+   "honk honk",
+   "jazz",
+   "noise"
+  ],
+  "vote": -1
+ },
+ "bc:2425966174": {
+  "at": "2026-12-13T15:56:54.388Z",
+  "label": "Rim Kwaku",
+  "section": "on the radio",
+  "tags": [
+   "world"
+  ],
+  "vote": 1
+ },
+ "bc:2429724117": {
+  "at": "2026-12-13T16:04:25.182Z",
+  "label": "Michelle David & The True-tones",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "michelledavidandthetruetones",
+   "soul"
+  ],
+  "vote": -1
+ },
+ "bc:2446366258": {
+  "at": "2026-12-13T15:32:04.524Z",
+  "label": "Do It Anyway Records",
+  "section": "house & disco",
+  "tags": [
+   "disco",
+   "edits",
+   "electronic",
+   "house"
   ],
   "vote": -1
  },
@@ -493,6 +1691,71 @@
   ],
   "vote": -1
  },
+ "bc:2453969177": {
+  "at": "2026-12-13T15:26:41.995Z",
+  "label": "GGM Digital",
+  "section": "trance & hardcore",
+  "tags": [
+   "electronic",
+   "frenchcore",
+   "gabba",
+   "hardcore",
+   "techno",
+   "terror"
+  ],
+  "vote": -1
+ },
+ "bc:247268681": {
+  "at": "2026-12-13T16:03:52.652Z",
+  "label": "BLUMITSU",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "electro",
+   "ghettotech",
+   "techno",
+   "uk electro"
+  ],
+  "vote": -1
+ },
+ "bc:2487414907": {
+  "at": "2026-12-13T15:33:46.526Z",
+  "label": "Minimal Resource Manipulation",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "drone",
+   "electronic",
+   "minimal",
+   "sound art"
+  ],
+  "vote": -1
+ },
+ "bc:2493572942": {
+  "at": "2026-12-13T15:48:11.238Z",
+  "label": "utility pole",
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "drone",
+   "field recordings",
+   "noise",
+   "non-music"
+  ],
+  "vote": 1
+ },
+ "bc:249535883": {
+  "at": "2026-12-13T15:31:32.038Z",
+  "label": "Off-License",
+  "section": "drum & bass",
+  "tags": [
+   "drum & bass",
+   "dubstep",
+   "electronic",
+   "halftime dnb"
+  ],
+  "vote": -1
+ },
  "bc:2501006952": {
   "at": "2026-12-13T14:23:06.403Z",
   "label": "BBE",
@@ -505,6 +1768,75 @@
    "southafricanhouse"
   ],
   "vote": 1
+ },
+ "bc:2514079867": {
+  "at": "2026-12-13T15:47:50.862Z",
+  "label": "CrannBethadh/Triskelion",
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "experimental",
+   "dark ambient",
+   "drone",
+   "field recordings"
+  ],
+  "vote": -1
+ },
+ "bc:2526930482": {
+  "at": "2026-12-13T15:38:24.803Z",
+  "label": null,
+  "section": "metal",
+  "tags": [
+   "metal",
+   "atmospheric black metal",
+   "black metal",
+   "folk",
+   "scottish music",
+   "celtic metal",
+   "pagan metal"
+  ],
+  "vote": -1
+ },
+ "bc:2536569872": {
+  "at": "2026-12-13T16:09:14.182Z",
+  "label": "Ray Barretto",
+  "section": "on the radio",
+  "tags": [
+   "latin",
+   "tropical",
+   "jazz",
+   "latin jazz",
+   "percussion"
+  ],
+  "vote": -1
+ },
+ "bc:2550238113": {
+  "at": "2026-12-13T16:01:34.193Z",
+  "label": "Ife Ogunjobi",
+  "section": "on the radio",
+  "tags": [
+   "afrobeat",
+   "afrobeats",
+   "hip hop",
+   "jazz",
+   "uk jazz",
+   "worldwide",
+   "afrobeats",
+   "nigerian music"
+  ],
+  "vote": 1
+ },
+ "bc:2562041065": {
+  "at": "2026-12-13T15:34:18.070Z",
+  "label": "SEPTIC TANK DISTRO",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "gorenoise goregrind",
+   "gorenoise wall",
+   "harsh noise"
+  ],
+  "vote": -1
  },
  "bc:2563992294": {
   "at": "2026-12-13T13:42:43.745Z",
@@ -519,6 +1851,47 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "bc:2572416046": {
+  "at": "2026-12-13T15:38:27.844Z",
+  "label": null,
+  "section": "metal",
+  "tags": [
+   "metal",
+   "black metal",
+   "melodic black metal",
+   "old school black metal",
+   "melodic blackened metal",
+   "uk black metal",
+   "ukbm"
+  ],
+  "vote": -1
+ },
+ "bc:2581813543": {
+  "at": "2026-12-13T15:56:10.585Z",
+  "label": "Oren Ambarchi",
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "experimental",
+   "electronics",
+   "guitar"
+  ],
+  "vote": 1
+ },
+ "bc:2593692256": {
+  "at": "2026-12-13T15:58:19.918Z",
+  "label": "RAMP",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "jazz",
+   "jazz funk",
+   "rare groove",
+   "roy ayers",
+   "soul jazz"
+  ],
+  "vote": 1
  },
  "bc:2614042847": {
   "at": "2026-12-13T14:03:45.871Z",
@@ -546,6 +1919,36 @@
   ],
   "vote": -1
  },
+ "bc:2697883190": {
+  "at": "2026-12-13T16:05:53.963Z",
+  "label": "Backbeats Magazine",
+  "section": "on the radio",
+  "tags": [
+   "afrosoul",
+   "gospel soul",
+   "hiphop soul",
+   "r&b/soul",
+   "unissued soul",
+   "yacht soul"
+  ],
+  "vote": -1
+ },
+ "bc:2712652588": {
+  "at": "2026-12-13T15:34:00.850Z",
+  "label": "scatterArchive",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "miguel frasconi",
+   "nyc",
+   "ricardo arias",
+   "bass balloon kit",
+   "free improvisation",
+   "glass instruments",
+   "improvised music"
+  ],
+  "vote": -1
+ },
  "bc:2743389610": {
   "at": "2026-12-13T14:00:41.256Z",
   "label": "HARDLINE",
@@ -560,6 +1963,78 @@
   ],
   "vote": 1
  },
+ "bc:2745106513": {
+  "at": "2026-12-13T15:53:17.491Z",
+  "label": "RetroWave Nostalgia Records",
+  "section": "on the radio",
+  "tags": [
+   "70s electronic",
+   "ambiant electronic",
+   "chill wave",
+   "dance electronic",
+   "darkwave",
+   "pop"
+  ],
+  "vote": 1
+ },
+ "bc:2763332227": {
+  "at": "2026-12-13T15:24:57.185Z",
+  "label": "KLR Records",
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "bassline house",
+   "handbag house",
+   "speed garage"
+  ],
+  "vote": -1
+ },
+ "bc:2776338472": {
+  "at": "2026-12-13T15:52:27.396Z",
+  "label": "Julion De'Angelo",
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "future funk"
+  ],
+  "vote": 1
+ },
+ "bc:2776460539": {
+  "at": "2026-12-13T15:22:56.991Z",
+  "label": "EarToGround Records",
+  "section": "electronic",
+  "tags": [
+   "eartoground",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "bc:2782758781": {
+  "at": "2026-12-13T15:38:23.584Z",
+  "label": null,
+  "section": "metal",
+  "tags": [
+   "metal",
+   "black metal",
+   "death metal",
+   "dark ambient"
+  ],
+  "vote": -1
+ },
+ "bc:2784945991": {
+  "at": "2026-12-13T16:09:05.277Z",
+  "label": "KADE MONROE",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "alternative r&b",
+   "contemporary r&b",
+   "neo soul",
+   "r&b",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:2788747591": {
   "at": "2026-12-13T13:34:32.530Z",
   "label": "Club Fantasy",
@@ -572,6 +2047,150 @@
    "house",
    "progressive"
   ],
+  "vote": -1
+ },
+ "bc:2799228686": {
+  "at": "2026-12-13T16:08:07.793Z",
+  "label": "Malcolm Strachan",
+  "section": "on the radio",
+  "tags": [
+   "bluenote",
+   "jazz",
+   "latin jazz",
+   "soul-jazz",
+   "soundtrack"
+  ],
+  "vote": -1
+ },
+ "bc:2808312097": {
+  "at": "2026-12-13T15:52:52.751Z",
+  "label": "Jameszoo",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "bc:2828237951": {
+  "at": "2026-12-13T15:24:10.457Z",
+  "label": "Flexout Audio",
+  "section": "drum & bass",
+  "tags": [
+   "electronic",
+   "jungle dnb",
+   "rave music",
+   "jungle",
+   "jungle techno",
+   "united kingdom"
+  ],
+  "vote": -1
+ },
+ "bc:2851612638": {
+  "at": "2026-12-13T15:23:52.993Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "80s",
+   "outrun",
+   "retrowave",
+   "synthpop",
+   "synthwave"
+  ],
+  "vote": -1
+ },
+ "bc:2854614425": {
+  "at": "2026-12-13T15:22:51.338Z",
+  "label": "Pickled Trax",
+  "section": "drum & bass",
+  "tags": [
+   "drum & bass",
+   "electronic",
+   "northern sound",
+   "pkdtrx004",
+   "pickled trax",
+   "star wars",
+   "ukg",
+   "breakbeat"
+  ],
+  "vote": -1
+ },
+ "bc:2857767568": {
+  "at": "2026-12-13T15:44:04.950Z",
+  "label": "Shaolin Records",
+  "section": "reggae",
+  "tags": [
+   "dancehall",
+   "dub",
+   "reggae",
+   "rocksteady",
+   "roots",
+   "rubadub"
+  ],
+  "vote": -1
+ },
+ "bc:2862701707": {
+  "at": "2026-12-13T15:27:24.380Z",
+  "label": "Ravelife",
+  "section": "trance & hardcore",
+  "tags": [
+   "electronic",
+   "happy hardcore",
+   "hard dance",
+   "harddance",
+   "uk hardcore"
+  ],
+  "vote": -1
+ },
+ "bc:2871919501": {
+  "at": "2026-12-13T15:45:15.797Z",
+  "label": "20/20 Vision",
+  "section": "other",
+  "tags": [
+   "berlin",
+   "electro",
+   "london",
+   "melbourne",
+   "naarm",
+   "tech house"
+  ],
+  "vote": 1
+ },
+ "bc:2878834636": {
+  "at": "2026-12-13T15:44:59.591Z",
+  "label": "Metalheadz",
+  "section": "other",
+  "tags": [
+   "eijer",
+   "metalheadz",
+   "d'n'b",
+   "dnb",
+   "drum & bass",
+   "drum and bass",
+   "drum n bass",
+   "jungle"
+  ],
+  "vote": -1
+ },
+ "bc:2888396542": {
+  "at": "2026-12-13T15:48:25.679Z",
+  "label": "Institute For Alien Research",
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "electronic",
+   "experimental",
+   "musique concrète",
+   "soundart",
+   "noisemusic"
+  ],
+  "vote": -1
+ },
+ "bc:2892478676": {
+  "at": "2026-12-13T15:45:18.675Z",
+  "label": "Claremont 56",
+  "section": "other",
+  "tags": [],
   "vote": -1
  },
  "bc:2903353154": {
@@ -590,6 +2209,103 @@
   ],
   "vote": -1
  },
+ "bc:2905708540": {
+  "at": "2026-12-13T15:45:25.892Z",
+  "label": "Viper Recordings",
+  "section": "other",
+  "tags": [
+   "dnbmusic",
+   "drum and bass"
+  ],
+  "vote": -1
+ },
+ "bc:2911392382": {
+  "at": "2026-12-13T16:00:46.338Z",
+  "label": "Louie Vega",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "disco",
+   "house",
+   "latin",
+   "soulful house",
+   "world music"
+  ],
+  "vote": -1
+ },
+ "bc:2944068716": {
+  "at": "2026-12-13T16:04:07.159Z",
+  "label": "Capiuz",
+  "section": "on the radio",
+  "tags": [
+   "berlin",
+   "elastic sound",
+   "electronic",
+   "experimental",
+   "feveram",
+   "house",
+   "milan",
+   "mutant techno"
+  ],
+  "vote": -1
+ },
+ "bc:294760593": {
+  "at": "2026-12-13T15:27:54.261Z",
+  "label": "Off-key Industries",
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "techno.",
+   "detroit techno",
+   "house",
+   "minimal techno",
+   "raw techno",
+   "techno"
+  ],
+  "vote": -1
+ },
+ "bc:2954119559": {
+  "at": "2026-12-13T15:31:25.608Z",
+  "label": "Darkside Unleashed",
+  "section": "trance & hardcore",
+  "tags": [
+   "electronic",
+   "hardcore",
+   "hardcore techno",
+   "mainstream hardcore",
+   "uptempo hardcore"
+  ],
+  "vote": -1
+ },
+ "bc:2993514497": {
+  "at": "2026-12-13T15:43:33.251Z",
+  "label": "blackliondubsuk",
+  "section": "reggae",
+  "tags": [
+   "reggae",
+   "trap beats",
+   "dnb.dubstep & electronic",
+   "reggae"
+  ],
+  "vote": -1
+ },
+ "bc:3036734425": {
+  "at": "2026-12-13T15:29:53.196Z",
+  "label": "Profound Sound",
+  "section": "garage & bass",
+  "tags": [
+   "140",
+   "electronic",
+   "house",
+   "ukg",
+   "bass",
+   "breaks and breakbeat",
+   "garage",
+   "slapfunk"
+  ],
+  "vote": 1
+ },
  "bc:3041723074": {
   "at": "2026-12-13T14:27:10.415Z",
   "label": "MR BONGO",
@@ -604,6 +2320,33 @@
   ],
   "vote": -1
  },
+ "bc:3042735141": {
+  "at": "2026-12-13T15:29:20.400Z",
+  "label": "BNA Sounds",
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "experimental",
+   "house",
+   "industrial",
+   "techno"
+  ],
+  "vote": -1
+ },
+ "bc:3060227589": {
+  "at": "2026-12-13T15:41:24.418Z",
+  "label": null,
+  "section": "pop",
+  "tags": [
+   "pop",
+   "laurel canyon",
+   "alternative pop",
+   "folk pop",
+   "jazz pop",
+   "singer-songwriter"
+  ],
+  "vote": -1
+ },
  "bc:3093005057": {
   "at": "2026-12-13T14:21:54.557Z",
   "label": "Athens Of The North",
@@ -613,6 +2356,29 @@
    "latin"
   ],
   "vote": -1
+ },
+ "bc:310096768": {
+  "at": "2026-12-13T15:36:23.217Z",
+  "label": null,
+  "section": "hip-hop/rap",
+  "tags": [
+   "hip-hop/rap",
+   " rap",
+   "datkid",
+   "dumb logic",
+   "high focus records",
+   "illinformed",
+   "uk rap",
+   "underground hip-hop"
+  ],
+  "vote": -1
+ },
+ "bc:3127674194": {
+  "at": "2026-12-13T16:00:17.663Z",
+  "label": "BBE",
+  "section": "on the radio",
+  "tags": [],
+  "vote": 1
  },
  "bc:3135049798": {
   "at": "2026-12-13T13:37:14.953Z",
@@ -630,6 +2396,118 @@
   ],
   "vote": 1
  },
+ "bc:3184209517": {
+  "at": "2026-12-13T15:33:28.118Z",
+  "label": null,
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "avant garde",
+   "lo-fi",
+   "sound art"
+  ],
+  "vote": 1
+ },
+ "bc:3200140046": {
+  "at": "2026-12-13T15:55:37.681Z",
+  "label": "Nídia & Valentina",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "bc:3217510737": {
+  "at": "2026-12-13T16:07:11.016Z",
+  "label": "Crackazat",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "jazz"
+  ],
+  "vote": 1
+ },
+ "bc:3231160420": {
+  "at": "2026-12-13T16:02:28.943Z",
+  "label": "Vampisoul",
+  "section": "on the radio",
+  "tags": [
+   "afrobeat",
+   "world",
+   "cumbia",
+   "funk",
+   "salsa",
+   "soul"
+  ],
+  "vote": 1
+ },
+ "bc:3239087534": {
+  "at": "2026-12-13T16:07:54.237Z",
+  "label": "Jalen Ngonda",
+  "section": "on the radio",
+  "tags": [
+   "70s soul",
+   "r&b/soul",
+   "neo soul",
+   "r&b",
+   "rnb",
+   "soul"
+  ],
+  "vote": 1
+ },
+ "bc:3261458784": {
+  "at": "2026-12-13T16:02:45.219Z",
+  "label": "Cleo Reed",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "alternative",
+   "americana",
+   "blues",
+   "country",
+   "electronic",
+   "folk",
+   "hip-hop"
+  ],
+  "vote": -1
+ },
+ "bc:3263485174": {
+  "at": "2026-12-13T15:38:28.539Z",
+  "label": null,
+  "section": "metal",
+  "tags": [
+   "metal",
+   "industrial metal",
+   "punk",
+   "synth metal"
+  ],
+  "vote": -1
+ },
+ "bc:3264571582": {
+  "at": "2026-12-13T15:58:09.754Z",
+  "label": "Above Board Projects",
+  "section": "on the radio",
+  "tags": [
+   "detroit techno",
+   "techno"
+  ],
+  "vote": 1
+ },
+ "bc:3292029044": {
+  "at": "2026-12-13T15:30:27.971Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "chillsynth",
+   "chillwave",
+   "retrowave",
+   "synthwave",
+   "vaporwave"
+  ],
+  "vote": 1
+ },
  "bc:3292182339": {
   "at": "2026-12-13T15:04:34.088Z",
   "label": null,
@@ -641,6 +2519,17 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "bc:3317660410": {
+  "at": "2026-12-13T16:07:43.637Z",
+  "label": "Lance Ferguson",
+  "section": "on the radio",
+  "tags": [
+   "australia",
+   "funk",
+   "soul"
+  ],
+  "vote": 1
  },
  "bc:3345495568": {
   "at": "2026-12-13T13:45:52.332Z",
@@ -669,6 +2558,22 @@
   ],
   "vote": 1
  },
+ "bc:339697196": {
+  "at": "2026-12-13T16:01:02.928Z",
+  "label": "Deetron",
+  "section": "on the radio",
+  "tags": [
+   "90s house",
+   "electronic",
+   "soul",
+   "club house",
+   "dance",
+   "deep house",
+   "groove house",
+   "house"
+  ],
+  "vote": -1
+ },
  "bc:3398513380": {
   "at": "2026-12-13T13:50:08.249Z",
   "label": "Profound Sound",
@@ -684,6 +2589,21 @@
    "speed garage"
   ],
   "vote": 1
+ },
+ "bc:3400457831": {
+  "at": "2026-12-13T15:26:28.023Z",
+  "label": null,
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "experimental",
+   "dfa",
+   "experimental",
+   "noise",
+   "post-industrial",
+   "post-punk"
+  ],
+  "vote": -1
  },
  "bc:3401948659": {
   "at": "2026-12-13T14:12:06.379Z",
@@ -701,6 +2621,74 @@
   ],
   "vote": -1
  },
+ "bc:3417557036": {
+  "at": "2026-12-13T16:06:08.994Z",
+  "label": "Monsieur Van Pratt",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "nu-disco",
+   "disco",
+   "funk"
+  ],
+  "vote": -1
+ },
+ "bc:342473729": {
+  "at": "2026-12-13T15:57:17.126Z",
+  "label": "Romaal Kultan",
+  "section": "on the radio",
+  "tags": [
+   "acid",
+   "breakbeat",
+   "broken beat",
+   "electronic",
+   "hip hop",
+   "ambient"
+  ],
+  "vote": 1
+ },
+ "bc:3426487549": {
+  "at": "2026-12-13T15:32:26.014Z",
+  "label": "slavestudios",
+  "section": "techno & electro",
+  "tags": [
+   "acid",
+   "electronic",
+   "house",
+   "industrial",
+   "techno",
+   "hard techno",
+   "hardware",
+   "live"
+  ],
+  "vote": 1
+ },
+ "bc:3428490880": {
+  "at": "2026-12-13T15:29:32.437Z",
+  "label": "Bricolage",
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "idm",
+   "ambient",
+   "broken beat",
+   "dub",
+   "electronic music",
+   "electronica",
+   "underground"
+  ],
+  "vote": -1
+ },
+ "bc:3452547472": {
+  "at": "2026-12-13T15:53:10.524Z",
+  "label": "J Dilla",
+  "section": "on the radio",
+  "tags": [
+   "hip-hop/rap"
+  ],
+  "vote": 1
+ },
  "bc:3460728800": {
   "at": "2026-12-13T14:00:00.967Z",
   "label": "Tantrum Records",
@@ -717,6 +2705,177 @@
   ],
   "vote": -1
  },
+ "bc:3479126698": {
+  "at": "2026-12-13T15:43:50.448Z",
+  "label": "blackliondubsuk",
+  "section": "reggae",
+  "tags": [
+   "reggae",
+   "trap beats",
+   "culture",
+   "dnb.dubstep & electronic",
+   "dub",
+   "dubwise",
+   "reggae",
+   "roots"
+  ],
+  "vote": -1
+ },
+ "bc:3500998070": {
+  "at": "2026-12-13T15:27:00.287Z",
+  "label": "Tutamen",
+  "section": "techno & electro",
+  "tags": [
+   "electronic",
+   "industrial",
+   "lo-fi",
+   "tape",
+   "techno",
+   "vinyl"
+  ],
+  "vote": -1
+ },
+ "bc:3510651303": {
+  "at": "2026-12-13T15:57:26.265Z",
+  "label": "L'Rain",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "not jazz",
+   "soulful"
+  ],
+  "vote": 1
+ },
+ "bc:3516335767": {
+  "at": "2026-12-13T15:47:26.045Z",
+  "label": "R&S Records",
+  "section": "other",
+  "tags": [
+   "deep house",
+   "house",
+   "jazz house",
+   "jazzy house"
+  ],
+  "vote": 1
+ },
+ "bc:3526410947": {
+  "at": "2026-12-13T15:27:20.508Z",
+  "label": "Teletech",
+  "section": "techno & electro",
+  "tags": [
+   "electronic",
+   "hardtechno",
+   "techno"
+  ],
+  "vote": -1
+ },
+ "bc:3531593750": {
+  "at": "2026-12-13T15:32:32.346Z",
+  "label": "Pressure Point Audio",
+  "section": "house & disco",
+  "tags": [
+   "edm",
+   "electronic",
+   "garage house",
+   "uk garage",
+   "house music",
+   "jungle",
+   "speed garage"
+  ],
+  "vote": 1
+ },
+ "bc:3533422817": {
+  "at": "2026-12-13T15:35:17.809Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk",
+   "blues",
+   "jazz",
+   "pop",
+   "chilled",
+   "groovy",
+   "lofi",
+   "outsider music"
+  ],
+  "vote": -1
+ },
+ "bc:3545773789": {
+  "at": "2026-12-13T15:26:19.663Z",
+  "label": "Western Lore",
+  "section": "drum & bass",
+  "tags": [
+   "electronic",
+   "drum & bass",
+   "rave",
+   "atomospheric",
+   "breakbeat",
+   "drum and bass",
+   "electronica",
+   "hardcore"
+  ],
+  "vote": -1
+ },
+ "bc:3552521591": {
+  "at": "2026-12-13T15:30:59.597Z",
+  "label": "Tasty Recordings",
+  "section": "house & disco",
+  "tags": [
+   "disco edit",
+   "disco house",
+   "electronic",
+   "funky house",
+   "house",
+   "nu disco",
+   "disco"
+  ],
+  "vote": -1
+ },
+ "bc:3567158875": {
+  "at": "2026-12-13T16:04:13.399Z",
+  "label": "Lenna Bahule & Ben Jacov",
+  "section": "on the radio",
+  "tags": [
+   "bailefunk",
+   "berlin",
+   "electronic",
+   "afrofuturism",
+   "mocambique"
+  ],
+  "vote": -1
+ },
+ "bc:3625609792": {
+  "at": "2026-12-13T15:29:15.598Z",
+  "label": "Freshly Squeezed Music",
+  "section": "electronic",
+  "tags": [
+   "balkan",
+   "balkan beats",
+   "dance",
+   "eastern european",
+   "electro swing",
+   "electronic",
+   "folk",
+   "freshly squeezed music"
+  ],
+  "vote": -1
+ },
+ "bc:3650523763": {
+  "at": "2026-12-13T15:28:26.148Z",
+  "label": "Freshly Squeezed Music",
+  "section": "electronic",
+  "tags": [
+   "dance",
+   "electro swing",
+   "electronic",
+   "freshly squeezed music",
+   "jazz",
+   "nu jazz",
+   "popcorn",
+   "retro"
+  ],
+  "vote": -1
+ },
  "bc:3652663148": {
   "at": "2026-12-13T14:28:28.638Z",
   "label": "Jazzman Records",
@@ -725,6 +2884,32 @@
    "jazz",
    "modal jazz",
    "spiritual jazz"
+  ],
+  "vote": -1
+ },
+ "bc:3663868170": {
+  "at": "2026-12-13T15:54:25.993Z",
+  "label": "Tulei",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "cinematic ambient",
+   "minimalism",
+   "spiritual jazz"
+  ],
+  "vote": 1
+ },
+ "bc:3670113927": {
+  "at": "2026-12-13T15:34:39.373Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk",
+   "acoustic guitar",
+   "bedroom folk",
+   "blues",
+   "fingerstyle guitar",
+   "lo-fi indie folk"
   ],
   "vote": -1
  },
@@ -739,6 +2924,60 @@
    "french pop",
    "garage rock",
    "indie"
+  ],
+  "vote": -1
+ },
+ "bc:3713662478": {
+  "at": "2026-12-13T15:29:07.278Z",
+  "label": null,
+  "section": "techno & electro",
+  "tags": [
+   "electronic",
+   "electro",
+   "techno"
+  ],
+  "vote": -1
+ },
+ "bc:3740306533": {
+  "at": "2026-12-13T15:23:22.820Z",
+  "label": "Hydrogen Dukebox Records",
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "alternative",
+   "ambient",
+   "dance",
+   "electronica",
+   "idm"
+  ],
+  "vote": -1
+ },
+ "bc:3756223417": {
+  "at": "2026-12-13T15:45:39.238Z",
+  "label": "Nota Fortis Records",
+  "section": "other",
+  "tags": [
+   "#acidtechno",
+   "#hardtechno",
+   "#industrialtechno",
+   "#shranz #emotional #electronic",
+   "#trance #techno"
+  ],
+  "vote": -1
+ },
+ "bc:3773524600": {
+  "at": "2026-12-13T15:43:55.688Z",
+  "label": "Ghettofix Revolution Records",
+  "section": "reggae",
+  "tags": [
+   "reggae",
+   "dancehall",
+   "dub",
+   "george palmer",
+   "ghettofix revolution records",
+   "raggo zulu rebel",
+   "roots",
+   "steppas"
   ],
   "vote": -1
  },
@@ -757,6 +2996,22 @@
   ],
   "vote": -1
  },
+ "bc:3779156929": {
+  "at": "2026-12-13T15:43:40.748Z",
+  "label": "Shaolin Records",
+  "section": "reggae",
+  "tags": [
+   "dancehall",
+   "dub",
+   "reggae",
+   "rocksteady",
+   "roots",
+   "roots reggae",
+   "rubadub",
+   "dub"
+  ],
+  "vote": -1
+ },
  "bc:3792251890": {
   "at": "2026-12-13T15:02:54.685Z",
   "label": "Safe Suburban Home Records",
@@ -768,6 +3023,18 @@
    "fuzzy",
    "indie folk",
    "lo-fi"
+  ],
+  "vote": -1
+ },
+ "bc:3793104298": {
+  "at": "2026-12-13T15:21:08.107Z",
+  "label": "U G ORGANIC THROAT BLOWER",
+  "section": "devotional",
+  "tags": [
+   "devotional",
+   "earth insider",
+   "pissed up",
+   "ulcer"
   ],
   "vote": -1
  },
@@ -792,6 +3059,35 @@
   ],
   "vote": -1
  },
+ "bc:3817786028": {
+  "at": "2026-12-13T16:01:26.197Z",
+  "label": "DJ AKEE",
+  "section": "on the radio",
+  "tags": [
+   "deep house",
+   "electronic",
+   "house",
+   "acid house",
+   "baile funk"
+  ],
+  "vote": -1
+ },
+ "bc:3847339547": {
+  "at": "2026-12-13T15:28:35.362Z",
+  "label": null,
+  "section": "drum & bass",
+  "tags": [
+   "electronic",
+   "drum & bass",
+   "big fuck off rave",
+   "breakcore",
+   "core",
+   "gabber",
+   "hardcore",
+   "hardcore techno"
+  ],
+  "vote": -1
+ },
  "bc:3857158846": {
   "at": "2026-12-13T15:05:07.920Z",
   "label": "Clan Destine Records",
@@ -808,6 +3104,63 @@
   ],
   "vote": -1
  },
+ "bc:3861067037": {
+  "at": "2026-12-13T15:46:41.046Z",
+  "label": "Club Blanco",
+  "section": "other",
+  "tags": [],
+  "vote": 1
+ },
+ "bc:386756277": {
+  "at": "2026-12-13T16:06:03.427Z",
+  "label": "Original Gravity",
+  "section": "on the radio",
+  "tags": [
+   "latin",
+   "r&b/soul",
+   "reggae",
+   "boss reggae",
+   "early reggae",
+   "funk",
+   "ska",
+   "skinhead reggae"
+  ],
+  "vote": 1
+ },
+ "bc:3869355746": {
+  "at": "2026-12-13T15:28:13.108Z",
+  "label": "slavestudios",
+  "section": "techno & electro",
+  "tags": [
+   "acid",
+   "dawless",
+   "electronic",
+   "house",
+   "industrial",
+   "techno",
+   "dark techno",
+   "hardware"
+  ],
+  "vote": -1
+ },
+ "bc:389381728": {
+  "at": "2026-12-13T16:03:46.650Z",
+  "label": "Cameo Blush",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "bc:3928931212": {
+  "at": "2026-12-13T16:05:27.436Z",
+  "label": "Victor Davies",
+  "section": "on the radio",
+  "tags": [
+   "world"
+  ],
+  "vote": -1
+ },
  "bc:3945681219": {
   "at": "2026-12-13T13:43:45.078Z",
   "label": "Unlawful Beats",
@@ -817,6 +3170,29 @@
    "uk garage",
    "speed garage"
   ],
+  "vote": -1
+ },
+ "bc:3953747504": {
+  "at": "2026-12-13T15:22:23.784Z",
+  "label": null,
+  "section": "techno & electro",
+  "tags": [
+   "electronic",
+   "detroit",
+   "uk",
+   "acid",
+   "bass",
+   "breakbeat",
+   "dance",
+   "house"
+  ],
+  "vote": -1
+ },
+ "bc:3954506034": {
+  "at": "2026-12-13T15:54:57.398Z",
+  "label": "BBE",
+  "section": "on the radio",
+  "tags": [],
   "vote": -1
  },
  "bc:3995799449": {
@@ -833,6 +3209,34 @@
   ],
   "vote": -1
  },
+ "bc:3998689550": {
+  "at": "2026-12-13T15:24:35.477Z",
+  "label": "Hive Mind Records",
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "afro-futurism",
+   "global",
+   "outernational",
+   "somali",
+   "somaliland"
+  ],
+  "vote": -1
+ },
+ "bc:4009322754": {
+  "at": "2026-12-13T15:26:06.724Z",
+  "label": "HARDLINE",
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "garage",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
+  ],
+  "vote": 1
+ },
  "bc:4012034292": {
   "at": "2026-12-13T15:05:02.871Z",
   "label": "Clan Destine Records",
@@ -846,6 +3250,47 @@
    "acid",
    "electro",
    "noise techno"
+  ],
+  "vote": -1
+ },
+ "bc:4020559604": {
+  "at": "2026-12-13T15:46:10.543Z",
+  "label": "R&S Records",
+  "section": "other",
+  "tags": [
+   "drum & bass",
+   "drum n bass",
+   "liquid drum and bass",
+   "breakbeat",
+   "dnb",
+   "liquid dnb"
+  ],
+  "vote": -1
+ },
+ "bc:4038488665": {
+  "at": "2026-12-13T15:45:32.219Z",
+  "label": "Carouse",
+  "section": "other",
+  "tags": [],
+  "vote": -1
+ },
+ "bc:405191516": {
+  "at": "2026-12-13T15:28:47.417Z",
+  "label": "Unlawful Beats",
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "uk garage",
+   "speed garage"
+  ],
+  "vote": -1
+ },
+ "bc:4067284607": {
+  "at": "2026-12-13T15:30:20.333Z",
+  "label": "Trick",
+  "section": "electronic",
+  "tags": [
+   "electronic"
   ],
   "vote": -1
  },
@@ -865,6 +3310,79 @@
   ],
   "vote": -1
  },
+ "bc:4129729671": {
+  "at": "2026-12-13T15:27:44.588Z",
+  "label": null,
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "uk house",
+   "groove bassline",
+   "house",
+   "ibiza",
+   "love songs",
+   "muzica de petrecere",
+   "muzica romaneasca"
+  ],
+  "vote": -1
+ },
+ "bc:4138098926": {
+  "at": "2026-12-13T16:00:34.016Z",
+  "label": "Rocafort Records",
+  "section": "on the radio",
+  "tags": [
+   "boogaloo",
+   "funk",
+   "jazz",
+   "latin",
+   "r&b",
+   "soul"
+  ],
+  "vote": -1
+ },
+ "bc:4153112182": {
+  "at": "2026-12-13T15:32:54.565Z",
+  "label": "Unlawful Beats",
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "uk garage",
+   "speed garage"
+  ],
+  "vote": -1
+ },
+ "bc:416640462": {
+  "at": "2026-12-13T15:24:41.741Z",
+  "label": null,
+  "section": "breaks",
+  "tags": [
+   "broken beat",
+   "electronic",
+   "house",
+   "dance",
+   "disco",
+   "nujazz",
+   "remix",
+   "remixes"
+  ],
+  "vote": -1
+ },
+ "bc:4195374500": {
+  "at": "2026-12-13T16:00:37.971Z",
+  "label": "Seo",
+  "section": "on the radio",
+  "tags": [
+   "afrotech",
+   "afrofusion",
+   "alternative",
+   "electronic",
+   "indie",
+   "music",
+   "world",
+   "alt rap"
+  ],
+  "vote": -1
+ },
  "bc:4197624879": {
   "at": "2026-12-13T15:07:45.545Z",
   "label": "Shore Dive Records",
@@ -881,6 +3399,73 @@
   ],
   "vote": -1
  },
+ "bc:4207323014": {
+  "at": "2026-12-13T15:44:32.872Z",
+  "label": null,
+  "section": "rock",
+  "tags": [
+   "rock",
+   "indie",
+   "post-punk"
+  ],
+  "vote": -1
+ },
+ "bc:4213465725": {
+  "at": "2026-12-13T16:05:23.044Z",
+  "label": "The Juks",
+  "section": "on the radio",
+  "tags": [
+   "reggae",
+   "spiritual jazz",
+   "dub",
+   "rocksteady",
+   "ska"
+  ],
+  "vote": -1
+ },
+ "bc:4219592761": {
+  "at": "2026-12-13T16:09:21.285Z",
+  "label": "Yufu",
+  "section": "on the radio",
+  "tags": [
+   "afro-cuban",
+   "boogaloo soul",
+   "classic soul",
+   "crossover soul",
+   "latin soul",
+   "r&b/soul",
+   "soul",
+   "retro soul"
+  ],
+  "vote": 1
+ },
+ "bc:4220908780": {
+  "at": "2026-12-13T16:01:11.073Z",
+  "label": "Ossie",
+  "section": "on the radio",
+  "tags": [
+   "bass",
+   "dance",
+   "electronic",
+   "house",
+   "ossie",
+   "supercali"
+  ],
+  "vote": -1
+ },
+ "bc:4247183401": {
+  "at": "2026-12-13T16:03:12.449Z",
+  "label": "GiGi FM",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "experimental",
+   "ambient",
+   "dub techno",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:4253805446": {
   "at": "2026-12-13T14:01:03.820Z",
   "label": "Terbium Records",
@@ -894,12 +3479,168 @@
   ],
   "vote": -1
  },
+ "bc:4255312789": {
+  "at": "2026-12-13T15:33:33.586Z",
+  "label": "Dittany of Crete",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "dark ambient",
+   "horror",
+   "noise",
+   "occult"
+  ],
+  "vote": -1
+ },
+ "bc:4265304968": {
+  "at": "2026-12-13T15:29:40.866Z",
+  "label": "KLR Records",
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "bassline house",
+   "handbag house",
+   "speed garage"
+  ],
+  "vote": -1
+ },
+ "bc:4268480750": {
+  "at": "2026-12-13T15:32:40.080Z",
+  "label": null,
+  "section": "drum & bass",
+  "tags": [
+   "electronic",
+   "d&b",
+   "drum & bass",
+   "liquid drum and bass",
+   "liquid dnb"
+  ],
+  "vote": 1
+ },
+ "bc:4270240351": {
+  "at": "2026-12-13T15:20:15.635Z",
+  "label": null,
+  "section": "classical",
+  "tags": [
+   "classical",
+   "ambient electronic",
+   "cello",
+   "clarinet",
+   "classical piano",
+   "contemporary classical",
+   "modern classical",
+   "neo-classical"
+  ],
+  "vote": 1
+ },
+ "bc:427260031": {
+  "at": "2026-12-13T16:03:57.149Z",
+  "label": "CARISTA",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "experimental",
+   "house",
+   "techno",
+   "dance music"
+  ],
+  "vote": -1
+ },
  "bc:429164081": {
   "at": "2026-12-13T15:08:08.296Z",
   "label": "Anthony Reynolds",
   "section": "alternative",
   "tags": [
    "alternative"
+  ],
+  "vote": -1
+ },
+ "bc:43003238": {
+  "at": "2026-12-13T15:46:00.940Z",
+  "label": "20/20 Vision",
+  "section": "other",
+  "tags": [
+   "house",
+   "indie dance",
+   "techno"
+  ],
+  "vote": 1
+ },
+ "bc:461250777": {
+  "at": "2026-12-13T15:53:07.249Z",
+  "label": "LeRoy Hutson",
+  "section": "on the radio",
+  "tags": [
+   "chicago",
+   "r&b",
+   "r&b/soul",
+   "rare groove",
+   "soul",
+   "united states"
+  ],
+  "vote": -1
+ },
+ "bc:485073297": {
+  "at": "2026-12-13T16:08:17.632Z",
+  "label": "Ghost Funk Orchestra",
+  "section": "on the radio",
+  "tags": [
+   "deep funk",
+   "funk",
+   "jazz-funk",
+   "lounge",
+   "psychedelic soul"
+  ],
+  "vote": -1
+ },
+ "bc:49171631": {
+  "at": "2026-12-13T15:38:13.425Z",
+  "label": "Pig Records",
+  "section": "jazz",
+  "tags": [
+   "jazz",
+   "contemporary jazz",
+   "soundtrack",
+   "contemporary classical",
+   "contemporary jazz"
+  ],
+  "vote": -1
+ },
+ "bc:493031849": {
+  "at": "2026-12-13T15:27:17.287Z",
+  "label": "BNA Sounds",
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "ambient",
+   "ambient dub",
+   "dub",
+   "experimental"
+  ],
+  "vote": -1
+ },
+ "bc:513870391": {
+  "at": "2026-12-13T16:02:53.435Z",
+  "label": "Cleo Reed",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
+ "bc:522488859": {
+  "at": "2026-12-13T15:35:02.606Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk",
+   "gaelic song",
+   "isle of man",
+   "manx music",
+   "scottish music",
+   "celtic music",
+   "fiddle",
+   "gaelic"
   ],
   "vote": -1
  },
@@ -919,6 +3660,43 @@
   ],
   "vote": 1
  },
+ "bc:54435843": {
+  "at": "2026-12-13T16:09:34.514Z",
+  "label": "Athens Of The North",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "soul jazz"
+  ],
+  "vote": -1
+ },
+ "bc:559493729": {
+  "at": "2026-12-13T15:30:00.296Z",
+  "label": "M Ocean Records",
+  "section": "drum & bass",
+  "tags": [
+   "d&b",
+   "drum and bass",
+   "electronic",
+   "jungle",
+   "liquid drum & bass",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "bc:563042151": {
+  "at": "2026-12-13T16:08:04.863Z",
+  "label": "AGBEKO",
+  "section": "on the radio",
+  "tags": [
+   "afrobeat",
+   "afrofunk",
+   "ethiojazz",
+   "jazz",
+   "world"
+  ],
+  "vote": 1
+ },
  "bc:567375111": {
   "at": "2026-12-13T15:05:25.494Z",
   "label": null,
@@ -929,6 +3707,65 @@
    "shoegaze",
    "alternative rock",
    "post-hardcore"
+  ],
+  "vote": -1
+ },
+ "bc:567860024": {
+  "at": "2026-12-13T15:34:14.007Z",
+  "label": "scatterArchive",
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "franki wals",
+   "hsinchu",
+   "improvised music",
+   "jiang shan yi gai suo",
+   "kevin corcoran",
+   "taiwan",
+   "free improvisation"
+  ],
+  "vote": -1
+ },
+ "bc:576638266": {
+  "at": "2026-12-13T15:48:37.769Z",
+  "label": "TNSrecords",
+  "section": "punk",
+  "tags": [
+   "punk",
+   "punk rock",
+   "folk punk",
+   "hardcore punk",
+   "screamer songwriter",
+   "ska punk"
+  ],
+  "vote": -1
+ },
+ "bc:577825419": {
+  "at": "2026-12-13T16:02:35.373Z",
+  "label": "Roland Brival",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "biguine",
+   "caribbean",
+   "jazz",
+   "soul"
+  ],
+  "vote": -1
+ },
+ "bc:579982955": {
+  "at": "2026-12-13T15:28:18.725Z",
+  "label": "slavestudios",
+  "section": "techno & electro",
+  "tags": [
+   "acid",
+   "electronic",
+   "house",
+   "industrial",
+   "techno",
+   "dark techno",
+   "hard techno",
+   "hardware"
   ],
   "vote": -1
  },
@@ -963,6 +3800,103 @@
   ],
   "vote": 1
  },
+ "bc:649398981": {
+  "at": "2026-12-13T15:35:09.282Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk",
+   "ireland",
+   "irish songs",
+   "cello",
+   "celtic music",
+   "fiddle",
+   "irish folk",
+   "irish music"
+  ],
+  "vote": -1
+ },
+ "bc:66823130": {
+  "at": "2026-12-13T15:58:27.174Z",
+  "label": "Otis Mensah",
+  "section": "on the radio",
+  "tags": [
+   "alternarap",
+   "hip-hop/rap",
+   "indie hip-hop",
+   "rap",
+   "alternative hip-hop",
+   "underground hip-hop"
+  ],
+  "vote": -1
+ },
+ "bc:671449930": {
+  "at": "2026-12-13T15:44:11.196Z",
+  "label": "Shaolin Records",
+  "section": "reggae",
+  "tags": [
+   "dancehall",
+   "dub",
+   "reggae",
+   "rocksteady",
+   "roots",
+   "roots reggae",
+   "rubadub",
+   "dub"
+  ],
+  "vote": -1
+ },
+ "bc:676984302": {
+  "at": "2026-12-13T15:30:34.012Z",
+  "label": "Do It Anyway Records",
+  "section": "house & disco",
+  "tags": [
+   "disco",
+   "edits",
+   "electronic",
+   "house"
+  ],
+  "vote": -1
+ },
+ "bc:678047812": {
+  "at": "2026-12-13T16:09:30.585Z",
+  "label": "Nao",
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "r&b/soul",
+   "rnb",
+   "soul",
+   "indie"
+  ],
+  "vote": 1
+ },
+ "bc:699609804": {
+  "at": "2026-12-13T15:38:37.421Z",
+  "label": "Tir Na Nog Production",
+  "section": "metal",
+  "tags": [
+   "black metal",
+   "metal",
+   "raw black metal",
+   "dungeon synth"
+  ],
+  "vote": -1
+ },
+ "bc:735891053": {
+  "at": "2026-12-13T15:37:52.637Z",
+  "label": null,
+  "section": "hip-hop/rap",
+  "tags": [
+   "hip-hop/rap",
+   "conscious rap",
+   "hip-hop",
+   "rap",
+   "grime"
+  ],
+  "vote": -1
+ },
  "bc:743107798": {
   "at": "2026-12-13T14:28:00.859Z",
   "label": "Jazzman Records",
@@ -979,6 +3913,47 @@
   ],
   "vote": -1
  },
+ "bc:749422867": {
+  "at": "2026-12-13T15:53:59.244Z",
+  "label": "Lovellious",
+  "section": "on the radio",
+  "tags": [
+   "2-step",
+   "breaks",
+   "electronic",
+   "jungle",
+   "soulful",
+   "united kingdom"
+  ],
+  "vote": -1
+ },
+ "bc:765177481": {
+  "at": "2026-12-13T15:24:22.520Z",
+  "label": "Neptune Discs",
+  "section": "house & disco",
+  "tags": [
+   "deep house",
+   "electronic",
+   "dub techno"
+  ],
+  "vote": -1
+ },
+ "bc:771484911": {
+  "at": "2026-12-13T15:31:22.290Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "christmas album",
+   "christmas ballads",
+   "christmas music",
+   "christmas pop",
+   "holiday music",
+   "ktalindj",
+   "latin christmas"
+  ],
+  "vote": -1
+ },
  "bc:794463062": {
   "at": "2026-12-13T15:12:17.620Z",
   "label": "NOOX",
@@ -991,6 +3966,49 @@
    "jazz"
   ],
   "vote": 1
+ },
+ "bc:818230182": {
+  "at": "2026-12-13T15:32:14.427Z",
+  "label": "Network Records",
+  "section": "electronic",
+  "tags": [
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "bc:821543605": {
+  "at": "2026-12-13T15:58:57.230Z",
+  "label": "BBE",
+  "section": "on the radio",
+  "tags": [],
+  "vote": -1
+ },
+ "bc:829376135": {
+  "at": "2026-12-13T15:45:35.923Z",
+  "label": "Metalheadz",
+  "section": "other",
+  "tags": [
+   "casanova",
+   "drum and bass",
+   "heist",
+   "metalheadz",
+   "d'n'b",
+   "dnb",
+   "drum & bass"
+  ],
+  "vote": -1
+ },
+ "bc:839674268": {
+  "at": "2026-12-13T15:38:07.699Z",
+  "label": null,
+  "section": "jazz",
+  "tags": [
+   "jazz",
+   "free-jazz",
+   "modern-jazz",
+   "nu jazz"
+  ],
+  "vote": -1
  },
  "bc:846685149": {
   "at": "2026-12-13T15:05:14.063Z",
@@ -1006,6 +4024,22 @@
   ],
   "vote": -1
  },
+ "bc:859171901": {
+  "at": "2026-12-13T15:34:55.778Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk",
+   "muncie girls",
+   "charity song",
+   "indie",
+   "indie folk",
+   "parkinsons awareness",
+   "part two",
+   "singer-songwriter"
+  ],
+  "vote": -1
+ },
  "bc:863518853": {
   "at": "2026-12-13T15:08:57.433Z",
   "label": "InformSpecMusic",
@@ -1017,6 +4051,38 @@
    "drone",
    "jazz",
    "progressive"
+  ],
+  "vote": -1
+ },
+ "bc:864868674": {
+  "at": "2026-12-13T15:31:59.825Z",
+  "label": null,
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "bass",
+   "dubstep",
+   "house",
+   "jungle",
+   "techno",
+   "ukbass"
+  ],
+  "vote": 1
+ },
+ "bc:954887190": {
+  "at": "2026-12-13T16:03:18.032Z",
+  "label": "Baalti",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "leftfield bass",
+   "bass",
+   "competition sound",
+   "deconstructed club",
+   "dek bass",
+   "dub",
+   "dubstep"
   ],
   "vote": -1
  },
@@ -1178,6 +4244,92 @@
   ],
   "vote": -1
  },
+ "dg:39156168": {
+  "at": "2026-12-13T15:41:14.551Z",
+  "label": "Westway Music",
+  "section": "pop",
+  "tags": [
+   "vocal",
+   "pop",
+   "stage & screen"
+  ],
+  "vote": -1
+ },
+ "dg:39168633": {
+  "at": "2026-12-13T15:49:47.562Z",
+  "label": "Trule",
+  "section": "ambient & downtempo",
+  "tags": [
+   "tribal",
+   "avant-garde jazz",
+   "idm",
+   "experimental",
+   "dub techno",
+   "electroacoustic",
+   "electronic",
+   "jazz"
+  ],
+  "vote": -1
+ },
+ "dg:39171537": {
+  "at": "2026-12-13T15:42:47.919Z",
+  "label": "Athens Of The North",
+  "section": "r&b/soul",
+  "tags": [
+   "soul",
+   "funk / soul"
+  ],
+  "vote": -1
+ },
+ "dg:39179592": {
+  "at": "2026-12-13T15:34:33.616Z",
+  "label": null,
+  "section": "folk",
+  "tags": [
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39184497": {
+  "at": "2026-12-13T15:34:26.663Z",
+  "label": "Alok Verma Productions",
+  "section": "folk",
+  "tags": [
+   "spirituals",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39184536": {
+  "at": "2026-12-13T15:34:30.721Z",
+  "label": "Alok Verma Productions",
+  "section": "folk",
+  "tags": [
+   "spirituals",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39184563": {
+  "at": "2026-12-13T15:34:27.712Z",
+  "label": "Alok Verma Productions",
+  "section": "folk",
+  "tags": [
+   "spirituals",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39184578": {
+  "at": "2026-12-13T15:34:28.600Z",
+  "label": "Alok Verma Productions",
+  "section": "folk",
+  "tags": [
+   "spirituals",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
  "dg:39193569": {
   "at": "2026-12-13T14:32:02.239Z",
   "label": "Ariwa",
@@ -1190,6 +4342,30 @@
   ],
   "vote": 1
  },
+ "dg:39198114": {
+  "at": "2026-12-13T15:22:13.279Z",
+  "label": "Pure Life Records",
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39199029": {
+  "at": "2026-12-13T15:49:59.354Z",
+  "label": "Utopian Mechanics",
+  "section": "ambient & downtempo",
+  "tags": [
+   "idm",
+   "abstract",
+   "ambient",
+   "leftfield",
+   "techno",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39203025": {
   "at": "2026-12-13T14:31:15.532Z",
   "label": "Expansion",
@@ -1197,6 +4373,19 @@
   "tags": [
    "soul",
    "funk / soul"
+  ],
+  "vote": -1
+ },
+ "dg:39212850": {
+  "at": "2026-12-13T15:49:52.992Z",
+  "label": "Dangervisit",
+  "section": "ambient & downtempo",
+  "tags": [
+   "trip hop",
+   "alternative rock",
+   "prog rock",
+   "electronic",
+   "rock"
   ],
   "vote": -1
  },
@@ -1218,6 +4407,87 @@
   "tags": [
    "dubstep",
    "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39214650": {
+  "at": "2026-12-13T15:40:50.752Z",
+  "label": "Energise Records",
+  "section": "pop",
+  "tags": [
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39215043": {
+  "at": "2026-12-13T15:40:58.469Z",
+  "label": "Skep Wax",
+  "section": "pop",
+  "tags": [
+   "indie pop",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39216264": {
+  "at": "2026-12-13T15:34:31.693Z",
+  "label": "Beans On Toast Music",
+  "section": "folk",
+  "tags": [
+   "folk",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39217173": {
+  "at": "2026-12-13T15:40:23.384Z",
+  "label": "BMG",
+  "section": "pop",
+  "tags": [
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39220842": {
+  "at": "2026-12-13T15:41:46.866Z",
+  "label": "Splash Blue",
+  "section": "r&b/soul",
+  "tags": [
+   "contemporary r&b",
+   "soul",
+   "funk / soul"
+  ],
+  "vote": -1
+ },
+ "dg:39223266": {
+  "at": "2026-12-13T15:40:08.560Z",
+  "label": "Hollywood Records",
+  "section": "pop",
+  "tags": [
+   "bubblegum",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39223269": {
+  "at": "2026-12-13T15:40:42.946Z",
+  "label": "Fascination Street Records",
+  "section": "pop",
+  "tags": [
+   "alt-pop",
+   "indie pop",
+   "pop",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39224766": {
+  "at": "2026-12-13T15:40:36.007Z",
+  "label": "So Young Records",
+  "section": "pop",
+  "tags": [
+   "alt-pop",
+   "pop"
   ],
   "vote": -1
  },
