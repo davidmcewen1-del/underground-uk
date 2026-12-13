@@ -17,7 +17,7 @@ on:
         type: boolean
         default: false
       crate_only:
-        description: "Only dig crates (add the crate labels' latest releases and new reissues to this week)"
+        description: "Only dig (add crate labels' latest releases, reissues and radio plays to this week)"
         type: boolean
         default: false
 

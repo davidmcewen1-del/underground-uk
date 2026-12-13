@@ -35,9 +35,12 @@ def label_link(rel, prefix):
 
 
 CRATE = "crate digging"
+RADIO = "on the radio"
 
 
 def _genre(rel):
+    if rel.get("radio"):
+        return RADIO
     if rel.get("crate"):
         return CRATE
     tag_genre = next((t for t in rel.get("tags") or [] if t in BANDCAMP_GENRES), None)
@@ -53,7 +56,8 @@ def _sections(releases, prefix=""):
     groups = {}
     for rel in releases:
         groups.setdefault(_genre(rel), []).append(rel)
-    names = sorted(groups, key=lambda g: (g != CRATE, g == "other", g))  # Crate digging first, "other" last
+    first = {RADIO: 0, CRATE: 1}  # On the radio, then Crate digging, then genres A-Z, "other" last
+    names = sorted(groups, key=lambda g: (first.get(g, 2), g == "other", g))
     jump = "".join(f'<a class="chip" href="#g-{_slug(g)}" data-target="g-{_slug(g)}">{escape(g)} '
                    f'<span class="n">{len(groups[g])}</span></a>' for g in names)
     sections = "".join(
@@ -88,6 +92,8 @@ def _card(rel, prefix=""):
     pick = {"random": '<span class="badge">Random pick</span>',
             "for-you": '<span class="badge fy">For you</span>',
             "followed": '<span class="badge fl">Following</span>'}.get(rel.get("pick"), "")
+    if rel.get("radio"):
+        pick = f'<span class="badge fy">Played by {escape(" & ".join(rel["radio"]))}</span>'
     player = _player_ref(rel)
     play = (f'<button type="button" class="btn play" data-player="{escape(player)}" '
             f'aria-label="Play {escape(rel["title"])}">▶ Play</button>') if player else ""
@@ -180,7 +186,7 @@ KINDS = {"labels": "Labels", "self-released": "Self-released"}
 
 
 def is_label_release(rel):
-    return bool(rel.get("label"))
+    return bool(rel.get("label")) or bool(rel.get("radio"))  # radio plays all go on the main page
 
 
 def split_releases(releases):

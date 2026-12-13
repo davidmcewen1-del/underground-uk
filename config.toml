@@ -25,7 +25,15 @@ max_discogs_checks_per_run = 200
 #   "https://youngechorecords.bandcamp.com",
 #   "https://www.discogs.com/label/12345-Some-Label",
 # ]
-follow = []
+follow = [
+  "https://brownswoodrecordings.bandcamp.com",   # Brownswood (Gilles Peterson's label)
+  "https://futurebounce.bandcamp.com",           # Future Bounce (Jamz Supernova's label)
+  "https://wearerhythmsection.bandcamp.com",     # Rhythm Section International
+  "https://touching-bass.bandcamp.com",          # Touching Bass
+  "https://22amusic.bandcamp.com",               # 22a
+  "https://jazzrefreshed.bandcamp.com",          # jazz re:freshed
+  "https://onthecornerrecords.bandcamp.com",     # On the Corner
+]
 always_exclude = []           # label names to always skip, e.g. ["Some Label"]
 never_exclude = []            # label names never to treat as major
 
@@ -82,10 +90,26 @@ labels = [
   "https://bbemusic.bandcamp.com",          # BBE, London
   "https://mrbongo.bandcamp.com",           # Mr Bongo, Brighton
   "https://jazzmanrecords.bandcamp.com",    # Jazzman Records
+  "https://strut.bandcamp.com",             # Strut, London
 ]
+country = ""                  # "" = reissues from anywhere in the world; "UK" = UK only
 # (Soul Jazz Records' Bandcamp page is empty; their reissues can still come in through Discogs.)
 latest_per_label = 6          # the "dig crates" button adds up to this many of each label's latest releases
 max_reissue_lookups = 120     # the "dig crates" button reads up to this many Discogs reissues
+
+[radio]
+# "On the radio": tracks these BBC shows played in the past week, where they're on Bandcamp.
+# brand = the show's id in its BBC Sounds address (bbc.co.uk/sounds/brand/<id>).
+days = 8
+max_minutes = 20              # time limit for looking the tracks up on Bandcamp
+delay_seconds = 1.0
+shows = [
+  { name = "Gilles Peterson",      brand = "b01fm4ss" },   # 6 Music
+  { name = "Jamz Supernova",       brand = "m000txn4" },   # 6 Music
+  { name = "Craig Charles",        brand = "b0072ky7" },   # 6 Music Funk and Soul Show
+  { name = "Don Letts",            brand = "b0072pzt" },   # 6 Music Culture Clash Radio
+  { name = "Benji B",              brand = "b00v4tv3" },   # Radio 1
+]
 
 [discogs]
 delay_seconds = 1.1           # Discogs allows 60 requests a minute

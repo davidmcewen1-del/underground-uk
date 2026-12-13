@@ -112,12 +112,15 @@ class Discogs:
         return found, top_id
 
     def search_crate(self, year, limit, skip_keys):
-        """This year's UK reissues in the crate-digging styles, newest additions first."""
+        """This year's reissues in the crate-digging styles, newest additions first. Worldwide,
+        unless crate_country is set (e.g. "UK")."""
         found, lookups = [], 0
         for fmt in ("Reissue", None):  # filter by format if Discogs allows it, else check each result
             for page in range(1, 6):
-                params = dict(type="release", country="UK", year=year, per_page=100, page=page,
+                params = dict(type="release", year=year, per_page=100, page=page,
                               sort="date_added", sort_order="desc")
+                if self.cfg.get("crate_country"):
+                    params["country"] = self.cfg["crate_country"]
                 if fmt:
                     params["format"] = fmt
                 data = self._get("/database/search", **params)
@@ -169,7 +172,7 @@ class Discogs:
             "label": None if self_rel else clean_name(label.get("name")),
             "discogs_label_id": None if self_rel else label.get("id"),
             "self_released": self_rel,
-            "city": "UK",
+            "city": "UK" if d.get("country") in (None, "", "UK") else d["country"],  # reissues can be from anywhere
             "genre": genre_name((d.get("genres") or [None])[0]),
             "tags": [t.lower() for t in (d.get("styles") or []) + (d.get("genres") or [])][:8],
             "artwork": primary.get("uri150") or primary.get("uri"),

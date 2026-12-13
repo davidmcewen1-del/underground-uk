@@ -10,6 +10,7 @@ from datetime import date, datetime, timedelta, timezone
 from . import majors, render, votes
 from .bandcamp import Bandcamp, label_key, site_root
 from .discogs import Discogs, chain_is_major, uk_city
+from .radio import Radio
 from .spotify import Spotify, SpotifyBlocked
 from .util import DATA, ROOT, load_json, log, norm, save_json
 
@@ -378,7 +379,7 @@ class Run:
             self.reopen_week(digests.get(self.week, []))
         self.from_bandcamp(bc)
         token = os.environ.get("DISCOGS_TOKEN")
-        dg = Discogs(dict(cfg["discogs"], crate_styles=cfg.get("crate", {}).get("styles", [])), token) if token else None
+        dg = Discogs(self.discogs_cfg(), token) if token else None
         if dg:
             self.from_discogs(dg)
             # Classify every Discogs label behind a candidate (majors out) and fill in its city.
@@ -428,6 +429,8 @@ class Run:
         order = {"followed": 0, "for-you": 1}
         releases.sort(key=lambda r: (order.get(r["pick"], 2), r.get("genre") or "", r["artist"].lower()))
 
+        seen = self.seen(releases)
+        releases.extend(self.crate_reissues(dg, seen) + self.from_radio(bc, seen))
         self.mark_crate(releases)
         self.match_on_bandcamp(bc, releases)
         playlists = self.spotify(releases)
@@ -483,6 +486,154 @@ class Run:
         self.note(f"Bandcamp search: {found} of {discogs} Discogs releases found on Bandcamp ({searched} new searches)")
         if left:
             self.note(f"Bandcamp search: {left} still to look up; the next run carries on")
+
+    # --- Crate digging and radio -----------------------------------------
+    def discogs_cfg(self):
+        crate = self.cfg.get("crate", {})
+        return dict(self.cfg["discogs"], crate_styles=crate.get("styles", []), crate_country=crate.get("country", ""))
+
+    def seen(self, releases):
+        """Keys and signatures already in this digest or shown before, so nothing repeats."""
+        keys = {r["key"] for r in releases} | set(self.shown)
+        return keys | {signature(r) for r in releases}
+
+    def _take(self, rel, seen):
+        if rel["key"] in seen or signature(rel) in seen:
+            return False
+        seen.add(rel["key"])
+        seen.add(signature(rel))
+        return True
+
+    def dig_crate_labels(self, bc, seen):
+        """Up to N latest releases (already out) from each crate label, and from each followed
+        label in config.toml not read yet. For the dig button; the weekly run picks up their
+        new releases as followed labels."""
+        per_label = self.cfg.get("crate", {}).get("latest_per_label", 6)
+        crate_urls = self.crate_labels()
+        unread = [u for u in self.cfg["labels"].get("follow", [])
+                  if (self.labels.get(label_key(site_root(u))) or {}).get("known") is None]
+        new = []
+        for raw in crate_urls + unread:
+            in_crate = raw in crate_urls
+            url = site_root(raw)
+            key = label_key(url)
+            entry = self.labels.get(key, {})
+            try:
+                page = bc.label_music(url)
+            except Exception as exc:
+                log.warning("Crate label %s failed: %s", url, exc)
+                continue
+            if entry:
+                self.keep_profile(key, page["profile"], page["catalogue"])
+                if page["name"]:
+                    entry["name"] = page["name"]
+                    entry.pop("name_from_url", None)
+            name = page["name"] or entry.get("name") or key[3:]
+            added = 0
+            for u in page["urls"][:per_label * 2]:
+                if added >= per_label:
+                    break
+                try:
+                    rel = bc.release_from_page(u, name, url)
+                except Exception as exc:
+                    log.warning("Bandcamp page %s failed: %s", u, exc)
+                    continue
+                if not rel or (rel["release_date"] > self.today and not self.cfg["digest"]["include_preorders"]):
+                    continue
+                if not self._take(rel, seen):
+                    continue
+                rel.update(label_key=key, pick="followed", crate=in_crate)
+                new.append(rel)
+                added += 1
+            if entry:  # Friday's run then only looks for releases newer than these
+                entry["known"] = sorted(set(page["urls"]) | set(entry.get("known") or []))
+                entry["last_checked"] = self.today
+            self.note(f"{'Crate label' if in_crate else 'Followed label'} {name}: {added} releases")
+        return new
+
+    def crate_reissues(self, dg, seen):
+        """This year's reissues in the crate styles from Discogs (worldwide unless [crate] country
+        is set), majors left out."""
+        if not dg:
+            self.note("Crate reissues skipped: DISCOGS_TOKEN not set")
+            return []
+        try:
+            found = dg.search_crate(date.today().year, self.cfg.get("crate", {}).get("max_reissue_lookups", 120),
+                                    set(seen))
+        except Exception as exc:
+            log.warning("Discogs crate search failed: %s", exc)
+            self.note(f"Crate reissues: Discogs search failed ({exc})")
+            return []
+        new = []
+        for rel in found:
+            self.track_label(rel)
+            entry = self.labels.get(rel.get("label_key") or "") if rel.get("discogs_label_id") else None
+            if entry:
+                try:
+                    self.classify_discogs_label(dg, entry)
+                except Exception as exc:
+                    log.warning("Discogs label %s failed: %s", entry["name"], exc)
+            if self.excluded(rel) or not self._take(rel, seen):
+                continue
+            rel["pick"] = "crate"
+            new.append(rel)
+        self.note(f"Crate reissues: {len(found)} found on Discogs, {len(new)} kept (majors left out)")
+        return new
+
+    def from_radio(self, bc, seen):
+        """Tracks the chosen radio shows played in the past week, where they're on Bandcamp
+        (so they play in full in the site's own player)."""
+        rc = self.cfg.get("radio", {})
+        shows = rc.get("shows", [])
+        if not shows:
+            return []
+        radio = Radio(rc)
+        played = {}  # signature -> [artist, title, [shows]]
+        for show in shows:
+            try:
+                tracks = radio.recent_tracks(show, rc.get("days", 8))
+            except Exception as exc:
+                log.warning("Radio show %s failed: %s", show["name"], exc)
+                self.note(f"Radio: {show['name']} failed ({exc})")
+                continue
+            for artist, title in tracks:
+                sig = signature({"artist": artist, "title": title})
+                item = played.setdefault(sig, [artist, title, []])
+                if show["name"] not in item[2]:
+                    item[2].append(show["name"])
+            self.note(f"Radio: {show['name']} played {len(tracks)} tracks")
+        retry_misses_before = (date.today() - timedelta(days=14)).isoformat()
+        stop_at = time.monotonic() + 60 * rc.get("max_minutes", 20)
+        new, searched = [], 0
+        for sig, (artist, title, names) in played.items():
+            if sig in seen:
+                continue
+            hit = self.bandcamp_cache.get("radio:" + sig)
+            if not hit or (not hit.get("url") and hit.get("checked", "") < retry_misses_before):
+                if time.monotonic() > stop_at:
+                    break
+                try:
+                    found = bc.search_release(artist, title)
+                except Exception as exc:
+                    log.warning("Bandcamp search failed for %s: %s", title, exc)
+                    continue
+                searched += 1
+                hit = dict(found or {}, checked=self.today)
+                self.bandcamp_cache["radio:" + sig] = hit
+            if not hit.get("url"):
+                continue
+            try:
+                rel = bc.release_from_page(hit["url"])
+            except Exception as exc:
+                log.warning("Bandcamp page %s failed: %s", hit["url"], exc)
+                continue
+            if not rel or not self._take(rel, seen):
+                continue
+            seen.add(sig)
+            rel.update(radio=names, pick="radio")
+            new.append(rel)
+        self.note(f"Radio: {len(played)} different tracks, {len(new)} found on Bandcamp ({searched} new searches)")
+        return new
 
     def previous_playlists(self):
         return load_json(f"digests/{self.week}.json", {}).get("playlists", {}) if self.redo else {}
@@ -665,8 +816,8 @@ def playlists_only(cfg):
 
 
 def crate_only(cfg):
-    """Add a Crate digging section to the latest digest now: the crate labels' latest releases
-    and this year's UK reissues in the crate styles. Gathers nothing else."""
+    """The "dig" button: add to the latest digest now the crate labels' latest releases, new
+    reissues in the crate styles and what the radio shows played. Gathers nothing else."""
     digests = load_digests()
     if not digests:
         log.info("No digest yet")
@@ -682,80 +833,11 @@ def crate_only(cfg):
     run.load_follows()
     run.featured = run.featured_labels()
     releases = saved["releases"]
-    have = {r["key"] for r in releases} | {k for k in run.shown if not k.startswith("sig:")}
-    sigs = {signature(r) for r in releases} | {k for k in run.shown if k.startswith("sig:")}
-    new = []
-
+    seen = run.seen(releases)
     bc = Bandcamp(cfg["bandcamp"])
-    per_label = cfg.get("crate", {}).get("latest_per_label", 6)
-    for raw in run.crate_labels():
-        url = site_root(raw)
-        key = label_key(url)
-        entry = run.labels.get(key, {})
-        try:
-            page = bc.label_music(url)
-        except Exception as exc:
-            log.warning("Crate label %s failed: %s", url, exc)
-            continue
-        if entry:
-            run.keep_profile(key, page["profile"], page["catalogue"])
-            if page["name"]:
-                entry["name"] = page["name"]
-                entry.pop("name_from_url", None)
-        name = page["name"] or entry.get("name") or key[3:]
-        added = 0
-        for u in page["urls"][:per_label * 2]:
-            if added >= per_label:
-                break
-            try:
-                rel = bc.release_from_page(u, name, url)
-            except Exception as exc:
-                log.warning("Bandcamp page %s failed: %s", u, exc)
-                continue
-            if not rel or rel["key"] in have or signature(rel) in sigs:
-                continue
-            if rel["release_date"] > run.today and not cfg["digest"]["include_preorders"]:
-                continue  # not out yet
-            rel.update(label_key=key, pick="followed", crate=True)
-            new.append(rel)
-            have.add(rel["key"])
-            sigs.add(signature(rel))
-            added += 1
-        if entry:  # Friday's run then only looks for releases newer than these
-            entry["known"] = sorted(set(page["urls"]) | set(entry.get("known") or []))
-            entry["last_checked"] = run.today
-        run.note(f"Crate label {name}: {added} releases")
-
     token = os.environ.get("DISCOGS_TOKEN")
-    if token:
-        dg = Discogs(dict(cfg["discogs"], crate_styles=cfg.get("crate", {}).get("styles", [])), token)
-        try:
-            found = dg.search_crate(date.today().year, cfg.get("crate", {}).get("max_reissue_lookups", 120), set(have))
-        except Exception as exc:
-            log.warning("Discogs crate search failed: %s", exc)
-            found = []
-        kept = 0
-        for rel in found:
-            if rel["key"] in have or signature(rel) in sigs:
-                continue
-            run.track_label(rel)
-            entry = run.labels.get(rel.get("label_key") or "") if rel.get("discogs_label_id") else None
-            if entry:
-                try:
-                    run.classify_discogs_label(dg, entry)
-                except Exception as exc:
-                    log.warning("Discogs label %s failed: %s", entry["name"], exc)
-            if run.excluded(rel):
-                continue
-            rel["pick"] = "crate"
-            new.append(rel)
-            have.add(rel["key"])
-            sigs.add(signature(rel))
-            kept += 1
-        run.note(f"Discogs reissues in crate styles: {len(found)} found, {kept} kept (majors left out)")
-    else:
-        run.note("Discogs skipped: DISCOGS_TOKEN not set")
-
+    dg = Discogs(run.discogs_cfg(), token) if token else None
+    new = run.dig_crate_labels(bc, seen) + run.crate_reissues(dg, seen) + run.from_radio(bc, seen)
     run.match_on_bandcamp(bc, new)
     clean = [{k: v for k, v in r.items() if k not in ("enriched", "upcoming", "added")} for r in new]
     releases.extend(clean)
@@ -774,7 +856,7 @@ def crate_only(cfg):
     save_json("bandcamp_cache.json", run.bandcamp_cache)
     save_json("state.json", run.state)
     render.write_site(cfg, week, saved["label"], releases, playlists, digests, run.saved, run.all_votes)
-    run.note(f"Crate digging: added {len(clean)} releases to {week}")
+    run.note(f"Dig: added {len(clean)} releases to {week}")
     run.summary()
 
 
@@ -784,7 +866,7 @@ def main():
     parser.add_argument("--playlists", action="store_true",
                         help="only look up the latest digest on Spotify and make its playlists")
     parser.add_argument("--crate", action="store_true",
-                        help="only fill the latest digest's Crate digging section (crate labels and reissues)")
+                        help="only dig: add crate labels' latest releases, reissues and radio plays to the latest digest")
     parser.add_argument("--dry-run", action="store_true", help="build the page but save no state and make no playlist")
     parser.add_argument("--cities", type=int, help="only use the first N cities (for quick tests)")
     parser.add_argument("--size", type=int, help="override digest size")
