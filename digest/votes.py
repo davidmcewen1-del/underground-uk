@@ -17,12 +17,15 @@ def sync(worker_url, vote_key, digests):
     except Exception as exc:
         log.warning("Votes: could not reach the Worker (%s), using saved votes", exc)
         return votes
+    from .render import _genre  # the page section, e.g. "garage & bass"
     meta = {r["key"]: r for releases in digests.values() for r in releases}
     for key, v in remote.items():
         rel = meta.get(key, {})
+        old = votes.get(key) or {}
         votes[key] = {"vote": v["vote"], "at": v.get("at"),
-                      "label": rel.get("label") or (votes.get(key) or {}).get("label"),
-                      "tags": rel.get("tags") or (votes.get(key) or {}).get("tags", [])}
+                      "label": rel.get("label") or old.get("label"),
+                      "tags": rel.get("tags") or old.get("tags", []),
+                      "section": _genre(rel) if rel else old.get("section")}
     for key in [k for k in votes if k not in remote]:
         del votes[key]  # vote was cleared on the page
     save_json("votes.json", votes)
@@ -70,7 +73,7 @@ def preference_model(votes):
         labels, tags = (up_labels, up_tags) if v["vote"] > 0 else (down_labels, down_tags)
         if v.get("label"):
             labels[norm(v["label"])] += 1
-        for t in set(norm(t) for t in v.get("tags") or []):
+        for t in set(norm(t) for t in (v.get("tags") or []) + [v.get("section") or ""] if t):
             tags[t] += 1
     return (_weigh(up_labels, down_labels, LABEL_DISLIKES_TO_COUNT),
             _weigh(up_tags, down_tags, STYLE_DISLIKES_TO_COUNT))

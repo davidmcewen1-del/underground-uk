@@ -391,6 +391,19 @@ def saved_page(cfg, saved, suggestions=()):
     return _page("My labels", body, "", cfg["votes"]["worker_url"])
 
 
+def styles_table(all_votes):
+    """Every style tag on the records you've voted on, with how often you liked and disliked it."""
+    up, down = Counter(), Counter()
+    for v in all_votes.values():
+        for t in set(t.lower() for t in v.get("tags") or []):
+            (up if v.get("vote", 0) > 0 else down)[t] += 1
+    names = sorted(set(up) | set(down), key=lambda n: (-(up[n] - down[n]), -up[n], n))[:40]
+    rows = "".join(f"<tr><td>{escape(n)}</td><td>👍 {up[n]}</td><td>👎 {down[n]}</td></tr>" for n in names) \
+        or '<tr><td colspan="3" class="none">No votes yet.</td></tr>'
+    return (f'<section><h2>Styles</h2><p class="sub">Every style on the records you\'ve voted on. '
+            f'A 👎 only counts against a style after 5 with no 👍.</p><table class="taste">{rows}</table></section>')
+
+
 def taste_page(cfg, all_votes, saved, digests):
     """What your votes say: most liked genres, labels and cities, and totals."""
     meta = {r["key"]: r for week in digests.values() for r in week}
@@ -415,6 +428,7 @@ Updated every Friday.</p></div>
 <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="saved.html">My labels</a></nav></header>
 <main class="archive taste-page">
 {table("Genres", lambda r: None if _genre(r) == "other" else _genre(r))}
+{styles_table(all_votes)}
 {table("Labels", lambda r: clean_name(r.get("label")) or None)}
 {table("Cities", lambda r: (r.get("city") or "").split(",")[0] if r.get("city") not in (None, "", "UK") else None)}
 </main>"""

@@ -174,7 +174,7 @@ class Discogs:
             "self_released": self_rel,
             "city": "UK" if d.get("country") in (None, "", "UK") else d["country"],  # reissues can be from anywhere
             "genre": genre_name((d.get("genres") or [None])[0]),
-            "tags": [t.lower() for t in (d.get("styles") or []) + (d.get("genres") or [])][:8],
+            "tags": [t.lower() for t in (d.get("styles") or []) + (d.get("genres") or [])][:15],
             "artwork": primary.get("uri150") or primary.get("uri"),
             "release_date": d.get("released") or str(d.get("year", "")),
             "added": (d.get("date_added") or "")[:10],

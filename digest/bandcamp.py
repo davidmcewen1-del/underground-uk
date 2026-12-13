@@ -262,7 +262,7 @@ class Bandcamp:
             "self_released": False,
             "city": d["city"] or "UK",
             "genre": genre,
-            "tags": tags[:8],
+            "tags": tags[:15],
             "artwork": d["artwork"],
             "release_date": d["release_date"],
             "bandcamp_url": url,
@@ -283,7 +283,7 @@ class Bandcamp:
         if d:
             place = norm((rel["city"] or "").split(",")[0])
             tags = rel["tags"] + [t for t in d["tags"] if t not in rel["tags"] and norm(t) != place]
-            rel["tags"] = tags[:8]
+            rel["tags"] = tags[:15]
             if rel["self_released"] and d["record_label"] and norm(d["record_label"]) != norm(rel["artist"]):
                 rel["label"] = d["record_label"]
                 rel["self_released"] = False
