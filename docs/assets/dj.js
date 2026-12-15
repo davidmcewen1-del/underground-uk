@@ -3,7 +3,8 @@
 // processing), is downloaded whole (for the waveform and instant seeking), and plays through
 // Web Audio: trim (auto gain x GAIN) -> 3-band EQ -> filter -> echo -> channel fader ->
 // crossfader -> master (-> recorder).
-// The beat grid (BPM and first-beat offset) comes from the hourly analysis of the crate.
+// Beats come from beats.js, run here on the whole track when it loads (the hourly analysis's
+// tempo is its starting point); grid fixes are kept per track on this device.
 (function () {
   "use strict";
   const root = document.querySelector("main.dj");
@@ -131,6 +132,16 @@
         <button type="button" class="btn jump" data-beats="-8">−8</button>
         <button type="button" class="btn jump" data-beats="8">+8</button>
       </div>
+      <div class="d-loops d-grid">
+        <span class="row-label">GRID</span>
+        <button type="button" class="btn grid-fix" data-fix="half" aria-label="Halve the tempo">÷2</button>
+        <button type="button" class="btn grid-fix" data-fix="double" aria-label="Double the tempo">×2</button>
+        <button type="button" class="btn grid-fix" data-fix="early" aria-label="Move the grid earlier">◀</button>
+        <button type="button" class="btn grid-fix" data-fix="late" aria-label="Move the grid later">▶</button>
+        <button type="button" class="btn grid-fix" data-fix="bar" aria-label="Make the nearest beat bar 1">BAR 1</button>
+        <button type="button" class="btn grid-fix" data-fix="reset" aria-label="Back to the analysed grid">↺</button>
+        <span class="d-gridinfo"></span>
+      </div>
       <label class="d-tempo">TEMPO <input type="range" min="-8" max="8" step="0.02" value="0" aria-label="Tempo">
         <button type="button" class="d-pct" aria-label="Tempo: tap to reset">0.00%</button></label>`;
     const $ = (s) => box.querySelector(s);
@@ -140,17 +151,58 @@
     media.webkitPreservesPitch = true;
     let id = null, bpm = 0, grid = null, camelot = "", peaks = null, overview = null, cue = 0, nudge = 0, url = null;
     let autoGain = 1, hot = [null, null, null, null], loop = null;
+    // Beats: from the browser's own beat tracking of the whole track (or, until that's done,
+    // a straight grid from the hourly analysis), with any grid fixes for this track applied.
+    let baseBeats = null, baseBar0 = 0, beats = null, bar0 = 0, gridKind = "";
+    let fix = { mult: 1, shift: 0, bar: null };
+    // Sync: locked to the other deck, with small tempo corrections to hold the beats together.
+    let locked = false, syncRate = 1, corr = 0, errAvg = 0, bias = 0, bend = 0, lastFollow = 0;
     const nodes = {};
     let meterBuf = null;
     const tempo = $(".d-tempo input");
-    const period = () => (bpm ? 60 / bpm : 0);              // one beat, in track time
-    const hasGrid = () => bpm && grid !== null && grid !== undefined;
-    const phaseAt = (t) => (hasGrid() ? (t - grid) / period() : 0);  // beats since the grid's first beat
-    const snap = (t, how) => {                              // the beat nearest t (or the one before)
-      if (!hasGrid()) return t;
-      const b = (how === "floor" ? Math.floor : Math.round)(phaseAt(t) + 1e-6);
-      return Math.max(0, grid + b * period());
-    };
+    const hasGrid = () => Boolean(beats && beats.length > 8);
+    function idxAt(t) {                                     // beats since the first beat (fractional)
+      const b = beats, n = b.length;
+      if (t <= b[0]) return (t - b[0]) / (b[1] - b[0]);
+      if (t >= b[n - 1]) return n - 1 + (t - b[n - 1]) / (b[n - 1] - b[n - 2]);
+      let lo = 0, hi = n - 1;
+      while (hi - lo > 1) { const m = (lo + hi) >> 1; if (b[m] <= t) lo = m; else hi = m; }
+      return lo + (t - b[lo]) / (b[lo + 1] - b[lo]);
+    }
+    function timeAt(i) {                                    // the time of beat i (fractional)
+      const b = beats, n = b.length;
+      if (i <= 0) return b[0] + i * (b[1] - b[0]);
+      if (i >= n - 1) return b[n - 1] + (i - (n - 1)) * (b[n - 1] - b[n - 2]);
+      const k = Math.floor(i);
+      return b[k] + (i - k) * (b[k + 1] - b[k]);
+    }
+    const phaseAt = (t) => (hasGrid() ? idxAt(t) : 0);
+    function period(t) {                                    // the local beat length, in track time
+      if (!hasGrid()) return bpm ? 60 / bpm : 0;
+      const k = Math.max(0, Math.min(beats.length - 2, Math.floor(idxAt(t === undefined ? media.currentTime || 0 : t))));
+      return beats[k + 1] - beats[k];
+    }
+    const localBpm = (t) => { const p = period(t); return p ? 60 / p : bpm; };
+    const snap = (t, how) => (hasGrid() ? Math.max(0, timeAt((how === "floor" ? Math.floor : Math.round)(idxAt(t) + 1e-6))) : t);
+
+    function buildBeats() {
+      if (!baseBeats) { beats = null; return; }
+      let b = Array.from(baseBeats);
+      if (fix.mult === 2) { const out = []; b.forEach((x, i) => { out.push(x); if (i < b.length - 1) out.push((x + b[i + 1]) / 2); }); b = out; }
+      if (fix.mult === 0.5) b = b.filter((_, i) => (i - baseBar0) % 2 === 0);
+      if (fix.shift) b = b.map((x) => x + fix.shift);
+      beats = Float64Array.from(b);
+      const fromAnalysis = fix.mult === 2 ? baseBar0 * 2 : fix.mult === 0.5 ? Math.floor(baseBar0 / 2) : baseBar0;
+      bar0 = fix.bar === null ? fromAnalysis : fix.bar;
+      const g = $(".d-gridinfo");
+      if (g) g.textContent = gridKind + (fix.mult !== 1 || fix.shift || fix.bar !== null ? " · fixed" : "");
+      paintBpm();
+    }
+    function straightGrid(anchor, b, until) {               // from the hourly analysis, until our own is ready
+      const p = 60 / b, out = [];
+      for (let t = anchor; t < until; t += p) out.push(t);
+      return Float64Array.from(out);
+    }
 
     const d = {
       letter, media, nodes,
@@ -158,8 +210,10 @@
       playing: () => !media.paused,
       key: () => camelot,
       rate: () => 1 + Number(tempo.value) / 100,
-      bpmNow: () => (bpm ? bpm * d.rate() : 0),
+      bpmNow: () => (bpm ? localBpm() * d.rate() : 0),
       beatPhase: () => phaseAt(media.currentTime || 0),
+      locked: () => locked,
+      unlock() { if (locked) { locked = false; corr = 0; setRate(); paintSync(); } },
       hasGrid,
       level: () => (nodes.xf ? nodes.xf.gain.value * nodes.fader.gain.value : 0),
       wire() {
@@ -182,7 +236,7 @@
         nodes.fader.connect(nodes.meter); nodes.fader.connect(nodes.xf); nodes.xf.connect(master);
       },
       autoGain: () => autoGain,
-      echoTime: (beats) => (bpm ? (beats * period()) / d.rate() : 0.375 * beats),
+      echoTime: (n) => (period() ? (n * period()) / d.rate() : 0.375 * n),
       meterLevel() {
         if (!nodes.meter) return 0;
         nodes.meter.getFloatTimeDomainData(meterBuf);
@@ -196,6 +250,11 @@
         media.pause();
         id = newId; bpm = a.bpm || 0; grid = a.grid; camelot = a.camelot || ""; peaks = null; overview = null;
         cue = 0; loop = null; autoGain = 1;
+        d.unlock();
+        baseBeats = null; beats = null; baseBar0 = 0; gridKind = "";
+        try { fix = Object.assign({ mult: 1, shift: 0, bar: null }, JSON.parse(localStorage.getItem("dj-grid:" + newId) || "{}")); }
+        catch (e) { fix = { mult: 1, shift: 0, bar: null }; }
+        if (bpm && grid !== null && grid !== undefined) { baseBeats = straightGrid(grid, bpm, 1200); gridKind = "rough grid"; buildBeats(); }
         hot = JSON.parse(localStorage.getItem("dj-cues:" + newId) || "[null,null,null,null]");
         if (d.onLoad) d.onLoad();
         $(".d-title").textContent = t.title;
@@ -219,7 +278,21 @@
           const buf = await ctx.decodeAudioData(bytes.slice(0));
           if (id !== newId) return;
           analyse(buf);
-          $(".d-artist").textContent = t.artist + (hasGrid() ? "" : " · no beat grid yet (in the next hourly update)");
+          $(".d-artist").textContent = t.artist + " · finding the beats…";
+          await new Promise((r) => setTimeout(r, 30)); // let the page show that first
+          if (window.BeatTrack) {
+            const chans = [];
+            for (let c = 0; c < Math.min(2, buf.numberOfChannels); c++) chans.push(buf.getChannelData(c));
+            const found = window.BeatTrack.analyse(chans, buf.sampleRate, a.bpm || 0);
+            if (id !== newId) return;
+            if (found) {
+              baseBeats = found.beats; baseBar0 = found.bar0; bpm = found.bpm;
+              gridKind = found.kind === "straight" ? "steady grid" : "follows the playing";
+              buildBeats();
+              cue = Math.max(0, timeAt(Math.ceil(idxAt(0) - 1e-6))); // the first beat
+            }
+          }
+          $(".d-artist").textContent = t.artist + (hasGrid() ? "" : " · couldn't find a beat");
         } catch (e) {
           $(".d-artist").textContent = t.artist + " · couldn't load: " + e.message;
         }
@@ -227,21 +300,30 @@
       },
       draw,
       tick,
-      cueButton, playButton, hotCue, nudgeOn, nudgeOff,
+      cueButton, playButton, hotCue, nudgeOn, nudgeOff, follow,
     };
 
     function paintBpm() {
-      $(".d-bpm-n").textContent = bpm ? (bpm * d.rate()).toFixed(1) : "—";
+      $(".d-bpm-n").textContent = bpm ? (localBpm() * d.rate()).toFixed(1) : "—";
       $(".d-key").textContent = camelot;
       const pct = Number(tempo.value);
       $(".d-pct").textContent = (pct > 0 ? "+" : "") + pct.toFixed(2) + "%";
       if (d.onTempo) d.onTempo();
     }
     function setRate() {
-      media.playbackRate = d.rate() * (1 + nudge);
+      const r = locked ? syncRate * (1 + corr) : d.rate() * (1 + nudge + bend);
+      media.playbackRate = Math.max(0.5, Math.min(2, r));
       paintBpm();
     }
-    tempo.addEventListener("input", setRate);
+    function paintSync() {
+      const b = $(".d-sync");
+      b.classList.toggle("on", locked);
+      b.setAttribute("aria-pressed", String(locked));
+    }
+    tempo.addEventListener("input", () => {
+      if (locked) { locked = false; corr = 0; paintSync(); say("Deck " + letter + ": SYNC off (tempo moved by hand)."); }
+      setRate();
+    });
     $(".d-pct").addEventListener("click", () => { tempo.value = 0; setRate(); });
 
     // Peaks (150 a second) with a brightness value for colour, and auto gain from the loudness.
@@ -326,10 +408,9 @@
           z.fillRect(x, (H - h) / 2, 1, h);
         }
         if (hasGrid()) {
-          const p = period();
-          for (let b = Math.ceil((start - grid) / p); grid + b * p < start + span; b++) {
-            const x = ((grid + b * p - start) / span) * W;
-            const bar = ((b % 4) + 4) % 4 === 0;
+          for (let b = Math.ceil(idxAt(start)); timeAt(b) < start + span; b++) {
+            const x = ((timeAt(b) - start) / span) * W;
+            const bar = (((b - bar0) % 4) + 4) % 4 === 0;
             z.fillStyle = bar ? colour("--text") : muted;
             z.fillRect(x, 0, bar ? 2 : 1, bar ? 14 : 8);
             z.fillRect(x, H - (bar ? 14 : 8), bar ? 2 : 1, bar ? 14 : 8);
@@ -362,6 +443,36 @@
     // Loops: checked often, so the jump back is tight.
     function tick() {
       if (loop && !media.paused && media.currentTime >= loop.end) media.currentTime = loop.start + (media.currentTime - loop.end);
+      if (locked && performance.now() - lastFollow > 25) follow(false);
+    }
+
+    // Locked SYNC: follow the other deck's tempo, and nudge our own a touch faster or slower
+    // until the beats sit together (a big gap is closed with a jump instead).
+    function follow(snapNow) {
+      lastFollow = performance.now();
+      const other = decks.find((x) => x !== d);
+      if (!hasGrid() || !other.hasGrid()) return;
+      let target = other.bpmNow(), mine = localBpm(), k = 1; // k: the other deck's beats per one of ours
+      if (target / mine > 1.5) { target /= 2; k = 2; } else if (mine / target > 1.5) { target *= 2; k = 0.5; }
+      syncRate = target / mine;
+      if (Math.abs(syncRate - 1) > 0.16) { d.unlock(); say("Too far apart to sync (" + ((syncRate - 1) * 100).toFixed(1) + "%)."); return; }
+      const range = Math.abs(syncRate - 1) > 0.08 ? 16 : 8;
+      if (Number(tempo.max) !== range) { tempo.min = -range; tempo.max = range; }
+      tempo.value = ((syncRate - 1) * 100).toFixed(2);
+      if (media.src && !media.paused && other.playing()) {
+        const err = wrap(d.beatPhase() - other.beatPhase() / k);
+        if (snapNow || Math.abs(err) > 0.2) {
+          media.currentTime = Math.max(0, media.currentTime - err * period());
+          errAvg = 0; corr = bias;
+        } else {
+          // PI control: proportional to the gap, plus a slowly learnt offset for any steady
+          // difference in playback speed between the two decks.
+          errAvg = 0.7 * errAvg + 0.3 * err;
+          bias = Math.max(-0.01, Math.min(0.01, bias - 0.015 * errAvg));
+          corr = Math.max(-0.02, Math.min(0.02, bias - 0.6 * errAvg));
+        }
+      } else { corr = 0; errAvg = 0; }
+      setRate();
     }
     media.addEventListener("timeupdate", tick);
 
@@ -373,19 +484,28 @@
     });
     const zoomEl = $(".d-zoom");
     let dragX = null, wasPlaying = false;
+    // Jog: while playing, drag right to push the track faster, left to hold it back (like a
+    // hand on the platter); stopped, drag to move through it.
+    let dragStart = 0;
     zoomEl.addEventListener("pointerdown", (e) => {
       if (!media.duration) return;
-      dragX = e.clientX; wasPlaying = !media.paused;
-      media.pause();
+      if (locked && !media.paused) { say("SYNC is holding deck " + letter + " in time. Tap SYNC to turn it off and ride it by hand."); return; }
+      dragX = e.clientX; dragStart = e.clientX; wasPlaying = !media.paused;
       zoomEl.setPointerCapture(e.pointerId);
     });
     zoomEl.addEventListener("pointermove", (e) => {
       if (dragX === null) return;
-      const span = 6, r = zoomEl.getBoundingClientRect();
-      media.currentTime = Math.max(0, Math.min(media.duration, media.currentTime - ((e.clientX - dragX) / r.width) * span));
+      const r = zoomEl.getBoundingClientRect();
+      if (wasPlaying) {
+        bend = Math.max(-0.1, Math.min(0.1, ((e.clientX - dragStart) / r.width) * 0.3));
+        setRate();
+      } else {
+        const span = 6;
+        media.currentTime = Math.max(0, Math.min(media.duration, media.currentTime - ((e.clientX - dragX) / r.width) * span));
+      }
       dragX = e.clientX;
     });
-    const endDrag = () => { if (dragX === null) return; dragX = null; if (wasPlaying) media.play(); };
+    const endDrag = () => { if (dragX === null) return; dragX = null; if (bend) { bend = 0; setRate(); } };
     zoomEl.addEventListener("pointerup", endDrag);
     zoomEl.addEventListener("pointercancel", endDrag);
 
@@ -436,27 +556,31 @@
       if (!media.src) return;
       const n = Number(b.dataset.beats);
       if (loop && loop.beats === n) { loop = null; paintLoop(); return; }
-      if (!hasGrid()) { say("Loops need the beat grid (it comes with the hourly analysis)."); return; }
+      if (!hasGrid()) { say("Loops need the beats: wait for “finding the beats” to finish."); return; }
       const start = loop ? loop.start : snap(media.currentTime, "floor");
-      loop = { start, end: start + n * period(), beats: n };
+      loop = { start, end: timeAt(idxAt(start) + n), beats: n };
       paintLoop();
     }));
     box.querySelectorAll(".loop-size").forEach((b) => b.addEventListener("click", () => {
       if (!loop) return;
       const n = loop.beats * Number(b.dataset.f);
       if (n < 0.25 || n > 32) return;
-      loop = { start: loop.start, end: loop.start + n * period(), beats: n };
+      loop = { start: loop.start, end: timeAt(idxAt(loop.start) + n), beats: n };
       if (media.currentTime >= loop.end) media.currentTime = loop.start;
       paintLoop();
     }));
     box.querySelectorAll(".jump").forEach((b) => b.addEventListener("click", () => {
       if (!media.src) return;
-      const by = Number(b.dataset.beats) * (period() || 0.5);
-      media.currentTime = Math.max(0, Math.min(media.duration || 0, media.currentTime + by));
-      if (loop) { loop = { start: loop.start + by, end: loop.end + by, beats: loop.beats }; }
+      const n = Number(b.dataset.beats), now = media.currentTime;
+      const to = hasGrid() ? timeAt(idxAt(now) + n) : now + n * 0.5;
+      media.currentTime = Math.max(0, Math.min(media.duration || 0, to));
+      if (loop) loop = { start: timeAt(idxAt(loop.start) + n), end: timeAt(idxAt(loop.end) + n), beats: loop.beats };
     }));
 
-    function nudgeOn(dir) { nudge = 0.04 * dir; setRate(); }
+    function nudgeOn(dir) {
+      if (locked) { d.unlock(); say("Deck " + letter + ": SYNC off, riding it by hand."); }
+      nudge = 0.03 * dir; setRate();
+    }
     function nudgeOff() { nudge = 0; setRate(); }
     box.querySelectorAll(".d-nudge").forEach((b) => {
       b.addEventListener("pointerdown", (e) => { e.preventDefault(); nudgeOn(Number(b.dataset.n)); });
@@ -470,25 +594,38 @@
 
     // SYNC: match the other deck's tempo (half/double time too) and, with beat grids on both,
     // line the beats up as well.
+    // SYNC: tap to lock this deck to the other one (tempo and beats, half/double time too);
+    // it stays locked, following the other deck, until tapped again or ridden by hand.
     $(".d-sync").addEventListener("click", () => {
       const other = decks.find((x) => x !== d);
-      if (!bpm || !other.bpmNow()) { say("Sync needs the tempo of both tracks (it's worked out within an hour of adding a track)."); return; }
-      let target = other.bpmNow();
-      if (target / bpm > 1.5) target /= 2; else if (bpm / target > 1.5) target *= 2;
-      const pct = (target / bpm - 1) * 100;
-      if (Math.abs(pct) > 16) { say("Too far apart to sync (" + pct.toFixed(1) + "%)."); return; }
-      const range = Math.abs(pct) > 8 ? 16 : 8;
-      tempo.min = -range; tempo.max = range;
-      tempo.value = pct.toFixed(2);
-      setRate();
-      if (hasGrid() && other.hasGrid() && other.playing() && media.src) {
-        const off = wrap(d.beatPhase() - other.beatPhase());
-        media.currentTime = Math.max(0, media.currentTime - off * period());
-        say("Deck " + letter + " synced to " + target.toFixed(1) + " BPM, beats lined up.");
-      } else {
-        say("Deck " + letter + " synced to " + target.toFixed(1) + " BPM." + (hasGrid() && other.hasGrid() ? " Press SYNC again once the other deck plays to line the beats up." : " Line the beats up with ◀◀ ▶▶ by ear."));
-      }
+      if (locked) { d.unlock(); say("Deck " + letter + ": SYNC off."); return; }
+      if (!hasGrid() || !other.hasGrid()) { say("SYNC needs both tracks loaded and their beats found."); return; }
+      other.unlock(); // the other deck leads
+      locked = true; corr = 0; errAvg = 0; bias = 0;
+      paintSync();
+      follow(true);
+      if (locked) say("Deck " + letter + " locked to deck " + other.letter + (other.playing() ? "." : ": the beats line up when both play."));
     });
+    media.addEventListener("play", () => { if (locked) follow(true); });
+
+    // Grid fixes, kept for this track: ÷2 / ×2 for a tempo found at half or double, ◀ ▶ to
+    // move the grid 5 ms, BAR 1 to make the beat nearest the playhead the first of the bar.
+    box.querySelectorAll(".grid-fix").forEach((b) => b.addEventListener("click", () => {
+      if (!baseBeats) return;
+      const f = b.dataset.fix;
+      if (f === "half") fix.mult = fix.mult === 2 ? 1 : 0.5;
+      if (f === "double") fix.mult = fix.mult === 0.5 ? 1 : 2;
+      if (f === "early") fix.shift = Math.round((fix.shift - 0.005) * 1000) / 1000;
+      if (f === "late") fix.shift = Math.round((fix.shift + 0.005) * 1000) / 1000;
+      if (f === "reset") fix = { mult: 1, shift: 0, bar: null };
+      if (f === "half" || f === "double") fix.bar = null;
+      buildBeats();
+      if (f === "bar") { fix.bar = ((Math.round(idxAt(media.currentTime || 0)) % 4) + 4) % 4; buildBeats(); }
+      try { localStorage.setItem("dj-grid:" + id, JSON.stringify(fix)); } catch (e) { /* ignore */ }
+      if (loop) { loop = null; paintLoop(); }
+      say("Deck " + letter + " grid: " + (fix.mult !== 1 ? (fix.mult === 2 ? "double time" : "half time") + ", " : "") +
+        (fix.shift ? (fix.shift > 0 ? "+" : "") + Math.round(fix.shift * 1000) + " ms, " : "") + localBpm().toFixed(2) + " BPM");
+    }));
     media.addEventListener("ended", renderLib);
     media.addEventListener("play", renderLib);
     return d;

@@ -375,6 +375,8 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .d-play.on { background: var(--up); color: var(--bg); border-color: var(--up); }
 .d-cue { color: #e11d48; }
 .d-lock[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+.d-sync.on { background: #f59e0b; color: #1c1b19; border-color: #f59e0b; }
+.d-gridinfo { font-size: 0.75rem; color: var(--muted); margin-left: 4px; }
 .d-tempo { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-weight: 700; font-size: 0.85rem; }
 .d-tempo input { flex: 1; }
 .d-pct { min-width: 72px; min-height: 36px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg);
