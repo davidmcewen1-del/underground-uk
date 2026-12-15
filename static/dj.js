@@ -65,6 +65,14 @@
     return step === 0 || (step === 1 && c1.slice(-1) === c2.slice(-1));
   }
 
+  // A record's cover (or a plain square while there isn't one).
+  function cover(src, cls) {
+    if (!src) { const n = el("div", cls + " noart", "♪"); n.setAttribute("aria-hidden", "true"); return n; }
+    const img = el("img", cls);
+    img.src = src; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+    return img;
+  }
+
   function renderLib() {
     const q = (find.value || "").toLowerCase();
     let ids = source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x])
@@ -84,6 +92,7 @@
       if (decks.some((d) => d.id === id)) row.classList.add("loaded");
       if (live && live.id !== id && a.bpm && live.bpmNow() && keysMix(live.key(), a.camelot) &&
           Math.abs(a.bpm - live.bpmNow()) / live.bpmNow() <= 0.06) row.classList.add("fits");
+      row.appendChild(cover(a.art || t.art, "dj-art"));
       const names = el("div", "dj-names");
       names.appendChild(el("strong", "", t.title));
       names.appendChild(el("span", "", t.artist));
@@ -229,7 +238,7 @@
   function Deck(box) {
     const letter = box.dataset.deck.toUpperCase();
     box.innerHTML = `
-      <div class="deck-head"><span class="deck-letter">${letter}</span>
+      <div class="deck-head"><span class="deck-letter">${letter}</span><div class="d-art noart" aria-hidden="true">♪</div>
         <div class="deck-names"><strong class="d-title">Load a track below</strong><span class="d-artist"></span></div>
         <div class="d-bpm"><span class="d-bpm-n">—</span><small>BPM</small><span class="d-key"></span></div></div>
       <canvas class="d-zoom" height="96"></canvas>
@@ -378,11 +387,13 @@
         if (d.onLoad) d.onLoad();
         $(".d-title").textContent = t.title;
         $(".d-artist").textContent = t.artist + " · loading…";
+        $(".d-art").replaceWith(cover(a.art || t.art, "d-art"));
         paintBpm(); paintPads(); paintLoop();
         try {
           const ref = newId.split(":").slice(0, 3).join(":"), n = Number(newId.split(":")[3]);
           const data = await fetch(worker + "/tracks?ref=" + encodeURIComponent(ref)).then((r) => r.json());
           const track = (data.tracks || [])[n];
+          if (!a.art && data.art && id === newId) $(".d-art").replaceWith(cover(data.art, "d-art")); // not analysed yet
           if (!track) throw new Error("this track can't be streamed");
           const res = await fetch(worker + "/audio?u=" + encodeURIComponent(track.url));
           if (!res.ok) throw new Error("audio " + res.status + " (has the vote server been updated?)");

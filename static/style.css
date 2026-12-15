@@ -366,6 +366,9 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .deck-head { display: flex; gap: 10px; align-items: center; }
 .deck-letter { font-weight: 800; font-size: 1.4rem; width: 36px; height: 36px; display: grid; place-items: center;
   border-radius: 8px; background: var(--text); color: var(--bg); flex: none; }
+.d-art { width: 64px; height: 64px; flex: none; border-radius: 6px; object-fit: cover; background: var(--line); }
+.dj-art { width: 52px; height: 52px; flex: none; border-radius: 5px; object-fit: cover; background: var(--line); }
+.d-art.noart, .dj-art.noart { display: grid; place-items: center; color: var(--muted); font-size: 1.3rem; }
 .deck-names { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .deck-names strong, .deck-names span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .deck-names span { color: var(--muted); font-size: 0.85rem; }
