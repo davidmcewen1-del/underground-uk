@@ -1,34 +1,17 @@
-:root {
-  --bg: #f6f4ef;
-  --surface: #ffffff;
-  --text: #1c1b19;
-  --muted: #6b675f;
-  --line: #e2ded5;
-  --accent: #c2410c;
-  --chip: #efebe3;
-  --up: #15803d;
-  --down: #b91c1c;
-  --bc: #1d6f8a;
-  --sp: #15803d;
-  --dg: #3f3f46;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #141412;
-    --surface: #1e1d1b;
-    --text: #ecebe7;
-    --muted: #a19d94;
-    --line: #34322e;
-    --accent: #fb923c;
-    --chip: #2a2926;
-    --up: #4ade80;
-    --down: #f87171;
-    --bc: #67c1dd;
-    --sp: #4ade80;
-    --dg: #d4d4d8;
-    color-scheme: dark;
-  }
+:root {  /* always dark */
+  --bg: #141412;
+  --surface: #1e1d1b;
+  --text: #ecebe7;
+  --muted: #a19d94;
+  --line: #34322e;
+  --accent: #fb923c;
+  --chip: #2a2926;
+  --up: #4ade80;
+  --down: #f87171;
+  --bc: #67c1dd;
+  --sp: #4ade80;
+  --dg: #d4d4d8;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body {
@@ -139,6 +122,13 @@ select {
   border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
 }
 .card[hidden] { display: none; }
+/* Covers view: just the records' covers, tap to play */
+body.covers .grid { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+body.covers .card { border-radius: 8px; }
+body.covers .card .body, body.covers .badge { display: none; }
+body.covers .art { cursor: pointer; }
+body.covers .card:not(:has(button.play)) { opacity: 0.35; }
+body.covers .card.playing { outline: 4px solid var(--accent); outline-offset: -4px; }
 .art { position: relative; aspect-ratio: 1; background: var(--chip); }
 .art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .noart { display: grid; place-items: center; height: 100%; font-size: 3rem; color: var(--muted); }
@@ -468,3 +458,9 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .gen-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .gen-row > span:first-child { width: 190px; font-weight: 700; }
 .gen-row input[type=password] { min-height: 40px; width: 110px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; padding: 0 8px; }
+
+/* Recently played and Search */
+.recent-day { font-size: 1rem; color: var(--muted); margin: 18px 0 8px; }
+.search-bar #search-q { flex: 1 1 260px; font: inherit; font-size: 1.05rem; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+.d-file { cursor: pointer; }

@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141412">
 <title>Crate Digging Self-released 2026-W50</title>
-<link rel="stylesheet" href="assets/style.css?v=eff03942">
+<link rel="stylesheet" href="assets/style.css?v=5a856f98">
 </head>
 <body data-worker="https://underground-votes.davidmcewen1.workers.dev">
-<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">This week</a><a href="backlog.html" data-page="backlog.html">Still to listen</a><a href="mixes.html" data-page="mixes.html">Mixes</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a><a href="taste.html" data-page="taste.html">My taste</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a><a href="archive.html" data-page="archive.html">Archive</a></div></div><a class="nav-settings" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">This week</a><a href="backlog.html" data-page="backlog.html">Still to listen</a><a href="mixes.html" data-page="mixes.html">Mixes</a><a href="recent.html" data-page="recent.html">Played</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a><a href="taste.html" data-page="taste.html">My taste</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="search.html" data-page="search.html">🔍 Search</a><a href="labels.html" data-page="labels.html">Labels</a><a href="archive.html" data-page="archive.html">Archive</a></div></div><a class="nav-settings" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
 <header class="top compact">
  <div>
   <h1>This week</h1>
@@ -20,11 +21,11 @@
  <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
   <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
  <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
  </div>
  <span id="vote-status" class="status" role="status"></span>
 </section>
-<nav class="jump" aria-label="Genres"><a class="chip" href="#g-alternative" data-target="g-alternative">alternative <span class="n">1</span></a><a class="chip" href="#g-ambient---downtempo" data-target="g-ambient---downtempo">ambient &amp; downtempo <span class="n">8</span></a><a class="chip" href="#g-crate-digging" data-target="g-crate-digging">crate digging <span class="n">1</span></a><a class="chip" href="#g-drum---bass" data-target="g-drum---bass">drum &amp; bass <span class="n">1</span></a><a class="chip" href="#g-electronic" data-target="g-electronic">electronic <span class="n">1</span></a><a class="chip" href="#g-folk" data-target="g-folk">folk <span class="n">3</span></a><a class="chip" href="#g-garage---bass" data-target="g-garage---bass">garage &amp; bass <span class="n">1</span></a><a class="chip" href="#g-house---disco" data-target="g-house---disco">house &amp; disco <span class="n">1</span></a><a class="chip" href="#g-jazz" data-target="g-jazz">jazz <span class="n">2</span></a><a class="chip" href="#g-rock" data-target="g-rock">rock <span class="n">15</span></a><a class="chip" href="#g-techno---electro" data-target="g-techno---electro">techno &amp; electro <span class="n">2</span></a><a class="chip" href="#g-trance---hardcore" data-target="g-trance---hardcore">trance &amp; hardcore <span class="n">3</span></a></nav>
+<nav class="jump" aria-label="Genres"><a class="chip" href="#g-alternative" data-target="g-alternative">alternative <span class="n">1</span></a><a class="chip" href="#g-ambient---downtempo" data-target="g-ambient---downtempo">ambient &amp; downtempo <span class="n">8</span></a><a class="chip" href="#g-drum---bass" data-target="g-drum---bass">drum &amp; bass <span class="n">1</span></a><a class="chip" href="#g-electronic" data-target="g-electronic">electronic <span class="n">1</span></a><a class="chip" href="#g-folk" data-target="g-folk">folk <span class="n">3</span></a><a class="chip" href="#g-garage---bass" data-target="g-garage---bass">garage &amp; bass <span class="n">1</span></a><a class="chip" href="#g-house---disco" data-target="g-house---disco">house &amp; disco <span class="n">1</span></a><a class="chip" href="#g-jazz" data-target="g-jazz">jazz <span class="n">2</span></a><a class="chip" href="#g-reissues---label-digs" data-target="g-reissues---label-digs">reissues &amp; label digs <span class="n">1</span></a><a class="chip" href="#g-rock" data-target="g-rock">rock <span class="n">15</span></a><a class="chip" href="#g-techno---electro" data-target="g-techno---electro">techno &amp; electro <span class="n">2</span></a><a class="chip" href="#g-trance---hardcore" data-target="g-trance---hardcore">trance &amp; hardcore <span class="n">3</span></a></nav>
 <main class="genres">
 <details class="genre" id="g-alternative"><summary><h2>alternative</h2><span class="count">1</span></summary><div class="grid"><article class="card" data-key="bc:2800159199"
  data-city="Manchester, UK" data-pick="random">
@@ -161,21 +162,6 @@
   </div>
   
  </div>
-</article></div></details><details class="genre" id="g-crate-digging"><summary><h2>crate digging</h2><span class="count">1</span></summary><div class="grid"><article class="card" data-key="dg:39396772"
- data-city="US" data-pick="crate">
- <div class="art"><img src="https://i.discogs.com/KgQlQfyNgYcwh-CWQQb0ZrvEf8KZcPl7HI45gfOdsdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzk2/NzcyLTE3OTY5OTMx/NjctMjk0My5qcGVn.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
- <div class="body">
-  <h3><a class="more" href="release.html?k=dg:39396772">MF DOOM X TATSURO YAMASHITA</a></h3>
-  <p class="artist">Tanda</p>
-  <p class="meta">Self-released · US · 2026</p>
-  <ul class="tags"><li>conscious</li><li>jazzy hip-hop</li><li>j-pop</li><li>city pop</li><li>funk</li><li>hip hop</li><li>jazz</li><li>funk / soul</li></ul>
-  <div class="links"><button type="button" class="btn play" data-player="bc:album:2526416630" aria-label="Play MF DOOM X TATSURO YAMASHITA">▶ Play</button><a class="btn bc" href="https://tanda.bandcamp.com/album/mf-doom-x-tatsuro-yamashita" target="_blank" rel="noopener">Bandcamp</a><a class="btn dg" href="https://www.discogs.com/release/39396772-Tanda-MF-DOOM-X-TATSURO-YAMASHITA" target="_blank" rel="noopener">Discogs</a></div>
-  <div class="vote" role="group" aria-label="Rate this release">
-   <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
-   <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
-  </div>
-  
- </div>
 </article></div></details><details class="genre" id="g-drum---bass"><summary><h2>drum &amp; bass</h2><span class="count">1</span></summary><div class="grid"><article class="card" data-key="bc:311315113"
  data-city="Glasgow, UK" data-pick="random">
  <div class="art"><img src="https://f4.bcbits.com/img/a3333796325_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
@@ -305,6 +291,21 @@
   <p class="meta">Self-released · UK · 2026</p>
   <ul class="tags"><li>free jazz</li><li>jazz</li></ul>
   <div class="links"><button type="button" class="btn play" data-player="bc:album:1412210553" aria-label="Play With Love">▶ Play</button><a class="btn bc" href="https://familydrone.bandcamp.com/album/with-love" target="_blank" rel="noopener">Bandcamp</a><a class="btn dg" href="https://www.discogs.com/release/39270516-Sly-The-Family-Drone-With-Love" target="_blank" rel="noopener">Discogs</a></div>
+  <div class="vote" role="group" aria-label="Rate this release">
+   <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
+   <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  </div>
+  
+ </div>
+</article></div></details><details class="genre" id="g-reissues---label-digs"><summary><h2>reissues &amp; label digs</h2><span class="count">1</span></summary><div class="grid"><article class="card" data-key="dg:39396772"
+ data-city="US" data-pick="crate">
+ <div class="art"><img src="https://i.discogs.com/KgQlQfyNgYcwh-CWQQb0ZrvEf8KZcPl7HI45gfOdsdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzk2/NzcyLTE3OTY5OTMx/NjctMjk0My5qcGVn.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+ <div class="body">
+  <h3><a class="more" href="release.html?k=dg:39396772">MF DOOM X TATSURO YAMASHITA</a></h3>
+  <p class="artist">Tanda</p>
+  <p class="meta">Self-released · US · 2026</p>
+  <ul class="tags"><li>conscious</li><li>jazzy hip-hop</li><li>j-pop</li><li>city pop</li><li>funk</li><li>hip hop</li><li>jazz</li><li>funk / soul</li></ul>
+  <div class="links"><button type="button" class="btn play" data-player="bc:album:2526416630" aria-label="Play MF DOOM X TATSURO YAMASHITA">▶ Play</button><a class="btn bc" href="https://tanda.bandcamp.com/album/mf-doom-x-tatsuro-yamashita" target="_blank" rel="noopener">Bandcamp</a><a class="btn dg" href="https://www.discogs.com/release/39396772-Tanda-MF-DOOM-X-TATSURO-YAMASHITA" target="_blank" rel="noopener">Discogs</a></div>
   <div class="vote" role="group" aria-label="Rate this release">
    <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
    <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
@@ -642,7 +643,7 @@
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="assets/eq.js?v=eff03942"></script>
-<script src="assets/app.js?v=eff03942"></script>
+<script src="assets/eq.js?v=5a856f98"></script>
+<script src="assets/app.js?v=5a856f98"></script>
 </body>
 </html>

@@ -68,6 +68,58 @@
 
   const worker = (document.body.dataset.worker || "").replace(/\/$/, "");
   const status = document.getElementById("vote-status");
+  // Recently played (kept on this device): copies of the cards of the records you've played.
+  const PLAYED = "played";
+  const playedList = () => { try { return JSON.parse(localStorage.getItem(PLAYED) || "[]"); } catch (e) { return []; } };
+  function rememberPlayed(card) {
+    if (!card || card.dataset.mini || !card.dataset.key) return;
+    try {
+      const copy = card.cloneNode(true);
+      copy.classList.remove("playing");
+      copy.removeAttribute("hidden");
+      ["elsewhere", "track", "retried", "noStream", "single"].forEach((k) => delete copy.dataset[k]);
+      copy.querySelectorAll("a[href]").forEach((a) => a.setAttribute("href", a.href)); // links work from any page
+      const list = playedList().filter((p) => p.key !== card.dataset.key);
+      list.unshift({ key: card.dataset.key, at: Date.now(), html: copy.outerHTML });
+      localStorage.setItem(PLAYED, JSON.stringify(list.slice(0, 150)));
+    } catch (e) { /* storage full or private browsing */ }
+  }
+  const recentBox = document.getElementById("recent");
+  if (recentBox) {
+    const list = playedList();
+    const day = (t) => {
+      const d = new Date(t), today = new Date(); today.setHours(0, 0, 0, 0);
+      const days = Math.round((today - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5);
+      return days <= 0 ? "Today" : days === 1 ? "Yesterday" : days < 7 ? d.toLocaleDateString("en-GB", { weekday: "long" })
+        : d.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+    };
+    let lastDay = null, grid = null;
+    list.forEach((p) => {
+      const when = day(p.at);
+      if (when !== lastDay) {
+        lastDay = when;
+        const h = document.createElement("h2");
+        h.className = "recent-day";
+        h.textContent = when;
+        recentBox.appendChild(h);
+        grid = document.createElement("div");
+        grid.className = "grid";
+        recentBox.appendChild(grid);
+      }
+      grid.insertAdjacentHTML("beforeend", p.html);
+    });
+    const none = document.getElementById("recent-none");
+    if (none) none.hidden = list.length > 0;
+    const clear = document.getElementById("recent-clear");
+    if (clear) {
+      clear.hidden = !list.length;
+      clear.addEventListener("click", () => {
+        if (!confirm("Clear the list of records you've played on this device?")) return;
+        localStorage.removeItem(PLAYED);
+        location.reload();
+      });
+    }
+  }
   const cards = Array.from(document.querySelectorAll(".card"));
   const votes = {};
 
@@ -210,17 +262,25 @@
   }
   applyFilters();
 
-  // Cards or a compact list (one line per release), remembered on this device.
+  // Cards, a compact list (one line per release) or just covers, remembered on this device.
   const viewButtons = Array.from(document.querySelectorAll(".view button"));
   function setView(view) {
     document.body.classList.toggle("list", view === "list");
+    document.body.classList.toggle("covers", view === "covers");
     viewButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
   }
+  // Covers view: tap a cover to play it (its name shows in the player bar).
+  document.addEventListener("click", (e) => {
+    if (!document.body.classList.contains("covers")) return;
+    const art = e.target.closest && e.target.closest(".card .art");
+    const play = art && art.closest(".card").querySelector("button.play");
+    if (play) { e.preventDefault(); play.click(); }
+  });
   viewButtons.forEach((b) => b.addEventListener("click", () => {
     setView(b.dataset.view);
     try { localStorage.setItem("view", b.dataset.view); } catch (e) { /* ignore */ }
   }));
-  try { if (viewButtons.length && localStorage.getItem("view") === "list") setView("list"); } catch (e) { /* default: cards */ }
+  try { const v = localStorage.getItem("view"); if (viewButtons.length && (v === "list" || v === "covers")) setView(v); } catch (e) { /* default: cards */ }
 
   // --- Player bar ------------------------------------------------------
   // ▶ on a card opens a bar fixed to the bottom of the page, with previous/next release
@@ -263,7 +323,7 @@
   const silence = shell ? shell.silence : makeSilence();
 
   function dark() {
-    try { return window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) { return false; }
+    return true; // the site is always dark
   }
 
   function embedFor(ref) {
@@ -402,6 +462,7 @@
     currentRef = ref;
     const load = ++loading;
     if (current) current.classList.remove("playing");
+    rememberPlayed(card);
     current = card;
     card.classList.add("playing");
     document.getElementById("pl-title").textContent = card.querySelector("h3").textContent;
@@ -497,6 +558,43 @@
     for (let i = playable.length - 1; i >= 0; i--) if (!playable[i].isConnected) playable.splice(i, 1);
     list.forEach((c) => { playable.push(c); hookPlay(c); });
   };
+
+  // --- Search: every record from every week, found as you type --------------
+  const searchBox = document.getElementById("search-q");
+  if (searchBox) {
+    const out = document.getElementById("search-results"), note = document.getElementById("search-note");
+    let index = null;
+    const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const fold = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    function cardFor(r) { // [key, title, artist, label, art, player, week]
+      const [key, title, artist, label, art, player, week] = r;
+      return `<article class="card" data-key="${esc(key)}"><div class="art">${art ? `<img src="${esc(art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<div class="noart" aria-hidden="true">♪</div>'}</div>
+        <div class="body"><h3><a class="more" href="release.html?k=${encodeURIComponent(key)}">${esc(title)}</a></h3><p class="artist">${esc(artist)}</p>
+        <p class="meta">${esc(label || "Self-released")} · ${esc(week)}</p>
+        <div class="links"><button type="button" class="btn play" data-player="${esc(player)}" aria-label="Play ${esc(title)}">▶ Play</button></div>
+        <div class="vote" role="group" aria-label="Rate this release"><button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button><button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button></div></div></article>`;
+    }
+    function show() {
+      const words = fold(searchBox.value).split(/\s+/).filter(Boolean);
+      out.innerHTML = "";
+      if (!index || !words.length) { note.textContent = index ? index.length + " records to search." : "Loading…"; return; }
+      const hits = index.filter((r) => { const text = r._t || (r._t = fold(r[1] + " " + r[2] + " " + r[3])); return words.every((w) => text.includes(w)); });
+      note.textContent = hits.length ? hits.length + " found" + (hits.length > 60 ? ", showing the first 60" : "") : "Nothing found.";
+      out.innerHTML = hits.slice(0, 60).map(cardFor).join("");
+      const made = Array.from(out.querySelectorAll(".card"));
+      made.forEach((card) => {
+        paint(card);
+        card.querySelectorAll(".vote button").forEach((b) =>
+          b.addEventListener("click", () => vote(card, Number(b.dataset.vote)).then((v) => votedOn(card, v))));
+      });
+      registerCards(made);
+    }
+    fetch("data/search.json").then((r) => r.json()).then((d) => { index = d; show(); }).catch(() => { note.textContent = "Couldn't load the records."; });
+    let timer = null;
+    searchBox.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(show, 150); });
+    const asked = new URLSearchParams(location.search).get("q");
+    if (asked) searchBox.value = asked;
+  }
 
   // --- + Set: save the track that's playing to the set crate ------------
   function setId(n) { return currentRef + ":" + (n === undefined ? trackNo : n); }
@@ -995,7 +1093,7 @@
       const notes = [];
       if (r.radio && r.radio.length) notes.push("Played on the radio by " + r.radio.join(" & "));
       if (r.shop) notes.push((r.shop.pick ? "Pick of the week at " : "New in at ") + r.shop.names.join(" & "));
-      if (r.crate) notes.push("Crate digging");
+      if (r.crate) notes.push("Reissues & label digs");
       notes.push("In the " + r.week + " digest, section: " + r.section);
       body.appendChild(el("p", "record-notes", notes.join(" · ")));
       if (r.shop && r.shop.review) {

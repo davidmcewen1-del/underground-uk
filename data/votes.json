@@ -126,7 +126,7 @@
  "bc:1085301429": {
   "at": "2026-12-13T14:26:55.394Z",
   "label": "MR BONGO",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "electronic",
    "folk",
@@ -196,7 +196,7 @@
  "bc:1140581392": {
   "at": "2026-12-13T14:25:42.272Z",
   "label": "BBE",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "funk",
    "afrobeat",
@@ -398,7 +398,7 @@
  "bc:1295347200": {
   "at": "2026-12-13T14:21:02.335Z",
   "label": "Athens Of The North",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "r&b",
    "soul"
@@ -700,7 +700,7 @@
  "bc:1533786304": {
   "at": "2026-12-13T14:27:52.636Z",
   "label": "Jazzman Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "jazz",
    "ethnic jazz",
@@ -752,7 +752,7 @@
  "bc:1576124662": {
   "at": "2026-12-13T14:21:42.423Z",
   "label": "Athens Of The North",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "r&b",
    "soul"
@@ -1203,7 +1203,7 @@
  "bc:1929038712": {
   "at": "2026-12-13T14:28:22.610Z",
   "label": "Jazzman Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "jazz",
    "blues",
@@ -1367,7 +1367,7 @@
  "bc:2047232926": {
   "at": "2026-12-13T14:26:33.233Z",
   "label": "MR BONGO",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "big band",
    "jazz",
@@ -1529,6 +1529,15 @@
   ],
   "vote": -1
  },
+ "bc:2170307753": {
+  "at": "2026-12-15T23:07:21.356Z",
+  "label": "Jazzman Records",
+  "section": "reissues & label digs",
+  "tags": [
+   "jazz"
+  ],
+  "vote": -1
+ },
  "bc:2179773404": {
   "at": "2026-12-13T15:43:28.621Z",
   "label": "blackliondubsuk",
@@ -1562,7 +1571,7 @@
  "bc:2195011202": {
   "at": "2026-12-13T14:28:15.066Z",
   "label": "Jazzman Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "jazz",
    "soul",
@@ -1642,7 +1651,7 @@
  "bc:2291281416": {
   "at": "2026-12-13T14:19:37.887Z",
   "label": "Athens Of The North",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "alternative",
    "indie",
@@ -1723,7 +1732,7 @@
  "bc:2332929846": {
   "at": "2026-12-13T14:25:44.444Z",
   "label": "BBE",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "cover",
    "radiohead"
@@ -1757,6 +1766,13 @@
    "indie pop",
    "indie rock"
   ],
+  "vote": -1
+ },
+ "bc:2349875819": {
+  "at": "2026-12-15T23:13:47.235Z",
+  "label": null,
+  "section": null,
+  "tags": [],
   "vote": -1
  },
  "bc:2350290568": {
@@ -1823,7 +1839,7 @@
  "bc:2382778663": {
   "at": "2026-12-15T10:09:47.378Z",
   "label": "Athens Of The North",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "disco",
    "r&b",
@@ -2089,7 +2105,7 @@
  "bc:2501006952": {
   "at": "2026-12-13T14:23:06.403Z",
   "label": "BBE",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "house",
    "south africa",
@@ -2265,7 +2281,7 @@
  "bc:2615485247": {
   "at": "2026-12-15T10:10:10.480Z",
   "label": "Athens Of The North",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "balearic",
    "dance",
@@ -2726,7 +2742,7 @@
  "bc:3041723074": {
   "at": "2026-12-13T14:27:10.415Z",
   "label": "MR BONGO",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "funk",
    "gospel",
@@ -2767,7 +2783,7 @@
  "bc:3093005057": {
   "at": "2026-12-13T14:21:54.557Z",
   "label": "Athens Of The North",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "brazil",
    "latin"
@@ -3018,7 +3034,7 @@
  "bc:3367091013": {
   "at": "2026-12-13T14:28:10.838Z",
   "label": "Jazzman Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "jazz",
    "modal jazz",
@@ -3186,7 +3202,7 @@
  "bc:3436638485": {
   "at": "2026-12-15T10:10:25.620Z",
   "label": "MR BONGO",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "acoustic",
    "folk",
@@ -3351,7 +3367,7 @@
  "bc:3561879977": {
   "at": "2026-12-13T16:42:07.122Z",
   "label": "BBE",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "electronic",
    "house",
@@ -3423,7 +3439,7 @@
  "bc:3652663148": {
   "at": "2026-12-13T14:28:28.638Z",
   "label": "Jazzman Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "jazz",
    "modal jazz",
@@ -3935,7 +3951,7 @@
  "bc:410327192": {
   "at": "2026-12-13T16:41:51.997Z",
   "label": "MR BONGO",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "house",
    "jazz",
@@ -3965,7 +3981,7 @@
  "bc:4116417723": {
   "at": "2026-12-13T16:41:59.657Z",
   "label": "BBE",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "bbe music",
    "compilation",
@@ -4352,7 +4368,7 @@
  "bc:541506524": {
   "at": "2026-12-13T14:24:21.158Z",
   "label": "BBE",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "12\"",
    "african",
@@ -4652,7 +4668,7 @@
  "bc:728503744": {
   "at": "2026-12-13T16:42:02.576Z",
   "label": "BBE",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "bbe",
    "brian jackson",
@@ -4681,7 +4697,7 @@
  "bc:743107798": {
   "at": "2026-12-13T14:28:00.859Z",
   "label": "Jazzman Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "jazz",
    "ethnic jazz",
@@ -4912,6 +4928,13 @@
   "tags": [],
   "vote": -1
  },
+ "bc:992963267": {
+  "at": "2026-12-15T23:18:19.926Z",
+  "label": null,
+  "section": null,
+  "tags": [],
+  "vote": 1
+ },
  "dg:38697546": {
   "at": "2026-12-13T13:50:32.478Z",
   "label": "Z Records",
@@ -4928,7 +4951,7 @@
  "dg:38717643": {
   "at": "2026-12-13T14:59:10.220Z",
   "label": "3Beat",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "house",
    "electro",
@@ -4940,7 +4963,7 @@
  "dg:38818713": {
   "at": "2026-12-13T14:57:53.813Z",
   "label": "Dunham",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "soul",
    "funk / soul"
@@ -4950,7 +4973,7 @@
  "dg:38883546": {
   "at": "2026-12-13T14:57:39.584Z",
   "label": "Reggae Archive Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "roots reggae",
    "dub",
@@ -4961,7 +4984,7 @@
  "dg:38888832": {
   "at": "2026-12-13T14:57:04.160Z",
   "label": "Scoops",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "dub",
    "electronic",
@@ -4972,7 +4995,7 @@
  "dg:38888934": {
   "at": "2026-12-13T14:56:19.862Z",
   "label": "Scoops",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "dub",
    "electronic",
@@ -4983,7 +5006,7 @@
  "dg:38950695": {
   "at": "2026-12-13T14:53:14.280Z",
   "label": "Partial Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "dub",
    "electronic",
@@ -4994,7 +5017,7 @@
  "dg:39004601": {
   "at": "2026-12-13T14:51:33.815Z",
   "label": "Mr Bongo",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "steel band",
    "disco",
@@ -5008,7 +5031,7 @@
  "dg:39008837": {
   "at": "2026-12-13T14:51:05.926Z",
   "label": "Peckings Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "rocksteady",
    "reggae"
@@ -5029,7 +5052,7 @@
  "dg:39021716": {
   "at": "2026-12-13T14:50:28.275Z",
   "label": "Original Gravity",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "soul",
    "rhythm & blues",
@@ -5141,7 +5164,7 @@
  "dg:39050966": {
   "at": "2026-12-13T14:49:58.284Z",
   "label": "Celestial Echo",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "gospel",
    "boogie",
@@ -5274,7 +5297,7 @@
  "dg:39076985": {
   "at": "2026-12-13T14:33:31.945Z",
   "label": "Peacefrog Records",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "gospel",
    "deep house",
@@ -5948,7 +5971,7 @@
  "dg:39193569": {
   "at": "2026-12-13T14:32:02.239Z",
   "label": "Ariwa",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "cumbia",
    "reggae",
@@ -6040,7 +6063,7 @@
  "dg:39203025": {
   "at": "2026-12-13T14:31:15.532Z",
   "label": "Expansion",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "soul",
    "funk / soul"
@@ -6800,7 +6823,7 @@
  "dg:39276174": {
   "at": "2026-12-13T14:29:53.787Z",
   "label": "Steppas",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "dub",
    "reggae"
@@ -6907,7 +6930,7 @@
  "dg:39281744": {
   "at": "2026-12-15T11:18:13.566Z",
   "label": "Mom + Pop",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "contemporary r&b",
    "soul",
@@ -6963,7 +6986,7 @@
  "dg:39288605": {
   "at": "2026-12-13T14:29:17.576Z",
   "label": "Ariwa",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "dub",
    "reggae"
@@ -7232,7 +7255,7 @@
  "dg:39398221": {
   "at": "2026-12-13T14:29:02.507Z",
   "label": "Rocket Recordings",
-  "section": "crate digging",
+  "section": "reissues & label digs",
   "tags": [
    "art rock",
    "avantgarde",
