@@ -29,7 +29,7 @@ const REPO = "davidmcewen1-del/underground-uk";
 
 async function startRun(env, inputs) {
   if (!env.GH_TOKEN) return;
-  await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml/dispatches`, {
+  const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml/dispatches`, {
     method: "POST",
     headers: {
       Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json",
@@ -37,6 +37,9 @@ async function startRun(env, inputs) {
     },
     body: JSON.stringify({ ref: "main", inputs }),
   });
+  // Keep the last answer, so GET /github can show whether starting runs works.
+  await env.VOTES.put("x:lastrun", JSON.stringify({ at: new Date().toISOString(), inputs, status: res.status,
+    answer: res.ok ? "" : (await res.text()).slice(0, 300) }));
 }
 
 export default {
@@ -71,6 +74,19 @@ export default {
     const path = new URL(request.url).pathname;
 
     if (path === "/check" && request.method === "GET") return reply({ ok: true });
+
+    // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
+    if (path === "/github" && request.method === "GET") {
+      const out = { version: 3, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      if (env.GH_TOKEN) {
+        const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
+          headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
+        });
+        out.github_status = res.status;
+        if (!res.ok) out.github_answer = (await res.text()).slice(0, 300);
+      }
+      return reply(out);
+    }
 
     const listAll = async (prefix) => {
       const out = {};
