@@ -1,7 +1,7 @@
 // Decks: two decks and a mixer for practising mixes with the set crate.
 // Audio comes through the vote server's /audio pass-through (Bandcamp's links don't allow
-// processing), is downloaded whole (for the waveform and instant seeking), and plays through
-// Web Audio: trim (auto gain x GAIN) -> 3-band EQ -> filter -> echo -> channel fader ->
+// processing), is downloaded and decoded whole, and plays from memory through Web Audio
+// (keylock in keylock-worklet.js): trim (auto gain x GAIN) -> 3-band EQ -> filter -> echo -> channel fader ->
 // crossfader -> master (-> recorder).
 // Beats come from beats.js, run here on the whole track when it loads (the hourly analysis's
 // tempo is its starting point); grid fixes are kept per track on this device.
@@ -103,6 +103,124 @@
     });
   }
 
+
+  // --- A deck's player: the decoded track played by Web Audio ---------------------------
+  // Not the browser's <audio> player: on the iPad that stutters whenever its speed changes.
+  // Here speed changes are sample-smooth, loops are sample-exact, and the play position is
+  // worked out from the audio clock, so both decks are measured at the very same instant.
+  // It offers the few parts of <audio> the deck uses (currentTime, play, pause, paused,
+  // duration, playbackRate, "play"/"ended" events), plus loops and keylock.
+  const workletUrl = (document.currentScript && document.currentScript.src || "assets/dj.js").replace(/dj\.js/, "keylock-worklet.js");
+  let workletReady = null;
+  function Player() {
+    let buffer = null, paused = true, rate = 1, keylock = true, loopSpan = null;
+    let offset = 0, t0 = 0, src = null, srcGain = null;
+    let input = null, shifter = null, lag = { d: 0, frame: 0, ratio: 1 };
+    const listeners = {};
+    const emit = (type) => (listeners[type] || []).forEach((f) => f());
+    const now = () => ctx.currentTime;
+    // Where the buffer's read point is now (in track seconds), loops included.
+    function rawPos() {
+      if (paused || !src) return offset;
+      let p = offset + (now() - t0) * rate;
+      if (loopSpan && offset <= loopSpan.end + 1e-4 && p >= loopSpan.end) {
+        const len = loopSpan.end - loopSpan.start;
+        p = loopSpan.start + ((p - loopSpan.end) % len);
+      }
+      return Math.min(p, buffer ? buffer.duration : p);
+    }
+    // How far behind the read point the sound you hear is: the keylock's delay, in samples.
+    function delaySamples() {
+      if (!shifter) return 0;
+      const frames = now() * ctx.sampleRate - lag.frame;
+      return Math.max(0, lag.d + (1 - lag.ratio) * frames);
+    }
+    const heardLag = () => (rate * delaySamples()) / ctx.sampleRate;
+    function stopSource(fade) {
+      if (!src) return;
+      const s = src, g = srcGain, t = now();
+      s.onended = null;
+      g.gain.setValueAtTime(g.gain.value, t);
+      g.gain.linearRampToValueAtTime(0, t + fade);
+      try { s.stop(t + fade + 0.005); } catch (e) { /* already stopped */ }
+      src = null; srcGain = null;
+    }
+    function startSource(at) {
+      const s = ctx.createBufferSource(), g = ctx.createGain(), t = now();
+      s.buffer = buffer;
+      s.playbackRate.value = rate;
+      if (loopSpan && at < loopSpan.end) { s.loop = true; s.loopStart = loopSpan.start; s.loopEnd = loopSpan.end; }
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(1, t + 0.004);
+      s.connect(g); g.connect(input);
+      s.onended = () => { if (src === s) { src = null; paused = true; offset = buffer.duration; emit("ended"); } };
+      s.start(t, Math.max(0, Math.min(at, buffer.duration - 0.001)));
+      src = s; srcGain = g; offset = at; t0 = t;
+    }
+    function applyRatio() {
+      if (shifter) shifter.parameters.get("ratio").setValueAtTime(keylock ? 1 / rate : 1, now());
+    }
+    const p = {
+      // Join the deck's channel strip (called once the audio is running).
+      connect(dest) {
+        input = ctx.createGain();
+        input.connect(dest);
+        if (!ctx.audioWorklet) return;
+        workletReady = workletReady || ctx.audioWorklet.addModule(workletUrl);
+        workletReady.then(() => {
+          shifter = new AudioWorkletNode(ctx, "keylock", { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [2] });
+          shifter.port.onmessage = (e) => { lag = e.data; };
+          input.disconnect(); input.connect(shifter); shifter.connect(dest);
+          applyRatio();
+        }).catch(() => { /* no keylock: pitch follows tempo */ });
+      },
+      setBuffer(b) { p.pause(); buffer = b; offset = 0; },
+      get src() { return buffer ? "loaded" : ""; },
+      get duration() { return buffer ? buffer.duration : NaN; },
+      get paused() { return paused; },
+      // The position you hear: the read point less the keylock's delay while playing.
+      get currentTime() { return paused ? offset : Math.max(0, rawPos() - heardLag()); },
+      set currentTime(t) {
+        if (!buffer) return;
+        t = Math.max(0, Math.min(buffer.duration, t));
+        if (paused) { offset = t; return; }
+        stopSource(0.004);
+        startSource(t + heardLag());
+      },
+      get playbackRate() { return rate; },
+      set playbackRate(r) {
+        if (!paused && src) { offset = rawPos(); t0 = now(); src.playbackRate.setValueAtTime(r, t0); }
+        rate = r;
+        applyRatio();
+      },
+      set keylock(on) { keylock = on; applyRatio(); },
+      setLoop(l) {
+        if (!paused && src) { offset = rawPos(); t0 = now(); }
+        loopSpan = l ? { start: l.start, end: l.end } : null;
+        if (src) {
+          if (loopSpan && offset < loopSpan.end) { src.loopStart = loopSpan.start; src.loopEnd = loopSpan.end; src.loop = true; }
+          else src.loop = false;
+        }
+      },
+      play() {
+        if (!buffer || !paused) return Promise.resolve();
+        if (ctx.state === "suspended") ctx.resume();
+        paused = false;
+        startSource(offset >= buffer.duration - 0.01 ? 0 : offset);
+        emit("play");
+        return Promise.resolve();
+      },
+      pause() {
+        if (paused) return;
+        offset = Math.max(0, rawPos() - heardLag());
+        paused = true;
+        stopSource(0.006);
+      },
+      addEventListener(type, f) { (listeners[type] = listeners[type] || []).push(f); },
+    };
+    return p;
+  }
+
   // --- A deck ---------------------------------------------------------------------------
   function Deck(box) {
     const letter = box.dataset.deck.toUpperCase();
@@ -145,10 +263,7 @@
       <label class="d-tempo">TEMPO <input type="range" min="-8" max="8" step="0.02" value="0" aria-label="Tempo">
         <button type="button" class="d-pct" aria-label="Tempo: tap to reset">0.00%</button></label>`;
     const $ = (s) => box.querySelector(s);
-    const media = new Audio();
-    media.preload = "auto";
-    media.preservesPitch = true;
-    media.webkitPreservesPitch = true;
+    const media = Player();
     let id = null, bpm = 0, grid = null, camelot = "", peaks = null, overview = null, cue = 0, nudge = 0, url = null;
     let autoGain = 1, hot = [null, null, null, null], loop = null;
     // Beats: from the browser's own beat tracking of the whole track (or, until that's done,
@@ -218,7 +333,6 @@
       hasGrid,
       level: () => (nodes.xf ? nodes.xf.gain.value * nodes.fader.gain.value : 0),
       wire() {
-        const src = ctx.createMediaElementSource(media);
         nodes.trim = ctx.createGain();
         nodes.low = ctx.createBiquadFilter(); nodes.low.type = "lowshelf"; nodes.low.frequency.value = 250;
         nodes.mid = ctx.createBiquadFilter(); nodes.mid.type = "peaking"; nodes.mid.frequency.value = 1000; nodes.mid.Q.value = 0.7;
@@ -229,7 +343,7 @@
         nodes.xf = ctx.createGain();
         nodes.meter = ctx.createAnalyser(); nodes.meter.fftSize = 1024;
         meterBuf = new Float32Array(1024);
-        src.connect(nodes.trim); nodes.trim.connect(nodes.low); nodes.low.connect(nodes.mid); nodes.mid.connect(nodes.high);
+        media.connect(nodes.trim); nodes.trim.connect(nodes.low); nodes.low.connect(nodes.mid); nodes.mid.connect(nodes.high);
         nodes.high.connect(nodes.filter);
         nodes.filter.connect(nodes.fader);                                   // dry
         nodes.filter.connect(nodes.delay); nodes.delay.connect(nodes.wet); nodes.wet.connect(nodes.fader);  // echo
@@ -270,14 +384,12 @@
           if (!res.ok) throw new Error("audio " + res.status + " (has the vote server been updated?)");
           const bytes = await res.arrayBuffer();
           if (id !== newId) return; // another track was loaded meanwhile
-          if (url) URL.revokeObjectURL(url);
-          url = URL.createObjectURL(new Blob([bytes], { type: "audio/mpeg" }));
-          media.src = url;
+          $(".d-artist").textContent = t.artist + " · drawing waveform…";
+          const buf = await ctx.decodeAudioData(bytes);
+          if (id !== newId) return;
+          media.setBuffer(buf);
           media.playbackRate = d.rate();
           if (hasGrid()) cue = snap(0.05, "round"); // first beat
-          $(".d-artist").textContent = t.artist + " · drawing waveform…";
-          const buf = await ctx.decodeAudioData(bytes.slice(0));
-          if (id !== newId) return;
           analyse(buf);
           $(".d-artist").textContent = t.artist + " · finding the beats…";
           await new Promise((r) => setTimeout(r, 30)); // let the page show that first
@@ -446,7 +558,7 @@
 
     // Loops: checked often, so the jump back is tight.
     function tick() {
-      if (loop && !media.paused && media.currentTime >= loop.end) media.currentTime = loop.start + (media.currentTime - loop.end);
+      if (media.loopShown !== loop) { media.setLoop(loop); media.loopShown = loop; } // loops play in the player itself
       if (locked && performance.now() - lastFollow > 25) follow(false);
     }
 
@@ -488,18 +600,17 @@
       }
       // Gentle speed corrections, at most twice a second and in steps of at least 0.1%: a small push
       // for the gap now, plus a slowly learnt offset for any steady speed difference.
-      if (errs.length >= 8 && now - lastAdjust > 500) {
+      if (errs.length >= 8 && now - lastAdjust > 250) {
         lastAdjust = now;
         bias = Math.max(-0.01, Math.min(0.01, bias - 0.004 * typical));
         const want = Math.max(-0.01, Math.min(0.01, bias - 0.15 * typical));
         const step = Math.round(want / 0.0005) * 0.0005;
         // Leave it alone while the beats sit within a few ms, or for changes too small to matter.
-        const inside = Math.abs(typical * period()) < 0.008 && Math.abs(step - bias) < 0.0015;
+        const inside = Math.abs(typical * period()) < 0.004 && Math.abs(step - bias) < 0.0015;
         if (!inside && Math.abs(step - corr) >= 0.001) { corr = step; setRate(); }
         else if (tempoMoved) setRate();
       } else if (tempoMoved) setRate();
     }
-    media.addEventListener("timeupdate", tick);
 
     // Tap the whole-track waveform to jump; drag the close-up to move through the track.
     $(".d-wave").addEventListener("pointerdown", (e) => {
@@ -614,7 +725,7 @@
     $(".d-lock").addEventListener("click", (e) => {
       const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
       e.currentTarget.setAttribute("aria-pressed", String(on));
-      media.preservesPitch = on; media.webkitPreservesPitch = on;
+      media.keylock = on;
     });
 
     // SYNC: match the other deck's tempo (half/double time too) and, with beat grids on both,
