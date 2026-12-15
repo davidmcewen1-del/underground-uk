@@ -991,6 +991,11 @@ def rebuild(cfg):
         log.warning("Bandcamp search of older weeks failed: %s", exc)
     save_json("bandcamp_cache.json", run.bandcamp_cache)
     render.write_site(cfg, week, saved["label"], saved["releases"], playlists, digests, saved_labels, all_votes)
+    for old in sorted(digests):  # older weeks' archive pages too
+        if old != week:
+            info = load_json(f"digests/{old}.json", {})
+            render.write_week_pages(cfg, old, info.get("label") or old, digests[old],
+                                    info.get("playlists") or ({"all": info["playlist_url"]} if info.get("playlist_url") else {}))
     try:
         analyse_set(cfg)
     except Exception as exc:

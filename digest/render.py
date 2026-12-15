@@ -724,6 +724,18 @@ Updated every Friday.</p></div></header>
     return _page("My taste", body, "", cfg["votes"]["worker_url"])
 
 
+def write_week_pages(cfg, week, label, releases, playlists):
+    """An older week's pages in the archive, remade (so records found on Bandcamp since play there)."""
+    if cfg["digest"].get("only_playable", True):
+        releases = [r for r in releases if _player_ref(r)]
+    parts = split_releases(releases)
+    names = {"labels": f"{week}.html", "self-released": f"{week}-self-released.html"}
+    pages = {k: (names[k], len(parts[k])) for k in KINDS}
+    for kind in KINDS:
+        (DOCS / "digests" / names[kind]).write_text(
+            digest_page(cfg, week, label, parts[kind], playlists, "../", kind, pages), encoding="utf-8")
+
+
 def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_votes=None, labels=None):
     (DOCS / "digests").mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "static", DOCS / "assets", dirs_exist_ok=True)
