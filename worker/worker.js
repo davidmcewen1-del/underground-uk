@@ -11,6 +11,9 @@
 //   GET  /set    -> {"bc:album:123:2": {"title", "artist", "release", "rkey", "url", "n", "at", "note", "bought"}, ...}
 //   POST /set    {"id": "bc:album:123:2", "remove": true} or {"id": ..., "title", "artist", "release", "rkey",
 //                 "url", "n", "note", "bought"} (a set crate of single tracks; posting again updates it)
+//   GET  /lists  -> {"warm-up-k3x": {"name": "Warm-up", "tracks": ["bc:album:123:2", ...], "at": "..."}, ...}
+//   POST /lists  {"id": "warm-up-k3x", "name": "...", "tracks": [...]} (create or update; tracks in play order)
+//                or {"id": ..., "remove": true}. Named sets made from the set crate.
 //   GET  /tracks?ref=bc:album:123  -> {"tracks": [{"title", "artist", "duration", "url"}, ...], "formats": [...],
 //                                      "link": release page, "art": large artwork}
 //        No PIN needed. Looks up a Bandcamp release's audio links for the site's own player;
@@ -102,6 +105,43 @@ export default {
       };
       await env.VOTES.put("t:" + b.id, "", { metadata: meta });
       return reply({ ok: true, item: meta });
+    }
+
+    if (path === "/lists" && request.method === "GET") {
+      const out = {};
+      let cursor;
+      do {
+        const page = await env.VOTES.list({ prefix: "l:", cursor });
+        for (const k of page.keys) {
+          const value = await env.VOTES.get(k.name, "json");
+          if (value) out[k.name.slice(2)] = value;
+        }
+        cursor = page.list_complete ? undefined : page.cursor;
+      } while (cursor);
+      return reply(out);
+    }
+
+    if (path === "/lists" && request.method === "POST") {
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const b = body || {};
+      if (typeof b.id !== "string" || !/^[a-z0-9-]{1,60}$/.test(b.id)) return reply({ error: "bad id" }, 400);
+      if (b.remove) {
+        await env.VOTES.delete("l:" + b.id);
+        return reply({ ok: true });
+      }
+      const old = (await env.VOTES.get("l:" + b.id, "json")) || {};
+      const tracks = Array.isArray(b.tracks) ? b.tracks : (old.tracks || []);
+      if (tracks.length > 300 || !tracks.every((t) => typeof t === "string" && /^bc:(album|track):\d{1,15}:\d{1,3}$/.test(t))) {
+        return reply({ error: "bad tracks" }, 400);
+      }
+      const list = {
+        name: typeof b.name === "string" && b.name.trim() ? b.name.trim().slice(0, 60) : (old.name || "Set"),
+        tracks: [...new Set(tracks)],
+        at: old.at || new Date().toISOString(),
+      };
+      await env.VOTES.put("l:" + b.id, JSON.stringify(list));
+      return reply({ ok: true, list });
     }
 
     if (path === "/vote" && request.method === "POST") {

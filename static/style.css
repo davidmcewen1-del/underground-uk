@@ -200,6 +200,19 @@ body.player-open { padding-bottom: 200px; }
 .au { max-width: 900px; margin: 0 auto; }
 .au[hidden] { display: none; }
 summary .play-all { margin-left: auto; min-height: 40px; padding: 0 14px; }
+.set-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 4px 20px 0; max-width: 1400px; margin: 0 auto; }
+.set-bar select { min-height: 40px; font: inherit; font-weight: 700; padding: 0 8px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text); max-width: 70vw; }
+.set-bar .play-set { background: var(--text); color: var(--bg); border-color: var(--text); }
+.set-list.ordered { grid-template-columns: minmax(0, 720px); }
+.set-head { display: flex; gap: 12px; align-items: center; }
+.set-pos { font-size: 1.4rem; font-weight: 800; color: var(--muted); min-width: 1.6em; text-align: center; }
+.set-names h3, .set-names p { margin: 0; }
+.mix-note { margin: -4px 0; padding: 0 0 0 56px; font-size: 0.85rem; color: var(--up); font-variant-numeric: tabular-nums; }
+.mix-note.warn { color: var(--down); }
+.set-row .move { min-width: 44px; justify-content: center; font-size: 1.1rem; }
+.set-row .add-to { min-height: 40px; font: inherit; font-size: 0.9rem; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--text); padding: 0 6px; }
 .set-list { display: grid; gap: 12px; padding: 4px 0 24px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
 .set-item .body { padding: 14px; }
 .set-item .dj { font-weight: 700; font-variant-numeric: tabular-nums; margin: 4px 0; }

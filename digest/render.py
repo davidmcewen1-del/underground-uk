@@ -416,10 +416,17 @@ def set_page(cfg):
     body = f"""<header class="top">
  <div>
   <h1>Set crate</h1>
-  <p class="sub">Tracks saved with <strong>+ Set</strong> in the player. Tempo and key are worked out from the
-  Bandcamp audio at the next hourly update (estimates: check them in your DJ software). Tick ✓ when you've bought one.</p>
+  <p class="sub">Every track you save with <strong>+ Set</strong>, and the sets you build from them. Tempo and key come
+  from the Bandcamp audio at the next hourly update (estimates: check them in your DJ software).</p>
  </div>
 </header>
+<section class="set-bar" aria-label="Sets">
+ <label>Showing <select id="set-pick"><option value="">All saved tracks</option></select></label>
+ <button type="button" class="btn play-set" id="set-play">▶ Play</button>
+ <button type="button" class="btn" id="set-new">+ New set</button>
+ <button type="button" class="btn" id="set-rename" hidden>Rename</button>
+ <button type="button" class="btn" id="set-delete" hidden>Delete set</button>
+</section>
 <section class="filters" aria-label="Sort and filter">
  <label>Sort <select id="set-sort"><option value="added">Newest first</option><option value="bpm">BPM</option>
   <option value="key">Key (Camelot)</option></select></label>

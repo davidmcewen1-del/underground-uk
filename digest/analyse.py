@@ -35,7 +35,7 @@ class Analyser:
             return None
         tracks = [t for t in json.loads(html.unescape(found.group(1))).get("tracks", [])
                   if t.get("file") and t["file"].get("mp3-128")]
-        return tracks[n]["file"]["mp3-128"] if n < len(tracks) else None
+        return (tracks[n]["file"]["mp3-128"], tracks[n].get("duration") or 0) if n < len(tracks) else (None, 0)
 
     def tempo_and_key(self, url):
         import librosa  # only needed here; heavy to load
@@ -94,7 +94,9 @@ class Analyser:
     def analyse(self, ref, n, release_url):
         out = {}
         try:
-            url = self.stream_url(ref, n)
+            url, seconds = self.stream_url(ref, n)
+            if seconds:
+                out["seconds"] = round(seconds)
             if url:
                 out.update(self.tempo_and_key(url))
         except Exception as exc:

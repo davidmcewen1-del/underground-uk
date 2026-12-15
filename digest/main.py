@@ -835,7 +835,7 @@ def analyse_set(cfg):
     per run. Results go to data/set_analysis.json and, for the page, docs/set-data.json."""
     crate = votes.sync_set(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
     done = load_json("set_analysis.json", {})
-    todo = [i for i in crate if i not in done or not done[i].get("bpm")]
+    todo = [i for i in crate if i not in done or not done[i].get("bpm") or "seconds" not in done[i]]
     stale = (date.today() - timedelta(days=14)).isoformat()
     reprice = [i for i in crate if i in done and done[i].get("bpm") and done[i].get("checked", "") < stale]
     cap = cfg.get("set", {}).get("max_per_run", 15)
