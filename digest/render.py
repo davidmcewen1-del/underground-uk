@@ -162,7 +162,7 @@ def _asset_version():
     """A short fingerprint of the script and styles. Added to their links so browsers (Safari
     on the iPad especially) fetch them again whenever they change, instead of a kept copy."""
     digest = hashlib.sha1()
-    for name in ("app.js", "style.css", "dj.js"):
+    for name in ("app.js", "style.css", "dj.js", "eq.js"):
         digest.update((ROOT / "static" / name).read_bytes())
     return digest.hexdigest()[:8]
 
@@ -181,7 +181,8 @@ def site_nav(prefix):
         + "</div>"
         for g, links in SITE_NAV)
     return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Underground UK</a>'
-            f'<div class="nav-links">{groups}</div></nav>')
+            f'<div class="nav-links">{groups}</div>'
+            f'<a class="nav-settings" href="{prefix}settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>')
 
 
 def _page(title, body, prefix, worker_url):
@@ -197,6 +198,7 @@ def _page(title, body, prefix, worker_url):
 <body data-worker="{escape(worker_url)}">
 {site_nav(prefix)}
 {body}
+<script src="{prefix}assets/eq.js?v={v}"></script>
 <script src="{prefix}assets/app.js?v={v}"></script>
 </body>
 </html>
@@ -408,6 +410,46 @@ def release_page(cfg):
 <span id="vote-status" class="status" role="status"></span>
 {PLAYER}"""
     return _page("Record", body, "", cfg["votes"]["worker_url"])
+
+
+def settings_page(cfg):
+    """Settings for this device: the sound EQ and general preferences (built by eq.js)."""
+    body = """<header class="top compact"><div><h1>Settings</h1>
+<p class="sub">Saved on this device only, so each device can be set up for its own speaker.</p></div></header>
+<main class="settings" id="settings">
+ <section class="set-card">
+  <h2>Sound EQ</h2>
+  <p class="sub">For everyday listening in the player (the Decks have their own channel EQs). When it's on, the sound
+  comes through the vote server so it can be processed; on the iPad that may stop when the screen locks.</p>
+  <div class="eq-switches">
+   <label class="switch"><input type="checkbox" id="eq-on"> EQ on</label>
+   <label class="switch"><input type="checkbox" id="eq-limiter"> Limiter (−1 dBFS)</label>
+   <label class="switch"><input type="checkbox" id="eq-decks"> Also on the Decks' output</label>
+  </div>
+  <canvas id="eq-graph" aria-label="EQ frequency response"></canvas>
+  <div id="eq-bands" class="eq-bands"></div>
+  <div class="eq-tools">
+   <button type="button" class="btn" id="eq-noise">▶ Pink noise</button>
+   <select id="eq-preset" aria-label="Presets"></select>
+   <button type="button" class="btn" id="eq-save">Save preset…</button>
+   <button type="button" class="btn" id="eq-delete">Delete preset</button>
+   <button type="button" class="btn" id="eq-flat">Flat</button>
+  </div>
+ </section>
+ <section class="set-card">
+  <h2>General</h2>
+  <div class="gen-row"><span>Vote PIN</span><span id="pin-state" class="sub"></span>
+   <input type="password" id="set-pin" inputmode="numeric" placeholder="PIN" aria-label="PIN">
+   <button type="button" class="btn" id="pin-save">Save PIN</button><button type="button" class="btn" id="pin-forget">Forget</button></div>
+  <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option></select></label>
+  <label class="gen-row"><span>Digest shows at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
+   <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>
+  <label class="gen-row"><span>After a vote in the player</span><select id="set-advance"><option value="on">Move on to the next record</option>
+   <option value="off">Keep playing this one</option></select></label>
+ </section>
+ <span id="vote-status" class="status" role="status"></span>
+</main>"""
+    return _page("Settings", body, "", cfg["votes"]["worker_url"])
 
 
 def dj_page(cfg):
@@ -701,6 +743,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "set.html").write_text(set_page(cfg), encoding="utf-8")
     (DOCS / "dj.html").write_text(dj_page(cfg), encoding="utf-8")
+    (DOCS / "settings.html").write_text(settings_page(cfg), encoding="utf-8")
     (DOCS / "release.html").write_text(release_page(cfg), encoding="utf-8")
     # Record data in 100 small files by the key's last two characters, so a record page
     # loads about 35 KB instead of everything.

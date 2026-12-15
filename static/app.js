@@ -168,6 +168,23 @@
   const box = document.getElementById("pl-audio");
   const seek = document.getElementById("au-seek");
   const audio = new Audio();
+  // Sound EQ (Settings): when on, the player's audio goes through the vote server's /audio
+  // pass-through (so Web Audio may process it) and the EQ, set up on the first tap.
+  const eqWanted = Boolean(window.SoundEQ && window.SoundEQ.load().on && worker);
+  let eqChain = null;
+  if (eqWanted) audio.crossOrigin = "anonymous";
+  function startEq() {
+    if (!eqWanted || eqChain) return;
+    try {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      eqChain = window.SoundEQ.chain(ctx);
+      ctx.createMediaElementSource(audio).connect(eqChain.input);
+      eqChain.output.connect(ctx.destination);
+      eqChain.ctx = ctx;
+      window.addEventListener("storage", (e) => { if (e.key === "sound-eq") eqChain.update(window.SoundEQ.load()); });
+    } catch (e) { eqChain = null; }
+  }
+  const streamUrl = (u) => (eqWanted ? worker + "/audio?u=" + encodeURIComponent(u) : u);
   audio.preload = "auto";
   let current = null;
   let tracks = [];
@@ -258,7 +275,7 @@
   function loadTrack(n) {
     trackNo = n;
     const t = tracks[n];
-    audio.src = t.url;
+    audio.src = streamUrl(t.url);
     setTimeout(paintSet, 0);
     audio.play().catch(() => paintToggle());
     const artist = document.getElementById("pl-artist").textContent;
@@ -314,6 +331,8 @@
     document.getElementById("pl-frame").innerHTML = "";
     box.hidden = false;
     tracks = [];
+    startEq();
+    if (eqChain) eqChain.ctx.resume();
     audio.src = silence;
     audio.play().catch(() => {}); // must happen during the tap itself
     document.getElementById("au-name").textContent = "Loading…";
@@ -345,7 +364,7 @@
   }
 
   // Voting on the release that's playing moves on to the next one (not when clearing a vote).
-  votedOn = (card, v) => { if (v && card === current) step(1, true); };
+  votedOn = (card, v) => { if (v && card === current && localStorage.getItem("advance-vote") !== "off") step(1, true); };
 
   // Moves to the next (or previous) release that's showing. When the player moves on by
   // itself (a release ended, or you voted), Spotify releases are passed over: they'd stop and
