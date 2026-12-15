@@ -309,11 +309,25 @@
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error("http " + res.status))))
       .then((data) => {
         if (load !== loading) return;
-        if (!data.tracks || !data.tracks.length) throw new Error("no tracks");
+        if (!data.tracks || !data.tracks.length) { notStreamable(card); return; }
         tracks = data.tracks;
         loadTrack(Math.max(0, Math.min(startAt, tracks.length - 1)));
       })
       .catch((e) => { if (load === loading) showFrame(ref, "couldn't get the tracks (" + e.message + ")"); });
+  }
+
+  // The artist has turned streaming off on Bandcamp: play it from Spotify if it's there,
+  // otherwise say so and move on (Bandcamp's own player couldn't play it either).
+  function notStreamable(card) {
+    const sp = card.querySelector("a.btn.sp");
+    const id = sp && /\/album\/([A-Za-z0-9]+)/.exec(sp.href);
+    if (id) { showFrame("sp:album:" + id[1], "it isn't streamable on Bandcamp, so it's playing from Spotify"); return; }
+    card.dataset.noStream = "1";
+    box.hidden = true;
+    audio.pause();
+    say("“" + card.querySelector("h3").textContent + "” can't be streamed (the artist has turned that off) — moving on");
+    const here = card;
+    setTimeout(() => { if (current === here) step(1, true); }, 1500);
   }
 
   // Voting on the release that's playing moves on to the next one (not when clearing a vote).
@@ -335,6 +349,7 @@
       const card = list[i];
       if (card.hidden || card.closest(".genre[hidden]")) continue;
       if (auto && !card.querySelector("button.play").dataset.player.startsWith("bc:")) continue;
+      if (auto && (card === current || card.dataset.noStream)) continue; // can't stream: don't come back to it
       play(card);
       return;
     }
@@ -445,12 +460,29 @@
     audio.addEventListener("play", paintToggle);
     audio.addEventListener("pause", paintToggle);
     audio.addEventListener("ended", () => { if (tracks.length) nextTrack(); });
+    audio.addEventListener("playing", () => { if (current) delete current.dataset.retried; });
     audio.addEventListener("error", () => {
       // A link that no longer works: fall back to Bandcamp's own player for this release.
       if (tracks.length && current) {
         const code = audio.error ? audio.error.code : "?";
-        tracks = [];
-        showFrame(current.querySelector("button.play").dataset.player, "the track wouldn't play (error " + code + ")");
+        const card = current, ref = currentRef, at = trackNo, pos = audio.currentTime || 0;
+        if (card.dataset.retried === ref) { // fresh links didn't help either
+          tracks = [];
+          showFrame(ref, "the track wouldn't play (error " + code + ")");
+          return;
+        }
+        card.dataset.retried = ref;
+        document.getElementById("au-name").textContent = "Refreshing the link…";
+        fetch(worker + "/tracks?fresh=1&ref=" + encodeURIComponent(ref))
+          .then((res) => res.json())
+          .then((data) => {
+            if (current !== card) return;
+            if (!data.tracks || !data.tracks.length) { notStreamable(card); return; }
+            tracks = data.tracks;
+            loadTrack(Math.min(at, tracks.length - 1));
+            if (pos > 1) audio.addEventListener("loadedmetadata", () => { audio.currentTime = pos; }, { once: true });
+          })
+          .catch(() => { tracks = []; showFrame(ref, "the track wouldn't play (error " + code + ")"); });
       }
     });
 

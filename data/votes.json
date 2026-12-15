@@ -1508,6 +1508,17 @@
   ],
   "vote": -1
  },
+ "bc:2382778663": {
+  "at": "2026-12-15T10:09:47.378Z",
+  "label": "Athens Of The North",
+  "section": "crate digging",
+  "tags": [
+   "disco",
+   "r&b",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:23830620": {
   "at": "2026-12-13T13:48:51.114Z",
   "label": "GGM Digital",
@@ -1892,6 +1903,18 @@
    "dnb"
   ],
   "vote": -1
+ },
+ "bc:2615485247": {
+  "at": "2026-12-15T10:10:10.480Z",
+  "label": "Athens Of The North",
+  "section": "crate digging",
+  "tags": [
+   "balearic",
+   "dance",
+   "downtempo",
+   "electronica"
+  ],
+  "vote": 1
  },
  "bc:2668042794": {
   "at": "2026-12-13T15:02:35.645Z",
@@ -2691,6 +2714,22 @@
    "electronic music",
    "electronica",
    "underground"
+  ],
+  "vote": -1
+ },
+ "bc:3436638485": {
+  "at": "2026-12-15T10:10:25.620Z",
+  "label": "MR BONGO",
+  "section": "crate digging",
+  "tags": [
+   "acoustic",
+   "folk",
+   "jazz",
+   "mpb",
+   "música brasileira",
+   "world",
+   "mr bongo",
+   "musica autoral"
   ],
   "vote": -1
  },
