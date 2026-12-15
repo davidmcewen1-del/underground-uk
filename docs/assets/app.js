@@ -280,7 +280,7 @@
     audio.play().catch(() => paintToggle());
     const artist = document.getElementById("pl-artist").textContent;
     document.getElementById("au-name").textContent = (tracks.length > 1 ? (n + 1) + "/" + tracks.length + " · " : "") +
-      t.title + (t.artist && t.artist !== artist ? " — " + t.artist : "");
+      t.title + (t.artist && t.artist !== artist ? " — " + t.artist : "") + (tracks.length > 1 ? "  ▾" : "");
     document.getElementById("au-prev").disabled = false;
     document.getElementById("au-next").disabled = false;
     paintTime();
@@ -409,8 +409,53 @@
   };
 
   // --- + Set: save the track that's playing to the set crate ------------
-  function setId() { return currentRef + ":" + trackNo; }
+  function setId(n) { return currentRef + ":" + (n === undefined ? trackNo : n); }
+  // The album's tracks, opened by tapping the track name: play any one, or + it to the set crate.
+  const auList = document.getElementById("au-list"), auName = document.getElementById("au-name");
+  let listFor = null;
+  function paintList() {
+    if (!auList) return;
+    const canSet = currentRef.startsWith("bc:");
+    if (tracks.length < 2) { auList.hidden = true; auName.setAttribute("aria-expanded", "false"); }
+    if (auList.hidden) return;
+    if (listFor !== tracks) {
+      listFor = tracks;
+      auList.innerHTML = "";
+      tracks.forEach((t, i) => {
+        const li = document.createElement("li");
+        const play = document.createElement("button");
+        play.type = "button"; play.className = "au-t";
+        play.textContent = t.title + (t.duration ? "  " + Math.floor(t.duration / 60) + ":" + String(Math.floor(t.duration % 60)).padStart(2, "0") : "");
+        play.addEventListener("click", () => loadTrack(i));
+        li.appendChild(play);
+        if (canSet) {
+          const add = document.createElement("button");
+          add.type = "button"; add.className = "au-add";
+          add.addEventListener("click", () => toggleSet(i));
+          li.appendChild(add);
+        }
+        auList.appendChild(li);
+      });
+    }
+    Array.from(auList.children).forEach((li, i) => {
+      li.classList.toggle("now", i === trackNo);
+      const add = li.querySelector(".au-add");
+      if (add) {
+        const inSet = Boolean(setItems[setId(i)]);
+        add.textContent = inSet ? "✓" : "+ Set";
+        add.setAttribute("aria-pressed", String(inSet));
+        add.setAttribute("aria-label", (inSet ? "Take out of the set crate: " : "Add to the set crate: ") + tracks[i].title);
+      }
+    });
+  }
+  if (auName) auName.addEventListener("click", () => {
+    if (tracks.length < 2) return;
+    auList.hidden = !auList.hidden;
+    auName.setAttribute("aria-expanded", String(!auList.hidden));
+    paintList();
+  });
   function paintSet() {
+    paintList();
     const b = document.getElementById("pl-set");
     if (!b) return;
     b.hidden = !tracks.length || !currentRef.startsWith("bc:");
@@ -420,12 +465,13 @@
     b.setAttribute("aria-pressed", String(inSet));
   }
   paintSetButton = paintSet;
-  async function toggleSet() {
+  async function toggleSet(n) {
+    if (typeof n !== "number") n = trackNo;
     if (!tracks.length || !current) return;
     if (!worker) { say("The set crate isn't set up yet."); return; }
     if (!pin && !(await askPin())) return;
-    const id = setId();
-    const t = tracks[trackNo];
+    const id = setId(n);
+    const t = tracks[n];
     try {
       if (setItems[id]) {
         await call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) });
@@ -437,7 +483,7 @@
         const r = await call("/set", { method: "POST", body: JSON.stringify({
           id: id, title: t.title, artist: t.artist || artist,
           release: current.dataset.release || document.getElementById("pl-title").textContent,
-          rkey: current.dataset.key || "", url: link ? link.href : (current.dataset.url || ""), n: trackNo }) });
+          rkey: current.dataset.key || "", url: link ? link.href : (current.dataset.url || ""), n: n }) });
         setItems[id] = r.item;
         const lid = currentList();
         if (lid && !setLists[lid].tracks.includes(id)) {

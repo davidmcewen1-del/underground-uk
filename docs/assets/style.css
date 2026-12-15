@@ -265,7 +265,14 @@ summary .play-all { margin-left: auto; min-height: 40px; padding: 0 14px; }
 .au-row { display: flex; align-items: center; gap: 6px; }
 .au-main { min-width: 56px; font-size: 1.3rem; border-color: var(--accent); color: var(--accent); }
 .au-info { flex: 1; min-width: 0; padding-left: 6px; }
-.au-name { font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.au-name { font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; width: 100%;
+  text-align: left; background: none; border: 0; padding: 0; color: inherit; font-family: inherit; cursor: pointer; }
+.au-list { list-style: none; margin: 6px 0 0; padding: 0; max-height: 40vh; overflow-y: auto; border-top: 1px solid var(--line, #8883); }
+.au-list li { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--line, #8883); }
+.au-list li.now .au-t { font-weight: 700; color: var(--accent); }
+.au-t { flex: 1; min-width: 0; text-align: left; background: none; border: 0; padding: 9px 4px; color: inherit; font: inherit; font-size: 0.85rem; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.au-add { flex: none; min-width: 64px; padding: 6px 8px; font-size: 0.8rem; border-radius: 6px; border: 1px solid var(--accent); background: none; color: var(--accent); cursor: pointer; }
+.au-add[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
 .au-seek-row { display: flex; align-items: center; gap: 8px; }
 .au-time { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 3.2em; }
 .au-time:last-child { text-align: right; }
