@@ -592,6 +592,18 @@
   "tags": [],
   "vote": -1
  },
+ "bc:1467632535": {
+  "at": "2026-12-15T20:43:24.953Z",
+  "label": "Purple Penguin",
+  "section": "in the shops",
+  "tags": [
+   "beats",
+   "electro",
+   "electronic",
+   "trip hop"
+  ],
+  "vote": 1
+ },
  "bc:147170243": {
   "at": "2026-12-13T15:39:55.331Z",
   "label": null,
@@ -1778,6 +1790,23 @@
   ],
   "vote": -1
  },
+ "bc:2379588995": {
+  "at": "2026-12-15T20:43:13.735Z",
+  "label": "FM Attack",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "darkwave",
+   "dreamwave",
+   "new wave",
+   "newwave",
+   "retrowave",
+   "synthpop",
+   "synthwave",
+   "vaporwave"
+  ],
+  "vote": 1
+ },
  "bc:2382778663": {
   "at": "2026-12-15T10:09:47.378Z",
   "label": "Athens Of The North",
@@ -2628,6 +2657,23 @@
    "uptempo hardcore"
   ],
   "vote": -1
+ },
+ "bc:2982174459": {
+  "at": "2026-12-15T20:44:16.912Z",
+  "label": "Fila Brazillia",
+  "section": "in the shops",
+  "tags": [
+   "david mcsherry",
+   "electronic",
+   "electronica",
+   "future funk",
+   "steve cobby",
+   "ambient",
+   "fila brazillia",
+   "future jazz",
+   "twentythree records"
+  ],
+  "vote": 1
  },
  "bc:2993514497": {
   "at": "2026-12-13T15:43:33.251Z",
