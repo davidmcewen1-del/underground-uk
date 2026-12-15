@@ -102,6 +102,16 @@ select {
 .jump {
   display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 20px 8px; max-width: 1400px; margin: 0 auto;
 }
+/* Shorter top on the digest pages: title and the two tabs on one line, filters, then one
+   line of genre chips that scrolls sideways, so the music starts higher up. */
+.top.compact { padding-top: 14px; padding-bottom: 6px; }
+.top.compact h1 { font-size: 1.5rem; }
+.tabs-in { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.tabs-in .tab { flex: none; padding: 8px 14px; border-radius: 999px; font-size: 0.9rem; }
+.top.compact ~ .filters { padding-bottom: 6px; }
+.top.compact ~ .jump { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 10px; }
+.top.compact ~ .jump::-webkit-scrollbar { display: none; }
+.top.compact ~ .jump .chip { flex: none; }
 .chip {
   display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px;
   border-radius: 999px; background: var(--chip); color: var(--text); text-decoration: none;
@@ -213,8 +223,20 @@ summary .play-all { margin-left: auto; min-height: 40px; padding: 0 14px; }
 .set-row .move { min-width: 44px; justify-content: center; font-size: 1.1rem; }
 .set-row .add-to { min-height: 40px; font: inherit; font-size: 0.9rem; border-radius: 8px; border: 1px solid var(--line);
   background: var(--surface); color: var(--text); padding: 0 6px; }
+.mixes { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
+.mixes .mix-head { margin: 0; font-weight: 700; font-size: 0.9rem; }
+.card.mini { flex-direction: row; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 10px; }
+.card.mini .btn.play { min-width: 40px; justify-content: center; }
+.mini-names { flex: 1; min-width: 0; }
+.mini-names h3 { margin: 0; font-size: 0.92rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-names .artist { margin: 0; font-size: 0.8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-dj { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .set-list { display: grid; gap: 12px; padding: 4px 0 24px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
-.set-item .body { padding: 14px; }
+.set-item { flex-direction: row; }
+.set-item .art { flex: none; width: 112px; aspect-ratio: 1; align-self: flex-start; }
+.set-item .noart { font-size: 2rem; }
+.set-item .body { padding: 14px; flex: 1; min-width: 0; }
+@media (max-width: 480px) { .set-item .art { width: 84px; } }
 .set-item .dj { font-weight: 700; font-variant-numeric: tabular-nums; margin: 4px 0; }
 .set-item .buy { color: var(--muted); font-size: 0.85rem; margin: 4px 0; }
 .set-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }

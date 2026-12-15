@@ -1166,6 +1166,20 @@
   ],
   "vote": 1
  },
+ "bc:2062228578": {
+  "at": "2026-12-15T16:59:34.678Z",
+  "label": "Yufu",
+  "section": "on the radio",
+  "tags": [
+   "classic soul",
+   "crossover soul",
+   "r&b/soul",
+   "soul",
+   "retro soul",
+   "vintage soul"
+  ],
+  "vote": -1
+ },
  "bc:2069944108": {
   "at": "2026-12-13T15:07:23.698Z",
   "label": "WONDERFULSOUND",
@@ -4037,6 +4051,20 @@
   ],
   "vote": -1
  },
+ "bc:667212096": {
+  "at": "2026-12-15T16:58:58.065Z",
+  "label": "Kalita Records",
+  "section": "on the radio",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "disco",
+   "world music"
+  ],
+  "vote": -1
+ },
  "bc:66823130": {
   "at": "2026-12-13T15:58:27.174Z",
   "label": "Otis Mensah",
@@ -5015,6 +5043,19 @@
   ],
   "vote": -1
  },
+ "dg:39248937": {
+  "at": "2026-12-15T16:55:28.720Z",
+  "label": "Hand In Hand Records",
+  "section": "house & disco",
+  "tags": [
+   "acid house",
+   "minimal",
+   "minimal techno",
+   "breakbeat",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39248976": {
   "at": "2026-12-13T13:34:49.864Z",
   "label": "Microfunk Music",
@@ -5107,6 +5148,17 @@
   "section": "house & disco",
   "tags": [
    "house",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39265989": {
+  "at": "2026-12-15T16:55:20.879Z",
+  "label": "The Disco Express",
+  "section": "house & disco",
+  "tags": [
+   "house",
+   "nu-disco",
    "electronic"
   ],
   "vote": -1

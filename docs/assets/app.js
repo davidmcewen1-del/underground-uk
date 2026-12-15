@@ -363,7 +363,7 @@
       const card = list[i];
       if (card.hidden || card.closest(".genre[hidden]")) continue;
       if (auto && !card.querySelector("button.play").dataset.player.startsWith("bc:")) continue;
-      if (auto && (card === current || card.dataset.noStream)) continue; // can't stream: don't come back to it
+      if (auto && (card === current || card.dataset.noStream || card.dataset.mini)) continue; // can't stream: don't come back to it
       play(card);
       return;
     }
@@ -548,15 +548,69 @@
     const pick = document.getElementById("set-pick");
     const sortBox = document.getElementById("set-sort").closest("label");
 
+    // Keys mix on the Camelot wheel: the same key, its relative (8A/8B), or one step round (8A/9A).
+    function keysMix(c1, c2) {
+      const n1 = parseInt(c1, 10), n2 = parseInt(c2, 10);
+      const step = Math.min((n1 - n2 + 12) % 12, (n2 - n1 + 12) % 12);
+      return step === 0 || (step === 1 && c1.slice(-1) === c2.slice(-1));
+    }
+    // Crate tracks that would mix after this one: within 6% tempo and with a key that fits.
+    function mixesFor(id) {
+      const p = a(id);
+      if (!p.bpm || !p.camelot) return null;
+      return Object.keys(setItems)
+        .filter((x) => x !== id && a(x).bpm && a(x).camelot && keysMix(p.camelot, a(x).camelot))
+        .map((x) => ({ x: x, d: (a(x).bpm - p.bpm) / p.bpm }))
+        .filter((o) => Math.abs(o.d) <= 0.06)
+        .sort((m, n) => Math.abs(m.d) - Math.abs(n.d))
+        .slice(0, 8);
+    }
+    function toggleMixes(c, id, listId) {
+      const open = c.querySelector(".mixes");
+      if (open) { open.remove(); return; }
+      const box = el("div", "mixes");
+      const found = mixesFor(id);
+      if (!found) box.appendChild(el("p", "none", "Tempo and key aren't in yet for this track."));
+      else if (!found.length) box.appendChild(el("p", "none", "Nothing in your crate mixes neatly after this one yet (within 6% tempo and a matching key)."));
+      else {
+        box.appendChild(el("p", "mix-head", "Mixes well after this:"));
+        const minis = [];
+        found.forEach(({ x, d }) => {
+          const item = setItems[x], info = a(x);
+          const row = el("div", "card mini");
+          Object.assign(row.dataset, { key: item.rkey || "", track: String(item.n || 0), url: item.url || "",
+            release: item.release || "", single: "1", mini: "1" });
+          const play = el("button", "btn play", "▶");
+          play.type = "button";
+          play.dataset.player = x.split(":").slice(0, 3).join(":");
+          play.setAttribute("aria-label", "Play " + item.title);
+          const names = el("div", "mini-names");
+          names.appendChild(el("h3", "", item.title));
+          names.appendChild(el("p", "artist", item.artist));
+          const dj = el("span", "mini-dj", Math.round(info.bpm) + " BPM (" + (d >= 0 ? "+" : "") + Math.round(d * 100) + "%) · " + info.camelot);
+          row.append(play, names, dj);
+          if (listId) {
+            row.appendChild(button("next", "Put next", () => {
+              const t = setLists[listId].tracks.filter((y) => setItems[y] && y !== x);
+              t.splice(t.indexOf(id) + 1, 0, x);
+              saveList(listId, { tracks: t }).then(() => say("“" + item.title + "” now comes after “" + setItems[id].title + "”"));
+            }));
+          }
+          box.appendChild(row);
+          minis.push(row);
+        });
+        registerCards(minis);
+      }
+      c.querySelector(".body").appendChild(box);
+    }
+
     // How two tracks mix: tempo change and whether the keys sit together on the Camelot wheel.
     function mixNote(x, y) {
       const p = a(x), q = a(y);
       if (!p.bpm || !q.bpm) return "";
       const d = Math.round(q.bpm - p.bpm);
       const parts = [(d > 0 ? "+" : "") + d + " BPM" + (Math.abs(q.bpm - p.bpm) / p.bpm > 0.06 ? " (big jump)" : "")];
-      const n1 = parseInt(p.camelot, 10), n2 = parseInt(q.camelot, 10), l1 = p.camelot.slice(-1), l2 = q.camelot.slice(-1);
-      const step = Math.min((n1 - n2 + 12) % 12, (n2 - n1 + 12) % 12);
-      const fits = (step === 0) || (step === 1 && l1 === l2);
+      const fits = keysMix(p.camelot, q.camelot);
       parts.push(p.camelot + " → " + q.camelot + (fits ? " ✓ keys mix" : " ✗ key clash"));
       return parts.join(" · ");
     }
@@ -587,6 +641,13 @@
       c.dataset.url = item.url || "";
       c.dataset.release = item.release || "";
       c.dataset.single = "1"; // plays just this track, then the next card
+      const art = el("div", "art");
+      if (info.art) {
+        const img = el("img");
+        img.src = info.art; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+        art.appendChild(img);
+      } else art.appendChild(el("div", "noart", "♪"));
+      c.appendChild(art);
       const body = el("div", "body");
       const head = el("div", "set-head");
       if (listId) head.appendChild(el("span", "set-pos", String(pos + 1)));
@@ -610,6 +671,7 @@
         buy.href = item.url; buy.target = "_blank"; buy.rel = "noopener";
         links.appendChild(buy);
       }
+      links.appendChild(button("mixes-btn", "Mixes with…", () => toggleMixes(c, id, listId)));
       body.appendChild(links);
 
       const row = el("div", "set-row");
