@@ -5,6 +5,7 @@ import logging
 import os
 import re
 import time
+from collections import Counter
 from itertools import zip_longest
 import tomllib
 from datetime import date, datetime, timedelta, timezone
@@ -670,9 +671,11 @@ class Run:
         self.note(f"Radio: {len(played)} different tracks, {len(new)} found on Bandcamp ({searched} new searches)")
         return new
 
-    def from_shops(self, bc, seen):
+    def from_shops(self, bc, seen, kept=()):
         """Records shops' staff put in this week's new releases, where they're on Bandcamp
-        (majors left out). Kept with the shop's name, its review and its pick-of-the-week flag."""
+        (majors left out). Kept with the shop's name, its review and its pick-of-the-week flag.
+        A mix: at most max_per_shop from one shop and max_per_style of one style (its main
+        style), counting `kept`, the shop records already in the week."""
         sc = self.cfg.get("shops", {})
         if not sc.get("shops"):
             return []
@@ -711,10 +714,18 @@ class Run:
         retry_misses_before = (date.today() - timedelta(days=14)).isoformat()
         stop_at = time.monotonic() + 60 * sc.get("max_minutes", 20)
         new, searched = [], 0
+        per_shop, per_style = Counter(), Counter()
+        style_of = lambda rec: (rec.get("styles") or ["other"])[0]
+        for r in kept:
+            per_shop[r["shop"]["names"][0]] += 1
+            per_style[r["shop"].get("style") or "other"] += 1
         for sig, rec in queue:
-            if len(new) >= sc.get("max_records", 40):
+            if len(new) + len(kept) >= sc.get("max_records", 40):
                 break
             if sig in seen:
+                continue
+            if (per_shop[rec["shops"][0]] >= sc.get("max_per_shop", 12)
+                    or per_style[style_of(rec)] >= sc.get("max_per_style", 6)):
                 continue
             hit = self.bandcamp_cache.get("shop:" + sig)
             if not hit or (not hit.get("url") and hit.get("checked", "") < retry_misses_before):
@@ -741,8 +752,10 @@ class Run:
             if self.excluded(rel) or not self._take(rel, seen):
                 continue
             seen.add(sig)
+            per_shop[rec["shops"][0]] += 1
+            per_style[style_of(rec)] += 1
             rel.update(shop={"names": rec["shops"], "pick": rec["pick"], "review": rec["review"], "url": rec["url"],
-                             "urls": rec.get("urls", {})},
+                             "urls": rec.get("urls", {}), "style": style_of(rec)},
                        pick="shop", label_url=rel.get("label_url") or site_root(hit["url"]))
             new.append(rel)
         self.note(f"Shops: {len(stocked)} different records, {len(new)} found on Bandcamp ({searched} new searches)")
@@ -1023,13 +1036,15 @@ def crate_only(cfg):
     run.saved = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
     run.load_follows()
     run.featured = run.featured_labels()
-    releases = saved["releases"]
+    # The shop picks are chosen afresh each dig (the shops' lists change), keeping any you've voted on.
+    releases = [r for r in saved["releases"] if not r.get("shop") or r["key"] in run.all_votes]
+    kept_shop = [r for r in releases if r.get("shop")]
     seen = run.seen(releases)
     bc = Bandcamp(cfg["bandcamp"])
     token = os.environ.get("DISCOGS_TOKEN")
     dg = Discogs(run.discogs_cfg(), token) if token else None
     new = (run.dig_crate_labels(bc, seen) + run.crate_reissues(dg, seen) + run.from_radio(bc, seen)
-           + run.from_shops(bc, seen))
+           + run.from_shops(bc, seen, kept_shop))
     run.match_on_bandcamp(bc, new)
     clean = [{k: v for k, v in r.items() if k not in ("enriched", "upcoming", "added")} for r in new]
     releases.extend(clean)
@@ -1038,6 +1053,7 @@ def crate_only(cfg):
         playlists = saved.get("playlists") or {}
     saved["playlists"] = playlists
     digests[week] = releases
+    saved["releases"] = releases
     for r in clean:
         run.shown[r["key"]] = week
         run.shown[signature(r)] = week

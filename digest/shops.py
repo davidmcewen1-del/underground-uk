@@ -42,8 +42,13 @@ def _find(pattern, text):
     return _text(m.group(1)) if m else ""
 
 
+SAME_STYLE = {"drum and bass": "drum & bass", "dnb": "drum & bass", "electronix": "electronic",
+              "electronica": "electronic", "hip hop": "hip-hop", "nu disco": "disco"}
+
+
 def _record(artist, title, label="", review="", pick=False, url="", styles=()):
     title = EDITION.sub("", title).strip() or title
+    styles = list(dict.fromkeys(SAME_STYLE.get(s.strip().lower(), s.strip().lower()) for s in styles))
     return {"artist": artist, "title": title, "label": label, "review": review[:400], "pick": pick,
             "url": url, "styles": list(styles)}
 
@@ -96,7 +101,7 @@ class Shops:
             records.append(_record(artist, title, _find(r'href="/label/[^"]*/"[^>]*>(.*?)</a>', item),
                                    _find(r"<p[^>]*>(.*?)</p>", heading.group(2)), False,
                                    "https://hardwax.com" + link.group(1) if link else "",
-                                   ["techno", "house", "dub", "electronic"]))
+                                   ["techno", "house", "electronic"]))
         return records
 
     def _rushhour(self, url):
