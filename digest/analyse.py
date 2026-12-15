@@ -46,16 +46,29 @@ class Analyser:
             f.write(audio)
             path = f.name
         try:
-            y, sr = librosa.load(path, sr=22050, mono=True, offset=30, duration=90)
+            offset = 30
+            y, sr = librosa.load(path, sr=22050, mono=True, offset=offset, duration=90)
             if len(y) < sr * 20:  # a short track: use all of it
+                offset = 0
                 y, sr = librosa.load(path, sr=22050, mono=True)
         finally:
             os.unlink(path)
-        tempo = float(np.atleast_1d(librosa.beat.beat_track(y=y, sr=sr)[0])[0])
+        tempo, beats = librosa.beat.beat_track(y=y, sr=sr, units="time")
+        tempo = float(np.atleast_1d(tempo)[0])
+        grid = None
+        if len(beats) >= 16:
+            # Beat grid: a straight line through the beat times gives the beat length (more exact
+            # than the tempo estimate) and where the beats fall, for sync, loops and hot cues.
+            period, start = np.polyfit(np.arange(len(beats)), beats, 1)
+            if period > 0:
+                tempo = 60 / float(period)
+                grid = (float(start) + offset) % float(period)
         while tempo and tempo < 70:
             tempo *= 2
         while tempo > 180:
             tempo /= 2
+        if grid is not None:
+            grid %= 60 / tempo
         chroma = librosa.feature.chroma_cqt(y=librosa.effects.harmonic(y), sr=sr).mean(axis=1)
         best = None
         for i in range(12):
@@ -65,7 +78,7 @@ class Analyser:
                     best = (r, NAMES[i], mode)
         _, root, mode = best
         camelot = (CAMELOT_MAJOR if mode == "major" else CAMELOT_MINOR)[root]
-        return {"bpm": round(tempo, 1), "key": f"{root} {'major' if mode == 'major' else 'minor'}",
+        return {"bpm": round(tempo, 2), "grid": None if grid is None else round(grid, 3), "key": f"{root} {'major' if mode == 'major' else 'minor'}",
                 "camelot": camelot}
 
     def buying(self, release_url):
