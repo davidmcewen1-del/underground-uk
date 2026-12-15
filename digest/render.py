@@ -169,7 +169,7 @@ def _asset_version():
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("mixes.html", "Mixes")]),
-    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("saved.html", "My labels"), ("taste.html", "My taste")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("taste.html", "My taste")]),
     ("Browse", [("labels.html", "Labels"), ("archive.html", "Archive")]),
 ]
 
@@ -259,15 +259,14 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
         for k, (href, n) in (pages or {}).items())
     what = "on small UK labels" if kind == "labels" else "self-released by UK artists"
     jump, sections = _sections(releases, prefix)
-    body = f"""<header class="top">
+    heading = "This week" if prefix == "" else f"Week {week[-2:].lstrip('0')}, {week[:4]}"
+    body = f"""<header class="top compact">
  <div>
-  <h1>{escape(cfg['digest']['title'])}</h1>
+  <h1>{heading}</h1>
   <p class="sub">{escape(label)} · {len(releases)} new releases {what}</p>
  </div>
- <nav>{playlist}</nav>
+ <nav class="tabs-in" aria-label="Digest pages">{tabs}{playlist}</nav>
 </header>
-<nav class="tabs" aria-label="Digest pages">{tabs}</nav>
-<nav class="jump" aria-label="Genres">{jump}</nav>
 <section class="filters" aria-label="Filters">
  <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
  <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
@@ -277,6 +276,7 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
  </div>
  <span id="vote-status" class="status" role="status"></span>
 </section>
+<nav class="jump" aria-label="Genres">{jump}</nav>
 <main class="genres">
 {sections}
 </main>
@@ -565,8 +565,8 @@ def label_suggestions(cfg, saved, digests, all_votes, labels):
     return picks[:20]
 
 
-def saved_page(cfg, saved, suggestions=()):
-    """Catalogue of saved labels and artists. Built weekly; the page script refreshes it live."""
+def _saved_parts(saved, suggestions):
+    """(suggestions list items, rows(kind)) for the saved labels and artists, refreshed live by the page script."""
     def rows(kind):
         items = sorted(((k, v) for k, v in saved.items() if v.get("kind") == kind), key=lambda kv: kv[1]["name"].lower())
         return "".join(f'<li data-save-key="{escape(k)}"><a href="{escape(v["url"])}" target="_blank" rel="noopener">'
@@ -588,15 +588,15 @@ def saved_page(cfg, saved, suggestions=()):
                 f' data-save-url="{escape(url)}" data-save-kind="{kind}" aria-pressed="false">'
                 f'<span class="star" aria-hidden="true">☆</span> Save label</button></li>')
     suggest = "".join(suggestion(s) for s in suggestions) or '<li class="none">None yet: they come from your 👍 votes and the radio shows.</li>'
-    body = f"""<header class="top"><div><h1>My labels</h1>
-<p class="sub">Labels and artists you've saved. They're checked every week, and their new releases always make the digest.</p></div></header>
-<main class="archive saved-list">
- <h2>Labels you might follow</h2><ul class="suggest">{suggest}</ul>
- <h2>Labels</h2><ul id="saved-label">{rows("label")}</ul>
- <h2>Artists</h2><ul id="saved-artist">{rows("artist")}</ul>
- <p class="status" id="vote-status" role="status"></p>
-</main>"""
-    return _page("My labels", body, "", cfg["votes"]["worker_url"])
+    return suggest, rows
+
+
+def saved_page(cfg, saved, suggestions=()):
+    """Old address of the saved labels: now part of the Labels page."""
+    return """<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url=labels.html"><title>Labels</title></head>
+<body><p><a href="labels.html">My labels are now on the Labels page.</a></p></body></html>
+"""
 
 
 def styles_table(all_votes):
@@ -649,6 +649,13 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
         # Leave off releases with nothing to play. They stay in the digest's data, so one found on
         # Bandcamp or Spotify later (the Friday/Saturday lookups) appears when the page is next made.
         releases = [r for r in releases if _player_ref(r)]
+    if all_votes:
+        # Crate digging and the radio: best match for your taste first (by the labels and styles
+        # you've liked). Other sections keep their order.
+        from .votes import preference_model, score
+        labels_pref, tags_pref = preference_model(all_votes)
+        ranked = {r["key"]: score(r, labels_pref, tags_pref) for r in releases if _genre(r) in (CRATE, RADIO)}
+        releases = sorted(releases, key=lambda r: -ranked.get(r["key"], 0))
     parts = split_releases(releases)
     for prefix, folder, names in (("", DOCS, {"labels": "index.html", "self-released": "self-released.html"}),
                                   ("../", DOCS / "digests", {"labels": f"{week}.html",
@@ -750,7 +757,7 @@ def label_page(cfg, key, entry, releases, featured):
     return _page(name, body, "../", cfg["votes"]["worker_url"])
 
 
-def labels_index(cfg, rows, featured):
+def labels_index(cfg, rows, featured, saved=None, suggestions=()):
     def li(key, entry, n):
         name = escape(clean_name(entry.get("name")) or key)
         city = escape((entry.get("profile") or {}).get("location") or entry.get("city") or "UK")
@@ -766,13 +773,18 @@ def labels_index(cfg, rows, featured):
         inner = "".join(li(*r) for r in items) or f'<li class="none">{note}</li>'
         return f'<section><h2>{title} <span class="count">{len(items)}</span></h2><ul class="label-list">{inner}</ul></section>'
 
+    suggest, saved_rows = _saved_parts(saved or {}, suggestions)
     body = f"""<header class="top"><div><h1>Labels</h1>
-<p class="sub">Every label found so far. Saved and liked labels get their whole back catalogue on their page.</p></div></header>
+<p class="sub">Labels you've saved are checked every week and their new releases always make the digest.
+Saved and liked labels get their whole back catalogue on their page.</p></div></header>
 <main class="archive saved-list labels-index">
  <input type="search" id="label-search" placeholder="Find a label…" aria-label="Find a label">
  {block("★ Saved", saved, "Nothing saved yet. Tap ☆ Save label on any release.")}
+ <section><h2>Labels you might follow</h2><ul class="suggest">{suggest}</ul></section>
  {block("👍 Liked", liked, "Give a release a 👍 and its label appears here.")}
+ <section><h2>★ Saved artists</h2><ul id="saved-artist">{saved_rows("artist")}</ul></section>
  {block("All labels", others)}
+ <p class="status" id="vote-status" role="status"></p>
 </main>"""
     return _page("Labels", body, "", cfg["votes"]["worker_url"])
 
@@ -822,4 +834,5 @@ def write_labels(cfg, labels, digests, saved, all_votes):
         if is_featured:
             index_featured.add(main_key)
     rows.sort(key=lambda r: (clean_name(r[1].get("name")) or r[0]).lower())
-    (DOCS / "labels.html").write_text(labels_index(cfg, rows, index_featured), encoding="utf-8")
+    suggestions = label_suggestions(cfg, saved or {}, digests, all_votes or {}, labels)
+    (DOCS / "labels.html").write_text(labels_index(cfg, rows, index_featured, saved, suggestions), encoding="utf-8")

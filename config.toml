@@ -125,6 +125,9 @@ shows = [
   { name = "Touching Bass",        nts = "touching-bass", days = 35 },      # NTS monthly
   { name = "Carolina Soul",        nts = "carolinasoul", days = 35 },       # NTS, rare soul records
   { name = "Floating Points",      nts = "floating-points", days = 35 },    # NTS, when he's on
+  { name = "Ruf Dug",              nts = "ruf-dug", days = 35 },            # NTS, Manchester: Balearic and leftfield disco
+  { name = "Moxie",                nts = "moxie", days = 35 },              # NTS, house
+  { name = "Alexander Nut",        nts = "alexander-nut", days = 35 },      # NTS, Eglo Records: soul, broken beat, beats
   { name = "Mi-Soul",              misoul = "https://mi-soul.com/playlist/" },   # the station's current playlist
 ]
 

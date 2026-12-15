@@ -33,8 +33,9 @@ class Analyser:
         found = re.search(r'data-player-data="([^"]+)"', page)
         if not found:
             return None
-        tracks = [t for t in json.loads(html.unescape(found.group(1))).get("tracks", [])
-                  if t.get("file") and t["file"].get("mp3-128")]
+        data = json.loads(html.unescape(found.group(1)))
+        self.art = data.get("album_art_lg") or ""
+        tracks = [t for t in data.get("tracks", []) if t.get("file") and t["file"].get("mp3-128")]
         return (tracks[n]["file"]["mp3-128"], tracks[n].get("duration") or 0) if n < len(tracks) else (None, 0)
 
     def tempo_and_key(self, url):
@@ -94,7 +95,10 @@ class Analyser:
     def analyse(self, ref, n, release_url):
         out = {}
         try:
+            self.art = ""
             url, seconds = self.stream_url(ref, n)
+            if self.art:
+                out["art"] = self.art
             if seconds:
                 out["seconds"] = round(seconds)
             if url:
