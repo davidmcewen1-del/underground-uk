@@ -12,6 +12,20 @@
   "key": "A minor",
   "seconds": 397
  },
+ "bc:album:2379588995:1": {
+  "art": "https://f4.bcbits.com/img/a0927406751_2.jpg",
+  "bpm": 120.0,
+  "camelot": "5A",
+  "checked": "2026-12-15",
+  "digital": "$10.00",
+  "formats": [
+   "Vinyl LP $28.00 (sold out)",
+   "Cassette $15.00 (sold out)"
+  ],
+  "grid": 0.075,
+  "key": "C minor",
+  "seconds": 343
+ },
  "bc:album:2501006952:0": {
   "art": "https://f4.bcbits.com/img/a1322049588_2.jpg",
   "bpm": 119.45,
