@@ -34,9 +34,17 @@ def signature(rel):
 
 
 def load_digests():
+    """Every week's releases, with any Bandcamp match already found for a Discogs release
+    (kept in the Bandcamp cache), so every kind of run plays it from Bandcamp, not Spotify."""
     out = {}
+    found = load_json("bandcamp_cache.json", {})
     for path in sorted((DATA / "digests").glob("*.json")):
-        out[path.stem] = load_json(f"digests/{path.name}", {}).get("releases", [])
+        releases = load_json(f"digests/{path.name}", {}).get("releases", [])
+        for rel in releases:
+            hit = found.get(rel["key"]) if rel.get("source") == "discogs" and not rel.get("bandcamp_match") else None
+            if hit and hit.get("url"):
+                rel["bandcamp_match"] = {k: hit[k] for k in ("url", "kind", "id")}
+        out[path.stem] = releases
     return out
 
 
