@@ -19,6 +19,9 @@
   let registerCards = () => {};   // set in the player section
   let paintSetButton = () => {};
   let renderSet = null;           // set on the Set crate page
+  const setLists = {};            // named sets: id -> {name, tracks: [ids in play order]}
+  const currentList = () => { const id = localStorage.getItem("set-list") || ""; return setLists[id] ? id : ""; };
+  let playIn = () => {};          // play every card in a container, in order (set in the player section)
   let playAt = () => {};          // play a card from track n (set in the player section) // set further down: loads your votes once the PIN is known
 
   // Mark the page you're on in the site bar (a weekly page or label page counts as its parent).
@@ -373,6 +376,12 @@
     });
   }
   playable.forEach(hookPlay);
+  playIn = (box) => {
+    const first = playable.find((c) => box.contains(c) && !c.hidden);
+    if (!first) return;
+    scope = box;
+    play(first);
+  };
   playAt = (card, n) => { card.dataset.track = String(n); scope = null; play(card); };
   // Cards made after the page loads (the set crate) join the player here.
   registerCards = (list) => {
@@ -387,7 +396,8 @@
     if (!b) return;
     b.hidden = !tracks.length || !currentRef.startsWith("bc:");
     const inSet = Boolean(setItems[setId()]);
-    b.textContent = inSet ? "✓ In set" : "+ Set";
+    const lid = currentList();
+    b.textContent = inSet ? "✓ In crate" : "+ Set" + (lid ? " (" + setLists[lid].name + ")" : "");
     b.setAttribute("aria-pressed", String(inSet));
   }
   paintSetButton = paintSet;
@@ -410,7 +420,12 @@
           release: current.dataset.release || document.getElementById("pl-title").textContent,
           rkey: current.dataset.key || "", url: link ? link.href : (current.dataset.url || ""), n: trackNo }) });
         setItems[id] = r.item;
-        say("Added to your set crate: " + t.title);
+        const lid = currentList();
+        if (lid && !setLists[lid].tracks.includes(id)) {
+          const res = await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, tracks: setLists[lid].tracks.concat([id]) }) });
+          setLists[lid] = res.list;
+          say("Added to your crate and to “" + setLists[lid].name + "”: " + t.title);
+        } else say("Added to your set crate: " + t.title);
       }
       paintSet();
       if (renderSet) renderSet();
@@ -470,7 +485,11 @@
     audio.addEventListener("durationchange", paintTime);
     audio.addEventListener("play", paintToggle);
     audio.addEventListener("pause", paintToggle);
-    audio.addEventListener("ended", () => { if (tracks.length) nextTrack(); });
+    audio.addEventListener("ended", () => {
+      if (!tracks.length) return;
+      if (current && current.dataset.single) step(1, true); // a set: one track each, in order
+      else nextTrack();
+    });
     audio.addEventListener("playing", () => { if (current) delete current.dataset.retried; });
     audio.addEventListener("error", () => {
       // A link that no longer works: fall back to Bandcamp's own player for this release.
@@ -509,6 +528,7 @@
   }
 
   // --- Set crate page ----------------------------------------------------
+  // "All saved tracks" is the crate; named sets are ordered lists picked from it.
   const setList = document.getElementById("set-list");
   if (setList) {
     let analysis = {};
@@ -518,88 +538,198 @@
       if (text !== undefined) e.textContent = text;
       return e;
     };
+    const button = (cls, text, fn) => { const x = el("button", "btn " + cls, text); x.type = "button"; x.addEventListener("click", fn); return x; };
     const camelotOrder = (c) => (c ? parseInt(c, 10) * 2 + (c.endsWith("B") ? 1 : 0) : 999);
     const price = (s) => { const m = /([£€$])\s?([\d.]+)/.exec(s || ""); return m ? [m[1], Number(m[2])] : null; };
+    const a = (id) => analysis[id] || {};
     const save = (id, fields) => call("/set", { method: "POST", body: JSON.stringify(Object.assign({ id: id }, fields)) })
       .then((r) => { setItems[id] = r.item; renderSet(); })
       .catch(() => say("Couldn't save that — try again."));
+    const pick = document.getElementById("set-pick");
+    const sortBox = document.getElementById("set-sort").closest("label");
 
-    renderSet = () => {
-      const sort = document.getElementById("set-sort").value;
-      const show = document.getElementById("set-show").value;
-      let ids = Object.keys(setItems);
-      const a = (id) => analysis[id] || {};
-      if (sort === "bpm") ids.sort((x, y) => (a(x).bpm || 999) - (a(y).bpm || 999));
-      else if (sort === "key") ids.sort((x, y) => camelotOrder(a(x).camelot) - camelotOrder(a(y).camelot) || (a(x).bpm || 0) - (a(y).bpm || 0));
-      else ids.sort((x, y) => (setItems[y].at || "").localeCompare(setItems[x].at || ""));
-      const toBuy = ids.filter((id) => !setItems[id].bought);
-      const sums = {};
-      toBuy.forEach((id) => { const p = price(a(id).digital); if (p) sums[p[0]] = (sums[p[0]] || 0) + p[1]; });
-      document.getElementById("set-total").textContent = ids.length + " tracks · " + toBuy.length + " to buy" +
-        (Object.keys(sums).length ? " · about " + Object.entries(sums).map(([c, v]) => c + v.toFixed(2)).join(" + ") + " digital" : "");
-      if (show === "tobuy") ids = toBuy;
-      if (show === "bought") ids = ids.filter((id) => setItems[id].bought);
-      setList.innerHTML = "";
-      if (!ids.length) {
-        setList.appendChild(el("p", "none", Object.keys(setItems).length ? "Nothing here with this filter."
-          : pin ? "Empty so far: play a Bandcamp record and tap + Set on the track you want."
-          : "Tap here to enter your PIN and see your set crate."));
-        if (!pin) setList.firstChild.addEventListener("click", () => askPin());
+    // How two tracks mix: tempo change and whether the keys sit together on the Camelot wheel.
+    function mixNote(x, y) {
+      const p = a(x), q = a(y);
+      if (!p.bpm || !q.bpm) return "";
+      const d = Math.round(q.bpm - p.bpm);
+      const parts = [(d > 0 ? "+" : "") + d + " BPM" + (Math.abs(q.bpm - p.bpm) / p.bpm > 0.06 ? " (big jump)" : "")];
+      const n1 = parseInt(p.camelot, 10), n2 = parseInt(q.camelot, 10), l1 = p.camelot.slice(-1), l2 = q.camelot.slice(-1);
+      const step = Math.min((n1 - n2 + 12) % 12, (n2 - n1 + 12) % 12);
+      const fits = (step === 0) || (step === 1 && l1 === l2);
+      parts.push(p.camelot + " → " + q.camelot + (fits ? " ✓ keys mix" : " ✗ key clash"));
+      return parts.join(" · ");
+    }
+
+    function paintPick() {
+      const keep = currentList();
+      pick.innerHTML = "";
+      pick.appendChild(new Option("All saved tracks (" + Object.keys(setItems).length + ")", ""));
+      Object.entries(setLists).sort((x, y) => x[1].name.localeCompare(y[1].name))
+        .forEach(([id, l]) => pick.appendChild(new Option(l.name + " (" + l.tracks.filter((t) => setItems[t]).length + ")", id)));
+      pick.value = setLists[keep] ? keep : "";
+      const inList = Boolean(pick.value);
+      ["set-rename", "set-delete"].forEach((x) => (document.getElementById(x).hidden = !inList));
+      sortBox.hidden = inList;
+    }
+
+    function saveList(id, fields) {
+      return call("/lists", { method: "POST", body: JSON.stringify(Object.assign({ id: id }, fields)) })
+        .then((r) => { setLists[id] = r.list; renderSet(); })
+        .catch(() => say("Couldn't save the set — has the vote server been updated?"));
+    }
+
+    function card(id, listId, pos, count) {
+      const item = setItems[id], info = a(id);
+      const c = el("article", "card set-item");
+      c.dataset.key = item.rkey || "";
+      c.dataset.track = String(item.n || 0);
+      c.dataset.url = item.url || "";
+      c.dataset.release = item.release || "";
+      c.dataset.single = "1"; // plays just this track, then the next card
+      const body = el("div", "body");
+      const head = el("div", "set-head");
+      if (listId) head.appendChild(el("span", "set-pos", String(pos + 1)));
+      const names = el("div", "set-names");
+      names.appendChild(el("h3", "", item.title));
+      names.appendChild(el("p", "artist", item.artist));
+      head.appendChild(names);
+      body.appendChild(head);
+      body.appendChild(el("p", "meta", "from " + (item.release || "")));
+      body.appendChild(el("p", "dj", info.bpm ? Math.round(info.bpm) + " BPM · " + info.camelot + " (" + info.key + ")"
+        : "Tempo and key: at the next hourly update"));
+      const formats = [info.digital ? "Digital " + info.digital : ""].concat(info.formats || []).filter(Boolean);
+      if (formats.length) body.appendChild(el("p", "buy", formats.join(" · ")));
+      const links = el("div", "links");
+      const playBtn = el("button", "btn play", "▶ Play");
+      playBtn.type = "button";
+      playBtn.dataset.player = id.split(":").slice(0, 3).join(":");
+      links.appendChild(playBtn);
+      if (item.url) {
+        const buy = el("a", "btn bc", item.bought ? "Bandcamp" : "Buy on Bandcamp");
+        buy.href = item.url; buy.target = "_blank"; buy.rel = "noopener";
+        links.appendChild(buy);
       }
-      const made = [];
-      ids.forEach((id) => {
-        const item = setItems[id], info = a(id);
-        const ref = id.split(":").slice(0, 3).join(":");
-        const card = el("article", "card set-item");
-        card.dataset.key = item.rkey || "";
-        card.dataset.track = String(item.n || 0);
-        card.dataset.url = item.url || "";
-        card.dataset.release = item.release || "";
-        const body = el("div", "body");
-        body.appendChild(el("h3", "", item.title));
-        body.appendChild(el("p", "artist", item.artist));
-        body.appendChild(el("p", "meta", "from " + (item.release || "")));
-        body.appendChild(el("p", "dj", info.bpm ? Math.round(info.bpm) + " BPM · " + info.camelot + " (" + info.key + ")"
-          : "Tempo and key: at the next hourly update"));
-        const formats = [info.digital ? "Digital " + info.digital : ""].concat(info.formats || []).filter(Boolean);
-        if (formats.length) body.appendChild(el("p", "buy", formats.join(" · ")));
-        const links = el("div", "links");
-        const playBtn = el("button", "btn play", "▶ Play");
-        playBtn.type = "button";
-        playBtn.dataset.player = ref;
-        links.appendChild(playBtn);
-        if (item.url) {
-          const buy = el("a", "btn bc", item.bought ? "Bandcamp" : "Buy on Bandcamp");
-          buy.href = item.url; buy.target = "_blank"; buy.rel = "noopener";
-          links.appendChild(buy);
-        }
-        body.appendChild(links);
-        const row = el("div", "set-row");
+      body.appendChild(links);
+
+      const row = el("div", "set-row");
+      if (listId) {
+        const move = (by) => {
+          const t = setLists[listId].tracks.filter((x) => setItems[x]);
+          const i = t.indexOf(id), j = i + by;
+          if (j < 0 || j >= t.length) return;
+          [t[i], t[j]] = [t[j], t[i]];
+          saveList(listId, { tracks: t });
+        };
+        const up = button("move", "↑", () => move(-1)); up.disabled = pos === 0; up.setAttribute("aria-label", "Move up");
+        const down = button("move", "↓", () => move(1)); down.disabled = pos === count - 1; down.setAttribute("aria-label", "Move down");
+        row.append(up, down, button("remove", "Take out of set",
+          () => saveList(listId, { tracks: setLists[listId].tracks.filter((x) => x !== id) })));
+      } else {
+        const add = el("select", "add-to");
+        add.appendChild(new Option("Add to a set…", ""));
+        Object.entries(setLists).forEach(([lid, l]) => add.appendChild(new Option((l.tracks.includes(id) ? "✓ " : "") + l.name, lid)));
+        add.addEventListener("change", () => {
+          const lid = add.value;
+          if (!lid) return;
+          const t = setLists[lid].tracks;
+          saveList(lid, { tracks: t.includes(id) ? t.filter((x) => x !== id) : t.concat([id]) })
+            .then(() => say((t.includes(id) ? "Taken out of " : "Added to ") + setLists[lid].name));
+        });
+        row.appendChild(add);
         const bought = el("label", "bought");
         const tick = el("input");
         tick.type = "checkbox";
         tick.checked = Boolean(item.bought);
         tick.addEventListener("change", () => save(id, { bought: tick.checked }));
         bought.append(tick, " Bought");
-        const note = el("input", "note");
-        note.type = "text";
-        note.maxLength = 200;
-        note.placeholder = "Note, e.g. opener, into the dub";
-        note.value = item.note || "";
-        note.addEventListener("change", () => save(id, { note: note.value }));
-        const remove = el("button", "btn remove", "Remove");
-        remove.type = "button";
-        remove.addEventListener("click", () => call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) })
-          .then(() => { delete setItems[id]; renderSet(); paintSetButton(); }).catch(() => say("Couldn't remove that.")));
-        row.append(bought, note, remove);
-        body.appendChild(row);
-        card.appendChild(body);
-        setList.appendChild(card);
-        made.push(card);
+        row.appendChild(bought);
+      }
+      const note = el("input", "note");
+      note.type = "text";
+      note.maxLength = 200;
+      note.placeholder = "Note, e.g. opener, into the dub";
+      note.value = item.note || "";
+      note.addEventListener("change", () => save(id, { note: note.value }));
+      row.appendChild(note);
+      if (!listId) {
+        row.appendChild(button("remove", "Remove", () => call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) })
+          .then(() => { delete setItems[id]; renderSet(); paintSetButton(); }).catch(() => say("Couldn't remove that."))));
+      }
+      body.appendChild(row);
+      c.appendChild(body);
+      return c;
+    }
+
+    renderSet = () => {
+      paintPick();
+      const listId = pick.value;
+      const sort = document.getElementById("set-sort").value;
+      const show = document.getElementById("set-show").value;
+      let ids;
+      if (listId) ids = setLists[listId].tracks.filter((x) => setItems[x]);
+      else {
+        ids = Object.keys(setItems);
+        if (sort === "bpm") ids.sort((x, y) => (a(x).bpm || 999) - (a(y).bpm || 999));
+        else if (sort === "key") ids.sort((x, y) => camelotOrder(a(x).camelot) - camelotOrder(a(y).camelot) || (a(x).bpm || 0) - (a(y).bpm || 0));
+        else ids.sort((x, y) => (setItems[y].at || "").localeCompare(setItems[x].at || ""));
+      }
+      const toBuy = ids.filter((id) => !setItems[id].bought);
+      const sums = {};
+      toBuy.forEach((id) => { const p = price(a(id).digital); if (p) sums[p[0]] = (sums[p[0]] || 0) + p[1]; });
+      const mins = ids.reduce((t, id) => t + (a(id).seconds || 0), 0) / 60;
+      document.getElementById("set-total").textContent = ids.length + " tracks" + (mins ? " · about " + Math.round(mins) + " min" : "") +
+        " · " + toBuy.length + " to buy" +
+        (Object.keys(sums).length ? " (about " + Object.entries(sums).map(([c, v]) => c + v.toFixed(2)).join(" + ") + ")" : "");
+      if (show === "tobuy") ids = toBuy;
+      if (show === "bought") ids = ids.filter((id) => setItems[id].bought);
+      setList.innerHTML = "";
+      setList.classList.toggle("ordered", Boolean(listId));
+      if (!ids.length) {
+        const msg = !pin ? "Tap here to enter your PIN and see your set crate."
+          : listId ? "This set is empty: go to All saved tracks and use “Add to a set…”, or tap + Set in the player while this set is chosen."
+          : Object.keys(setItems).length ? "Nothing here with this filter."
+          : "Empty so far: play a Bandcamp record and tap + Set on the track you want.";
+        setList.appendChild(el("p", "none", msg));
+        if (!pin) setList.firstChild.addEventListener("click", () => askPin());
+      }
+      const made = [];
+      ids.forEach((id, i) => {
+        if (listId && i > 0) {
+          const note = mixNote(ids[i - 1], id);
+          if (note) setList.appendChild(el("p", "mix-note" + (/✗|big jump/.test(note) ? " warn" : ""), note));
+        }
+        const c = card(id, listId, i, ids.length);
+        setList.appendChild(c);
+        made.push(c);
       });
       registerCards(made);
     };
+
+    pick.addEventListener("change", () => { localStorage.setItem("set-list", pick.value); renderSet(); });
     ["set-sort", "set-show"].forEach((x) => document.getElementById(x).addEventListener("change", renderSet));
+    document.getElementById("set-new").addEventListener("click", async () => {
+      if (!pin && !(await askPin())) return;
+      const name = (prompt("Name for the new set (e.g. Warm-up, Peak time):") || "").trim();
+      if (!name) return;
+      const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + "-" + Math.random().toString(36).slice(2, 6);
+      await saveList(id, { name: name, tracks: [] });
+      localStorage.setItem("set-list", id);
+      renderSet();
+      say("Made “" + name + "”. While it's chosen here, + Set in the player adds to it.");
+    });
+    document.getElementById("set-rename").addEventListener("click", () => {
+      const id = pick.value;
+      const name = (prompt("New name:", setLists[id].name) || "").trim();
+      if (name) saveList(id, { name: name });
+    });
+    document.getElementById("set-delete").addEventListener("click", () => {
+      const id = pick.value;
+      if (!confirm("Delete the set “" + setLists[id].name + "”? The tracks stay in your crate.")) return;
+      call("/lists", { method: "POST", body: JSON.stringify({ id: id, remove: true }) })
+        .then(() => { delete setLists[id]; localStorage.setItem("set-list", ""); renderSet(); });
+    });
+    document.getElementById("set-play").addEventListener("click", () => playIn(setList));
     fetch("set-data.json?v=" + Date.now()).then((r) => (r.ok ? r.json() : {})).then((d) => { analysis = d; renderSet(); })
       .catch(() => renderSet());
   }
@@ -831,8 +961,9 @@
       paintSaves();
       renderSavedList();
     }).catch(() => {});
-    call("/set").then((all) => {
+    Promise.all([call("/set"), call("/lists").catch(() => ({}))]).then(([all, lists]) => {
       Object.assign(setItems, all);
+      Object.assign(setLists, lists);
       paintSetButton();
       if (renderSet) renderSet();
     }).catch(() => {});
