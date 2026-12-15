@@ -53,6 +53,22 @@
   ],
   "vote": -1
  },
+ "bc:1051303041": {
+  "at": "2026-12-15T17:28:54.763Z",
+  "label": "Charlotte Adigéry & Bolis Pupul",
+  "section": "on the radio",
+  "tags": [
+   "charlotte adigéry",
+   "cursed and cussed",
+   "deewee",
+   "electronic",
+   "pop",
+   "wwwater",
+   "zandoli",
+   "balearic"
+  ],
+  "vote": -1
+ },
  "bc:1059165017": {
   "at": "2026-12-13T13:33:47.109Z",
   "label": "Aconito Records",
@@ -165,6 +181,18 @@
   ],
   "vote": 1
  },
+ "bc:1127067477": {
+  "at": "2026-12-15T17:29:23.047Z",
+  "label": "Barry Adamson",
+  "section": "on the radio",
+  "tags": [
+   "devotional",
+   "pop",
+   "rock n roll",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:1140581392": {
   "at": "2026-12-13T14:25:42.272Z",
   "label": "BBE",
@@ -192,6 +220,20 @@
    "alternative rock",
    "dreampop",
    "shoegaze"
+  ],
+  "vote": -1
+ },
+ "bc:1161250530": {
+  "at": "2026-12-15T17:26:06.621Z",
+  "label": "Ace Music",
+  "section": "on the radio",
+  "tags": [
+   "funky soul",
+   "hip hop soul",
+   "nusoul",
+   "r&b/soul",
+   "trapsoul",
+   "world soul"
   ],
   "vote": -1
  },
@@ -245,6 +287,15 @@
    "songwriter",
    "songwriting",
    "soul"
+  ],
+  "vote": -1
+ },
+ "bc:1212507113": {
+  "at": "2026-12-15T17:28:16.653Z",
+  "label": "Amo Amo & Nico Georis",
+  "section": "on the radio",
+  "tags": [
+   "ambient"
   ],
   "vote": -1
  },
@@ -353,6 +404,22 @@
    "soul"
   ],
   "vote": 1
+ },
+ "bc:1304892175": {
+  "at": "2026-12-15T17:28:29.216Z",
+  "label": "Shabazz Palaces",
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "electronic",
+   "experimental",
+   "hip hop",
+   "hip-hop/rap",
+   "rap",
+   "sub pop",
+   "hip-hop"
+  ],
+  "vote": -1
  },
  "bc:130593456": {
   "at": "2026-12-13T15:45:46.480Z",
@@ -563,6 +630,17 @@
   ],
   "vote": -1
  },
+ "bc:1495987744": {
+  "at": "2026-12-15T17:26:55.329Z",
+  "label": "Dub Syndicate",
+  "section": "on the radio",
+  "tags": [
+   "reggae",
+   "dub",
+   "experimental"
+  ],
+  "vote": 1
+ },
  "bc:1531082308": {
   "at": "2026-12-13T15:23:12.580Z",
   "label": "Paisley Dark Records",
@@ -586,6 +664,13 @@
   "tags": [
    "world"
   ],
+  "vote": 1
+ },
+ "bc:1533533108": {
+  "at": "2026-12-15T17:26:37.620Z",
+  "label": "Charly Records",
+  "section": "on the radio",
+  "tags": [],
   "vote": 1
  },
  "bc:1533786304": {
@@ -662,6 +747,31 @@
   ],
   "vote": -1
  },
+ "bc:1606132969": {
+  "at": "2026-12-15T17:32:21.040Z",
+  "label": "Silhouette Brown",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "neo-soul",
+   "nu-jazz"
+  ],
+  "vote": -1
+ },
+ "bc:1625842161": {
+  "at": "2026-12-15T17:35:01.065Z",
+  "label": "Abdur Razzaq & Rafiyq",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "devotional",
+   "electronic jazz",
+   "islamic music",
+   "spiritual jazz",
+   "spoken word"
+  ],
+  "vote": -1
+ },
  "bc:1627691448": {
   "at": "2026-12-13T16:09:38.575Z",
   "label": "Athens Of The North",
@@ -687,6 +797,20 @@
   ],
   "vote": -1
  },
+ "bc:1653402022": {
+  "at": "2026-12-15T17:34:45.173Z",
+  "label": "Barrio Groove Records",
+  "section": "on the radio",
+  "tags": [
+   "afro latin house",
+   "latin",
+   "latin bass",
+   "latin club",
+   "latin rock",
+   "salsoul"
+  ],
+  "vote": -1
+ },
  "bc:1659234730": {
   "at": "2026-12-13T15:54:45.512Z",
   "label": "Khun Narin",
@@ -709,6 +833,19 @@
    "modular synth"
   ],
   "vote": -1
+ },
+ "bc:1665918322": {
+  "at": "2026-12-15T17:32:36.997Z",
+  "label": "DJ Spivey",
+  "section": "on the radio",
+  "tags": [
+   "deep house",
+   "electronic",
+   "nudisco",
+   "soul",
+   "soulful house"
+  ],
+  "vote": 1
  },
  "bc:1684709973": {
   "at": "2026-12-13T15:33:52.119Z",
@@ -843,6 +980,22 @@
   ],
   "vote": -1
  },
+ "bc:1805188720": {
+  "at": "2026-12-15T17:30:46.281Z",
+  "label": "Alexander Skancke",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "minimal",
+   "techno",
+   "henriku",
+   "mr underground",
+   "new york popcorn",
+   "norway"
+  ],
+  "vote": -1
+ },
  "bc:180679375": {
   "at": "2026-12-13T15:27:08.662Z",
   "label": "BNA Sounds",
@@ -948,6 +1101,19 @@
   ],
   "vote": -1
  },
+ "bc:1870249745": {
+  "at": "2026-12-15T17:30:27.051Z",
+  "label": "PAURRO",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "breakbeat",
+   "house",
+   "techno",
+   "uk garage"
+  ],
+  "vote": 1
+ },
  "bc:1873128510": {
   "at": "2026-12-13T15:42:56.427Z",
   "label": null,
@@ -1012,6 +1178,20 @@
    "popcorn soul",
    "rnb instrumental",
    "vocal jazz"
+  ],
+  "vote": -1
+ },
+ "bc:1940198890": {
+  "at": "2026-12-15T17:27:04.886Z",
+  "label": "Analog Africa",
+  "section": "on the radio",
+  "tags": [
+   "africa",
+   "afrobeat",
+   "afrofunk",
+   "cumbia",
+   "tropical",
+   "world"
   ],
   "vote": -1
  },
@@ -1861,6 +2041,29 @@
   ],
   "vote": -1
  },
+ "bc:2516464049": {
+  "at": "2026-12-15T17:31:06.020Z",
+  "label": "Phonica Records",
+  "section": "on the radio",
+  "tags": [],
+  "vote": 1
+ },
+ "bc:251913297": {
+  "at": "2026-12-15T17:30:34.059Z",
+  "label": "Dog on Acid",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "dog on acid",
+   "minimal",
+   "minimal techno",
+   "nina kraviz",
+   "techno",
+   "trip",
+   "trip recordings"
+  ],
+  "vote": -1
+ },
  "bc:2526930482": {
   "at": "2026-12-13T15:38:24.803Z",
   "label": null,
@@ -2000,6 +2203,13 @@
   ],
   "vote": 1
  },
+ "bc:2651342878": {
+  "at": "2026-12-15T17:34:24.545Z",
+  "label": "Papa Records",
+  "section": "on the radio",
+  "tags": [],
+  "vote": -1
+ },
  "bc:2668042794": {
   "at": "2026-12-13T15:02:35.645Z",
   "label": "Rob Peters",
@@ -2079,6 +2289,20 @@
    "dance electronic",
    "darkwave",
    "pop"
+  ],
+  "vote": 1
+ },
+ "bc:2747313119": {
+  "at": "2026-12-15T17:29:54.298Z",
+  "label": "Ultimate Soul Playlist",
+  "section": "on the radio",
+  "tags": [
+   "cinematic soul",
+   "classic soul",
+   "global soul",
+   "psychedelic-soul",
+   "r&b/soul",
+   "r&b neo soul"
   ],
   "vote": 1
  },
@@ -2515,6 +2739,25 @@
   ],
   "vote": 1
  },
+ "bc:3148990195": {
+  "at": "2026-12-15T17:33:41.532Z",
+  "label": "Clone Royal Oak",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "uk house"
+  ],
+  "vote": -1
+ },
+ "bc:315740527": {
+  "at": "2026-12-15T17:29:15.815Z",
+  "label": "Jack Said What",
+  "section": "on the radio",
+  "tags": [
+   "united kingdom"
+  ],
+  "vote": -1
+ },
  "bc:3184209517": {
   "at": "2026-12-13T15:33:28.118Z",
   "label": null,
@@ -2524,6 +2767,25 @@
    "avant garde",
    "lo-fi",
    "sound art"
+  ],
+  "vote": 1
+ },
+ "bc:3189137411": {
+  "at": "2026-12-15T17:32:44.263Z",
+  "label": "Jay Sound",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "bc:3199065818": {
+  "at": "2026-12-15T17:33:58.026Z",
+  "label": "kléo",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house"
   ],
   "vote": 1
  },
@@ -2815,6 +3077,20 @@
   ],
   "vote": -1
  },
+ "bc:3436130884": {
+  "at": "2026-12-15T17:30:20.667Z",
+  "label": "Todd Rundgren",
+  "section": "on the radio",
+  "tags": [
+   "pop rock",
+   "prog rock",
+   "prog-rock art rock",
+   "rock",
+   "psychedelia",
+   "psychedelic rock"
+  ],
+  "vote": -1
+ },
  "bc:3436638485": {
   "at": "2026-12-15T10:10:25.620Z",
   "label": "MR BONGO",
@@ -2869,6 +3145,18 @@
    "dubwise",
    "reggae",
    "roots"
+  ],
+  "vote": -1
+ },
+ "bc:3486591602": {
+  "at": "2026-12-15T17:31:43.339Z",
+  "label": "Secret Weapon Records",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "dub techno",
+   "electronica",
+   "techno"
   ],
   "vote": -1
  },
@@ -2948,6 +3236,19 @@
    "groovy",
    "lofi",
    "outsider music"
+  ],
+  "vote": -1
+ },
+ "bc:353713456": {
+  "at": "2026-12-15T17:30:12.754Z",
+  "label": "Ren Harvieu",
+  "section": "on the radio",
+  "tags": [
+   "pop",
+   "altenative pop",
+   "female vocals",
+   "indie pop",
+   "singer-songwriter"
   ],
   "vote": -1
  },
@@ -3105,6 +3406,32 @@
   ],
   "vote": -1
  },
+ "bc:3696215056": {
+  "at": "2026-12-15T17:27:22.672Z",
+  "label": "This Is... 1960 - 1979",
+  "section": "on the radio",
+  "tags": [
+   "cumbia pop",
+   "dark synth pop",
+   "pop",
+   "seattle pop",
+   "space-age-pop",
+   "tecnopop"
+  ],
+  "vote": -1
+ },
+ "bc:3712864105": {
+  "at": "2026-12-15T17:30:07.689Z",
+  "label": "Reginald Omas Mamode IV",
+  "section": "on the radio",
+  "tags": [
+   "hip-hop/rap",
+   "hip hop",
+   "instrumental",
+   "r&b"
+  ],
+  "vote": 1
+ },
  "bc:3713662478": {
   "at": "2026-12-13T15:29:07.278Z",
   "label": null,
@@ -3251,6 +3578,18 @@
   ],
   "vote": -1
  },
+ "bc:3808064735": {
+  "at": "2026-12-15T17:26:47.527Z",
+  "label": "Maceo Parker",
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "funk.",
+   "jazz",
+   "united states"
+  ],
+  "vote": -1
+ },
  "bc:3817786028": {
   "at": "2026-12-13T16:01:26.197Z",
   "label": "DJ AKEE",
@@ -3262,6 +3601,24 @@
    "acid house",
    "baile funk"
   ],
+  "vote": -1
+ },
+ "bc:3821261850": {
+  "at": "2026-12-15T17:29:03.322Z",
+  "label": "Riddim Chango Records",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "dub",
+   "stepper"
+  ],
+  "vote": -1
+ },
+ "bc:3832538639": {
+  "at": "2026-12-15T17:34:35.796Z",
+  "label": "Sacred Medicine",
+  "section": "on the radio",
+  "tags": [],
   "vote": -1
  },
  "bc:3847339547": {
@@ -3344,6 +3701,19 @@
   ],
   "vote": -1
  },
+ "bc:3900007600": {
+  "at": "2026-12-15T17:32:05.787Z",
+  "label": "David Lynch",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "blues",
+   "experimental music",
+   "soundscapes",
+   "soundtrack"
+  ],
+  "vote": -1
+ },
  "bc:3928931212": {
   "at": "2026-12-13T16:05:27.436Z",
   "label": "Victor Davies",
@@ -3385,6 +3755,17 @@
   "label": "BBE",
   "section": "on the radio",
   "tags": [],
+  "vote": -1
+ },
+ "bc:3984036197": {
+  "at": "2026-12-15T17:35:08.043Z",
+  "label": "Paul Jeffrey",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "contemporary jazz",
+   "post bop"
+  ],
   "vote": -1
  },
  "bc:3995799449": {
@@ -3688,6 +4069,20 @@
   ],
   "vote": -1
  },
+ "bc:4231244686": {
+  "at": "2026-12-15T17:29:38.285Z",
+  "label": "bernie",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "metal",
+   "pop",
+   "pop punk",
+   "jam",
+   "synthpop"
+  ],
+  "vote": -1
+ },
  "bc:4247183401": {
   "at": "2026-12-13T16:03:12.449Z",
   "label": "GiGi FM",
@@ -3828,6 +4223,16 @@
   ],
   "vote": -1
  },
+ "bc:489266897": {
+  "at": "2026-12-15T17:28:42.867Z",
+  "label": "$heitan",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "noise"
+  ],
+  "vote": -1
+ },
  "bc:49171631": {
   "at": "2026-12-13T15:38:13.425Z",
   "label": "Pig Records",
@@ -3902,6 +4307,29 @@
   "tags": [
    "jazz",
    "soul jazz"
+  ],
+  "vote": -1
+ },
+ "bc:55181583": {
+  "at": "2026-12-15T17:29:08.071Z",
+  "label": "BEAK>",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "postrock",
+   "analog",
+   "drone",
+   "electronic music",
+   "krautrock"
+  ],
+  "vote": -1
+ },
+ "bc:558760108": {
+  "at": "2026-12-15T17:29:30.184Z",
+  "label": "The Umlauts",
+  "section": "on the radio",
+  "tags": [
+   "alternative"
   ],
   "vote": -1
  },
@@ -4051,6 +4479,18 @@
   ],
   "vote": -1
  },
+ "bc:654160980": {
+  "at": "2026-12-15T17:35:07.792Z",
+  "label": "Yusef Lateef",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "avant-garde",
+   "free jazz",
+   "spiritual jazz"
+  ],
+  "vote": -1
+ },
  "bc:667212096": {
   "at": "2026-12-15T16:58:58.065Z",
   "label": "Kalita Records",
@@ -4130,6 +4570,17 @@
    "metal",
    "raw black metal",
    "dungeon synth"
+  ],
+  "vote": -1
+ },
+ "bc:719673748": {
+  "at": "2026-12-15T17:27:34.632Z",
+  "label": "David Walters",
+  "section": "on the radio",
+  "tags": [
+   "latin hip hop",
+   "pop",
+   "world"
   ],
   "vote": -1
  },
@@ -4216,6 +4667,20 @@
    "holiday music",
    "ktalindj",
    "latin christmas"
+  ],
+  "vote": -1
+ },
+ "bc:786213610": {
+  "at": "2026-12-15T17:34:14.966Z",
+  "label": "Barbara Recordings",
+  "section": "on the radio",
+  "tags": [
+   "broken beat",
+   "deep house",
+   "downtempo",
+   "electronic",
+   "neo-soul",
+   "jazzdance"
   ],
   "vote": -1
  },
@@ -4359,6 +4824,13 @@
    "alternative",
    "indiepop"
   ],
+  "vote": -1
+ },
+ "bc:985382619": {
+  "at": "2026-12-15T17:33:21.653Z",
+  "label": "Sound Signature",
+  "section": "on the radio",
+  "tags": [],
   "vote": -1
  },
  "dg:38697546": {
