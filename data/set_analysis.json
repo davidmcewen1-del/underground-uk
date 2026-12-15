@@ -12,6 +12,19 @@
   "key": "Eb minor",
   "seconds": 258
  },
+ "bc:album:2743389610:0": {
+  "art": "https://f4.bcbits.com/img/a4127281960_2.jpg",
+  "bpm": 129.95,
+  "camelot": "12B",
+  "checked": "2026-12-15",
+  "digital": "£1000.00",
+  "formats": [
+   "Vinyl LP £14.00"
+  ],
+  "grid": 0.321,
+  "key": "E major",
+  "seconds": 103
+ },
  "bc:album:3036734425:0": {
   "art": "https://f4.bcbits.com/img/a3899103392_2.jpg",
   "bpm": 129.16,
@@ -48,5 +61,18 @@
   "grid": 0.037,
   "key": "B minor",
   "seconds": 342
+ },
+ "bc:track:3549627901:0": {
+  "art": "https://f4.bcbits.com/img/a1367976802_2.jpg",
+  "bpm": 134.0,
+  "camelot": "7B",
+  "checked": "2026-12-15",
+  "digital": "£1.50",
+  "formats": [
+   "Other Vinyl £15.99"
+  ],
+  "grid": 0.042,
+  "key": "F major",
+  "seconds": 206
  }
 }

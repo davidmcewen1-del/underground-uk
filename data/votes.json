@@ -1166,6 +1166,16 @@
   ],
   "vote": 1
  },
+ "bc:1927477033": {
+  "at": "2026-12-15T17:37:01.379Z",
+  "label": "Late Night Tales",
+  "section": "on the radio",
+  "tags": [
+   "bonobo",
+   "late night tales"
+  ],
+  "vote": 1
+ },
  "bc:1929038712": {
   "at": "2026-12-13T14:28:22.610Z",
   "label": "Jazzman Records",
@@ -2607,20 +2617,6 @@
   ],
   "vote": -1
  },
- "bc:2961673503": {
-  "at": "2026-12-15T11:12:39.873Z",
-  "label": "Stones Taro",
-  "section": "on the radio",
-  "tags": [
-   "electronic",
-   "house",
-   "jungle",
-   "techno",
-   "uk garage",
-   "breakbeats"
-  ],
-  "vote": 1
- },
  "bc:2993514497": {
   "at": "2026-12-13T15:43:33.251Z",
   "label": "blackliondubsuk",
@@ -3207,21 +3203,6 @@
    "techno"
   ],
   "vote": -1
- },
- "bc:3531593750": {
-  "at": "2026-12-13T15:32:32.346Z",
-  "label": "Pressure Point Audio",
-  "section": "house & disco",
-  "tags": [
-   "edm",
-   "electronic",
-   "garage house",
-   "uk garage",
-   "house music",
-   "jungle",
-   "speed garage"
-  ],
-  "vote": 1
  },
  "bc:3533422817": {
   "at": "2026-12-13T15:35:17.809Z",
