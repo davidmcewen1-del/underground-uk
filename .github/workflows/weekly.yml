@@ -22,6 +22,10 @@ on:
         description: "Only dig (add crate labels' latest releases, reissues and radio plays to this week)"
         type: boolean
         default: false
+      set_only:
+        description: "Only analyse new set crate tracks (started by the vote server when you add one)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write                 # commit the updated data/ and docs/ folders
@@ -58,7 +62,9 @@ jobs:
           VOTE_KEY: ${{ secrets.VOTE_KEY }}
           WORKER_URL: ${{ vars.WORKER_URL }}
         run: |
-          if [ "${{ inputs.rebuild_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "17 8-23 * * *" ]; then
+          if [ "${{ inputs.set_only }}" = "true" ]; then
+            python -m digest.main --set
+          elif [ "${{ inputs.rebuild_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "17 8-23 * * *" ]; then
             python -m digest.main --rebuild
           elif [ "${{ inputs.crate_only }}" = "true" ]; then
             python -m digest.main --crate

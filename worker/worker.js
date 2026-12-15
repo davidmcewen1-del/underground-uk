@@ -14,13 +14,39 @@
 //   GET  /lists  -> {"warm-up-k3x": {"name": "Warm-up", "tracks": ["bc:album:123:2", ...], "at": "..."}, ...}
 //   POST /lists  {"id": "warm-up-k3x", "name": "...", "tracks": [...]} (create or update; tracks in play order)
 //                or {"id": ..., "remove": true}. Named sets made from the set crate.
+//
+// Starting updates on GitHub (optional: needs a secret GH_TOKEN, a fine-grained GitHub token for the
+// site's repository with "Actions: read and write"):
+//   - adding a track to the set crate starts a quick "set only" run (tempo, key, price);
+//   - a Cron Trigger (e.g. "17 * * * *") starts the hourly update 08:00-23:59 UK time, because
+//     GitHub's own schedule only fires now and then.
 //   GET  /tracks?ref=bc:album:123  -> {"tracks": [{"title", "artist", "duration", "url"}, ...], "formats": [...],
 //                                      "link": release page, "art": large artwork}
 //        No PIN needed. Looks up a Bandcamp release's audio links for the site's own player;
 //        Bandcamp's links expire after about a day, so they are fetched when you press play.
 
+const REPO = "davidmcewen1-del/underground-uk";
+
+async function startRun(env, inputs) {
+  if (!env.GH_TOKEN) return;
+  await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml/dispatches`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json",
+      "User-Agent": "underground-votes", "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ ref: "main", inputs }),
+  });
+}
+
 export default {
-  async fetch(request, env) {
+  async scheduled(event, env, ctx) {
+    const hour = Number(new Intl.DateTimeFormat("en-GB", { hour: "numeric", hourCycle: "h23", timeZone: "Europe/London" })
+      .format(new Date()));
+    if (hour >= 8) ctx.waitUntil(startRun(env, { rebuild_only: "true" }));
+  },
+
+  async fetch(request, env, ctx) {
     const cors = {
       "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
       "Access-Control-Allow-Headers": "Content-Type, Authorization",
@@ -92,7 +118,9 @@ export default {
         await env.VOTES.delete("t:" + b.id);
         return reply({ ok: true });
       }
-      const old = (await env.VOTES.getWithMetadata("t:" + b.id)).metadata || {};
+      const found = await env.VOTES.getWithMetadata("t:" + b.id);
+      const old = found.metadata || {};
+      if (!found.metadata) ctx.waitUntil(startRun(env, { set_only: "true" })); // new track: get its tempo and key now
       const text = (v, n, fallback) => (typeof v === "string" ? v.slice(0, n) : fallback);
       const meta = {
         title: text(b.title, 120, old.title || ""), artist: text(b.artist, 80, old.artist || ""),

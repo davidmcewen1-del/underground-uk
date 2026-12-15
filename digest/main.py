@@ -978,6 +978,8 @@ def main():
                         help="only look up the latest digest on Spotify and make its playlists")
     parser.add_argument("--crate", action="store_true",
                         help="only dig: add crate labels' latest releases, reissues and radio plays to the latest digest")
+    parser.add_argument("--set", action="store_true",
+                        help="only analyse new set crate tracks (tempo, key, price): started by the vote server")
     parser.add_argument("--dry-run", action="store_true", help="build the page but save no state and make no playlist")
     parser.add_argument("--cities", type=int, help="only use the first N cities (for quick tests)")
     parser.add_argument("--size", type=int, help="override digest size")
@@ -990,7 +992,9 @@ def main():
     if args.size:
         cfg["digest"]["size"] = args.size
     cfg["votes"]["worker_url"] = os.environ.get("WORKER_URL") or cfg["votes"]["worker_url"]
-    if args.rebuild:
+    if args.set:
+        analyse_set(cfg)
+    elif args.rebuild:
         rebuild(cfg)
     elif args.playlists:
         playlists_only(cfg)
