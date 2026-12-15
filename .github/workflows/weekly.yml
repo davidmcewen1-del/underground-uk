@@ -8,6 +8,8 @@ on:
       timezone: "Europe/London"
     - cron: "17 8-23 * * *"      # every hour 08:17-23:17: fetch your latest votes and remake Liked and Mixes
       timezone: "Europe/London"
+    - cron: "0 6 * * 2"          # Tuesdays at 06:00: the dig (mid-week radio plays, shop picks, crate labels)
+      timezone: "Europe/London"
   workflow_dispatch:              # "Run workflow" button for running it by hand
     inputs:
       rebuild_only:
@@ -66,7 +68,7 @@ jobs:
             python -m digest.main --set
           elif [ "${{ inputs.rebuild_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "17 8-23 * * *" ]; then
             python -m digest.main --rebuild
-          elif [ "${{ inputs.crate_only }}" = "true" ]; then
+          elif [ "${{ inputs.crate_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "0 6 * * 2" ]; then
             python -m digest.main --crate
           elif [ "${{ inputs.playlists_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "0 13 * * 5,6" ]; then
             python -m digest.main --playlists

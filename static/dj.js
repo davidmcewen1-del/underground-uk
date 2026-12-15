@@ -65,6 +65,53 @@
     return step === 0 || (step === 1 && c1.slice(-1) === c2.slice(-1));
   }
 
+  // The cover picture inside an audio file: FLAC's PICTURE block, or an ID3 APIC frame (MP3,
+  // and AIFF/WAV with an ID3 chunk). Null if there isn't one.
+  function embeddedCover(buffer) {
+    const b = new Uint8Array(buffer), dv = new DataView(buffer);
+    const text = (o, n) => String.fromCharCode.apply(null, b.subarray(o, o + n));
+    try {
+      if (text(0, 4) === "fLaC") {
+        for (let o = 4; o + 4 <= b.length;) {
+          const head = b[o], len = (b[o + 1] << 16) | (b[o + 2] << 8) | b[o + 3];
+          if ((head & 0x7f) === 6) {
+            let p = o + 8;
+            const mimeLen = dv.getUint32(p), mime = text(p + 4, mimeLen); p += 4 + mimeLen;
+            p += 4 + dv.getUint32(p) + 16;
+            const size = dv.getUint32(p);
+            return new Blob([b.subarray(p + 4, p + 4 + size)], { type: mime || "image/jpeg" });
+          }
+          if (head & 0x80) break;
+          o += 4 + len;
+        }
+        return null;
+      }
+      let o = -1;
+      for (let i = 0; i + 10 < b.length; i++) {
+        if (b[i] === 0x49 && b[i + 1] === 0x44 && b[i + 2] === 0x33 && b[i + 3] >= 2 && b[i + 3] <= 4) { o = i; break; }
+        if (i === 0 && text(0, 4) !== "FORM" && text(0, 4) !== "RIFF") break; // MP3 without a tag at the start
+      }
+      if (o < 0) return null;
+      const ver = b[o + 3], sync = (p) => (b[p] << 21) | (b[p + 1] << 14) | (b[p + 2] << 7) | b[p + 3];
+      const end = o + 10 + sync(o + 6);
+      for (let p = o + 10; p + 10 < end;) {
+        const idf = text(p, 4), size = ver === 4 ? sync(p + 4) : dv.getUint32(p + 4);
+        if (!/^[A-Z0-9]{4}$/.test(idf) || size <= 0) break;
+        if (idf === "APIC") {
+          const enc = b[p + 10];
+          let q = p + 11;
+          let mime = "";
+          while (b[q]) mime += String.fromCharCode(b[q++]);
+          q += 2; // the end of the type, and the picture type
+          if (enc === 1 || enc === 2) { while (b[q] || b[q + 1]) q += 2; q += 2; } else { while (b[q]) q++; q++; }
+          return new Blob([b.subarray(q, p + 10 + size)], { type: mime.includes("/") ? mime : "image/jpeg" });
+        }
+        p += 10 + size;
+      }
+    } catch (e) { /* no cover we can read */ }
+    return null;
+  }
+
   // A record's cover (or a plain square while there isn't one).
   function cover(src, cls) {
     if (!src) { const n = el("div", cls + " noart", "♪"); n.setAttribute("aria-hidden", "true"); return n; }
@@ -252,6 +299,8 @@
         <button type="button" class="btn d-nudge" data-n="-1" aria-label="Nudge back (hold)">◀◀</button>
         <button type="button" class="btn d-nudge" data-n="1" aria-label="Nudge forward (hold)">▶▶</button>
         <button type="button" class="btn d-lock" aria-pressed="true">KEYLOCK</button>
+        <label class="btn d-file" title="Play a file from this iPad (FLAC, WAV, AIFF, MP3…)">📁 FILE
+          <input type="file" accept="audio/*,.flac,.wav,.aif,.aiff,.m4a,.alac,.mp3" hidden></label>
       </div>
       <div class="d-pads">${CUE_COLOURS.map((c, i) => `<button type="button" class="pad" data-cue="${i}" style="--pad:${c}" aria-label="Hot cue ${i + 1}">${i + 1}</button>`).join("")}</div>
       <div class="d-loops">
@@ -372,9 +421,10 @@
         for (let i = 0; i < meterBuf.length; i++) peak = Math.max(peak, Math.abs(meterBuf[i]));
         return peak;
       },
-      async load(newId) {
+      async load(newId, file) {
         audio();
-        const t = crate[newId], a = info[newId] || {};
+        const t = file ? { title: file.name.replace(/\.[^.]+$/, ""), artist: "Your file", art: "" } : crate[newId];
+        const a = file ? {} : info[newId] || {};
         media.pause();
         id = newId; bpm = a.bpm || 0; grid = a.grid; camelot = a.camelot || ""; peaks = null; overview = null;
         cue = 0; loop = null; autoGain = 1;
@@ -390,14 +440,23 @@
         $(".d-art").replaceWith(cover(a.art || t.art, "d-art"));
         paintBpm(); paintPads(); paintLoop();
         try {
-          const ref = newId.split(":").slice(0, 3).join(":"), n = Number(newId.split(":")[3]);
-          const data = await fetch(worker + "/tracks?ref=" + encodeURIComponent(ref)).then((r) => r.json());
-          const track = (data.tracks || [])[n];
-          if (!a.art && data.art && id === newId) $(".d-art").replaceWith(cover(data.art, "d-art")); // not analysed yet
-          if (!track) throw new Error("this track can't be streamed");
-          const res = await fetch(worker + "/audio?u=" + encodeURIComponent(track.url));
-          if (!res.ok) throw new Error("audio " + res.status + " (has the vote server been updated?)");
-          const bytes = await res.arrayBuffer();
+          let bytes;
+          if (file) { // your own file: full quality, its cover read from inside it
+            bytes = await (file.arrayBuffer ? file.arrayBuffer() : new Promise((ok, fail) => {
+              const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = fail; r.readAsArrayBuffer(file);
+            }));
+            const art = embeddedCover(bytes);
+            if (art && id === newId) $(".d-art").replaceWith(cover(URL.createObjectURL(art), "d-art"));
+          } else {
+            const ref = newId.split(":").slice(0, 3).join(":"), n = Number(newId.split(":")[3]);
+            const data = await fetch(worker + "/tracks?ref=" + encodeURIComponent(ref)).then((r) => r.json());
+            const track = (data.tracks || [])[n];
+            if (!a.art && data.art && id === newId) $(".d-art").replaceWith(cover(data.art, "d-art")); // not analysed yet
+            if (!track) throw new Error("this track can't be streamed");
+            const res = await fetch(worker + "/audio?u=" + encodeURIComponent(track.url));
+            if (!res.ok) throw new Error("audio " + res.status + " (has the vote server been updated?)");
+            bytes = await res.arrayBuffer();
+          }
           if (id !== newId) return; // another track was loaded meanwhile
           $(".d-artist").textContent = t.artist + " · drawing waveform…";
           const buf = await ctx.decodeAudioData(bytes);
@@ -736,6 +795,15 @@
     box.querySelectorAll(".d-nudge").forEach((b) => {
       b.addEventListener("pointerdown", (e) => { e.preventDefault(); nudgeOn(Number(b.dataset.n)); });
       ["pointerup", "pointerleave", "pointercancel"].forEach((ev) => b.addEventListener(ev, nudgeOff));
+    });
+    // 📁 FILE: a file from the iPad (say a FLAC bought from Bandcamp). Hot cues and grid fixes
+    // are kept for it by its name and size.
+    $(".d-file input").addEventListener("change", (e) => {
+      const f = e.target.files && e.target.files[0];
+      e.target.value = "";
+      if (!f) return;
+      if (d.playing() && !confirm("Deck " + letter + " is playing. Load this file over it?")) return;
+      d.load("file:" + f.name + ":" + f.size, f);
     });
     $(".d-lock").addEventListener("click", (e) => {
       const on = e.currentTarget.getAttribute("aria-pressed") !== "true";

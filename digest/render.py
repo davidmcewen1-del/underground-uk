@@ -35,7 +35,7 @@ def label_link(rel, prefix):
     return name
 
 
-CRATE = "crate digging"
+CRATE = "reissues & label digs"  # (was "crate digging", now the site's name)
 RADIO = "on the radio"
 SHOPS = "in the shops"
 
@@ -175,9 +175,10 @@ def _asset_version():
 
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
-    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("mixes.html", "Mixes")]),
+    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("mixes.html", "Mixes"),
+                ("recent.html", "Played")]),
     ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks"), ("taste.html", "My taste")]),
-    ("Browse", [("labels.html", "Labels"), ("archive.html", "Archive")]),
+    ("Browse", [("search.html", "🔍 Search"), ("labels.html", "Labels"), ("archive.html", "Archive")]),
 ]
 
 
@@ -201,6 +202,7 @@ def _page(title, body, prefix, worker_url):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141412">
 <title>{escape(title)}</title>
 <link rel="stylesheet" href="{prefix}assets/style.css?v={v}">
 </head>
@@ -284,7 +286,7 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
  <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
   <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
  <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
  </div>
  <span id="vote-status" class="status" role="status"></span>
 </section>
@@ -309,6 +311,62 @@ def archive_page(cfg, digests):
     return _page(f"{cfg['digest']['title']} archive", body, "", cfg["votes"]["worker_url"])
 
 
+VIEW_BUTTONS = """<div class="view" role="group" aria-label="View">
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
+ </div>"""
+
+
+def recent_page(cfg):
+    """Recently played: filled in by the page script from what you've played on this device."""
+    body = f"""<header class="top">
+ <div>
+  <h1>Recently played</h1>
+  <p class="sub">The records you've played on this device, newest first (the last 150).</p>
+ </div>
+</header>
+<section class="filters" aria-label="Filters">
+ {VIEW_BUTTONS}
+ <button type="button" id="recent-clear" class="btn" hidden>Clear the list</button>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres" id="recent"></main>
+<p class="none" id="recent-none" hidden>Nothing played on this device yet: records appear here as you play them.</p>
+{PLAYER}"""
+    return _page("Recently played", body, "", cfg["votes"]["worker_url"])
+
+
+def search_page(cfg):
+    """Search every record from every week (the page script reads data/search.json)."""
+    body = f"""<header class="top">
+ <div>
+  <h1>Search</h1>
+  <p class="sub">Every record from every week: type part of a title, artist or label.</p>
+ </div>
+</header>
+<section class="filters search-bar" aria-label="Search">
+ <input type="search" id="search-q" placeholder="Search records, artists, labels" autocomplete="off" aria-label="Search">
+ {VIEW_BUTTONS}
+ <span id="search-note" class="status" role="status"></span>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres"><div class="grid" id="search-results"></div></main>
+{PLAYER}"""
+    return _page("Search", body, "", cfg["votes"]["worker_url"])
+
+
+def search_index(digests):
+    """[key, title, artist, label, art, player, week] for every playable record, newest week first."""
+    out, seen = [], set()
+    for week in sorted(digests, reverse=True):
+        for r in digests[week]:
+            player = _player_ref(r)
+            if player and r["key"] not in seen:
+                seen.add(r["key"])
+                out.append([r["key"], r.get("title") or "", r.get("artist") or "", clean_name(r.get("label")) or "",
+                            r.get("artwork") or "", player, week])
+    return out
+
+
 def backlog_page(cfg, week, digests, all_votes):
     """Still to listen: playable releases from recent weeks before this one that haven't had a
     vote. The page script also hides any voted on since the page was made."""
@@ -328,7 +386,7 @@ def backlog_page(cfg, week, digests, all_votes):
  <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
   <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
  <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
  </div>
  <span id="vote-status" class="status" role="status"></span>
 </section>
@@ -567,7 +625,7 @@ def liked_page(cfg, digests, all_votes):
 <section class="filters" aria-label="Filters">
  <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
  <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
  </div>
  <span id="vote-status" class="status" role="status"></span>
 </section>
@@ -615,7 +673,7 @@ def mixes_page(cfg, week, digests, all_votes):
 <section class="filters" aria-label="Filters">
  <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option></select></label>
  <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button>
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
  </div>
  <span id="vote-status" class="status" role="status"></span>
 </section>
@@ -778,6 +836,9 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     for name, part in shards.items():
         (folder / f"{name}.json").write_text(json.dumps(part, separators=(",", ":")), encoding="utf-8")
     (DOCS / "mixes.html").write_text(mixes_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
+    (DOCS / "recent.html").write_text(recent_page(cfg), encoding="utf-8")
+    (DOCS / "search.html").write_text(search_page(cfg), encoding="utf-8")
+    (DOCS / "data" / "search.json").write_text(json.dumps(search_index(digests), separators=(",", ":")), encoding="utf-8")
     (DOCS / "taste.html").write_text(taste_page(cfg, all_votes or {}, saved or {}, digests), encoding="utf-8")
     write_labels(cfg, load_json("labels.json", {}) if labels is None else labels, digests, saved or {}, all_votes or {})
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
