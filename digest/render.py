@@ -757,7 +757,7 @@ def label_page(cfg, key, entry, releases, featured):
     return _page(name, body, "../", cfg["votes"]["worker_url"])
 
 
-def labels_index(cfg, rows, featured, saved=None, suggestions=()):
+def labels_index(cfg, rows, featured, saved_items=None, suggestions=()):
     def li(key, entry, n):
         name = escape(clean_name(entry.get("name")) or key)
         city = escape((entry.get("profile") or {}).get("location") or entry.get("city") or "UK")
@@ -773,7 +773,7 @@ def labels_index(cfg, rows, featured, saved=None, suggestions=()):
         inner = "".join(li(*r) for r in items) or f'<li class="none">{note}</li>'
         return f'<section><h2>{title} <span class="count">{len(items)}</span></h2><ul class="label-list">{inner}</ul></section>'
 
-    suggest, saved_rows = _saved_parts(saved or {}, suggestions)
+    suggest, saved_rows = _saved_parts(saved_items or {}, suggestions)
     body = f"""<header class="top"><div><h1>Labels</h1>
 <p class="sub">Labels you've saved are checked every week and their new releases always make the digest.
 Saved and liked labels get their whole back catalogue on their page.</p></div></header>
