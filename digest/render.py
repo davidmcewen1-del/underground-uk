@@ -167,6 +167,23 @@ def _asset_version():
     return digest.hexdigest()[:8]
 
 
+SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
+    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("mixes.html", "Mixes")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("saved.html", "My labels"), ("taste.html", "My taste")]),
+    ("Browse", [("labels.html", "Labels"), ("archive.html", "Archive")]),
+]
+
+
+def site_nav(prefix):
+    groups = "".join(
+        f'<div class="nav-group"><span class="nav-head">{g}</span>'
+        + "".join(f'<a href="{prefix}{href}" data-page="{href}">{escape(text)}</a>' for href, text in links)
+        + "</div>"
+        for g, links in SITE_NAV)
+    return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Underground UK</a>'
+            f'<div class="nav-links">{groups}</div></nav>')
+
+
 def _page(title, body, prefix, worker_url):
     v = _asset_version()
     return f"""<!doctype html>
@@ -178,6 +195,7 @@ def _page(title, body, prefix, worker_url):
 <link rel="stylesheet" href="{prefix}assets/style.css?v={v}">
 </head>
 <body data-worker="{escape(worker_url)}">
+{site_nav(prefix)}
 {body}
 <script src="{prefix}assets/app.js?v={v}"></script>
 </body>
@@ -246,7 +264,7 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
   <h1>{escape(cfg['digest']['title'])}</h1>
   <p class="sub">{escape(label)} · {len(releases)} new releases {what}</p>
  </div>
- <nav>{playlist}<a class="btn" href="{prefix}liked.html">👍 Liked</a><a class="btn" href="{prefix}mixes.html">Mixes</a><a class="btn" href="{prefix}set.html">Set crate</a><a class="btn" href="{prefix}backlog.html">Still to listen</a><a class="btn" href="{prefix}labels.html">Labels</a><a class="btn" href="{prefix}saved.html">My labels</a><a class="btn" href="{prefix}taste.html">My taste</a><a class="btn" href="{prefix}archive.html">Archive</a></nav>
+ <nav>{playlist}</nav>
 </header>
 <nav class="tabs" aria-label="Digest pages">{tabs}</nav>
 <nav class="jump" aria-label="Genres">{jump}</nav>
@@ -274,7 +292,7 @@ def archive_page(cfg, digests):
                 f' · <a href="digests/{escape(w)}-self-released.html">Self-released ({len(parts["self-released"])})</a></li>')
     rows = "".join(row(w, r) for w, r in sorted(digests.items(), reverse=True))
     body = f"""<header class="top"><div><h1>{escape(cfg['digest']['title'])}</h1>
-<p class="sub">Every weekly digest</p></div><nav><a class="btn" href="index.html">Latest</a></nav></header>
+<p class="sub">Every weekly digest</p></div></header>
 <main class="archive"><ul>{rows}</ul></main>"""
     return _page(f"{cfg['digest']['title']} archive", body, "", cfg["votes"]["worker_url"])
 
@@ -291,7 +309,6 @@ def backlog_page(cfg, week, digests, all_votes):
   <p class="sub">{len(releases)} releases from the {len(weeks)} weeks before this one that you haven't voted on yet.
   Vote and they drop off.</p>
  </div>
- <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="saved.html">My labels</a><a class="btn" href="archive.html">Archive</a></nav>
 </header>
 <nav class="jump" aria-label="Genres">{jump}</nav>
 <section class="filters" aria-label="Filters">
@@ -386,7 +403,6 @@ def release_page(cfg):
     """One page for any record (release.html?k=<key>): filled in by the page script."""
     body = f"""<header class="top">
  <div><h1>Record</h1></div>
- <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="liked.html">👍 Liked</a><a class="btn" href="set.html">Set crate</a></nav>
 </header>
 <main class="record" id="record"><p class="none">Loading…</p></main>
 <span id="vote-status" class="status" role="status"></span>
@@ -403,7 +419,6 @@ def set_page(cfg):
   <p class="sub">Tracks saved with <strong>+ Set</strong> in the player. Tempo and key are worked out from the
   Bandcamp audio at the next hourly update (estimates: check them in your DJ software). Tick ✓ when you've bought one.</p>
  </div>
- <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="liked.html">👍 Liked</a><a class="btn" href="mixes.html">Mixes</a></nav>
 </header>
 <section class="filters" aria-label="Sort and filter">
  <label>Sort <select id="set-sort"><option value="added">Newest first</option><option value="bpm">BPM</option>
@@ -458,7 +473,6 @@ def liked_page(cfg, digests, all_votes):
   playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through.
   Updated every hour from 8am to midnight.</p>
  </div>
- <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="mixes.html">Mixes</a><a class="btn" href="saved.html">My labels</a><a class="btn" href="taste.html">My taste</a></nav>
 </header>
 <nav class="jump" aria-label="Playlists">{jump}</nav>
 <section class="filters" aria-label="Filters">
@@ -507,7 +521,6 @@ def mixes_page(cfg, week, digests, all_votes):
   <p class="sub">{count} records from the last {len(weeks)} weeks you haven't voted on, picked to match your likes:
   a mix for each of your top styles (tags on 3 or more of your likes). ▶ Play all plays one mix through. Your votes shape the next ones.</p>
  </div>
- <nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="liked.html">👍 Liked</a><a class="btn" href="taste.html">My taste</a></nav>
 </header>
 <nav class="jump" aria-label="Mixes">{jump}</nav>
 <section class="filters" aria-label="Filters">
@@ -569,8 +582,7 @@ def saved_page(cfg, saved, suggestions=()):
                 f'<span class="star" aria-hidden="true">☆</span> Save label</button></li>')
     suggest = "".join(suggestion(s) for s in suggestions) or '<li class="none">None yet: they come from your 👍 votes and the radio shows.</li>'
     body = f"""<header class="top"><div><h1>My labels</h1>
-<p class="sub">Labels and artists you've saved. They're checked every week, and their new releases always make the digest.</p></div>
-<nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="archive.html">Archive</a></nav></header>
+<p class="sub">Labels and artists you've saved. They're checked every week, and their new releases always make the digest.</p></div></header>
 <main class="archive saved-list">
  <h2>Labels you might follow</h2><ul class="suggest">{suggest}</ul>
  <h2>Labels</h2><ul id="saved-label">{rows("label")}</ul>
@@ -613,8 +625,7 @@ def taste_page(cfg, all_votes, saved, digests):
 
     body = f"""<header class="top"><div><h1>My taste</h1>
 <p class="sub">From {len(ups) + len(downs)} votes: 👍 {len(ups)} · 👎 {len(downs)} · {len(saved)} saved labels and artists.
-Updated every Friday.</p></div>
-<nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="saved.html">My labels</a></nav></header>
+Updated every Friday.</p></div></header>
 <main class="archive taste-page">
 {table("Genres", lambda r: None if _genre(r) == "other" else _genre(r))}
 {styles_table(all_votes)}
@@ -721,8 +732,7 @@ def label_page(cfg, key, entry, releases, featured):
     n = len(releases)
     sub = f"{escape(city)} · {n} release{'' if n == 1 else 's'} in your digests"
     body = f"""<header class="top"><div><p class="crumb"><a href="../labels.html">← All labels</a></p>
-<h1>{escape(name)}</h1><p class="sub">{sub}</p></div>
-<nav><a class="btn" href="../index.html">Latest digest</a><a class="btn" href="../saved.html">My labels</a></nav></header>
+<h1>{escape(name)}</h1><p class="sub">{sub}</p></div></header>
 <main class="label-page">
 {about}
 <p class="status" id="vote-status" role="status"></p>
@@ -750,8 +760,7 @@ def labels_index(cfg, rows, featured):
         return f'<section><h2>{title} <span class="count">{len(items)}</span></h2><ul class="label-list">{inner}</ul></section>'
 
     body = f"""<header class="top"><div><h1>Labels</h1>
-<p class="sub">Every label found so far. Saved and liked labels get their whole back catalogue on their page.</p></div>
-<nav><a class="btn" href="index.html">Latest digest</a><a class="btn" href="saved.html">My labels</a></nav></header>
+<p class="sub">Every label found so far. Saved and liked labels get their whole back catalogue on their page.</p></div></header>
 <main class="archive saved-list labels-index">
  <input type="search" id="label-search" placeholder="Find a label…" aria-label="Find a label">
  {block("★ Saved", saved, "Nothing saved yet. Tap ☆ Save label on any release.")}
