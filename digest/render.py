@@ -194,6 +194,8 @@ def site_nav(prefix):
 
 def _page(title, body, prefix, worker_url):
     v = _asset_version()
+    if 'id="player"' not in body and 'class="dj' not in body:
+        body += "\n" + PLAYER  # every page can show what's playing (the Decks have their own sound)
     return f"""<!doctype html>
 <html lang="en-GB">
 <head>

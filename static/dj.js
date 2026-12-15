@@ -204,6 +204,10 @@
       },
       play() {
         if (!buffer || !paused) return Promise.resolve();
+        try { // the site's player, still going from another page, stops for the decks
+          const site = window.parent !== window && window.parent.__siteShell;
+          if (site) site.audio.pause();
+        } catch (e) { /* not in the site's frame */ }
         if (ctx.state === "suspended") ctx.resume();
         paused = false;
         startSource(offset >= buffer.duration - 0.01 ? 0 : offset);

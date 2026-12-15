@@ -1,6 +1,71 @@
 // Filters and thumbs up/down. Votes go to your Cloudflare Worker, protected by a PIN
 // you type once on each device (remembered in that browser).
 (function () {
+  // --- Music that keeps playing between pages --------------------------------------
+  // Opened directly, a page turns itself into a thin frame that holds the music (the audio,
+  // the EQ and what's playing), and the site's pages load inside it. Moving between pages then
+  // only changes the inner page, so the music carries on; each page picks the player back up.
+  const shell = (function () {
+    try { if (window.parent !== window && window.parent.__siteShell) return window.parent.__siteShell; } catch (e) { /* not ours */ }
+    return null;
+  })();
+  if (!shell && window.top === window && !/[?&]noshell\b/.test(location.search) && !document.querySelector("main.dj")) {
+    makeShell();
+    return;
+  }
+  function makeShell() {
+    const audio = new Audio();
+    audio.preload = "auto";
+    window.__siteShell = { audio, state: null, silence: makeSilence(), startEq: eqStarter(window, audio) };
+    const frame = document.createElement("iframe");
+    frame.src = location.href;
+    frame.title = document.title;
+    frame.setAttribute("allow", "autoplay; encrypted-media; fullscreen");
+    frame.style.cssText = "position:fixed;top:0;left:0;width:100%;height:100%;border:0;display:block";
+    document.body.innerHTML = "";
+    document.body.style.cssText = "margin:0;padding:0;overflow:hidden";
+    document.body.appendChild(frame);
+    frame.addEventListener("load", () => {
+      try { // keep the address bar and tab title on the page you're looking at
+        const w = frame.contentWindow;
+        if (w.location.href !== location.href) history.replaceState(null, "", w.location.href);
+        document.title = w.document.title;
+      } catch (e) { /* another site */ }
+    });
+  }
+  // A tenth of a second of silence. Playing it during the tap unlocks the audio element on
+  // iPads, so the real track (which arrives a moment later) can start by itself.
+  function makeSilence() {
+    const n = 800, b = new Uint8Array(44 + n), v = new DataView(b.buffer);
+    const text = (at, t) => { for (let i = 0; i < 4; i++) b[at + i] = t.charCodeAt(i); };
+    text(0, "RIFF"); v.setUint32(4, 36 + n, true); text(8, "WAVE"); text(12, "fmt ");
+    v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true);
+    v.setUint16(34, 8, true); text(36, "data"); v.setUint32(40, n, true); b.fill(128, 44);
+    return URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
+  }
+  // The Sound EQ for the player (Settings), made in the window that owns the audio.
+  function eqStarter(win, audio) {
+    let chain = null;
+    return function () {
+      if (chain) return chain;
+      try {
+        const ctx = new (win.AudioContext || win.webkitAudioContext)();
+        chain = win.SoundEQ.chain(ctx);
+        ctx.createMediaElementSource(audio).connect(chain.input);
+        chain.output.connect(ctx.destination);
+        chain.ctx = ctx;
+        win.addEventListener("storage", (e) => { if (e.key === "sound-eq") chain.update(win.SoundEQ.load()); });
+      } catch (e) { chain = null; }
+      return chain;
+    };
+  }
+  // Links to other sites open on their own, not inside the frame.
+  if (shell) document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("a[href]");
+    if (a && a.origin !== location.origin && !a.target) a.target = "_top";
+  }, true);
+
   const worker = (document.body.dataset.worker || "").replace(/\/$/, "");
   const status = document.getElementById("vote-status");
   const cards = Array.from(document.querySelectorAll(".card"));
@@ -167,22 +232,22 @@
   const bar = document.getElementById("player");
   const box = document.getElementById("pl-audio");
   const seek = document.getElementById("au-seek");
-  const audio = new Audio();
+  const audio = shell ? shell.audio : new Audio();
+  // Events on the shared audio are taken off again when this page goes.
+  const listen = (type, fn, opts) => {
+    audio.addEventListener(type, fn, opts);
+    if (shell) window.addEventListener("pagehide", () => audio.removeEventListener(type, fn, opts));
+  };
+  const nav = shell ? window.parent.navigator : navigator;
+  const Metadata = shell ? window.parent.MediaMetadata : window.MediaMetadata;
   // Sound EQ (Settings): when on, the player's audio goes through the vote server's /audio
   // pass-through (so Web Audio may process it) and the EQ, set up on the first tap.
   const eqWanted = Boolean(window.SoundEQ && window.SoundEQ.load().on && worker);
   let eqChain = null;
   if (eqWanted) audio.crossOrigin = "anonymous";
+  const eqStart = shell ? shell.startEq : eqStarter(window, audio);
   function startEq() {
-    if (!eqWanted || eqChain) return;
-    try {
-      const ctx = new (window.AudioContext || window.webkitAudioContext)();
-      eqChain = window.SoundEQ.chain(ctx);
-      ctx.createMediaElementSource(audio).connect(eqChain.input);
-      eqChain.output.connect(ctx.destination);
-      eqChain.ctx = ctx;
-      window.addEventListener("storage", (e) => { if (e.key === "sound-eq") eqChain.update(window.SoundEQ.load()); });
-    } catch (e) { eqChain = null; }
+    if (eqWanted && !eqChain) eqChain = eqStart();
   }
   const streamUrl = (u) => (eqWanted ? worker + "/audio?u=" + encodeURIComponent(u) : u);
   audio.preload = "auto";
@@ -195,15 +260,7 @@
 
   // A tenth of a second of silence. Playing it during the tap unlocks this audio element
   // on iPads, so the real track (which arrives a moment later) can start by itself.
-  const silence = (function () {
-    const n = 800, b = new Uint8Array(44 + n), v = new DataView(b.buffer);
-    const text = (at, t) => { for (let i = 0; i < 4; i++) b[at + i] = t.charCodeAt(i); };
-    text(0, "RIFF"); v.setUint32(4, 36 + n, true); text(8, "WAVE"); text(12, "fmt ");
-    v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
-    v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true);
-    v.setUint16(34, 8, true); text(36, "data"); v.setUint32(40, n, true); b.fill(128, 44);
-    return URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
-  })();
+  const silence = shell ? shell.silence : makeSilence();
 
   function dark() {
     try { return window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) { return false; }
@@ -235,7 +292,7 @@
     const button = document.getElementById("au-toggle");
     button.textContent = audio.paused ? "▶" : "⏸";
     button.setAttribute("aria-label", audio.paused ? "Play" : "Pause");
-    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = audio.paused ? "paused" : "playing";
+    if ("mediaSession" in nav) nav.mediaSession.playbackState = audio.paused ? "paused" : "playing";
   }
 
   function paintTime() {
@@ -251,6 +308,7 @@
 
   function showFrame(ref, why) {
     audio.pause();
+    if (shell) shell.state = null; // the services' own players don't carry over to other pages
     box.hidden = true;
     tracks = [];
     paintSet();
@@ -278,20 +336,52 @@
     audio.src = streamUrl(t.url);
     setTimeout(paintSet, 0);
     audio.play().catch(() => paintToggle());
-    const artist = document.getElementById("pl-artist").textContent;
-    document.getElementById("au-name").textContent = (tracks.length > 1 ? (n + 1) + "/" + tracks.length + " · " : "") +
-      t.title + (t.artist && t.artist !== artist ? " — " + t.artist : "") + (tracks.length > 1 ? "  ▾" : "");
-    document.getElementById("au-prev").disabled = false;
-    document.getElementById("au-next").disabled = false;
+    const artist = paintTrackName();
     paintTime();
-    if ("mediaSession" in navigator && window.MediaMetadata) {
+    if (shell && current) shell.state = { ref: currentRef, key: current.dataset.key, card: current.outerHTML, tracks, trackNo };
+    if ("mediaSession" in nav && Metadata) {
       const img = current && current.querySelector("img");
-      navigator.mediaSession.metadata = new MediaMetadata({
+      nav.mediaSession.metadata = new Metadata({
         title: t.title, artist: t.artist || artist,
         album: current ? current.querySelector("h3").textContent : "",
         artwork: img ? [{ src: img.src }] : [],
       });
     }
+  }
+
+  function paintTrackName() {
+    const t = tracks[trackNo], artist = document.getElementById("pl-artist").textContent;
+    document.getElementById("au-name").textContent = (tracks.length > 1 ? (trackNo + 1) + "/" + tracks.length + " · " : "") +
+      t.title + (t.artist && t.artist !== artist ? " — " + t.artist : "") + (tracks.length > 1 ? "  ▾" : "");
+    document.getElementById("au-prev").disabled = false;
+    document.getElementById("au-next").disabled = false;
+    return artist;
+  }
+
+  // A new page in the frame: show what's playing, highlighting its record if it's on this
+  // page (otherwise the player keeps a copy of its card, and plays on through this page).
+  function restorePlaying(s) {
+    currentRef = s.ref; tracks = s.tracks; trackNo = s.trackNo;
+    let card = playable.find((c) => c.dataset.key === s.key && c.querySelector("button.play").dataset.player === s.ref);
+    if (!card) {
+      const holder = document.createElement("div");
+      holder.innerHTML = s.card;
+      card = holder.firstElementChild;
+      card.dataset.elsewhere = "1";
+    }
+    current = card;
+    card.classList.add("playing");
+    document.getElementById("pl-title").textContent = card.querySelector("h3").textContent;
+    document.getElementById("pl-artist").textContent = card.querySelector(".artist").textContent;
+    const canVote = Boolean(card.querySelector(".vote"));
+    document.getElementById("pl-up").hidden = !canVote;
+    document.getElementById("pl-down").hidden = !canVote;
+    bar.hidden = false;
+    document.body.classList.add("player-open");
+    document.getElementById("pl-frame").innerHTML = "";
+    box.hidden = false;
+    if (eqWanted) startEq();
+    paintTrackName(); paintBar(); paintToggle(); paintTime(); paintSet();
   }
 
   function nextTrack() {
@@ -523,6 +613,7 @@
     document.getElementById("pl-close").addEventListener("click", () => {
       loading++;
       audio.pause();
+      if (shell) shell.state = null;
       document.getElementById("pl-frame").innerHTML = "";
       bar.hidden = true;
       document.body.classList.remove("player-open");
@@ -546,17 +637,17 @@
       dragging = false;
       if (tracks.length) audio.currentTime = Number(seek.value);
     });
-    audio.addEventListener("timeupdate", paintTime);
-    audio.addEventListener("durationchange", paintTime);
-    audio.addEventListener("play", paintToggle);
-    audio.addEventListener("pause", paintToggle);
-    audio.addEventListener("ended", () => {
+    listen("timeupdate", paintTime);
+    listen("durationchange", paintTime);
+    listen("play", paintToggle);
+    listen("pause", paintToggle);
+    listen("ended", () => {
       if (!tracks.length) return;
       if (current && current.dataset.single) step(1, true); // a set: one track each, in order
       else nextTrack();
     });
-    audio.addEventListener("playing", () => { if (current) delete current.dataset.retried; });
-    audio.addEventListener("error", () => {
+    listen("playing", () => { if (current) delete current.dataset.retried; });
+    listen("error", () => {
       // A link that no longer works: fall back to Bandcamp's own player for this release.
       if (tracks.length && current) {
         const code = audio.error ? audio.error.code : "?";
@@ -575,21 +666,25 @@
             if (!data.tracks || !data.tracks.length) { notStreamable(card); return; }
             tracks = data.tracks;
             loadTrack(Math.min(at, tracks.length - 1));
-            if (pos > 1) audio.addEventListener("loadedmetadata", () => { audio.currentTime = pos; }, { once: true });
+            if (pos > 1) listen("loadedmetadata", () => { audio.currentTime = pos; }, { once: true });
           })
           .catch(() => { tracks = []; showFrame(ref, "the track wouldn't play (error " + code + ")"); });
       }
     });
 
     // Lock screen and Control Centre buttons on the iPad.
-    if ("mediaSession" in navigator) {
-      const on = (action, fn) => { try { navigator.mediaSession.setActionHandler(action, fn); } catch (e) { /* not supported */ } };
+    if ("mediaSession" in nav) {
+      const actions = ["play", "pause", "previoustrack", "nexttrack", "seekto"];
+      const on = (action, fn) => { try { nav.mediaSession.setActionHandler(action, fn); } catch (e) { /* not supported */ } };
       on("play", () => audio.play().catch(() => {}));
       on("pause", () => audio.pause());
       on("previoustrack", () => tracks.length && prevTrack());
       on("nexttrack", () => (tracks.length ? nextTrack() : step(1)));
       on("seekto", (d) => { if (tracks.length) audio.currentTime = d.seekTime; });
+      if (shell) window.addEventListener("pagehide", () => actions.forEach((a) => on(a, null)));
     }
+    // Something playing from another page: pick it up here.
+    if (shell && shell.state && audio.src && !audio.ended && (shell.state.tracks || []).length) restorePlaying(shell.state);
   }
 
   // --- Set crate page ----------------------------------------------------
