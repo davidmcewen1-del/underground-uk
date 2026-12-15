@@ -772,11 +772,12 @@
   // --- Mixer ----------------------------------------------------------------------------
   const mixer = root.querySelector(".mixer");
   const knob = (d, k, min, max, kill) => `
-    <label class="knob"><span>${k}</span><input type="range" data-eq="${k}" min="${min}" max="${max}" step="${max <= 1 ? 0.01 : 0.5}" value="0" aria-label="${d.letter} ${k}">
+    <label class="knob"><button type="button" class="knob-name" data-zero="${k}" aria-label="${d.letter} ${k}: tap to reset">${k}</button><input type="range" data-eq="${k}" min="${min}" max="${max}" step="${max <= 1 ? 0.01 : 0.5}" value="0" aria-label="${d.letter} ${k}">
     ${kill ? `<button type="button" class="kill" data-kill="${k}" aria-pressed="false">KILL</button>` : ""}</label>`;
   const strip = (d) => `
     <div class="mix-ch" data-ch="${d.letter}">
       <span class="ch-name">${d.letter}</span>
+      <button type="button" class="btn ch-reset" aria-label="Reset deck ${d.letter}'s EQ, filter and echo">RESET</button>
       ${knob(d, "GAIN", -12, 12)}${knob(d, "HI", -26, 6, true)}${knob(d, "MID", -26, 6, true)}${knob(d, "LOW", -26, 6, true)}
       ${knob(d, "FILTER", -1, 1)}
       <label class="knob"><span>ECHO <select class="echo-beats" aria-label="${d.letter} echo length">
@@ -811,9 +812,30 @@
       n.delay.delayTime.value = Math.min(3.9, d.echoTime(Number(ch.querySelector(".echo-beats").value)));
       n.fader.gain.value = Number(ch.querySelector(".fader").value);
     };
+    // Centre detent: EQ and filter snap to zero when brought close to it.
+    ch.querySelectorAll("input[data-eq]").forEach((r) => r.addEventListener("input", () => {
+      const v = Number(r.value), near = r.dataset.eq === "FILTER" ? 0.06 : 1;
+      if (v !== 0 && Math.abs(v) < near) r.value = 0;
+    }));
     ch.addEventListener("input", () => { audio(); apply(); });
     ch.addEventListener("change", () => { audio(); apply(); });
     ch.querySelectorAll("input[data-eq], .echo").forEach((r) => r.addEventListener("dblclick", () => { r.value = 0; apply(); }));
+    // Tap a knob's name to put it back to zero (killing its kill too).
+    ch.querySelectorAll(".knob-name").forEach((b) => b.addEventListener("click", (e) => {
+      e.preventDefault();
+      const k = b.dataset.zero;
+      ch.querySelector(`input[data-eq="${k}"]`).value = 0;
+      if (kills[k]) { kills[k] = false; ch.querySelector(`.kill[data-kill="${k}"]`).setAttribute("aria-pressed", "false"); }
+      apply();
+    }));
+    // RESET: EQ, kills, filter and echo back to zero (GAIN and the fader stay as they are).
+    ch.querySelector(".ch-reset").addEventListener("click", () => {
+      ["HI", "MID", "LOW", "FILTER"].forEach((k) => { ch.querySelector(`input[data-eq="${k}"]`).value = 0; kills[k] = false; });
+      ch.querySelectorAll(".kill").forEach((b) => b.setAttribute("aria-pressed", "false"));
+      ch.querySelector(".echo").value = 0;
+      apply();
+      say("Deck " + d.letter + ": EQ, filter and echo reset.");
+    });
     ch.querySelectorAll(".kill").forEach((b) => b.addEventListener("click", () => {
       audio();
       kills[b.dataset.kill] = !kills[b.dataset.kill];
