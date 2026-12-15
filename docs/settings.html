@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings</title>
+<link rel="stylesheet" href="assets/style.css?v=b08068b4">
+</head>
+<body data-worker="https://underground-votes.davidmcewen1.workers.dev">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Underground UK</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">This week</a><a href="backlog.html" data-page="backlog.html">Still to listen</a><a href="mixes.html" data-page="mixes.html">Mixes</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a><a href="taste.html" data-page="taste.html">My taste</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a><a href="archive.html" data-page="archive.html">Archive</a></div></div><a class="nav-settings" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
+<header class="top compact"><div><h1>Settings</h1>
+<p class="sub">Saved on this device only, so each device can be set up for its own speaker.</p></div></header>
+<main class="settings" id="settings">
+ <section class="set-card">
+  <h2>Sound EQ</h2>
+  <p class="sub">For everyday listening in the player (the Decks have their own channel EQs). When it's on, the sound
+  comes through the vote server so it can be processed; on the iPad that may stop when the screen locks.</p>
+  <div class="eq-switches">
+   <label class="switch"><input type="checkbox" id="eq-on"> EQ on</label>
+   <label class="switch"><input type="checkbox" id="eq-limiter"> Limiter (−1 dBFS)</label>
+   <label class="switch"><input type="checkbox" id="eq-decks"> Also on the Decks' output</label>
+  </div>
+  <canvas id="eq-graph" aria-label="EQ frequency response"></canvas>
+  <div id="eq-bands" class="eq-bands"></div>
+  <div class="eq-tools">
+   <button type="button" class="btn" id="eq-noise">▶ Pink noise</button>
+   <select id="eq-preset" aria-label="Presets"></select>
+   <button type="button" class="btn" id="eq-save">Save preset…</button>
+   <button type="button" class="btn" id="eq-delete">Delete preset</button>
+   <button type="button" class="btn" id="eq-flat">Flat</button>
+  </div>
+ </section>
+ <section class="set-card">
+  <h2>General</h2>
+  <div class="gen-row"><span>Vote PIN</span><span id="pin-state" class="sub"></span>
+   <input type="password" id="set-pin" inputmode="numeric" placeholder="PIN" aria-label="PIN">
+   <button type="button" class="btn" id="pin-save">Save PIN</button><button type="button" class="btn" id="pin-forget">Forget</button></div>
+  <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option></select></label>
+  <label class="gen-row"><span>Digest shows at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
+   <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>
+  <label class="gen-row"><span>After a vote in the player</span><select id="set-advance"><option value="on">Move on to the next record</option>
+   <option value="off">Keep playing this one</option></select></label>
+ </section>
+ <span id="vote-status" class="status" role="status"></span>
+</main>
+<script src="assets/eq.js?v=b08068b4"></script>
+<script src="assets/app.js?v=b08068b4"></script>
+</body>
+</html>

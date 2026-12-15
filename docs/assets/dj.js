@@ -38,7 +38,12 @@
     if (ctx) { if (ctx.state === "suspended") ctx.resume(); return ctx; }
     ctx = new (window.AudioContext || window.webkitAudioContext)();
     master = ctx.createGain();
-    master.connect(ctx.destination);
+    const room = window.SoundEQ && window.SoundEQ.load();
+    if (room && room.on && room.decks) { // the Settings EQ on the Decks' output too (the recording stays without it)
+      const eq = window.SoundEQ.chain(ctx);
+      master.connect(eq.input); eq.output.connect(ctx.destination);
+      window.addEventListener("storage", (e) => { if (e.key === "sound-eq") eq.update(window.SoundEQ.load()); });
+    } else master.connect(ctx.destination);
     if (ctx.createMediaStreamDestination) { recDest = ctx.createMediaStreamDestination(); master.connect(recDest); }
     decks.forEach((d) => d.wire());
     applyCrossfader();
