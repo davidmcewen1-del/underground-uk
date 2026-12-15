@@ -23784,80 +23784,6 @@
    "title": "Reach For My Love"
   },
   {
-   "artist": "Cromby",
-   "artwork": "https://f4.bcbits.com/img/a0333559172_2.jpg",
-   "bandcamp_url": "https://cromby.bandcamp.com/track/jackin-shit",
-   "city": "Berlin, Germany",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:3076499128",
-   "label": "Cromby",
-   "label_url": "https://cromby.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-12",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Clone"
-    ],
-    "pick": false,
-    "review": "''Potency continues apace with 'Jackin Shit', a gleefully self-explanatory EP from label founder Cromby. Following widely-played recent releases from...",
-    "url": "https://clone.nl/item85137.html",
-    "urls": {
-     "Clone": "https://clone.nl/item85137.html"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "deep house",
-    "electronic",
-    "house",
-    "jackin house",
-    "progressive house",
-    "tech house",
-    "deep house",
-    "garage",
-    "tech house",
-    "techno",
-    "tribal house"
-   ],
-   "title": "Jackin Shit"
-  },
-  {
-   "artist": "Captain Yossarian",
-   "artwork": "https://f4.bcbits.com/img/a3586436017_2.jpg",
-   "bandcamp_url": "https://captainyossarian.bandcamp.com/album/fela-kuti-in-dub",
-   "city": "BY, Germany",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:1098349027",
-   "label": "Captain Yossarian",
-   "label_url": "https://captainyossarian.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-05-29",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/196732-ar208vl-captain-yossarian-fela-kuti-in-dub/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/196732-ar208vl-captain-yossarian-fela-kuti-in-dub/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic",
-    "dub",
-    "germany"
-   ],
-   "title": "Fela Kuti in Dub"
-  },
-  {
    "artist": "2 Brothers On The 4th Floor",
    "artwork": "https://f4.bcbits.com/img/a2263166799_2.jpg",
    "bandcamp_url": "https://eurodanceforever.bandcamp.com/track/never-alone-dj-rebel-remix",
@@ -23894,78 +23820,6 @@
    "title": "Never Alone (DJ Rebel Remix)"
   },
   {
-   "artist": "Dubkasm",
-   "artwork": "https://f4.bcbits.com/img/a1452705521_2.jpg",
-   "bandcamp_url": "https://dubkasm.bandcamp.com/album/the-return-dubplate-pieces",
-   "city": "Bristol, UK",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:2924834049",
-   "label": "Dubkasm",
-   "label_url": "https://dubkasm.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-11",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203084-tid001-dubkasm-the-return-dubplate-pieces/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203084-tid001-dubkasm-the-return-dubplate-pieces/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "dub",
-    "electronic",
-    "reggae",
-    "roots",
-    "steppers",
-    "uk dub"
-   ],
-   "title": "The Return - Dubplate Pieces"
-  },
-  {
-   "artist": "Frenk Dublin",
-   "artwork": "https://f4.bcbits.com/img/a3663753787_2.jpg",
-   "bandcamp_url": "https://frenkdublin.bandcamp.com/track/come-on-ft-tenor-love-original-mix",
-   "city": "Rotterdam, Netherlands",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:2398612463",
-   "label": "Frenk Dublin",
-   "label_url": "https://frenkdublin.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-11",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203164-lionchg029-frenk-dublin-come-on-ft-tenor-love/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203164-lionchg029-frenk-dublin-come-on-ft-tenor-love/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "dub",
-    "dubstep",
-    "electronic",
-    "reggae",
-    "analog",
-    "dub techno"
-   ],
-   "title": "Come On ft Tenor Love (Original Mix)"
-  },
-  {
    "artist": "OBF - DUBQUAKE RECORDS",
    "artwork": "https://f4.bcbits.com/img/a2605257187_2.jpg",
    "bandcamp_url": "https://obf-dubquake-records.bandcamp.com/track/trials-tribulation-in-a-babylon-flute-mix-digital-exclusive-mix",
@@ -23995,376 +23849,6 @@
    "title": "Trials & Tribulation in a Babylon (Flute Mix) [Digital Exclusive Mix]"
   },
   {
-   "artist": "Fruits Records",
-   "artwork": "https://f4.bcbits.com/img/a0643932292_2.jpg",
-   "bandcamp_url": "https://fruitsrecords.bandcamp.com/track/misty-morning",
-   "city": "Geneva, Switzerland",
-   "discogs_url": null,
-   "genre": "reggae",
-   "key": "bc:107319226",
-   "label": "Fruits Records",
-   "label_url": "https://fruitsrecords.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-04",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/202950-ftr085-the-18th-parallel-misty-morning/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/202950-ftr085-the-18th-parallel-misty-morning/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "anthony sangie davis",
-    "reggae",
-    "dancehall",
-    "dub",
-    "one drop",
-    "orthodox",
-    "reggae",
-    "rocksteady",
-    "roots",
-    "ska",
-    "sound system",
-    "the gatherers",
-    "words",
-    "words of my mouth"
-   ],
-   "title": "Misty Morning"
-  },
-  {
-   "artist": "Channel One & Matic Horns",
-   "artwork": "https://f4.bcbits.com/img/a0052181258_2.jpg",
-   "bandcamp_url": "https://channelonesoundsystem.bandcamp.com/album/a-taste-of-horns",
-   "city": "London, UK",
-   "discogs_url": null,
-   "genre": "reggae",
-   "key": "bc:795194665",
-   "label": "Channel One Sound System",
-   "label_url": "https://channelonesoundsystem.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2027-02-05",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203759-c012016-channel-one-and-matic-horns-a-taste-of-horns/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203759-c012016-channel-one-and-matic-horns-a-taste-of-horns/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "dub",
-    "reggae",
-    "world",
-    "dub",
-    "roots",
-    "rootsandculture",
-    "soundsystem"
-   ],
-   "title": "A Taste of Horns"
-  },
-  {
-   "artist": "STA",
-   "artwork": "https://f4.bcbits.com/img/a3834476666_2.jpg",
-   "bandcamp_url": "https://standrius.bandcamp.com/album/cobra-y-la-hermandad-de-la-uva",
-   "city": "Barcelona, Spain",
-   "discogs_url": null,
-   "genre": "reggae",
-   "key": "bc:3358257205",
-   "label": "STA",
-   "label_url": "https://standrius.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2024-07-05",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/175025-sta-lp06-sta-cobra-y-la-hermandad-de-la-uva/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/175025-sta-lp06-sta-cobra-y-la-hermandad-de-la-uva/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "reggae",
-    "dub",
-    "electronics",
-    "noise",
-    "reggae",
-    "tapes"
-   ],
-   "title": "Cobra y la hermandad de la uva"
-  },
-  {
-   "artist": "Trebunie Tutki & Mario Activator",
-   "artwork": "https://f4.bcbits.com/img/a0956431354_2.jpg",
-   "bandcamp_url": "https://moonshinerecordings.bandcamp.com/album/kiedy-gory-wolaja-in-dub",
-   "city": "Poland",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:3611479761",
-   "label": "Moonshine Recordings",
-   "label_url": "https://moonshinerecordings.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-20",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203747-ms085-trebunie-tutki-and-mario-activator-kiedy-góry-wolaja-in-dub/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203747-ms085-trebunie-tutki-and-mario-activator-kiedy-góry-wolaja-in-dub/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic",
-    "bas music",
-    "dub",
-    "dub techno",
-    "dubstep",
-    "folk",
-    "jungle",
-    "reggae",
-    "sound system"
-   ],
-   "title": "Kiedy Gory Wolaja in Dub"
-  },
-  {
-   "artist": "Various Artists",
-   "artwork": "https://f4.bcbits.com/img/a4177134964_2.jpg",
-   "bandcamp_url": "https://crotoestudio.bandcamp.com/album/dub-crudo-y-fresco",
-   "city": "Barcelona, Spain",
-   "discogs_url": null,
-   "genre": "reggae",
-   "key": "bc:997101729",
-   "label": "Croto Estudio",
-   "label_url": "https://crotoestudio.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-04",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203748-crt05-various-artists-dub-crudo-y-fresco/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203748-crt05-various-artists-dub-crudo-y-fresco/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "reggae",
-    "digital dub",
-    "dub",
-    "leftfield",
-    "space music"
-   ],
-   "title": "Dub Crudo y Fresco"
-  },
-  {
-   "artist": "Another Channel",
-   "artwork": "https://f4.bcbits.com/img/a4095236088_2.jpg",
-   "bandcamp_url": "https://moonshinerecordings.bandcamp.com/album/behind-the-glow",
-   "city": "Poland",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:2519157742",
-   "label": "Moonshine Recordings",
-   "label_url": "https://moonshinerecordings.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2022-03-04",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/144669-mslp014-another-channel-behind-the-glow-colored-vinyl/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/144669-mslp014-another-channel-behind-the-glow-colored-vinyl/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic",
-    "bass music",
-    "dub",
-    "dub techno",
-    "dubstep",
-    "jungle",
-    "reggae"
-   ],
-   "title": "Behind The Glow"
-  },
-  {
-   "artist": "Various",
-   "artwork": "https://f4.bcbits.com/img/a3301218603_2.jpg",
-   "bandcamp_url": "https://favoriterecordings.bandcamp.com/album/disco-reggae-vol-7",
-   "city": "Paris, France",
-   "discogs_url": null,
-   "genre": "funk",
-   "key": "bc:595424603",
-   "label": "Favorite Recordings",
-   "label_url": "https://favoriterecordings.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-11-20",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/201714-stix065lp-various-artists-disco-reggae-vol-7/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/201714-stix065lp-various-artists-disco-reggae-vol-7/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "disco",
-    "funk",
-    "jazz",
-    "soul",
-    "disco",
-    "dub",
-    "electronic",
-    "reggae",
-    "soul"
-   ],
-   "title": "Disco Reggae Vol.7"
-  },
-  {
-   "artist": "ELY COMBO",
-   "artwork": "https://f4.bcbits.com/img/a0781214313_2.jpg",
-   "bandcamp_url": "https://vampisoul.bandcamp.com/album/vol-ii",
-   "city": "Madrid, Spain",
-   "discogs_url": null,
-   "genre": "reggae",
-   "key": "bc:3321743508",
-   "label": "Vampisoul",
-   "label_url": "https://vampisoul.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-02",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Piccadilly Records"
-    ],
-    "pick": false,
-    "review": "Eliseo Pech was a saxophonist born into a family from Yucatán, Mexico, with deep musical roots. He later settled in Quintana Roo, in southern Mexico, close to the border with Belize. From there came the strong influence of ska and reggae. In the early 1970s, he formed the band Ely Combo, which was soon joined by Belizean singer Anthony Jones. Together they recorded only a couple of albums, packed ",
-    "url": "https://www.piccadillyrecords.com/170975/Ely-Combo-Vol-II-2026-Reissue-Vampisoul",
-    "urls": {
-     "Piccadilly Records": "https://www.piccadillyrecords.com/170975/Ely-Combo-Vol-II-2026-Reissue-Vampisoul"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "afrobeat",
-    "reggae",
-    "world",
-    "cumbia",
-    "funk",
-    "salsa",
-    "soul"
-   ],
-   "title": "VOL. II"
-  },
-  {
-   "artist": "Dorothy Ashby",
-   "artwork": "https://f4.bcbits.com/img/a0118439939_2.jpg",
-   "bandcamp_url": "https://dorothyashby.bandcamp.com/album/hip-harp",
-   "city": "Detroit, Michigan",
-   "discogs_url": null,
-   "genre": "jazz",
-   "key": "bc:1084636249",
-   "label": "Dorothy Ashby",
-   "label_url": "https://dorothyashby.bandcamp.com",
-   "pick": "shop",
-   "release_date": "1958-01-01",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Piccadilly Records"
-    ],
-    "pick": true,
-    "review": "Considered the most accomplished modern jazz harpist, Dorothy Ashby (1932-1986) established the harp as an improvising jazz instrument, beyond earlier use as a novelty or background orchestral instrument. She proved the harp could play bebop as adeptly as the instruments commonly associated with jazz. Presented here is her second album, Hip Harp (Prestige LP7140), on which she is backed by Frank W",
-    "url": "https://www.piccadillyrecords.com/170949/Dorothy-Ashby-Hip-Harp-2026-Reissue-Waxtime-In-Colour",
-    "urls": {
-     "Piccadilly Records": "https://www.piccadillyrecords.com/170949/Dorothy-Ashby-Hip-Harp-2026-Reissue-Waxtime-In-Colour"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "jazz"
-   ],
-   "title": "Hip Harp"
-  },
-  {
-   "artist": "Erykah Badu & The Alchemist",
-   "artwork": "https://f4.bcbits.com/img/a1774260360_2.jpg",
-   "bandcamp_url": "https://controlfreaq.bandcamp.com/album/before-the-world-blows",
-   "city": "Dallas, Texas",
-   "discogs_url": null,
-   "genre": "r&b/soul",
-   "key": "bc:3732417257",
-   "label": "control FREAQ",
-   "label_url": "https://controlfreaq.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-08-28",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Piccadilly Records"
-    ],
-    "pick": false,
-    "review": "In the eleven years since her last project, Erykah Badu has gathered not conclusions but a series of existential insights. 'Before the World Blows': The Abi and Alan Experiment exists within the tension between introspection and growth. Abi is Badu. Alan is The Alchemist. Recorded over 18 months in Dallas and Los Angeles, the album is the inevitable collision of two iconoclasts—hypnotic, funny, bl",
-    "url": "https://www.piccadillyrecords.com/169667/Erykah-Badu-The-Alchemist-Before-The-World-Blows-Control-Freaq-RecordsYoung",
-    "urls": {
-     "Piccadilly Records": "https://www.piccadillyrecords.com/169667/Erykah-Badu-The-Alchemist-Before-The-World-Blows-Control-Freaq-RecordsYoung"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "hip hop",
-    "r&b",
-    "r&b/soul",
-    "alternative hip-hop",
-    "hip hop instrumentals"
-   ],
-   "title": "Before The World Blows"
-  },
-  {
    "artist": "El Michels Affair",
    "artwork": "https://f4.bcbits.com/img/a2607390617_2.jpg",
    "bandcamp_url": "https://elmichelsaffair.bandcamp.com/album/lavender-buds-b-w-nettle-leaves",
@@ -24389,7 +23873,7 @@
     }
    },
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/5iTPrPucPUw4QwEM8rCV5M",
    "tags": [
     "funk",
     "hip hop",
@@ -24397,267 +23881,6 @@
     "soul"
    ],
    "title": "Lavender Buds b/w Nettle Leaves"
-  },
-  {
-   "artist": "Aaron Frazer",
-   "artwork": "https://f4.bcbits.com/img/a2108606423_2.jpg",
-   "bandcamp_url": "https://aaronfrazermusic.bandcamp.com/album/same-old-game-let-your-love-grow",
-   "city": "Los Angeles, California",
-   "discogs_url": null,
-   "genre": "r&b/soul",
-   "key": "bc:1977110234",
-   "label": "Aaron Frazer",
-   "label_url": "https://aaronfrazermusic.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-04",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Piccadilly Records"
-    ],
-    "pick": false,
-    "review": "The newest 45 from Indications' co-lead singer and drummer is right in his wheelhouse, but with a nice new suite of flavors. The intro guitar has a hint at Morricone-style scores, kin to something that might have been heard on the Postales soundtrack, which makes sense because both feature the legendary guitarist Tommy Brenneck. Up-tempo, catchy, gritty...fresh while feeling classic. Exactly what ",
-    "url": "https://www.piccadillyrecords.com/170770/Aaron-Frazer-Same-Old-Game-Let-Your-Love-Grow-Colemine",
-    "urls": {
-     "Piccadilly Records": "https://www.piccadillyrecords.com/170770/Aaron-Frazer-Same-Old-Game-Let-Your-Love-Grow-Colemine"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "r&b",
-    "r&b/soul",
-    "soul",
-    "sweet soul"
-   ],
-   "title": "Same Old Game / Let Your Love Grow"
-  },
-  {
-   "artist": "Otis Mensah",
-   "artwork": "https://f4.bcbits.com/img/a3114419617_2.jpg",
-   "bandcamp_url": "https://otismensah.bandcamp.com/album/come-beautify-the-night",
-   "city": "Berlin, Germany",
-   "discogs_url": null,
-   "genre": "experimental",
-   "key": "bc:874713782",
-   "label": "Otis Mensah",
-   "label_url": "https://otismensah.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-11-13",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Piccadilly Records"
-    ],
-    "pick": false,
-    "review": "'Come Beautify The Night' by interdisciplinary artist and musician Otis Mensah combines avant-garde musical-form with traditional elements of rap-flow & cadence, reflecting on the body as landscape across seven movements. The album marks a seminal evolution as Otis' compositional debut, with an abstractionist approach to sound and form that obscures the borders between self and place. Beginning in",
-    "url": "https://www.piccadillyrecords.com/170110/Otis-Mensah-Come-Beautify-The-Night-First-Terrace-Records",
-    "urls": {
-     "Piccadilly Records": "https://www.piccadillyrecords.com/170110/Otis-Mensah-Come-Beautify-The-Night-First-Terrace-Records"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "alternarap",
-    "experimental",
-    "hip-hop/rap",
-    "indie hip-hop",
-    "jazz",
-    "rap",
-    "alternative hip-hop",
-    "ambient",
-    "free jazz",
-    "poetry",
-    "underground hip-hop"
-   ],
-   "title": "Come Beautify The Night"
-  },
-  {
-   "artist": "DJ Strawberry",
-   "artwork": "https://f4.bcbits.com/img/a0775820428_2.jpg",
-   "bandcamp_url": "https://djstrawberry.bandcamp.com/album/appx-lp04-resampledelia",
-   "city": "Berlin, Germany",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:53250349",
-   "label": "DJ Strawberry🍓",
-   "label_url": "https://djstrawberry.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-11-16",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Piccadilly Records",
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "DJ Strawberry returns with “Resampledelia”, a new album for Appendix.files that pushes his ongoing explorations of footwork and juke into more abstract and textural territory. Pathologically cheeky, thick with spices and full of rhythmic acrobatics, “Resampledelia” is built around a process of repeated resampling - taking source material apart, manipulating it and rebuilding it into new rhythmic a",
-    "url": "https://www.piccadillyrecords.com/171621/DJ-Strawberry-APPX:LP04-Resampledelia-Appendixfiles",
-    "urls": {
-     "Piccadilly Records": "https://www.piccadillyrecords.com/171621/DJ-Strawberry-APPX:LP04-Resampledelia-Appendixfiles",
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/202188-appxlp04-dj-strawberry-appx-lp04-resampledelia/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic",
-    "footwork jungle",
-    "jazz",
-    "dub techno",
-    "footwork",
-    "juke"
-   ],
-   "title": "APPX:LP04 Resampledelia"
-  },
-  {
-   "artist": "DJ HARRISON",
-   "artwork": "https://f4.bcbits.com/img/a1129345154_2.jpg",
-   "bandcamp_url": "https://djharrison.bandcamp.com/album/electrosoul",
-   "city": "Richmond, Virginia",
-   "discogs_url": null,
-   "genre": "alternative",
-   "key": "bc:739613800",
-   "label": "DJ HARRISON",
-   "label_url": "https://djharrison.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-01-23",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Clone"
-    ],
-    "pick": false,
-    "review": "After an unexpected hospital stay, the GRAMMY-nominated artist DJ Harrison found himself hungrier than ever for collaboration once he got home. He cal...",
-    "url": "https://clone.nl/item82267.html",
-    "urls": {
-     "Clone": "https://clone.nl/item82267.html"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "alternative",
-    "funk",
-    "hip hop",
-    "jazz",
-    "soul"
-   ],
-   "title": "ElectroSoul"
-  },
-  {
-   "artist": "DJ Supreme ft. Durrty Goodz, Shortee Blitz",
-   "artwork": "https://f4.bcbits.com/img/a1555644605_2.jpg",
-   "bandcamp_url": "https://djsupremeuk.bandcamp.com/track/who-dont-hear",
-   "city": "London, UK",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:376746644",
-   "label": "DJ Supreme",
-   "label_url": "https://djsupremeuk.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-07-17",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203997-dink-021-dj-supreme-durrty-goodz-shortee-blitz-who-dont-hear/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203997-dink-021-dj-supreme-durrty-goodz-shortee-blitz-who-dont-hear/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "breakbeats",
-    "electronic",
-    "experimental",
-    "funky",
-    "hip-hop",
-    "hip-hop/rap",
-    "rap",
-    "trap",
-    "indie rock"
-   ],
-   "title": "Who Don't Hear"
-  },
-  {
-   "artist": "Rammellzee & K-Rob",
-   "artwork": "https://f4.bcbits.com/img/a2741770998_2.jpg",
-   "bandcamp_url": "https://mrbongo.bandcamp.com/album/beat-bop",
-   "city": "UK",
-   "discogs_url": null,
-   "genre": null,
-   "key": "bc:2053254357",
-   "label": "MR BONGO",
-   "label_url": "https://mrbongo.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2020-11-20",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/128289-mrb12046nb-rammellzee-and-k-rob-beat-bop/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/128289-mrb12046nb-rammellzee-and-k-rob-beat-bop/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "classic hip-hop",
-    "hip-hop",
-    "r&b",
-    "rap",
-    "breaks",
-    "united kingdom"
-   ],
-   "title": "Beat Bop"
-  },
-  {
-   "artist": "Wagon Christ",
-   "artwork": "https://f4.bcbits.com/img/a3380831954_2.jpg",
-   "bandcamp_url": "https://detunedrecords.bandcamp.com/album/planet-roll",
-   "city": "Antwerp, Belgium",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:1881716676",
-   "label": "De:tuned",
-   "label_url": "https://detunedrecords.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2025-10-17",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/186646-asgde054-wagon-christ-planet-roll-2x12/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/186646-asgde054-wagon-christ-planet-roll-2x12/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "acid",
-    "breakbeat",
-    "de:tuned",
-    "downtempo",
-    "electronic",
-    "luke vibert",
-    "trip hop",
-    "wagon christ"
-   ],
-   "title": "Planet Roll"
   },
   {
    "artist": "Funkadelic",
@@ -24684,7 +23907,7 @@
     }
    },
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3ywVzrwMQ3Kq43N9zBdBQm",
    "tags": [
     "hard",
     "psichedelic",
@@ -24693,73 +23916,6 @@
     "stoner"
    ],
    "title": "Maggot Brain"
-  },
-  {
-   "artist": "Raw Groove Theory",
-   "artwork": "https://f4.bcbits.com/img/a3266044769_2.jpg",
-   "bandcamp_url": "https://rawgroovetheory.bandcamp.com/album/raw-groove-theory",
-   "city": "Melbourne, Australia",
-   "discogs_url": null,
-   "genre": "r&b/soul",
-   "key": "bc:3745164601",
-   "label": "Raw Groove Theory",
-   "label_url": "https://rawgroovetheory.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2023-02-13",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "",
-    "urls": {
-     "Redeye Records": ""
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "afrobeat",
-    "r&b/soul",
-    "funk",
-    "hiphop",
-    "house",
-    "lofi"
-   ],
-   "title": "Raw Groove Theory"
-  },
-  {
-   "artist": "Space Ghost",
-   "artwork": "https://f4.bcbits.com/img/a2960749765_2.jpg",
-   "bandcamp_url": "https://space-ghost.bandcamp.com/track/majestic-fantasies",
-   "city": "Oakland, California",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:937312640",
-   "label": "Space Ghost",
-   "label_url": "https://space-ghost.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2025-06-13",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/183032-pwr002-space-ghost-and-teddy-bryant-majestic-fantasies/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/183032-pwr002-space-ghost-and-teddy-bryant-majestic-fantasies/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic"
-   ],
-   "title": "Majestic Fantasies"
   },
   {
    "artist": "Purple Penguin",
@@ -24786,7 +23942,7 @@
     }
    },
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/4VnrPprwVY5BAw3LdCtanI",
    "tags": [
     "beats",
     "electro",
@@ -24794,72 +23950,6 @@
     "trip hop"
    ],
    "title": "De-Tuned"
-  },
-  {
-   "artist": "Sinj Clarke",
-   "artwork": "https://f4.bcbits.com/img/a0149746939_2.jpg",
-   "bandcamp_url": "https://sinjclarke.bandcamp.com/album/the-apartment",
-   "city": "Melbourne, Australia",
-   "discogs_url": null,
-   "genre": "jazz",
-   "key": "bc:4254384598",
-   "label": "Sinj Clarke",
-   "label_url": "https://sinjclarke.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2027-03-05",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203939-bjlp57-sinj-clarke-the-apartment/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203939-bjlp57-sinj-clarke-the-apartment/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "jazz",
-    "cinematic",
-    "italo",
-    "orchestral",
-    "soundtrack"
-   ],
-   "title": "The Apartment"
-  },
-  {
-   "artist": "Cyril Cyril x Aya Metwalli",
-   "artwork": "https://f4.bcbits.com/img/a0281622923_2.jpg",
-   "bandcamp_url": "https://cyrilcyrilband.bandcamp.com/album/la-morsure-ancienne-moon",
-   "city": "Geneva, Switzerland",
-   "discogs_url": null,
-   "genre": "world",
-   "key": "bc:195309251",
-   "label": "Cyril Cyril",
-   "label_url": "https://cyrilcyrilband.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2027-01-15",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203910-bjr45045-cyril-cyril-la-morsure-ancienne-moon/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203910-bjr45045-cyril-cyril-la-morsure-ancienne-moon/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "world"
-   ],
-   "title": "La Morsure / Ancienne Moon"
   },
   {
    "artist": "Fila Brazillia",
@@ -24901,80 +23991,6 @@
    "title": "Maim That Tune (30th anniversary re-master)"
   },
   {
-   "artist": "Hoavi",
-   "artwork": "https://f4.bcbits.com/img/a0809879080_2.jpg",
-   "bandcamp_url": "https://foveaspecs.bandcamp.com/album/711falx",
-   "city": "UK",
-   "discogs_url": null,
-   "genre": "ambient",
-   "key": "bc:1216856845",
-   "label": "Fovea Specs",
-   "label_url": "https://foveaspecs.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-11-20",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Piccadilly Records",
-     "Hard Wax"
-    ],
-    "pick": false,
-    "review": "The first release on fovea specs is an album by experimental music producer Hoavi. An album of 8 tracks is hidden behind the symbolic title 711Falx. Recordings made between 2022 and 2026 blend intuitive ambient with widely spatial soundscapes and clicks&cuts music pieces resembling works released by Force Inc./ Mille Plateaux. Amid the sci-fi pads, IDM structures adopt rhythmic patterns from other",
-    "url": "https://www.piccadillyrecords.com/171620/Hoavi-711Falx-Fovea-Specs",
-    "urls": {
-     "Hard Wax": "https://hardwax.com/89649/hoavi/711falx/",
-     "Piccadilly Records": "https://www.piccadillyrecords.com/171620/Hoavi-711Falx-Fovea-Specs"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "ambient",
-    "idm",
-    "bass",
-    "clicks & cuts",
-    "experimental electronic",
-    "glitch"
-   ],
-   "title": "711Falx"
-  },
-  {
-   "artist": "Dold",
-   "artwork": "https://f4.bcbits.com/img/a2112845365_2.jpg",
-   "bandcamp_url": "https://blindharmonies.bandcamp.com/album/dold-staircase-blues",
-   "city": "Thessaloniki, Greece",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:1204188006",
-   "label": "BLIND HARMONIES",
-   "label_url": "https://blindharmonies.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-18",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Hard Wax",
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "Acidic to dreamy Techno cuts",
-    "url": "https://hardwax.com/07966/dold/staircase-blues/",
-    "urls": {
-     "Hard Wax": "https://hardwax.com/07966/dold/staircase-blues/",
-     "Redeye Records": ""
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic",
-    "dub techno",
-    "electronic music",
-    "techno"
-   ],
-   "title": "Dold - Staircase Blues"
-  },
-  {
    "artist": "FM Attack",
    "artwork": "https://f4.bcbits.com/img/a0927406751_2.jpg",
    "bandcamp_url": "https://fmattack.bandcamp.com/album/new-world",
@@ -25001,7 +24017,7 @@
     }
    },
    "source": "bandcamp",
-   "spotify_url": null,
+   "spotify_url": "https://open.spotify.com/album/3Y9lAnoBArXkZxvsdZj8j7",
    "tags": [
     "electronic",
     "darkwave",
@@ -25016,29 +24032,340 @@
    "title": "New World"
   },
   {
-   "artist": "Alkahest",
-   "artwork": "https://f4.bcbits.com/img/a3876606025_2.jpg",
-   "bandcamp_url": "https://alkahestlogm.bandcamp.com/track/twisted-up",
-   "city": "Toronto, Ontario",
+   "artist": "Lake Street Dive",
+   "artwork": "https://i.discogs.com/HIXcMP8uNihJzpv2BZC85tzex8YIcMMgiX8esFSOiVc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQy/MTY2LTE3OTczNjQ2/NzItNzY4MC5qcGVn.jpeg",
+   "bandcamp_match": {
+    "id": 1638028599,
+    "kind": "album",
+    "url": "https://lakestreetdivemusic.bandcamp.com/album/bad-self-portraits"
+   },
+   "bandcamp_url": null,
+   "city": "US",
+   "crate": true,
+   "discogs_label_id": 420541,
+   "discogs_url": "https://www.discogs.com/release/39442166-Lake-Street-Dive-Bad-Self-Portraits",
+   "genre": "rock",
+   "have": 1,
+   "key": "dg:39442166",
+   "label": "Signature Sounds Recordings",
+   "label_key": "dg:420541",
+   "pick": "crate",
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "rock",
+    "funk / soul",
+    "pop"
+   ],
+   "title": "Bad Self Portraits"
+  },
+  {
+   "artist": "Fernando Trueba, Bebo, Cigala",
+   "artwork": "https://i.discogs.com/iSpiA4sdw9s34jokmFzySOG-x2fFeaS2Fu226yPIRc4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQx/NzgyLTE3OTczNjU2/MDItNjg2MS5qcGVn.jpeg",
+   "bandcamp_url": null,
+   "city": "Spain",
+   "crate": true,
+   "discogs_label_id": 54833,
+   "discogs_url": "https://www.discogs.com/release/39441782-Fernando-Trueba-Presents-Bebo-Cigala-Blanco-Y-Negro-En-Vivo",
+   "genre": "jazz",
+   "have": 2,
+   "key": "dg:39441782",
+   "label": "Calle 54 Records",
+   "label_key": "dg:54833",
+   "pick": "crate",
+   "release_date": "2026",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "flamenco",
+    "bolero",
+    "latin jazz",
+    "jazz",
+    "latin"
+   ],
+   "title": "Blanco Y Negro (En Vivo)"
+  },
+  {
+   "artist": "The Joubert Singers",
+   "artwork": "https://i.discogs.com/GNl3csrF3eSvhopu7z_Ot6nwhbK0-gZ0LhJ-FBugKhk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQw/NDgzLTE3OTczNTYz/MzMtMjE1MC5qcGVn.jpeg",
+   "bandcamp_match": {
+    "id": 1438644402,
+    "kind": "album",
+    "url": "https://favoriterecordings.bandcamp.com/album/stand-on-the-word-remixes"
+   },
+   "bandcamp_url": null,
+   "city": "France",
+   "crate": true,
+   "discogs_label_id": 20950,
+   "discogs_url": "https://www.discogs.com/release/39440483-The-Joubert-Singers-Stand-On-The-Word",
+   "genre": "electronic",
+   "have": 1,
+   "key": "dg:39440483",
+   "label": "Elias Productions",
+   "label_key": "dg:20950",
+   "pick": "crate",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "source": "discogs",
+   "spotify_url": null,
+   "tags": [
+    "gospel",
+    "disco",
+    "house",
+    "electronic",
+    "funk / soul"
+   ],
+   "title": "Stand On The Word"
+  },
+  {
+   "artist": "Morttimer Snerd III",
+   "artwork": "https://f4.bcbits.com/img/a1064824075_2.jpg",
+   "bandcamp_url": "https://stevemiggedymaestro.bandcamp.com/album/dizko-slaps-volume-one",
+   "city": "Chicago, Illinois",
    "discogs_url": null,
    "genre": "electronic",
-   "key": "bc:507890739",
-   "label": "Alkahest",
-   "label_url": "https://alkahestlogm.bandcamp.com",
+   "key": "bc:350497724",
+   "label": "Miggedy Entertainment",
+   "label_url": "https://stevemiggedymaestro.bandcamp.com",
    "pick": "shop",
-   "release_date": "2026-09-16",
+   "release_date": "2026-11-25",
    "self_released": false,
    "shop": {
     "names": [
-     "Piccadilly Records",
-     "Clone"
+     "Rush Hour"
     ],
     "pick": false,
-    "review": "Hackney based Hidden Sounds Records launches – with support from Emotional Recordings – it’s Dark Times label by diving in the the music of Alkahest, a short-lived project from Canadian brother-production duo Lex and Rew MacCrimmon. For the second EP, the Twisted Up release is re-examined, with a tweaked track list to represent the times and how their sound continues in relevance today. Released i",
-    "url": "https://www.piccadillyrecords.com/171617/Alkahest-Twisted-Up-Dark-Times",
+    "review": "",
+    "style": "house",
+    "url": "https://www.rushhour.nl/record/vinyl/dizko-slaps-volume-one",
     "urls": {
-     "Clone": "https://clone.nl/item84726.html",
-     "Piccadilly Records": "https://www.piccadillyrecords.com/171617/Alkahest-Twisted-Up-Dark-Times"
+     "Rush Hour": "https://www.rushhour.nl/record/vinyl/dizko-slaps-volume-one"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afro house",
+    "deep house",
+    "electronic",
+    "house",
+    "r&b",
+    "soulful house"
+   ],
+   "title": "Dizko Slaps Volume One"
+  },
+  {
+   "artist": "ESA",
+   "artwork": "https://f4.bcbits.com/img/a4152493954_2.jpg",
+   "bandcamp_url": "https://marges.bandcamp.com/album/esa",
+   "city": "Barcelona, Spain",
+   "discogs_url": null,
+   "genre": "experimental",
+   "key": "bc:3008524294",
+   "label": "ESA",
+   "label_url": "https://marges.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2022-11-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Rush Hour"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "house",
+    "url": "https://www.rushhour.nl/record/vinyl/esa",
+    "urls": {
+     "Rush Hour": "https://www.rushhour.nl/record/vinyl/esa"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "experimental",
+    "acoustic",
+    "ambient",
+    "electronic music",
+    "pop"
+   ],
+   "title": "ESA"
+  },
+  {
+   "artist": "LADYMONIX",
+   "artwork": "https://f4.bcbits.com/img/a2461107613_2.jpg",
+   "bandcamp_url": "https://ladymonix.bandcamp.com/album/a-sax-moment",
+   "city": "Detroit, Michigan",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1041106943",
+   "label": "LADYMONIX",
+   "label_url": "https://ladymonix.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-06-26",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Rush Hour"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "house",
+    "url": "https://www.rushhour.nl/record/vinyl/sax-moment",
+    "urls": {
+     "Rush Hour": "https://www.rushhour.nl/record/vinyl/sax-moment"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "deep house",
+    "electronic",
+    "house"
+   ],
+   "title": "A Sax Moment"
+  },
+  {
+   "artist": "Souleance",
+   "artwork": "https://f4.bcbits.com/img/a1619617636_2.jpg",
+   "bandcamp_url": "https://souleance.bandcamp.com/album/movinon",
+   "city": "France",
+   "discogs_url": null,
+   "genre": "funk",
+   "key": "bc:388566235",
+   "label": "Souleance",
+   "label_url": "https://souleance.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2025-12-19",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Rush Hour"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "house",
+    "url": "https://www.rushhour.nl/record/vinyl/movin-14",
+    "urls": {
+     "Rush Hour": "https://www.rushhour.nl/record/vinyl/movin-14"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "beats",
+    "electronica",
+    "funk",
+    "hip hop",
+    "re-edits",
+    "tropical"
+   ],
+   "title": "MOVIN'ON"
+  },
+  {
+   "artist": "Interchain",
+   "artwork": "https://f4.bcbits.com/img/a0954180466_2.jpg",
+   "bandcamp_url": "https://liesrecords.bandcamp.com/album/in-my-apartment",
+   "city": "New York, New York",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1355173646",
+   "label": "L.I.E.S. Records",
+   "label_url": "https://liesrecords.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-24",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Rush Hour"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "house",
+    "url": "https://www.rushhour.nl/record/vinyl/my-apartment",
+    "urls": {
+     "Rush Hour": "https://www.rushhour.nl/record/vinyl/my-apartment"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "ambient",
+    "experimental",
+    "house",
+    "industrial",
+    "techno"
+   ],
+   "title": "In My Apartment"
+  },
+  {
+   "artist": "Hiroshi Yoshimura",
+   "artwork": "https://f4.bcbits.com/img/a3183575150_2.jpg",
+   "bandcamp_url": "https://hiroshi-yoshimura.bandcamp.com/album/quiet-forest",
+   "city": "Tokyo, Japan",
+   "discogs_url": null,
+   "genre": "ambient",
+   "key": "bc:3641810656",
+   "label": "Hiroshi Yoshimura",
+   "label_url": "https://hiroshi-yoshimura.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-13",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Rush Hour"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "house",
+    "url": "https://www.rushhour.nl/record/cassette-tape/quiet-forest",
+    "urls": {
+     "Rush Hour": "https://www.rushhour.nl/record/cassette-tape/quiet-forest"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "ambient",
+    "kankyo ongaku",
+    "ambient",
+    "ambient house",
+    "balearic",
+    "chill out",
+    "downtempo",
+    "environmental music",
+    "erik satie",
+    "kankyo ongaku",
+    "japan"
+   ],
+   "title": "Quiet Forest"
+  },
+  {
+   "artist": "747",
+   "artwork": "https://f4.bcbits.com/img/a3292057743_2.jpg",
+   "bandcamp_url": "https://aquaregiarec.bandcamp.com/album/pacific-spirit-the-remixes",
+   "city": "Toronto, Ontario",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3345050120",
+   "label": "Aquaregia",
+   "label_url": "https://aquaregiarec.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-20",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Hard Wax"
+    ],
+    "pick": false,
+    "review": "Sweeping atmospheric breaky remix treatment",
+    "style": "techno",
+    "url": "https://hardwax.com/89970/747/pacific-spirit-the-remixes/",
+    "urls": {
+     "Hard Wax": "https://hardwax.com/89970/747/pacific-spirit-the-remixes/"
     }
    },
    "source": "bandcamp",
@@ -25046,24 +24373,218 @@
    "tags": [
     "electronic",
     "acid",
-    "experimental",
-    "idm",
+    "acid techno",
+    "breakbeat",
+    "electronica",
+    "halftime",
+    "hypnotic techno",
     "techno"
    ],
-   "title": "Twisted Up"
+   "title": "Pacific Spirit - The Remixes"
   },
   {
-   "artist": "Tammo Hesselink",
-   "artwork": "https://f4.bcbits.com/img/a2460515048_2.jpg",
-   "bandcamp_url": "https://nousklaer.bandcamp.com/album/beam",
+   "artist": "CEP Records",
+   "artwork": "https://f4.bcbits.com/img/a2770518017_2.jpg",
+   "bandcamp_url": "https://cep-records.bandcamp.com/track/backside",
+   "city": "Hanover, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3692311084",
+   "label": "CEP Records",
+   "label_url": "https://cep-records.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-12-11",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Hard Wax"
+    ],
+    "pick": false,
+    "review": "Driving, percussive Techno",
+    "style": "techno",
+    "url": "https://hardwax.com/89972/riko/backside/",
+    "urls": {
+     "Hard Wax": "https://hardwax.com/89972/riko/backside/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "techno",
+    "cep",
+    "dance",
+    "groove",
+    "hardgroove",
+    "oldschool",
+    "vinyl"
+   ],
+   "title": "Backside"
+  },
+  {
+   "artist": "V/A",
+   "artwork": "https://f4.bcbits.com/img/a3799234837_2.jpg",
+   "bandcamp_url": "https://delsinrecords.bandcamp.com/album/djax-up-beats-1990-2005-the-nl-connection-ep-1",
+   "city": "Amsterdam, Netherlands",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:1808610866",
+   "label": "Delsin Records",
+   "label_url": "https://delsinrecords.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Hard Wax"
+    ],
+    "pick": false,
+    "review": "Dutch Techno through the early 90s previously released on Djax-Up-Beats",
+    "style": "techno",
+    "url": "https://hardwax.com/30135/various-artists/djax-up-beats-1990-2005-the-nl-connection-ep-1/",
+    "urls": {
+     "Hard Wax": "https://hardwax.com/30135/various-artists/djax-up-beats-1990-2005-the-nl-connection-ep-1/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "acid",
+    "delsin",
+    "djax",
+    "djax-up-beats",
+    "dutch techno",
+    "re-issue",
+    "techno"
+   ],
+   "title": "Djax-Up-Beats 1990-2005: The NL Connection EP 1"
+  },
+  {
+   "artist": "V/A",
+   "artwork": "https://f4.bcbits.com/img/a1752182713_2.jpg",
+   "bandcamp_url": "https://delsinrecords.bandcamp.com/album/djax-up-beats-1990-2005-the-nl-connection-ep-2",
+   "city": "Amsterdam, Netherlands",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3140225313",
+   "label": "Delsin Records",
+   "label_url": "https://delsinrecords.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Hard Wax"
+    ],
+    "pick": false,
+    "review": "Dutch Techno through the early 90s previously released on Djax-Up-Beats",
+    "style": "techno",
+    "url": "https://hardwax.com/30695/various-artists/djax-up-beats-1990-2005-the-nl-connection-ep-2/",
+    "urls": {
+     "Hard Wax": "https://hardwax.com/30695/various-artists/djax-up-beats-1990-2005-the-nl-connection-ep-2/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "acid",
+    "delsin",
+    "djax-up-beats",
+    "house",
+    "re-issue",
+    "techno"
+   ],
+   "title": "Djax-Up-Beats 1990-2005: The NL Connection EP 2"
+  },
+  {
+   "artist": "EMERALD",
+   "artwork": "https://f4.bcbits.com/img/a0150494072_2.jpg",
+   "bandcamp_url": "https://emerald.bandcamp.com/album/va-essential-memories-ep-part-vii",
+   "city": "Netherlands",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:543129268",
+   "label": "EMERALD",
+   "label_url": "https://emerald.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Hard Wax"
+    ],
+    "pick": false,
+    "review": "Flawless Techno compilation",
+    "style": "techno",
+    "url": "https://hardwax.com/07786/various-artists/va-essential-memories-ep-part-vii/",
+    "urls": {
+     "Hard Wax": "https://hardwax.com/07786/various-artists/va-essential-memories-ep-part-vii/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "berlin techno",
+    "detroit techno",
+    "electronic",
+    "oldschool techno",
+    "groovy techno",
+    "hardgroove techno",
+    "raw techno",
+    "techno",
+    "techno and variations"
+   ],
+   "title": "VA Essential Memories EP Part VII"
+  },
+  {
+   "artist": "Gerd",
+   "artwork": "https://f4.bcbits.com/img/a1314701044_2.jpg",
+   "bandcamp_url": "https://gerd.bandcamp.com/album/plasmic-echo",
    "city": "Rotterdam, Netherlands",
    "discogs_url": null,
    "genre": "electronic",
-   "key": "bc:411724369",
-   "label": "Nous'klaer Audio",
-   "label_url": "https://nousklaer.bandcamp.com",
+   "key": "bc:2199344601",
+   "label": "Gerd",
+   "label_url": "https://gerd.bandcamp.com",
    "pick": "shop",
-   "release_date": "2023-08-21",
+   "release_date": "2026-09-29",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Hard Wax"
+    ],
+    "pick": false,
+    "review": "Deep, spacious, dubby Techno",
+    "style": "techno",
+    "url": "https://hardwax.com/89968/gerd/plasmic-echo/",
+    "urls": {
+     "Hard Wax": "https://hardwax.com/89968/gerd/plasmic-echo/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "afro",
+    "boogie",
+    "disco",
+    "electronic",
+    "house",
+    "techno"
+   ],
+   "title": "Plasmic Echo"
+  },
+  {
+   "artist": "Dust x ILLAMAN",
+   "artwork": "https://f4.bcbits.com/img/a2352505005_2.jpg",
+   "bandcamp_url": "https://dustalcell.bandcamp.com/album/horror",
+   "city": "Jacksonville, Florida",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:12534514",
+   "label": "Dustal Cell",
+   "label_url": "https://dustalcell.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-26",
    "self_released": false,
    "shop": {
     "names": [
@@ -25071,76 +24592,513 @@
     ],
     "pick": false,
     "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/162711-nous033-nous034-tammo-hesselink-beam/",
+    "style": "bass",
+    "url": "",
     "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/162711-nous033-nous034-tammo-hesselink-beam/"
+     "Redeye Records": ""
     }
    },
    "source": "bandcamp",
    "spotify_url": null,
    "tags": [
-    "bass",
+    "broken beat",
     "electronic",
-    "house",
-    "techno",
-    "ambient",
-    "electronica",
-    "house",
-    "indie",
-    "indie dance",
-    "techno"
+    "ukg",
+    "bass music",
+    "dubstep",
+    "grime"
    ],
-   "title": "Beam"
+   "title": "Horror"
   },
   {
-   "artist": "AE Hutch",
-   "artwork": "https://f4.bcbits.com/img/a1135352788_2.jpg",
-   "bandcamp_url": "https://aehutch.bandcamp.com/album/boulder-ep",
+   "artist": "Marble Elephant",
+   "artwork": "https://f4.bcbits.com/img/a2603659498_2.jpg",
+   "bandcamp_url": "https://marbleelephant.bandcamp.com/track/truth",
+   "city": "Exeter, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1018129359",
+   "label": "Marble Elephant",
+   "label_url": "https://marbleelephant.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2024-12-13",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Redeye Records"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "bass",
+    "url": "https://www.redeyerecords.co.uk/vinyl/178770-fpl030-marble-elephant-truth/",
+    "urls": {
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/178770-fpl030-marble-elephant-truth/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "drum & bass",
+    "electronic",
+    "halftime dnb",
+    "ambient",
+    "chill",
+    "dark dubstep",
+    "deep chill",
+    "deep dubstep",
+    "dubstep",
+    "future garage",
+    "garage"
+   ],
+   "title": "Truth."
+  },
+  {
+   "artist": "Ploy",
+   "artwork": "https://f4.bcbits.com/img/a0531378029_2.jpg",
+   "bandcamp_url": "https://ployuk.bandcamp.com/album/its-later-than-you-think",
+   "city": "London, UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:4040413439",
+   "label": "Ploy",
+   "label_url": "https://ployuk.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2025-04-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Redeye Records"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "bass",
+    "url": "https://www.redeyerecords.co.uk/vinyl/180788-dkmntl107-ploy-its-later-than-you-think-2x12/",
+    "urls": {
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/180788-dkmntl107-ploy-its-later-than-you-think-2x12/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "club",
+    "dekmantel",
+    "house",
+    "tech house",
+    "tech-house"
+   ],
+   "title": "It's Later Than You Think"
+  },
+  {
+   "artist": "YL Hooi",
+   "artwork": "https://f4.bcbits.com/img/a1824547763_2.jpg",
+   "bandcamp_url": "https://ylhooi.bandcamp.com/track/running-around-83",
+   "city": "Australia",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:438652653",
+   "label": "YL Hooi",
+   "label_url": "https://ylhooi.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-10-09",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Redeye Records"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "bass",
+    "url": "https://www.redeyerecords.co.uk/vinyl/200454-es051-yl-hooi-running-around-83/",
+    "urls": {
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/200454-es051-yl-hooi-running-around-83/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "Running Around (83)"
+  },
+  {
+   "artist": "a.s.o.",
+   "artwork": "https://f4.bcbits.com/img/a0506879417_2.jpg",
+   "bandcamp_url": "https://itsaso.bandcamp.com/album/a-s-o",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": "pop",
+   "key": "bc:3433818894",
+   "label": "a.s.o.",
+   "label_url": "https://itsaso.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2023-06-02",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Redeye Records"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "bass",
+    "url": "https://www.redeyerecords.co.uk/vinyl/166577-llrlp001-a-s-o-a-s-o/",
+    "urls": {
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/166577-llrlp001-a-s-o-a-s-o/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "pop",
+    "downtempo",
+    "dream pop",
+    "leftfield pop",
+    "trip hop"
+   ],
+   "title": "a.s.o."
+  },
+  {
+   "artist": "Lucky Dube",
+   "artwork": "https://f4.bcbits.com/img/a2719863640_2.jpg",
+   "bandcamp_url": "https://luckydube.bandcamp.com/track/house-of-exile",
+   "city": "South Africa",
+   "discogs_url": null,
+   "genre": "reggae",
+   "key": "bc:2285559113",
+   "label": "Lucky Dube",
+   "label_url": "https://luckydube.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2020-08-15",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Piccadilly Records"
+    ],
+    "pick": false,
+    "review": "Honouring the enduring power and spirit of a true reggae icon, SAMP Records proudly presents the 35th Anniversary remastered vinyl edition of Lucky Dube’s landmark 1991 album, 'House Of Exile'. Originally released to multi-platinum international success, 'House Of Exile' came out in a turbulent era, three years before South Africa would achieve democracy. The album served as a soundtrack to contin",
+    "style": "reggae",
+    "url": "https://www.piccadillyrecords.com/170674/Lucky-Dube-House-Of-Exile-35th-Anniversary-Edition-SAMP-Records",
+    "urls": {
+     "Piccadilly Records": "https://www.piccadillyrecords.com/170674/Lucky-Dube-House-Of-Exile-35th-Anniversary-Edition-SAMP-Records"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "reggae",
+    "africa",
+    "dancehall",
+    "dub",
+    "roots",
+    "world"
+   ],
+   "title": "House Of Exile"
+  },
+  {
+   "artist": "Home Affair",
+   "artwork": "https://f4.bcbits.com/img/a3927403444_2.jpg",
+   "bandcamp_url": "https://homeaffair.bandcamp.com/album/into-the-void",
+   "city": "Amsterdam, Netherlands",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:1349740712",
+   "label": "Home Affair",
+   "label_url": "https://homeaffair.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2027-01-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Clone"
+    ],
+    "pick": false,
+    "review": "Animalia is proud to present the debut release of Slovenian duo, Home Affair. Home Affair began as a theory left deliberately unproven, shared by two...",
+    "style": "electro",
+    "url": "https://clone.nl/item85775.html",
+    "urls": {
+     "Clone": "https://clone.nl/item85775.html"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "house",
+    "breaks",
+    "electro",
+    "progressive",
+    "techno"
+   ],
+   "title": "Into The Void"
+  },
+  {
+   "artist": "DJ Tennis",
+   "artwork": "https://f4.bcbits.com/img/a1657461218_2.jpg",
+   "bandcamp_url": "https://tennisdj.bandcamp.com/track/cold-hands-electro-mix",
+   "city": "Italy",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2349875819",
+   "label": "DJ Tennis",
+   "label_url": "https://tennisdj.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-08-21",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Piccadilly Records",
+     "Redeye Records"
+    ],
+    "pick": false,
+    "review": "Manfredi and Marijn met for a studio retreat in Paris and quickly found common ground in their love for synthesizers, strange vocals, punk, leftfield electronics and music that doesn't necessarily fit into one box. In the early '90s, Manfredi joined Wide Records in Pisa, becoming part of a post-punk and DIY network that stretched from Fugazi and The Make-Up to Coil, Clock DVA and early Nine Inch N",
+    "style": "disco",
+    "url": "https://www.piccadillyrecords.com/171643/DJ-Tennis-M-High-Cold-Hands-Life-Death",
+    "urls": {
+     "Piccadilly Records": "https://www.piccadillyrecords.com/171643/DJ-Tennis-M-High-Cold-Hands-Life-Death",
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/200448-lad104-dj-tennis-and-m-high-cold-hands/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic"
+   ],
+   "title": "Cold Hands (Electro Mix)"
+  },
+  {
+   "artist": "Dave Monolith",
+   "artwork": "https://f4.bcbits.com/img/a3621220109_2.jpg",
+   "bandcamp_url": "https://mnlth.bandcamp.com/track/plastic-people-live-version",
    "city": "UK",
    "discogs_url": null,
    "genre": "electronic",
-   "key": "bc:4152328175",
-   "label": "AE HUTCH",
-   "label_url": "https://aehutch.bandcamp.com",
+   "key": "bc:3192436827",
+   "label": "Dave Monolith",
+   "label_url": "https://mnlth.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2025-05-02",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Clone"
+    ],
+    "pick": false,
+    "review": "A flawless new EP from Dave MNLTH, featuring the track 'Plastic People', which is both deeply moving and perfect for the dance floor. It also includes...",
+    "style": "electro",
+    "url": "https://clone.nl/item85742.html",
+    "urls": {
+     "Clone": "https://clone.nl/item85742.html"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "braindance",
+    "electro",
+    "electronic",
+    "house",
+    "techno",
+    "united kingdom"
+   ],
+   "title": "Plastic People (Live Version)"
+  },
+  {
+   "artist": "Dave Monolith",
+   "artwork": "https://f4.bcbits.com/img/a2034266071_2.jpg",
+   "bandcamp_url": "https://mnlth.bandcamp.com/album/custom-groove-set-2",
+   "city": "UK",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2370669821",
+   "label": "Dave Monolith",
+   "label_url": "https://mnlth.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2024-03-22",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Clone"
+    ],
+    "pick": false,
+    "review": "An unexpected comeback from one of the pillars of braindance! 'Custom Groove Set' is Dave MNLTH's most personal album to date, on which he demonstrat...",
+    "style": "electro",
+    "url": "https://clone.nl/item85741.html",
+    "urls": {
+     "Clone": "https://clone.nl/item85741.html"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "braindance",
+    "electro",
+    "electronic",
+    "house",
+    "acid",
+    "electronica",
+    "techno",
+    "united kingdom"
+   ],
+   "title": "Custom Groove Set"
+  },
+  {
+   "artist": "DELODIO",
+   "artwork": "https://f4.bcbits.com/img/a0399460340_2.jpg",
+   "bandcamp_url": "https://delodiolabel.bandcamp.com/album/uk-electronics-volume-2-1988-1992-a-compilation-from-the-british-label-mindscan-tapes-del24",
+   "city": "Paris, France",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:3617503740",
+   "label": "DELODIO",
+   "label_url": "https://delodiolabel.bandcamp.com",
    "pick": "shop",
    "release_date": "2026-12-14",
    "self_released": false,
    "shop": {
     "names": [
-     "Redeye Records"
+     "Clone"
     ],
     "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203309-voidcontrol04-ae-hutch-boulder-ep/",
+    "review": "For this second volume of UK ELECTRONICS, we’ve once again selected, here at Delodio, some of our favourite tracks from Mindscan Tapes, an English DIY...",
+    "style": "electronic",
+    "url": "https://clone.nl/item85213.html",
     "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203309-voidcontrol04-ae-hutch-boulder-ep/"
+     "Clone": "https://clone.nl/item85213.html"
     }
    },
    "source": "bandcamp",
    "spotify_url": null,
    "tags": [
-    "303",
-    "808",
-    "electronic",
-    "echo",
-    "psychedelic",
-    "tropical bass",
-    "united kingdom"
+    "electronic"
    ],
-   "title": "Boulder EP"
+   "title": "UK ELECTRONICS VOLUME 2 _  1988 / 1992 _ A compilation from the British label Mindscan Tapes_DEL24"
   },
   {
-   "artist": "Beatrice M. & Tim Reaper",
-   "artwork": "https://f4.bcbits.com/img/a1140125117_2.jpg",
-   "bandcamp_url": "https://timreaper.bandcamp.com/album/bmtr001",
-   "city": "UK",
+   "artist": "Matti Turunen",
+   "artwork": "https://f4.bcbits.com/img/a1460269122_2.jpg",
+   "bandcamp_url": "https://savyrecords.bandcamp.com/album/rantaluhta-ep-incl-silicon-scally-remix",
+   "city": "Berlin, Germany",
    "discogs_url": null,
    "genre": "electronic",
-   "key": "bc:1540371050",
-   "label": "Tim Reaper",
-   "label_url": "https://timreaper.bandcamp.com",
+   "key": "bc:3523701153",
+   "label": "Sävy Records",
+   "label_url": "https://savyrecords.bandcamp.com",
    "pick": "shop",
-   "release_date": "2026-08-05",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Clone"
+    ],
+    "pick": false,
+    "review": "Savy Records' seventh release marks the label debut of Matti Turunen, one half of Finnish electro outfit Morphology and a cult figure across the wider...",
+    "style": "electro",
+    "url": "https://clone.nl/item84977.html",
+    "urls": {
+     "Clone": "https://clone.nl/item84977.html"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "finland",
+    "house",
+    "acid",
+    "bass music",
+    "breaks",
+    "electro",
+    "leftfield",
+    "techno"
+   ],
+   "title": "Rantaluhta EP (incl. Silicon Scally Remix)"
+  },
+  {
+   "artist": "Alleviated Records",
+   "artwork": "https://f4.bcbits.com/img/a4011830006_2.jpg",
+   "bandcamp_url": "https://alleviatedrecords.bandcamp.com/track/ice-castles",
+   "city": "Memphis, Tennessee",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2175940427",
+   "label": "Alleviated Records",
+   "label_url": "https://alleviatedrecords.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-06",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Piccadilly Records",
+     "Redeye Records"
+    ],
+    "pick": false,
+    "review": "\"Ice Castles\", Larry Heard's downtempo ambient, deep house masterpiece available on vinyl again. After nearly three decades out of print, Larry Heard's \"Ice Castles\" is finally getting the reissue people have been asking for. Originally released in 1995 (as \"Sceneries Not Songs - Volume Tu\"), \"Ice Castles\" stands out as one of the most overlooked, but essential records in deep house and downtempo.",
+    "style": "balearic",
+    "url": "https://www.piccadillyrecords.com/171009/Larry-Heard-Ice-Castles-2026-Reissue-Alleviated",
+    "urls": {
+     "Piccadilly Records": "https://www.piccadillyrecords.com/171009/Larry-Heard-Ice-Castles-2026-Reissue-Alleviated",
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/200632-ml9007-larry-heard-ice-castles/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "acidhouse",
+    "ambient house",
+    "chillout",
+    "deephouse"
+   ],
+   "title": "Ice Castles"
+  },
+  {
+   "artist": "Spacetime Continuum with Terence McKenna",
+   "artwork": "https://f4.bcbits.com/img/a3872418698_2.jpg",
+   "bandcamp_url": "https://spacetimecontinuum.bandcamp.com/album/soliton",
+   "city": "San Francisco, California",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2366923402",
+   "label": "Spacetime Continuum",
+   "label_url": "https://spacetimecontinuum.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-12-01",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Piccadilly Records"
+    ],
+    "pick": false,
+    "review": "Reflective Records presents Soliton, a double album of a previously unreleased live recording of Spacetime Continuum (Jonah Sharp) performing with Terence McKenna at San Francisco’s Great American Music Hall on October 31, 1993. This album is the first offering in a new Reflective Records Archive Series, focusing on previously unreleased projects . 100 copies only TRACK LISTING A. In The Body B. S",
+    "style": "balearic",
+    "url": "https://www.piccadillyrecords.com/171185/Spacetime-Continuum-With-Terence-McKenna-Soliton-Reflective-Records",
+    "urls": {
+     "Piccadilly Records": "https://www.piccadillyrecords.com/171185/Spacetime-Continuum-With-Terence-McKenna-Soliton-Reflective-Records"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "spoken word",
+    "ambient",
+    "live",
+    "techno"
+   ],
+   "title": "Soliton"
+  },
+  {
+   "artist": "Zouratié Koné & The Astral Synth Transmitters",
+   "artwork": "https://f4.bcbits.com/img/a0248289823_2.jpg",
+   "bandcamp_url": "https://astralsynthtransmitters.bandcamp.com/album/zodu-were",
+   "city": "Brussels, Belgium",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:992963267",
+   "label": "The Astral Synth Transmitters",
+   "label_url": "https://astralsynthtransmitters.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-12-11",
    "self_released": false,
    "shop": {
     "names": [
@@ -25148,33 +25106,34 @@
     ],
     "pick": false,
     "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203967-bmtr002-beatrice-m-and-tim-reaper-bmtr002/",
+    "style": "balearic",
+    "url": "https://www.redeyerecords.co.uk/vinyl/202300-bjr-130-zouratié-koné-and-the-astral-synth-transmitters-zodu-were/",
     "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203967-bmtr002-beatrice-m-and-tim-reaper-bmtr002/"
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/202300-bjr-130-zouratié-koné-and-the-astral-synth-transmitters-zodu-were/"
     }
    },
    "source": "bandcamp",
    "spotify_url": null,
    "tags": [
-    "drum&bass",
     "electronic",
-    "jungle",
-    "united kingdom"
+    "african",
+    "free",
+    "left field"
    ],
-   "title": "BMTR001"
+   "title": "Zodu Were"
   },
   {
-   "artist": "White Peach",
-   "artwork": "https://f4.bcbits.com/img/a3008706369_2.jpg",
-   "bandcamp_url": "https://whitepeach.bandcamp.com/track/proof",
-   "city": "UK",
+   "artist": "N1_SOUND",
+   "artwork": "https://f4.bcbits.com/img/a0846003964_2.jpg",
+   "bandcamp_url": "https://spiritualworld.bandcamp.com/album/showcase",
+   "city": "Toronto, Ontario",
    "discogs_url": null,
    "genre": "electronic",
-   "key": "bc:2888833006",
-   "label": "White Peach",
-   "label_url": "https://whitepeach.bandcamp.com",
+   "key": "bc:1684355930",
+   "label": "Spiritual World",
+   "label_url": "https://spiritualworld.bandcamp.com",
    "pick": "shop",
-   "release_date": "2026-11-20",
+   "release_date": "2027-02-26",
    "self_released": false,
    "shop": {
     "names": [
@@ -25182,63 +25141,180 @@
     ],
     "pick": false,
     "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/202889-wpr092-cadik-proof/",
+    "style": "balearic",
+    "url": "https://www.redeyerecords.co.uk/vinyl/203795-sw016-n1_sound-showcase/",
     "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/202889-wpr092-cadik-proof/"
+     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203795-sw016-n1_sound-showcase/"
     }
    },
    "source": "bandcamp",
    "spotify_url": null,
    "tags": [
-    "deep dubstep",
-    "dubstep",
     "electronic",
-    "garage",
-    "grime",
-    "percussion",
-    "uk bass",
-    "united kingdom"
+    "experimental",
+    "dance",
+    "dub",
+    "electronic",
+    "post-punk"
    ],
-   "title": "Proof"
+   "title": "SHOWCASE"
   },
   {
-   "artist": "Congi",
-   "artwork": "https://f4.bcbits.com/img/a3942020878_2.jpg",
-   "bandcamp_url": "https://congi.bandcamp.com/album/inner-dimensions",
-   "city": "Nottingham, UK",
+   "artist": "Eddie C x Conoley Ospovat",
+   "artwork": "https://f4.bcbits.com/img/a2061830089_2.jpg",
+   "bandcamp_url": "https://eddiec.bandcamp.com/album/rain-sky-ep",
+   "city": "British Columbia",
    "discogs_url": null,
    "genre": "electronic",
-   "key": "bc:1051130358",
-   "label": "Congi",
-   "label_url": "https://congi.bandcamp.com",
+   "key": "bc:1601071141",
+   "label": "Eddie C",
+   "label_url": "https://eddiec.bandcamp.com",
    "pick": "shop",
-   "release_date": "2018-08-13",
+   "release_date": "2026-12-04",
    "self_released": false,
    "shop": {
     "names": [
-     "Redeye Records"
+     "Piccadilly Records"
     ],
-    "pick": false,
-    "review": "",
-    "url": "https://www.redeyerecords.co.uk/vinyl/99686-fpl020-congi-inner-dimensions/",
+    "pick": true,
+    "review": "Eddie C's Disko Universal comes correct with a triptych of new disco heat. Forming a bond many years ago after sharing a bill in Tokyo, Eddie C invited Conoley Ospovat to collaborate on this latest EP and the results speak for themselves. \"Rain / Shine\" wriggles and snakes with a Supernature'd electricity, a high voltage, electro-disco, mid-session burner that'll have the dancefloor slack-jawed in",
+    "style": "disco",
+    "url": "https://www.piccadillyrecords.com/171671/Eddie-C-X-Conoley-Ospovat-Rain-Sky-EP-Disko-Universal",
     "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/99686-fpl020-congi-inner-dimensions/"
+     "Piccadilly Records": "https://www.piccadillyrecords.com/171671/Eddie-C-X-Conoley-Ospovat-Rain-Sky-EP-Disko-Universal"
     }
    },
    "source": "bandcamp",
    "spotify_url": null,
    "tags": [
-    "dubstep",
+    "balearic house",
+    "cosmic",
+    "deep house",
+    "edits",
     "electronic",
     "hip hop",
-    "bass",
-    "chill",
-    "deep",
-    "edm",
-    "electronic",
-    "fentplates"
+    "house",
+    "nu disco",
+    "acid house",
+    "cosmic disco",
+    "canada"
    ],
-   "title": "Inner Dimensions"
+   "title": "Rain/Sky EP"
+  },
+  {
+   "artist": "CC:DISCO!",
+   "artwork": "https://f4.bcbits.com/img/a0941989119_2.jpg",
+   "bandcamp_url": "https://ccdisco.bandcamp.com/album/prize-winning-horse-ep",
+   "city": "Lisbon, Portugal",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:255996012",
+   "label": "CC:DISCO!",
+   "label_url": "https://ccdisco.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-06",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Piccadilly Records"
+    ],
+    "pick": false,
+    "review": "CC:DISCO! returns to Phantasy with a new EP, ‘Prize Winning Horse’, available now as a limited-edition 12”, limited to just 300 copies, in a full colour sleeve accompanied by a printed inner, while stocks last. A constant presence on international dancefloors in the three years since her first appearance on Erol Alkan’s prolific London label, the blissful, balearic Confidence Man collaboration ‘Ch",
+    "style": "disco",
+    "url": "https://www.piccadillyrecords.com/171672/CC:DISCO!-Prize-Winning-Horse-EP-Phantasy-Sound",
+    "urls": {
+     "Piccadilly Records": "https://www.piccadillyrecords.com/171672/CC:DISCO!-Prize-Winning-Horse-EP-Phantasy-Sound"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "disco",
+    "electronic",
+    "house",
+    "italo",
+    "boogie",
+    "italo"
+   ],
+   "title": "Prize Winning Horse EP"
+  },
+  {
+   "artist": "Exquisite Corpse",
+   "artwork": "https://f4.bcbits.com/img/a0406067584_2.jpg",
+   "bandcamp_url": "https://excor.bandcamp.com/album/dream-night-dance-music",
+   "city": "Tilburg, Netherlands",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:877708092",
+   "label": "Exquisite Corpse, X-Cor, X-core, XCOR, XCor, Xcor, XqST",
+   "label_url": "https://excor.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Piccadilly Records"
+    ],
+    "pick": false,
+    "review": "Transcendental dreamstates and techno synthscapes projecting from 1992 into the future. Written and recorded shortly before his departure from Psychick Warriors Ov Gaia, \"Dream Night Dance Music\" is the visionary first album from Robbert Heijnen under his celebrated alias, Exquisite Corpse. Exploring ritualistic rhythms and organic synth sculpting with a delicacy far beyond most techno released in",
+    "style": "disco",
+    "url": "https://www.piccadillyrecords.com/171627/Exquisite-Corpse-Dream-Night-Dance-Music-Forever-Records",
+    "urls": {
+     "Piccadilly Records": "https://www.piccadillyrecords.com/171627/Exquisite-Corpse-Dream-Night-Dance-Music-Forever-Records"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "abstract",
+    "ambient",
+    "forever records",
+    "house",
+    "psychick warriors ov gaia",
+    "techno",
+    "tribal"
+   ],
+   "title": "Dream Night Dance Music"
+  },
+  {
+   "artist": "Various Artists",
+   "artwork": "https://f4.bcbits.com/img/a0989947917_2.jpg",
+   "bandcamp_url": "https://iptamenosdiscos.bandcamp.com/album/five-years-of-iptamenos-discos-idi028",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:3922204549",
+   "label": "Iptamenos Discos",
+   "label_url": "https://iptamenosdiscos.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-11-27",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Piccadilly Records"
+    ],
+    "pick": false,
+    "review": "Five years, 77 artists and countless interstellar transmissions: Iptamenos Discos celebrate their fifth anniversary with a new compilation charting the label’s journey from disco to dark wave and beyond. Founded in Berlin by DJ and producer duo Local Suicide in 2021, Iptamenos Discos have grown from a creative outlet for their own music into an international platform for forward-thinking electroni",
+    "style": "disco",
+    "url": "https://www.piccadillyrecords.com/170965/Various-Artists-Five-Years-Of-Iptamenos-Discos-Iptamenos-Discos",
+    "urls": {
+     "Piccadilly Records": "https://www.piccadillyrecords.com/170965/Various-Artists-Five-Years-Of-Iptamenos-Discos-Iptamenos-Discos"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "acid",
+    "dark disco",
+    "ebm",
+    "goth",
+    "indie dance",
+    "new wave",
+    "nu disco",
+    "techno"
+   ],
+   "title": "Five Years Of Iptamenos Discos (IDI028)"
   }
  ]
 }

@@ -68889,6 +68889,17 @@
   ],
   "source": "discogs"
  },
+ "dg:20950": {
+  "city": "France",
+  "discogs_id": 20950,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Elias Productions",
+  "parents": [],
+  "source": "discogs"
+ },
  "dg:210306": {
   "city": "UK",
   "city_checked": true,
@@ -93296,6 +93307,19 @@
   "parents": [],
   "source": "discogs"
  },
+ "dg:420541": {
+  "city": "US",
+  "discogs_id": 420541,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Signature Sounds Recordings",
+  "parents": [
+   "Signature Sounds Recording Company"
+  ],
+  "source": "discogs"
+ },
  "dg:4211628": {
   "city": "UK",
   "city_checked": true,
@@ -105520,6 +105544,19 @@
   "last_checked": "2026-12-04",
   "name": "Legacy Sounds UK",
   "parents": [],
+  "source": "discogs"
+ },
+ "dg:54833": {
+  "city": "Spain",
+  "discogs_id": 54833,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Calle 54 Records",
+  "parents": [
+   "Calle 54 Records, S.L."
+  ],
   "source": "discogs"
  },
  "dg:551378": {
