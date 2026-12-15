@@ -1394,6 +1394,19 @@
   ],
   "vote": -1
  },
+ "bc:2063426599": {
+  "at": "2026-12-15T20:45:51.790Z",
+  "label": "Maggot Brain",
+  "section": "in the shops",
+  "tags": [
+   "hard",
+   "psichedelic",
+   "rock",
+   "southern",
+   "stoner"
+  ],
+  "vote": 1
+ },
  "bc:2069944108": {
   "at": "2026-12-13T15:07:23.698Z",
   "label": "WONDERFULSOUND",
@@ -1843,6 +1856,13 @@
    "sofa sound",
    "sofa sound bristol"
   ],
+  "vote": -1
+ },
+ "bc:238837569": {
+  "at": "2026-12-15T20:45:39.156Z",
+  "label": "OBF - DUBQUAKE RECORDS",
+  "section": "in the shops",
+  "tags": [],
   "vote": -1
  },
  "bc:2388630175": {
@@ -4694,6 +4714,20 @@
    "holiday music",
    "ktalindj",
    "latin christmas"
+  ],
+  "vote": -1
+ },
+ "bc:77529209": {
+  "at": "2026-12-15T20:44:53.835Z",
+  "label": "Eurodance Forever",
+  "section": "in the shops",
+  "tags": [
+   "90s-techno",
+   "dc hardcore",
+   "electronic",
+   "hardcore dance",
+   "techno soul",
+   "technoid"
   ],
   "vote": -1
  },
