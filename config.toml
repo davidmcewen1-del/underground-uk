@@ -140,9 +140,9 @@ shows = [
 # 10 hip hop/R&B, 22 disco/boogie, 23 reggae/dub, 24 balearic/downbeat, 26 world/African/Latin.
 # (Phonica, Norman, Honest Jon's, Rough Trade and Sounds of the Universe turn automated readers away.)
 max_minutes = 20              # time limit for looking the records up on Bandcamp
-max_records = 40
-max_per_shop = 12            # so no one shop fills the section
-max_per_style = 6            # nor one style (a record's main style at its shop)
+max_records = 80
+max_per_shop = 20            # so no one shop fills the section
+max_per_style = 12           # nor one style (a record's main style at its shop)
 delay_seconds = 1.5
 shops = [
   { name = "Piccadilly Records", piccadilly = [8, 22, 24, 6, 9, 23, 26, 10] },   # Manchester
