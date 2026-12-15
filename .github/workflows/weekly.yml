@@ -87,5 +87,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
+      # GitHub sometimes takes a moment to list the uploaded site: wait, and try twice.
+      - run: sleep 20
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
