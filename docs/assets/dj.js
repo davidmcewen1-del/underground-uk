@@ -156,7 +156,8 @@
     let baseBeats = null, baseBar0 = 0, beats = null, bar0 = 0, gridKind = "";
     let fix = { mult: 1, shift: 0, bar: null };
     // Sync: locked to the other deck, with small tempo corrections to hold the beats together.
-    let locked = false, syncRate = 1, corr = 0, errAvg = 0, bias = 0, bend = 0, lastFollow = 0;
+    let locked = false, syncRate = 1, corr = 0, bias = 0, bend = 0, lastFollow = 0;
+    let errs = [], lastAdjust = 0, lastSeek = 0, farSince = 0, rateShown = 1;
     const nodes = {};
     let meterBuf = null;
     const tempo = $(".d-tempo input");
@@ -213,7 +214,7 @@
       bpmNow: () => (bpm ? localBpm() * d.rate() : 0),
       beatPhase: () => phaseAt(media.currentTime || 0),
       locked: () => locked,
-      unlock() { if (locked) { locked = false; corr = 0; setRate(); paintSync(); } },
+      unlock() { if (locked) { locked = false; corr = 0; errs = []; setRate(); paintSync(); } },
       hasGrid,
       level: () => (nodes.xf ? nodes.xf.gain.value * nodes.fader.gain.value : 0),
       wire() {
@@ -312,7 +313,10 @@
     }
     function setRate() {
       const r = locked ? syncRate * (1 + corr) : d.rate() * (1 + nudge + bend);
-      media.playbackRate = Math.max(0.5, Math.min(2, r));
+      // Only touch the speed when it really changes: on the iPad each change briefly restarts
+      // the keylock's time-stretching, which stutters if done often.
+      const rate = Math.max(0.5, Math.min(2, r));
+      if (Math.abs(rate - rateShown) > 1e-5) { media.playbackRate = rate; rateShown = rate; }
       paintBpm();
     }
     function paintSync() {
@@ -449,7 +453,8 @@
     // Locked SYNC: follow the other deck's tempo, and nudge our own a touch faster or slower
     // until the beats sit together (a big gap is closed with a jump instead).
     function follow(snapNow) {
-      lastFollow = performance.now();
+      const now = performance.now();
+      lastFollow = now;
       const other = decks.find((x) => x !== d);
       if (!hasGrid() || !other.hasGrid()) return;
       let target = other.bpmNow(), mine = localBpm(), k = 1; // k: the other deck's beats per one of ours
@@ -458,21 +463,41 @@
       if (Math.abs(syncRate - 1) > 0.16) { d.unlock(); say("Too far apart to sync (" + ((syncRate - 1) * 100).toFixed(1) + "%)."); return; }
       const range = Math.abs(syncRate - 1) > 0.08 ? 16 : 8;
       if (Number(tempo.max) !== range) { tempo.min = -range; tempo.max = range; }
-      tempo.value = ((syncRate - 1) * 100).toFixed(2);
-      if (media.src && !media.paused && other.playing()) {
-        const err = wrap(d.beatPhase() - other.beatPhase() / k);
-        if (snapNow || Math.abs(err) > 0.2) {
-          media.currentTime = Math.max(0, media.currentTime - err * period());
-          errAvg = 0; corr = bias;
-        } else {
-          // PI control: proportional to the gap, plus a slowly learnt offset for any steady
-          // difference in playback speed between the two decks.
-          errAvg = 0.7 * errAvg + 0.3 * err;
-          bias = Math.max(-0.01, Math.min(0.01, bias - 0.015 * errAvg));
-          corr = Math.max(-0.02, Math.min(0.02, bias - 0.6 * errAvg));
-        }
-      } else { corr = 0; errAvg = 0; }
-      setRate();
+      const shown = ((syncRate - 1) * 100).toFixed(2);
+      const tempoMoved = tempo.value !== shown && Number(tempo.value).toFixed(2) !== shown;
+      if (tempoMoved) tempo.value = shown;
+      if (!(media.src && !media.paused && other.playing())) {
+        corr = 0; errs = [];
+        if (tempoMoved || snapNow) setRate();
+        return;
+      }
+      // The gap between the beats, measured often but judged on the median of the last half
+      // second: the play position the browser reports jitters by a few milliseconds.
+      let phase = other.beatPhase() / k;
+      const err = wrap(d.beatPhase() - phase);
+      errs.push(err);
+      if (errs.length > 20) errs.shift();
+      const typical = errs.slice().sort((a, b) => a - b)[errs.length >> 1];
+      if (Math.abs(typical) > 0.25) farSince = farSince || now; else farSince = 0;
+      // Jump only when locking, or if well out for a whole second (say after a scratch).
+      if (snapNow || (farSince && now - farSince > 1000 && now - lastSeek > 3000)) {
+        media.currentTime = Math.max(0, media.currentTime - (snapNow ? err : typical) * period());
+        errs = []; farSince = 0; lastSeek = now; corr = bias; lastAdjust = now;
+        setRate();
+        return;
+      }
+      // Gentle speed corrections, at most twice a second and in steps of at least 0.1%: a small push
+      // for the gap now, plus a slowly learnt offset for any steady speed difference.
+      if (errs.length >= 8 && now - lastAdjust > 500) {
+        lastAdjust = now;
+        bias = Math.max(-0.01, Math.min(0.01, bias - 0.004 * typical));
+        const want = Math.max(-0.01, Math.min(0.01, bias - 0.15 * typical));
+        const step = Math.round(want / 0.0005) * 0.0005;
+        // Leave it alone while the beats sit within a few ms, or for changes too small to matter.
+        const inside = Math.abs(typical * period()) < 0.008 && Math.abs(step - bias) < 0.0015;
+        if (!inside && Math.abs(step - corr) >= 0.001) { corr = step; setRate(); }
+        else if (tempoMoved) setRate();
+      } else if (tempoMoved) setRate();
     }
     media.addEventListener("timeupdate", tick);
 
@@ -601,7 +626,7 @@
       if (locked) { d.unlock(); say("Deck " + letter + ": SYNC off."); return; }
       if (!hasGrid() || !other.hasGrid()) { say("SYNC needs both tracks loaded and their beats found."); return; }
       other.unlock(); // the other deck leads
-      locked = true; corr = 0; errAvg = 0; bias = 0;
+      locked = true; corr = 0; errs = []; bias = 0; farSince = 0;
       paintSync();
       follow(true);
       if (locked) say("Deck " + letter + " locked to deck " + other.letter + (other.playing() ? "." : ": the beats line up when both play."));
