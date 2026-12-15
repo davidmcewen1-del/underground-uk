@@ -1,15 +1,393 @@
 {
+ "dg:38316900": {
+  "checked": "2026-12-15"
+ },
+ "dg:38622891": {
+  "checked": "2026-12-15"
+ },
+ "dg:38650524": {
+  "checked": "2026-12-15"
+ },
+ "dg:38650842": {
+  "checked": "2026-12-15",
+  "id": 1506921861,
+  "kind": "track",
+  "url": "https://lateralvisionrecordings.bandcamp.com/track/origins"
+ },
+ "dg:38650845": {
+  "checked": "2026-12-15",
+  "id": 2308290242,
+  "kind": "track",
+  "url": "https://lateralvisionrecordings.bandcamp.com/track/gangsta"
+ },
+ "dg:38650854": {
+  "checked": "2026-12-15",
+  "id": 1299576238,
+  "kind": "track",
+  "url": "https://lateralvisionrecordings.bandcamp.com/track/alright"
+ },
+ "dg:38651526": {
+  "checked": "2026-12-15",
+  "id": 3251554190,
+  "kind": "track",
+  "url": "https://annadinextra.bandcamp.com/track/lord-of-the-flies"
+ },
+ "dg:38651565": {
+  "checked": "2026-12-15",
+  "id": 2085986248,
+  "kind": "album",
+  "url": "https://charliebutler1.bandcamp.com/album/the-ultimate-adventure"
+ },
+ "dg:38653035": {
+  "checked": "2026-12-15",
+  "id": 1805035970,
+  "kind": "album",
+  "url": "https://fridaynightweirddreams.bandcamp.com/album/friday-night-weird-dreams-2"
+ },
  "dg:38654214": {
   "checked": "2026-12-14",
   "id": 163384679,
   "kind": "track",
   "url": "https://levellers.bandcamp.com/track/outside-inside-abbey-road"
  },
+ "dg:38656581": {
+  "checked": "2026-12-15"
+ },
+ "dg:38659569": {
+  "checked": "2026-12-15"
+ },
+ "dg:38659932": {
+  "checked": "2026-12-15"
+ },
+ "dg:38660034": {
+  "checked": "2026-12-15",
+  "id": 1292523631,
+  "kind": "album",
+  "url": "https://roklemdubs.bandcamp.com/album/the-observer"
+ },
+ "dg:38660163": {
+  "checked": "2026-12-15",
+  "id": 1399039291,
+  "kind": "album",
+  "url": "https://parciers.bandcamp.com/album/ex-or"
+ },
+ "dg:38660259": {
+  "checked": "2026-12-15",
+  "id": 582704189,
+  "kind": "track",
+  "url": "https://neuroheadz.bandcamp.com/track/the-wolf-of-bristol"
+ },
+ "dg:38661573": {
+  "checked": "2026-12-15",
+  "id": 4225946299,
+  "kind": "album",
+  "url": "https://mondoloveandbetrayal.bandcamp.com/album/mondo-love-betrayal"
+ },
+ "dg:38661588": {
+  "checked": "2026-12-15",
+  "id": 3469576930,
+  "kind": "track",
+  "url": "https://revengeofnonlinears.bandcamp.com/track/machina6"
+ },
+ "dg:38661591": {
+  "checked": "2026-12-15"
+ },
+ "dg:38662566": {
+  "checked": "2026-12-15",
+  "id": 1676479045,
+  "kind": "track",
+  "url": "https://fantastictwins.bandcamp.com/track/wicked-game-trinity-version"
+ },
+ "dg:38663004": {
+  "checked": "2026-12-15"
+ },
+ "dg:38663505": {
+  "checked": "2026-12-15"
+ },
+ "dg:38663595": {
+  "checked": "2026-12-15"
+ },
+ "dg:38664477": {
+  "checked": "2026-12-15"
+ },
+ "dg:38665569": {
+  "checked": "2026-12-15",
+  "id": 3765632792,
+  "kind": "album",
+  "url": "https://thebritishstereocollective.bandcamp.com/album/protosynthesis"
+ },
+ "dg:38665671": {
+  "checked": "2026-12-15",
+  "id": 3832799511,
+  "kind": "track",
+  "url": "https://bambiibambii.bandcamp.com/track/infinity-club-ii"
+ },
+ "dg:38665806": {
+  "checked": "2026-12-15"
+ },
+ "dg:38666688": {
+  "checked": "2026-12-15"
+ },
+ "dg:38668155": {
+  "checked": "2026-12-15"
+ },
+ "dg:38668221": {
+  "checked": "2026-12-15",
+  "id": 1343197496,
+  "kind": "album",
+  "url": "https://therurals.bandcamp.com/album/deepest-rurals-e-p"
+ },
+ "dg:38668485": {
+  "checked": "2026-12-15",
+  "id": 3420226314,
+  "kind": "album",
+  "url": "https://scotthallam.bandcamp.com/album/viva-acid-house"
+ },
+ "dg:38668776": {
+  "checked": "2026-12-15"
+ },
+ "dg:38668785": {
+  "checked": "2026-12-15"
+ },
+ "dg:38668788": {
+  "checked": "2026-12-15"
+ },
+ "dg:38668869": {
+  "checked": "2026-12-15"
+ },
+ "dg:38669301": {
+  "checked": "2026-12-15"
+ },
+ "dg:38669370": {
+  "checked": "2026-12-15"
+ },
+ "dg:38669409": {
+  "checked": "2026-12-15"
+ },
+ "dg:38669928": {
+  "checked": "2026-12-15"
+ },
+ "dg:38670024": {
+  "checked": "2026-12-15"
+ },
+ "dg:38670144": {
+  "checked": "2026-12-15",
+  "id": 1140082148,
+  "kind": "track",
+  "url": "https://brianshovelton1.bandcamp.com/track/goodbye-its-all-over"
+ },
+ "dg:38670240": {
+  "checked": "2026-12-15"
+ },
+ "dg:38670504": {
+  "checked": "2026-12-15",
+  "id": 2686208554,
+  "kind": "album",
+  "url": "https://co-accused.bandcamp.com/album/lacquer-of-empathy-ep"
+ },
+ "dg:38672067": {
+  "checked": "2026-12-15",
+  "id": 2819023475,
+  "kind": "album",
+  "url": "https://psychederek.bandcamp.com/album/the-right-side-of-the-ocean"
+ },
+ "dg:38672334": {
+  "checked": "2026-12-15",
+  "id": 2516307594,
+  "kind": "album",
+  "url": "https://yorkshiremodularsociety.bandcamp.com/album/yms-0376"
+ },
+ "dg:38672853": {
+  "checked": "2026-12-15"
+ },
+ "dg:38672901": {
+  "checked": "2026-12-15",
+  "id": 1850975513,
+  "kind": "track",
+  "url": "https://bobbiedazzle.bandcamp.com/track/star-power"
+ },
+ "dg:38673228": {
+  "checked": "2026-12-15"
+ },
+ "dg:38673459": {
+  "checked": "2026-12-15"
+ },
+ "dg:38673540": {
+  "checked": "2026-12-15"
+ },
+ "dg:38674050": {
+  "checked": "2026-12-15",
+  "id": 2899163807,
+  "kind": "album",
+  "url": "https://kingsoftherollers.bandcamp.com/album/the-holy-grail"
+ },
+ "dg:38674068": {
+  "checked": "2026-12-15",
+  "id": 1504852759,
+  "kind": "album",
+  "url": "https://good2godmr.bandcamp.com/album/cyber-gods-part-1"
+ },
+ "dg:38674617": {
+  "checked": "2026-12-15"
+ },
+ "dg:38683305": {
+  "checked": "2026-12-15"
+ },
+ "dg:38683788": {
+  "checked": "2026-12-15"
+ },
+ "dg:38683971": {
+  "checked": "2026-12-15"
+ },
+ "dg:38684526": {
+  "checked": "2026-12-15",
+  "id": 4071398229,
+  "kind": "track",
+  "url": "https://dddualityyy.bandcamp.com/track/brainstorm"
+ },
+ "dg:38684538": {
+  "checked": "2026-12-15"
+ },
+ "dg:38686146": {
+  "checked": "2026-12-15",
+  "id": 3498078068,
+  "kind": "album",
+  "url": "https://uskk.bandcamp.com/album/regnum-cambricum"
+ },
+ "dg:38686230": {
+  "checked": "2026-12-15",
+  "id": 3830906174,
+  "kind": "album",
+  "url": "https://sunkengrove.bandcamp.com/album/a-moment-free-of-earthly-binds"
+ },
+ "dg:38686818": {
+  "checked": "2026-12-15",
+  "id": 2539667530,
+  "kind": "album",
+  "url": "https://biglovemusic.bandcamp.com/album/come-back-home-again"
+ },
+ "dg:38686950": {
+  "checked": "2026-12-15",
+  "id": 4037902922,
+  "kind": "track",
+  "url": "https://bodegabk.bandcamp.com/track/all-inside-aquarium"
+ },
+ "dg:38686980": {
+  "checked": "2026-12-15"
+ },
+ "dg:38687022": {
+  "checked": "2026-12-15"
+ },
+ "dg:38687226": {
+  "checked": "2026-12-15"
+ },
+ "dg:38687607": {
+  "checked": "2026-12-15",
+  "id": 2382753560,
+  "kind": "track",
+  "url": "https://pentagonanimates.bandcamp.com/track/puzzled-2"
+ },
+ "dg:38687637": {
+  "checked": "2026-12-15"
+ },
+ "dg:38688144": {
+  "checked": "2026-12-15"
+ },
+ "dg:38688198": {
+  "checked": "2026-12-15"
+ },
  "dg:38688429": {
   "checked": "2026-12-15"
  },
+ "dg:38688567": {
+  "checked": "2026-12-15",
+  "id": 3928108280,
+  "kind": "track",
+  "url": "https://downtownbinary.bandcamp.com/track/time-go"
+ },
+ "dg:38688798": {
+  "checked": "2026-12-15",
+  "id": 3373943321,
+  "kind": "album",
+  "url": "https://alfamist.bandcamp.com/album/live-at-real-world-studios"
+ },
+ "dg:38689545": {
+  "checked": "2026-12-15"
+ },
+ "dg:38689578": {
+  "checked": "2026-12-15",
+  "id": 2054801555,
+  "kind": "album",
+  "url": "https://thebritishstereocollective.bandcamp.com/album/telekinesis"
+ },
+ "dg:38689899": {
+  "checked": "2026-12-15",
+  "id": 3053628844,
+  "kind": "track",
+  "url": "https://thepinkdiamondrevue.bandcamp.com/track/at-the-discotheque"
+ },
  "dg:38690250": {
   "checked": "2026-12-15"
+ },
+ "dg:38691039": {
+  "checked": "2026-12-15"
+ },
+ "dg:38691159": {
+  "checked": "2026-12-15"
+ },
+ "dg:38691321": {
+  "checked": "2026-12-15"
+ },
+ "dg:38692080": {
+  "checked": "2026-12-15",
+  "id": 3172128700,
+  "kind": "album",
+  "url": "https://soundsupportuk.bandcamp.com/album/sound-support-volume-1-a-fundraiser-album-for-the-nepal-tibet-floods"
+ },
+ "dg:38693727": {
+  "checked": "2026-12-15",
+  "id": 3775005356,
+  "kind": "album",
+  "url": "https://newforyu.bandcamp.com/album/structures"
+ },
+ "dg:38693784": {
+  "checked": "2026-12-15"
+ },
+ "dg:38693847": {
+  "checked": "2026-12-15",
+  "id": 1312913866,
+  "kind": "album",
+  "url": "https://newforyu.bandcamp.com/album/we-have-house-music-at-home"
+ },
+ "dg:38693979": {
+  "checked": "2026-12-15"
+ },
+ "dg:38696049": {
+  "checked": "2026-12-15"
+ },
+ "dg:38696685": {
+  "checked": "2026-12-15",
+  "id": 2841080977,
+  "kind": "album",
+  "url": "https://robjenkins.bandcamp.com/album/ambient-techno-mix-047-parts-1-2"
+ },
+ "dg:38696736": {
+  "checked": "2026-12-15",
+  "id": 2160472891,
+  "kind": "track",
+  "url": "https://robjenkins.bandcamp.com/track/dub-techno-mix-143"
+ },
+ "dg:38696778": {
+  "checked": "2026-12-15",
+  "id": 2957662852,
+  "kind": "track",
+  "url": "https://robjenkins.bandcamp.com/track/ambient-techno-mix-084"
+ },
+ "dg:38697075": {
+  "checked": "2026-12-15",
+  "id": 175732745,
+  "kind": "track",
+  "url": "https://robjenkins.bandcamp.com/track/dub-techno-mix-134"
  },
  "dg:38697546": {
   "checked": "2026-12-13",
@@ -17,11 +395,233 @@
   "kind": "album",
   "url": "https://zrecords.bandcamp.com/album/lookin-good-dave-love-lee-mixes"
  },
+ "dg:38697612": {
+  "checked": "2026-12-15",
+  "id": 2967619696,
+  "kind": "album",
+  "url": "https://thediscoexpress.bandcamp.com/album/came-to-dance"
+ },
+ "dg:38697645": {
+  "checked": "2026-12-15",
+  "id": 4203010958,
+  "kind": "album",
+  "url": "https://peverelist.bandcamp.com/album/pace-the-wrecks-ep"
+ },
+ "dg:38697714": {
+  "checked": "2026-12-15",
+  "id": 4093903507,
+  "kind": "track",
+  "url": "https://shawl.bandcamp.com/track/bell-away"
+ },
+ "dg:38697729": {
+  "checked": "2026-12-15",
+  "id": 3333660851,
+  "kind": "track",
+  "url": "https://shawl.bandcamp.com/track/leisure-90"
+ },
+ "dg:38697756": {
+  "checked": "2026-12-15"
+ },
+ "dg:38697777": {
+  "checked": "2026-12-15",
+  "id": 1596019157,
+  "kind": "track",
+  "url": "https://shawl.bandcamp.com/track/shapenote"
+ },
+ "dg:38697867": {
+  "checked": "2026-12-15",
+  "id": 1980957617,
+  "kind": "album",
+  "url": "https://judaspriest.bandcamp.com/album/sad-wings-of-destiny"
+ },
+ "dg:38698047": {
+  "checked": "2026-12-15",
+  "id": 1058221742,
+  "kind": "album",
+  "url": "https://infanttree.bandcamp.com/album/sprigs"
+ },
+ "dg:38698800": {
+  "checked": "2026-12-15",
+  "id": 3220657790,
+  "kind": "album",
+  "url": "https://melladee.bandcamp.com/album/sunday-service"
+ },
+ "dg:38699679": {
+  "checked": "2026-12-15"
+ },
+ "dg:38699748": {
+  "checked": "2026-12-15",
+  "id": 1787121431,
+  "kind": "track",
+  "url": "https://bethpillingandthebootleggers.bandcamp.com/track/wait"
+ },
+ "dg:38699799": {
+  "checked": "2026-12-15"
+ },
+ "dg:38699823": {
+  "checked": "2026-12-15",
+  "id": 1604575368,
+  "kind": "album",
+  "url": "https://fraiserecords.bandcamp.com/album/party-tools-30-pt301"
+ },
+ "dg:38700336": {
+  "checked": "2026-12-15",
+  "id": 2876876693,
+  "kind": "album",
+  "url": "https://fergusquill.bandcamp.com/album/the-new-atomic"
+ },
  "dg:38700564": {
   "checked": "2026-12-14",
   "id": 2502344072,
   "kind": "track",
   "url": "https://reggaearchiverecords.bandcamp.com/track/time-to-unite"
+ },
+ "dg:38700606": {
+  "checked": "2026-12-15",
+  "id": 537551677,
+  "kind": "album",
+  "url": "https://daveholland.bandcamp.com/album/freedom-call"
+ },
+ "dg:38701836": {
+  "checked": "2026-12-15",
+  "id": 3087681055,
+  "kind": "album",
+  "url": "https://mossytapes.bandcamp.com/album/mmm-cafe-oto"
+ },
+ "dg:38701920": {
+  "checked": "2026-12-15"
+ },
+ "dg:38702187": {
+  "checked": "2026-12-15"
+ },
+ "dg:38702541": {
+  "checked": "2026-12-15",
+  "id": 1135234262,
+  "kind": "album",
+  "url": "https://rocketdubz.bandcamp.com/album/handle-with-care-ep-2"
+ },
+ "dg:38702694": {
+  "checked": "2026-12-15"
+ },
+ "dg:38703084": {
+  "checked": "2026-12-15",
+  "id": 1764155850,
+  "kind": "album",
+  "url": "https://robgraves.bandcamp.com/album/embers-i"
+ },
+ "dg:38703129": {
+  "checked": "2026-12-15",
+  "id": 250919285,
+  "kind": "album",
+  "url": "https://stonxmusic.bandcamp.com/album/contaminated-doom-despair"
+ },
+ "dg:38703150": {
+  "checked": "2026-12-15",
+  "id": 1092504172,
+  "kind": "album",
+  "url": "https://stonxmusic.bandcamp.com/album/shogi-shogi-se-mettre-d-accord"
+ },
+ "dg:38703198": {
+  "checked": "2026-12-15"
+ },
+ "dg:38703639": {
+  "checked": "2026-12-15",
+  "id": 3937320560,
+  "kind": "album",
+  "url": "https://jacksaidwhat.bandcamp.com/album/ozone-breakdown-altern-8-rewire"
+ },
+ "dg:38704896": {
+  "checked": "2026-12-15"
+ },
+ "dg:38704935": {
+  "checked": "2026-12-15",
+  "id": 2718759727,
+  "kind": "album",
+  "url": "https://cardinalloom.bandcamp.com/album/passengers"
+ },
+ "dg:38705622": {
+  "checked": "2026-12-15"
+ },
+ "dg:38706039": {
+  "checked": "2026-12-15",
+  "id": 3799922615,
+  "kind": "track",
+  "url": "https://corrosivegrowthindustries.bandcamp.com/track/only-us"
+ },
+ "dg:38706735": {
+  "checked": "2026-12-15",
+  "id": 3863189012,
+  "kind": "track",
+  "url": "https://sonjaberlin-jones.bandcamp.com/track/silent-summer"
+ },
+ "dg:38706819": {
+  "checked": "2026-12-15",
+  "id": 88790186,
+  "kind": "track",
+  "url": "https://sonjaberlin-jones.bandcamp.com/track/mazurka-for-a-big-wood"
+ },
+ "dg:38706933": {
+  "checked": "2026-12-15",
+  "id": 3474554848,
+  "kind": "track",
+  "url": "https://sonjaberlin-jones.bandcamp.com/track/thank-you-know-much"
+ },
+ "dg:38707008": {
+  "checked": "2026-12-15",
+  "id": 209671581,
+  "kind": "album",
+  "url": "https://sonjaberlin-jones.bandcamp.com/album/take-the-country-down-with-us-13"
+ },
+ "dg:38707692": {
+  "checked": "2026-12-15",
+  "id": 3242032190,
+  "kind": "album",
+  "url": "https://4thsetrecords.bandcamp.com/album/belfast-2-london-ep"
+ },
+ "dg:38707710": {
+  "checked": "2026-12-15",
+  "id": 3914371374,
+  "kind": "track",
+  "url": "https://marcusgaskell.bandcamp.com/track/saturday-night-party"
+ },
+ "dg:38707719": {
+  "checked": "2026-12-15",
+  "id": 276746337,
+  "kind": "track",
+  "url": "https://4thsetrecords.bandcamp.com/track/walking-tall-2"
+ },
+ "dg:38707833": {
+  "checked": "2026-12-15",
+  "id": 4124453926,
+  "kind": "track",
+  "url": "https://4thsetrecords.bandcamp.com/track/i-believe-2"
+ },
+ "dg:38707881": {
+  "checked": "2026-12-15"
+ },
+ "dg:38708082": {
+  "checked": "2026-12-15",
+  "id": 1988120860,
+  "kind": "album",
+  "url": "https://andybell.bandcamp.com/album/common-primitives"
+ },
+ "dg:38708193": {
+  "checked": "2026-12-15",
+  "id": 2910930633,
+  "kind": "album",
+  "url": "https://deliarecordings.bandcamp.com/album/time-space"
+ },
+ "dg:38708298": {
+  "checked": "2026-12-15",
+  "id": 351049244,
+  "kind": "album",
+  "url": "https://amonamarth.bandcamp.com/album/the-allfather-awakens"
+ },
+ "dg:38708487": {
+  "checked": "2026-12-15",
+  "id": 1967261131,
+  "kind": "album",
+  "url": "https://accessfile.bandcamp.com/album/asymmetries"
  },
  "dg:38708703": {
   "checked": "2026-12-15",
@@ -29,14 +629,212 @@
   "kind": "album",
   "url": "https://whitelabrecs.bandcamp.com/album/all-these-places-together"
  },
+ "dg:38708913": {
+  "checked": "2026-12-15",
+  "id": 972248486,
+  "kind": "album",
+  "url": "https://jazzinbritain.co.uk/album/communion"
+ },
+ "dg:38709288": {
+  "checked": "2026-12-15"
+ },
+ "dg:38709525": {
+  "checked": "2026-12-15"
+ },
+ "dg:38709846": {
+  "checked": "2026-12-15"
+ },
+ "dg:38710002": {
+  "checked": "2026-12-15"
+ },
+ "dg:38710389": {
+  "checked": "2026-12-15"
+ },
+ "dg:38710491": {
+  "checked": "2026-12-15"
+ },
+ "dg:38710779": {
+  "checked": "2026-12-15",
+  "id": 2528634606,
+  "kind": "album",
+  "url": "https://dawnrichardsongs.bandcamp.com/album/creole-culture"
+ },
+ "dg:38710929": {
+  "checked": "2026-12-15",
+  "id": 210855774,
+  "kind": "album",
+  "url": "https://killbox-uk.bandcamp.com/album/killer-of-killers"
+ },
+ "dg:38711397": {
+  "checked": "2026-12-15"
+ },
+ "dg:38711814": {
+  "checked": "2026-12-15",
+  "id": 1969682505,
+  "kind": "album",
+  "url": "https://omnimusic.bandcamp.com/album/mindstate-ep"
+ },
+ "dg:38712771": {
+  "checked": "2026-12-15",
+  "id": 1155299814,
+  "kind": "album",
+  "url": "https://flungrecords.bandcamp.com/album/gwaith-anwel"
+ },
+ "dg:38713419": {
+  "checked": "2026-12-15",
+  "id": 3719998871,
+  "kind": "album",
+  "url": "https://jocarleyandtheolddryskulls.bandcamp.com/album/boneyard-rituals"
+ },
+ "dg:38713530": {
+  "checked": "2026-12-15"
+ },
+ "dg:38714238": {
+  "checked": "2026-12-15"
+ },
+ "dg:38715573": {
+  "checked": "2026-12-15",
+  "id": 3970581604,
+  "kind": "album",
+  "url": "https://nailnail.bandcamp.com/album/umbravibes"
+ },
+ "dg:38715924": {
+  "checked": "2026-12-15",
+  "id": 2028503002,
+  "kind": "album",
+  "url": "https://corporismysterium.bandcamp.com/album/dszgarpsgoxrug"
+ },
+ "dg:38715927": {
+  "checked": "2026-12-15",
+  "id": 2313272196,
+  "kind": "album",
+  "url": "https://corporismysterium.bandcamp.com/album/eumeum"
+ },
+ "dg:38716038": {
+  "checked": "2026-12-15",
+  "id": 2028121486,
+  "kind": "album",
+  "url": "https://corporismysterium.bandcamp.com/album/pellow"
+ },
+ "dg:38716068": {
+  "checked": "2026-12-15",
+  "id": 3436333464,
+  "kind": "album",
+  "url": "https://corporismysterium.bandcamp.com/album/acidalika"
+ },
+ "dg:38716512": {
+  "checked": "2026-12-15"
+ },
+ "dg:38716623": {
+  "checked": "2026-12-15"
+ },
+ "dg:38717082": {
+  "checked": "2026-12-15",
+  "id": 829500667,
+  "kind": "album",
+  "url": "https://bedrockrecords.bandcamp.com/album/metro-grey-area"
+ },
  "dg:38717643": {
   "checked": "2026-12-13",
   "id": 1107471110,
   "kind": "track",
   "url": "https://absolutemusicrecords.bandcamp.com/track/barbra-streisand"
  },
+ "dg:38717820": {
+  "checked": "2026-12-15",
+  "id": 662005964,
+  "kind": "album",
+  "url": "https://fordellresearchunit.bandcamp.com/album/month-harvesting"
+ },
+ "dg:38718549": {
+  "checked": "2026-12-15",
+  "id": 3141623039,
+  "kind": "album",
+  "url": "https://fordellresearchunit.bandcamp.com/album/one-man-derby"
+ },
+ "dg:38718801": {
+  "checked": "2026-12-15"
+ },
+ "dg:38719005": {
+  "checked": "2026-12-15",
+  "id": 1669174864,
+  "kind": "album",
+  "url": "https://fordellresearchunit.bandcamp.com/album/qrest"
+ },
+ "dg:38720019": {
+  "checked": "2026-12-15",
+  "id": 666916308,
+  "kind": "track",
+  "url": "https://bibio.bandcamp.com/track/womb-glow"
+ },
+ "dg:38720034": {
+  "checked": "2026-12-15",
+  "id": 3210635911,
+  "kind": "track",
+  "url": "https://norington.bandcamp.com/track/boss-3"
+ },
+ "dg:38720124": {
+  "checked": "2026-12-15"
+ },
+ "dg:38720349": {
+  "checked": "2026-12-15"
+ },
  "dg:38720697": {
   "checked": "2026-12-15"
+ },
+ "dg:38720748": {
+  "checked": "2026-12-15"
+ },
+ "dg:38720823": {
+  "checked": "2026-12-15",
+  "id": 2296800169,
+  "kind": "album",
+  "url": "https://johnmouse.bandcamp.com/album/ynys-parc-memorial-1854-1976"
+ },
+ "dg:38721252": {
+  "checked": "2026-12-15",
+  "id": 2934110122,
+  "kind": "album",
+  "url": "https://latenighttales.bandcamp.com/album/northern-exposure-redux"
+ },
+ "dg:38721270": {
+  "checked": "2026-12-15",
+  "id": 1135489151,
+  "kind": "album",
+  "url": "https://antivalium.bandcamp.com/album/pyrrhic-victory"
+ },
+ "dg:38721282": {
+  "checked": "2026-12-15"
+ },
+ "dg:38721666": {
+  "checked": "2026-12-15"
+ },
+ "dg:38721816": {
+  "checked": "2026-12-15",
+  "id": 2000350677,
+  "kind": "album",
+  "url": "https://indicadubs.bandcamp.com/album/waza-musubi"
+ },
+ "dg:38722449": {
+  "checked": "2026-12-15",
+  "id": 3817729379,
+  "kind": "album",
+  "url": "https://dnba.bandcamp.com/album/energy-napes-remix-1"
+ },
+ "dg:38722467": {
+  "checked": "2026-12-15",
+  "id": 3334934056,
+  "kind": "album",
+  "url": "https://overview.bandcamp.com/album/latte-somniphobia-the-hypnotic-eye"
+ },
+ "dg:38722995": {
+  "checked": "2026-12-15"
+ },
+ "dg:38724510": {
+  "checked": "2026-12-15",
+  "id": 2577160355,
+  "kind": "album",
+  "url": "https://fear-e.bandcamp.com/album/jelly-splinters"
  },
  "dg:38724744": {
   "checked": "2026-12-13"
@@ -44,11 +842,119 @@
  "dg:38724906": {
   "checked": "2026-12-13"
  },
+ "dg:38725947": {
+  "checked": "2026-12-15",
+  "id": 3400273234,
+  "kind": "album",
+  "url": "https://nullsubject.bandcamp.com/album/the-despair-rapture"
+ },
+ "dg:38726157": {
+  "checked": "2026-12-15"
+ },
+ "dg:38726316": {
+  "checked": "2026-12-15",
+  "id": 4018476735,
+  "kind": "track",
+  "url": "https://aboveandbeyond.bandcamp.com/track/nights-like-this"
+ },
+ "dg:38726694": {
+  "checked": "2026-12-15",
+  "id": 2079554088,
+  "kind": "album",
+  "url": "https://gregfoat.bandcamp.com/album/everyone"
+ },
+ "dg:38727063": {
+  "checked": "2026-12-15",
+  "id": 238333301,
+  "kind": "album",
+  "url": "https://madprofessor2.bandcamp.com/album/cuts-dubs-volume-one"
+ },
+ "dg:38727903": {
+  "checked": "2026-12-15",
+  "id": 81127731,
+  "kind": "album",
+  "url": "https://cryscole.bandcamp.com/album/testing-the-waters"
+ },
+ "dg:38728227": {
+  "checked": "2026-12-15"
+ },
+ "dg:38728320": {
+  "checked": "2026-12-15",
+  "id": 3611306733,
+  "kind": "album",
+  "url": "https://microfunk.bandcamp.com/album/no-sunrise"
+ },
+ "dg:38728338": {
+  "checked": "2026-12-15"
+ },
+ "dg:38728386": {
+  "checked": "2026-12-15"
+ },
+ "dg:38728425": {
+  "checked": "2026-12-15",
+  "id": 989915464,
+  "kind": "album",
+  "url": "https://dispatchrecordings.bandcamp.com/album/blueprint-ep1"
+ },
+ "dg:38728440": {
+  "checked": "2026-12-15",
+  "id": 364483015,
+  "kind": "album",
+  "url": "https://fordellresearchunit.bandcamp.com/album/works-in-piano"
+ },
+ "dg:38728485": {
+  "checked": "2026-12-15",
+  "id": 80526942,
+  "kind": "album",
+  "url": "https://errolshotwax.bandcamp.com/album/chateau-de-lait"
+ },
+ "dg:38728740": {
+  "checked": "2026-12-15"
+ },
+ "dg:38728857": {
+  "checked": "2026-12-15",
+  "id": 1798594224,
+  "kind": "album",
+  "url": "https://dispatchrecordings.bandcamp.com/album/styx-fracture"
+ },
+ "dg:38729103": {
+  "checked": "2026-12-15",
+  "id": 441421871,
+  "kind": "album",
+  "url": "https://franckroger.bandcamp.com/album/vibrayshun-ep"
+ },
+ "dg:38729403": {
+  "checked": "2026-12-15",
+  "id": 1470947181,
+  "kind": "album",
+  "url": "https://basht.bandcamp.com/album/poor-advice"
+ },
+ "dg:38729646": {
+  "checked": "2026-12-15",
+  "id": 841594368,
+  "kind": "track",
+  "url": "https://smithsonianfolkways.bandcamp.com/track/spooky-drums-1"
+ },
  "dg:38730012": {
   "checked": "2026-12-13",
   "id": 1524188113,
   "kind": "album",
   "url": "https://fontainesdc.bandcamp.com/album/dopamine-chamber"
+ },
+ "dg:38730438": {
+  "checked": "2026-12-15"
+ },
+ "dg:38730582": {
+  "checked": "2026-12-15"
+ },
+ "dg:38730618": {
+  "checked": "2026-12-15"
+ },
+ "dg:38730900": {
+  "checked": "2026-12-15"
+ },
+ "dg:38731389": {
+  "checked": "2026-12-15"
  },
  "dg:38732190": {
   "checked": "2026-12-13",
@@ -56,14 +962,98 @@
   "kind": "album",
   "url": "https://dannylharle.bandcamp.com/album/starlight-skrillex-ring-noord-remix"
  },
+ "dg:38732250": {
+  "checked": "2026-12-15"
+ },
+ "dg:38734377": {
+  "checked": "2026-12-15"
+ },
+ "dg:38734668": {
+  "checked": "2026-12-15"
+ },
+ "dg:38734794": {
+  "checked": "2026-12-15"
+ },
+ "dg:38734917": {
+  "checked": "2026-12-15"
+ },
+ "dg:38734932": {
+  "checked": "2026-12-15",
+  "id": 4153893152,
+  "kind": "album",
+  "url": "https://yorkshiremodularsociety.bandcamp.com/album/yms-0377-2"
+ },
+ "dg:38735202": {
+  "checked": "2026-12-15",
+  "id": 3735423805,
+  "kind": "album",
+  "url": "https://flobama.bandcamp.com/album/soundboys-return"
+ },
+ "dg:38735259": {
+  "checked": "2026-12-15"
+ },
+ "dg:38735613": {
+  "checked": "2026-12-15",
+  "id": 1397029022,
+  "kind": "album",
+  "url": "https://nailnail.bandcamp.com/album/ep-30"
+ },
+ "dg:38736144": {
+  "checked": "2026-12-15",
+  "id": 3651507783,
+  "kind": "album",
+  "url": "https://fabiofc.bandcamp.com/album/rb-clleb"
+ },
+ "dg:38736576": {
+  "checked": "2026-12-15",
+  "id": 4013160074,
+  "kind": "track",
+  "url": "https://slowfictionnyc.bandcamp.com/track/dollhouse"
+ },
+ "dg:38736687": {
+  "checked": "2026-12-15"
+ },
+ "dg:38736846": {
+  "checked": "2026-12-15",
+  "id": 3435379288,
+  "kind": "album",
+  "url": "https://travoband.bandcamp.com/album/wasteland"
+ },
  "dg:38736939": {
   "checked": "2026-12-15"
+ },
+ "dg:38737059": {
+  "checked": "2026-12-15"
+ },
+ "dg:38737806": {
+  "checked": "2026-12-15",
+  "id": 798424913,
+  "kind": "album",
+  "url": "https://beguilingjunior.bandcamp.com/album/first-cut"
+ },
+ "dg:38738082": {
+  "checked": "2026-12-15"
+ },
+ "dg:38738841": {
+  "checked": "2026-12-15",
+  "id": 1798649873,
+  "kind": "track",
+  "url": "https://twotonnemachete.bandcamp.com/track/hold-up-my-crown"
  },
  "dg:38738907": {
   "checked": "2026-12-15",
   "id": 423969963,
   "kind": "track",
   "url": "https://chewingglasscollective.bandcamp.com/track/ode-to-terra"
+ },
+ "dg:38739045": {
+  "checked": "2026-12-15"
+ },
+ "dg:38739345": {
+  "checked": "2026-12-15"
+ },
+ "dg:38740290": {
+  "checked": "2026-12-15"
  },
  "dg:38740353": {
   "checked": "2026-12-13",
@@ -77,11 +1067,35 @@
   "kind": "album",
   "url": "https://aboveandbeyond.bandcamp.com/album/group-therapy"
  },
+ "dg:38740899": {
+  "checked": "2026-12-15",
+  "id": 663459566,
+  "kind": "album",
+  "url": "https://zero-cost.bandcamp.com/album/will-and-testament"
+ },
  "dg:38741148": {
   "checked": "2026-12-15",
   "id": 3199829833,
   "kind": "album",
   "url": "https://underlyingform.bandcamp.com/album/lazarus-ep"
+ },
+ "dg:38741406": {
+  "checked": "2026-12-15",
+  "id": 3795952016,
+  "kind": "album",
+  "url": "https://libraryoftheoccult.bandcamp.com/album/fortune-teller"
+ },
+ "dg:38741787": {
+  "checked": "2026-12-15",
+  "id": 2593037799,
+  "kind": "track",
+  "url": "https://djochoa.bandcamp.com/track/hungover-screwed-version"
+ },
+ "dg:38742246": {
+  "checked": "2026-12-15",
+  "id": 4236031692,
+  "kind": "album",
+  "url": "https://growyourownrecords.bandcamp.com/album/anarcho-punks-on-acid-vol-1"
  },
  "dg:38742750": {
   "checked": "2026-12-15"
@@ -89,17 +1103,56 @@
  "dg:38743707": {
   "checked": "2026-12-15"
  },
+ "dg:38743908": {
+  "checked": "2026-12-15"
+ },
+ "dg:38744148": {
+  "checked": "2026-12-15",
+  "id": 1457261585,
+  "kind": "track",
+  "url": "https://thebooradleys.bandcamp.com/track/king-budgie-2"
+ },
  "dg:38744334": {
+  "checked": "2026-12-15"
+ },
+ "dg:38744571": {
+  "checked": "2026-12-15",
+  "id": 1379212414,
+  "kind": "album",
+  "url": "https://featurecast.bandcamp.com/album/around-the-block-ep"
+ },
+ "dg:38745114": {
+  "checked": "2026-12-15"
+ },
+ "dg:38745117": {
   "checked": "2026-12-15"
  },
  "dg:38745174": {
   "checked": "2026-12-15"
  },
+ "dg:38745279": {
+  "checked": "2026-12-15",
+  "id": 1893077940,
+  "kind": "track",
+  "url": "https://omarlyefook.bandcamp.com/track/brighter-the-days"
+ },
  "dg:38745324": {
+  "checked": "2026-12-15"
+ },
+ "dg:38745849": {
   "checked": "2026-12-15"
  },
  "dg:38745906": {
   "checked": "2026-12-15"
+ },
+ "dg:38745921": {
+  "checked": "2026-12-15"
+ },
+ "dg:38747088": {
+  "checked": "2026-12-15",
+  "id": 2096853450,
+  "kind": "album",
+  "url": "https://anitajoyce.bandcamp.com/album/i-see-you-sunshine-leaves"
  },
  "dg:38747127": {
   "checked": "2026-12-15"
@@ -110,11 +1163,23 @@
   "kind": "album",
   "url": "https://thesociallover.bandcamp.com/album/vertical-vignettes"
  },
+ "dg:38747844": {
+  "checked": "2026-12-15"
+ },
  "dg:38747877": {
   "checked": "2026-12-15",
   "id": 2396095170,
   "kind": "album",
   "url": "https://bedrockrecords.bandcamp.com/album/space-walk-sigani-meomchun-remixes"
+ },
+ "dg:38748429": {
+  "checked": "2026-12-15"
+ },
+ "dg:38749290": {
+  "checked": "2026-12-15"
+ },
+ "dg:38749989": {
+  "checked": "2026-12-15"
  },
  "dg:38750031": {
   "checked": "2026-12-15",
@@ -122,8 +1187,62 @@
   "kind": "album",
   "url": "https://banahaffarreleases.bandcamp.com/album/ancient-future"
  },
+ "dg:38750973": {
+  "checked": "2026-12-15",
+  "id": 2225972434,
+  "kind": "album",
+  "url": "https://freddyforbidden.bandcamp.com/album/breach"
+ },
+ "dg:38751705": {
+  "checked": "2026-12-15",
+  "id": 106729512,
+  "kind": "album",
+  "url": "https://goodhealthgoodwealth.bandcamp.com/album/the-disco-never-ends"
+ },
+ "dg:38751777": {
+  "checked": "2026-12-15"
+ },
  "dg:38752605": {
   "checked": "2026-12-15"
+ },
+ "dg:38753139": {
+  "checked": "2026-12-15"
+ },
+ "dg:38753307": {
+  "checked": "2026-12-15",
+  "id": 1844611979,
+  "kind": "album",
+  "url": "https://carrionclub.bandcamp.com/album/case-of-torches"
+ },
+ "dg:38754483": {
+  "checked": "2026-12-15"
+ },
+ "dg:38754618": {
+  "checked": "2026-12-15",
+  "id": 1216407912,
+  "kind": "track",
+  "url": "https://stem-cell-messiah.bandcamp.com/track/feed-the-machine"
+ },
+ "dg:38754975": {
+  "checked": "2026-12-15"
+ },
+ "dg:38755299": {
+  "checked": "2026-12-15",
+  "id": 3571006478,
+  "kind": "album",
+  "url": "https://boogiebackrecords.bandcamp.com/album/never-too-late-2"
+ },
+ "dg:38755419": {
+  "checked": "2026-12-15",
+  "id": 3214539610,
+  "kind": "track",
+  "url": "https://bricolageglasgow.bandcamp.com/track/a-gift-of-time"
+ },
+ "dg:38755749": {
+  "checked": "2026-12-15",
+  "id": 2752627260,
+  "kind": "album",
+  "url": "https://powtes.bandcamp.com/album/destroying-a-living"
  },
  "dg:38756007": {
   "checked": "2026-12-15",
@@ -131,11 +1250,35 @@
   "kind": "album",
   "url": "https://atlanticjaxx.bandcamp.com/album/do-your-thing-samba-magic-reboot-remixes"
  },
+ "dg:38756193": {
+  "checked": "2026-12-15"
+ },
+ "dg:38756610": {
+  "checked": "2026-12-15",
+  "id": 323786004,
+  "kind": "album",
+  "url": "https://squire.bandcamp.com/album/smash"
+ },
  "dg:38756823": {
   "checked": "2026-12-15",
   "id": 2560718965,
   "kind": "track",
   "url": "https://emotional-especial.bandcamp.com/track/sound-system"
+ },
+ "dg:38757090": {
+  "checked": "2026-12-15"
+ },
+ "dg:38757117": {
+  "checked": "2026-12-15"
+ },
+ "dg:38758041": {
+  "checked": "2026-12-15",
+  "id": 1422136640,
+  "kind": "track",
+  "url": "https://bloodredshoes.bandcamp.com/track/dead-air"
+ },
+ "dg:38758383": {
+  "checked": "2026-12-15"
  },
  "dg:38758632": {
   "checked": "2026-12-15",
@@ -149,8 +1292,20 @@
   "kind": "album",
   "url": "https://overmono.bandcamp.com/album/pure-devotion"
  },
+ "dg:38759016": {
+  "checked": "2026-12-15"
+ },
  "dg:38759283": {
   "checked": "2026-12-15"
+ },
+ "dg:38759913": {
+  "checked": "2026-12-15"
+ },
+ "dg:38760216": {
+  "checked": "2026-12-15",
+  "id": 1194506389,
+  "kind": "album",
+  "url": "https://domandroland.bandcamp.com/album/dom-friends-edition-one"
  },
  "dg:38760810": {
   "checked": "2026-12-15"
@@ -161,7 +1316,55 @@
   "kind": "album",
   "url": "https://hannahhollandmusic.bandcamp.com/album/paris-acid-ball"
  },
+ "dg:38761038": {
+  "checked": "2026-12-15",
+  "id": 81875554,
+  "kind": "album",
+  "url": "https://maxwelltheband.bandcamp.com/album/mwtb"
+ },
  "dg:38761236": {
+  "checked": "2026-12-15"
+ },
+ "dg:38761365": {
+  "checked": "2026-12-15",
+  "id": 2385061134,
+  "kind": "album",
+  "url": "https://sine-music.bandcamp.com/album/dreamscapes-ii"
+ },
+ "dg:38761398": {
+  "checked": "2026-12-15",
+  "id": 1770557720,
+  "kind": "album",
+  "url": "https://grandmashouseband.bandcamp.com/album/baby-youre-a-winner"
+ },
+ "dg:38761485": {
+  "checked": "2026-12-15"
+ },
+ "dg:38761503": {
+  "checked": "2026-12-15",
+  "id": 292692263,
+  "kind": "album",
+  "url": "https://a-tota-so.bandcamp.com/album/i-told-you-so"
+ },
+ "dg:38761767": {
+  "checked": "2026-12-15",
+  "id": 2730800150,
+  "kind": "album",
+  "url": "https://wormholeworld.bandcamp.com/album/divine"
+ },
+ "dg:38761899": {
+  "checked": "2026-12-15"
+ },
+ "dg:38761971": {
+  "checked": "2026-12-15",
+  "id": 2036698064,
+  "kind": "album",
+  "url": "https://sumerianrecords.bandcamp.com/album/axis-mundi"
+ },
+ "dg:38762517": {
+  "checked": "2026-12-15"
+ },
+ "dg:38762571": {
   "checked": "2026-12-15"
  },
  "dg:38764569": {
@@ -188,13 +1391,61 @@
   "kind": "track",
   "url": "https://artfunkrecords.bandcamp.com/track/all-mine"
  },
+ "dg:38764833": {
+  "checked": "2026-12-15"
+ },
+ "dg:38765154": {
+  "checked": "2026-12-15"
+ },
  "dg:38765163": {
   "checked": "2026-12-15",
   "id": 1693384780,
   "kind": "track",
   "url": "https://artfunkrecords.bandcamp.com/track/holding-on-original-mix"
  },
+ "dg:38765631": {
+  "checked": "2026-12-15",
+  "id": 1975258353,
+  "kind": "album",
+  "url": "https://xqui.bandcamp.com/album/moments"
+ },
+ "dg:38765793": {
+  "checked": "2026-12-15",
+  "id": 2219666036,
+  "kind": "album",
+  "url": "https://pleasedaspunch.bandcamp.com/album/papv004-saison-fresco-edits-mainline-discoplex-massimo-lippoli"
+ },
  "dg:38766123": {
+  "checked": "2026-12-15"
+ },
+ "dg:38766168": {
+  "checked": "2026-12-15",
+  "id": 1068743861,
+  "kind": "album",
+  "url": "https://swansither.bandcamp.com/album/swansither-lstsf"
+ },
+ "dg:38766219": {
+  "checked": "2026-12-15"
+ },
+ "dg:38766231": {
+  "checked": "2026-12-15"
+ },
+ "dg:38766396": {
+  "checked": "2026-12-15"
+ },
+ "dg:38766444": {
+  "checked": "2026-12-15",
+  "id": 570891701,
+  "kind": "track",
+  "url": "https://rixson.bandcamp.com/track/oxygen-original-mix-2"
+ },
+ "dg:38766513": {
+  "checked": "2026-12-15",
+  "id": 1787586375,
+  "kind": "album",
+  "url": "https://arfoudbrotherssisters.bandcamp.com/album/desert-jazz"
+ },
+ "dg:38766843": {
   "checked": "2026-12-15"
  },
  "dg:38767077": {
@@ -203,13 +1454,31 @@
   "kind": "track",
   "url": "https://seasicksteve.bandcamp.com/track/the-last-season-of-america"
  },
+ "dg:38767305": {
+  "checked": "2026-12-15"
+ },
+ "dg:38767620": {
+  "checked": "2026-12-15",
+  "id": 2287598949,
+  "kind": "album",
+  "url": "https://thegrimejournalist.bandcamp.com/album/who-invented-grime-album"
+ },
  "dg:38768175": {
   "checked": "2026-12-15",
   "id": 2383236955,
   "kind": "album",
   "url": "https://iangardiner.bandcamp.com/album/john-white-symphonies-3456"
  },
+ "dg:38768223": {
+  "checked": "2026-12-15"
+ },
+ "dg:38768427": {
+  "checked": "2026-12-15"
+ },
  "dg:38768577": {
+  "checked": "2026-12-15"
+ },
+ "dg:38768586": {
   "checked": "2026-12-15"
  },
  "dg:38768610": {
@@ -221,10 +1490,43 @@
  "dg:38768955": {
   "checked": "2026-12-15"
  },
+ "dg:38769054": {
+  "checked": "2026-12-15"
+ },
+ "dg:38769474": {
+  "checked": "2026-12-15"
+ },
+ "dg:38769558": {
+  "checked": "2026-12-15"
+ },
  "dg:38770395": {
   "checked": "2026-12-15"
  },
+ "dg:38770398": {
+  "checked": "2026-12-15",
+  "id": 2501737916,
+  "kind": "album",
+  "url": "https://sensiblewar.bandcamp.com/album/frend"
+ },
+ "dg:38770749": {
+  "checked": "2026-12-15"
+ },
+ "dg:38770794": {
+  "checked": "2026-12-15"
+ },
+ "dg:38770818": {
+  "checked": "2026-12-15"
+ },
+ "dg:38770839": {
+  "checked": "2026-12-15"
+ },
  "dg:38771670": {
+  "checked": "2026-12-15"
+ },
+ "dg:38771892": {
+  "checked": "2026-12-15"
+ },
+ "dg:38772438": {
   "checked": "2026-12-15"
  },
  "dg:38773911": {
@@ -248,11 +1550,29 @@
   "kind": "track",
   "url": "https://handstitched.bandcamp.com/track/signals-in-the-static"
  },
+ "dg:38775600": {
+  "checked": "2026-12-15"
+ },
  "dg:38775744": {
   "checked": "2026-12-15",
   "id": 867289794,
   "kind": "album",
   "url": "https://nailnail.bandcamp.com/album/blim-bun-trax"
+ },
+ "dg:38775897": {
+  "checked": "2026-12-15"
+ },
+ "dg:38775978": {
+  "checked": "2026-12-15",
+  "id": 2692604932,
+  "kind": "album",
+  "url": "https://thebardicdepths.bandcamp.com/album/some-things-are-worth-remembering"
+ },
+ "dg:38775987": {
+  "checked": "2026-12-15"
+ },
+ "dg:38776110": {
+  "checked": "2026-12-15"
  },
  "dg:38776164": {
   "checked": "2026-12-15",
@@ -265,6 +1585,9 @@
   "id": 540716694,
   "kind": "track",
   "url": "https://beforebedrecords.bandcamp.com/track/mummers-farce"
+ },
+ "dg:38776257": {
+  "checked": "2026-12-15"
  },
  "dg:38776266": {
   "checked": "2026-12-15",
@@ -284,11 +1607,71 @@
   "kind": "track",
   "url": "https://drumsofjay.bandcamp.com/track/east-row-dub"
  },
+ "dg:38777520": {
+  "checked": "2026-12-15",
+  "id": 2204908140,
+  "kind": "album",
+  "url": "https://vampirerecords.bandcamp.com/album/concepts-lp"
+ },
+ "dg:38777589": {
+  "checked": "2026-12-15",
+  "id": 2674807191,
+  "kind": "album",
+  "url": "https://thedanphes.bandcamp.com/album/spring-summer-e-p"
+ },
+ "dg:38777688": {
+  "checked": "2026-12-15",
+  "id": 187952596,
+  "kind": "album",
+  "url": "https://semihomelessguy.bandcamp.com/album/flavour-energy"
+ },
+ "dg:38778165": {
+  "checked": "2026-12-15",
+  "id": 2277683455,
+  "kind": "album",
+  "url": "https://katherinepriddy.bandcamp.com/album/these-frightening-machines"
+ },
+ "dg:38778408": {
+  "checked": "2026-12-15",
+  "id": 1714753185,
+  "kind": "album",
+  "url": "https://twoshell.bandcamp.com/album/infinite-now-1"
+ },
+ "dg:38778426": {
+  "checked": "2026-12-15"
+ },
+ "dg:38778435": {
+  "checked": "2026-12-15",
+  "id": 1942029364,
+  "kind": "album",
+  "url": "https://empty6pack.bandcamp.com/album/horsey-gap"
+ },
+ "dg:38778807": {
+  "checked": "2026-12-15"
+ },
+ "dg:38779254": {
+  "checked": "2026-12-15",
+  "id": 3524402712,
+  "kind": "album",
+  "url": "https://wastedcathedral.bandcamp.com/album/dolce"
+ },
  "dg:38779377": {
   "checked": "2026-12-15",
   "id": 4196868737,
   "kind": "track",
   "url": "https://fatdogfatdogfatdog.bandcamp.com/track/cancel-me-i-m-tired"
+ },
+ "dg:38779518": {
+  "checked": "2026-12-15"
+ },
+ "dg:38779605": {
+  "checked": "2026-12-15"
+ },
+ "dg:38780517": {
+  "checked": "2026-12-15",
+  "id": 900154181,
+  "kind": "album",
+  "url": "https://scopeotaku.bandcamp.com/album/reality-error"
  },
  "dg:38780523": {
   "checked": "2026-12-15",
@@ -296,14 +1679,56 @@
   "kind": "album",
   "url": "https://bhajanbhoy.bandcamp.com/album/electrisol"
  },
+ "dg:38781363": {
+  "checked": "2026-12-15"
+ },
  "dg:38781384": {
   "checked": "2026-12-15"
+ },
+ "dg:38781837": {
+  "checked": "2026-12-15"
+ },
+ "dg:38782587": {
+  "checked": "2026-12-15",
+  "id": 218612344,
+  "kind": "album",
+  "url": "https://fileexplorer.bandcamp.com/album/combination-style"
+ },
+ "dg:38782641": {
+  "checked": "2026-12-15"
+ },
+ "dg:38783028": {
+  "checked": "2026-12-15"
+ },
+ "dg:38783037": {
+  "checked": "2026-12-15"
+ },
+ "dg:38783415": {
+  "checked": "2026-12-15"
+ },
+ "dg:38784003": {
+  "checked": "2026-12-15",
+  "id": 3181547988,
+  "kind": "track",
+  "url": "https://amonacid.bandcamp.com/track/ikaros"
  },
  "dg:38784198": {
   "checked": "2026-12-15",
   "id": 2461999476,
   "kind": "album",
   "url": "https://exitchamber.bandcamp.com/album/dark-harvest"
+ },
+ "dg:38784306": {
+  "checked": "2026-12-15",
+  "id": 2949227508,
+  "kind": "album",
+  "url": "https://polypores.bandcamp.com/album/live-at-harmonicon"
+ },
+ "dg:38784357": {
+  "checked": "2026-12-15",
+  "id": 311565613,
+  "kind": "album",
+  "url": "https://teenage-fanclub.bandcamp.com/album/do-not-dare-to-dream"
  },
  "dg:38784834": {
   "checked": "2026-12-15"
@@ -317,11 +1742,44 @@
  "dg:38785113": {
   "checked": "2026-12-13"
  },
+ "dg:38785320": {
+  "checked": "2026-12-15"
+ },
+ "dg:38785482": {
+  "checked": "2026-12-15"
+ },
+ "dg:38785767": {
+  "checked": "2026-12-15",
+  "id": 2486748271,
+  "kind": "album",
+  "url": "https://destructionoforion.bandcamp.com/album/states-of-horror"
+ },
+ "dg:38785917": {
+  "checked": "2026-12-15",
+  "id": 2011005577,
+  "kind": "track",
+  "url": "https://splinkband.bandcamp.com/track/taklamakan"
+ },
+ "dg:38786187": {
+  "checked": "2026-12-15"
+ },
  "dg:38786205": {
   "checked": "2026-12-15",
   "id": 746864324,
   "kind": "album",
   "url": "https://adamfreeland.bandcamp.com/album/twister-ep"
+ },
+ "dg:38786232": {
+  "checked": "2026-12-15"
+ },
+ "dg:38786622": {
+  "checked": "2026-12-15"
+ },
+ "dg:38786643": {
+  "checked": "2026-12-15",
+  "id": 3389925350,
+  "kind": "album",
+  "url": "https://hottwerk.bandcamp.com/album/this-is-electronic-vol-3"
  },
  "dg:38787192": {
   "checked": "2026-12-15",
@@ -329,11 +1787,74 @@
   "kind": "album",
   "url": "https://paragonproductions.bandcamp.com/album/raw-unpasteurised-lp"
  },
+ "dg:38787270": {
+  "checked": "2026-12-15",
+  "id": 2129031883,
+  "kind": "album",
+  "url": "https://waydynamic.bandcamp.com/album/massive-shoe"
+ },
+ "dg:38787486": {
+  "checked": "2026-12-15"
+ },
+ "dg:38787618": {
+  "checked": "2026-12-15"
+ },
+ "dg:38788518": {
+  "checked": "2026-12-15"
+ },
+ "dg:38788815": {
+  "checked": "2026-12-15"
+ },
  "dg:38789004": {
   "checked": "2026-12-15"
  },
+ "dg:38789046": {
+  "checked": "2026-12-15"
+ },
+ "dg:38790540": {
+  "checked": "2026-12-15",
+  "id": 3574310936,
+  "kind": "album",
+  "url": "https://metronrecords.bandcamp.com/album/aging"
+ },
+ "dg:38791074": {
+  "checked": "2026-12-15",
+  "id": 2659479006,
+  "kind": "album",
+  "url": "https://heldbytrees.bandcamp.com/album/the-call-of-home"
+ },
  "dg:38791419": {
   "checked": "2026-12-15"
+ },
+ "dg:38791479": {
+  "checked": "2026-12-15",
+  "id": 2532430372,
+  "kind": "album",
+  "url": "https://tackle-audio.bandcamp.com/album/abstract-grooves-vol-1"
+ },
+ "dg:38791662": {
+  "checked": "2026-12-15",
+  "id": 1972579862,
+  "kind": "track",
+  "url": "https://brickcityink.bandcamp.com/track/respect-is-mandatory"
+ },
+ "dg:38791836": {
+  "checked": "2026-12-15"
+ },
+ "dg:38792139": {
+  "checked": "2026-12-15"
+ },
+ "dg:38792223": {
+  "checked": "2026-12-15",
+  "id": 3722107820,
+  "kind": "album",
+  "url": "https://two-piers.bandcamp.com/album/cosmic-cowgirls-female-outlaws-1951-1979"
+ },
+ "dg:38792502": {
+  "checked": "2026-12-15",
+  "id": 2901539636,
+  "kind": "album",
+  "url": "https://panamsterdam.bandcamp.com/album/panarama"
  },
  "dg:38792772": {
   "checked": "2026-12-15",
@@ -347,11 +1868,23 @@
   "kind": "album",
   "url": "https://discreetarchive.bandcamp.com/album/itself-between-of-saying-farewell"
  },
+ "dg:38793027": {
+  "checked": "2026-12-15",
+  "id": 3971494165,
+  "kind": "album",
+  "url": "https://discreetarchive.bandcamp.com/album/figures"
+ },
  "dg:38793078": {
   "checked": "2026-12-15",
   "id": 1240450597,
   "kind": "album",
   "url": "https://discreetarchive.bandcamp.com/album/memorial-2"
+ },
+ "dg:38793099": {
+  "checked": "2026-12-15",
+  "id": 3452372747,
+  "kind": "album",
+  "url": "https://michaelcassette.bandcamp.com/album/when-youre-in-love-ep"
  },
  "dg:38793162": {
   "checked": "2026-12-15",
@@ -371,6 +1904,21 @@
   "kind": "track",
   "url": "https://angelito17.bandcamp.com/track/lordship-talk-2"
  },
+ "dg:38793825": {
+  "checked": "2026-12-15"
+ },
+ "dg:38793912": {
+  "checked": "2026-12-15",
+  "id": 916698359,
+  "kind": "album",
+  "url": "https://mcrd101.bandcamp.com/album/two"
+ },
+ "dg:38793999": {
+  "checked": "2026-12-15",
+  "id": 1351499,
+  "kind": "track",
+  "url": "https://yaaaaang.bandcamp.com/track/leech-2"
+ },
  "dg:38794110": {
   "checked": "2026-12-15",
   "id": 2035112338,
@@ -383,11 +1931,35 @@
   "kind": "album",
   "url": "https://daviddakno.bandcamp.com/album/best-of-2026"
  },
+ "dg:38794575": {
+  "checked": "2026-12-15",
+  "id": 1968713856,
+  "kind": "album",
+  "url": "https://withteeth.bandcamp.com/album/spiralling"
+ },
  "dg:38794785": {
   "checked": "2026-12-15",
   "id": 1586065738,
   "kind": "track",
   "url": "https://grafix.bandcamp.com/track/blur-2"
+ },
+ "dg:38794962": {
+  "checked": "2026-12-15"
+ },
+ "dg:38795208": {
+  "checked": "2026-12-15"
+ },
+ "dg:38795235": {
+  "checked": "2026-12-15"
+ },
+ "dg:38795472": {
+  "checked": "2026-12-15",
+  "id": 4102272924,
+  "kind": "album",
+  "url": "https://babehoven.bandcamp.com/album/i-see-them-i-see-me"
+ },
+ "dg:38795733": {
+  "checked": "2026-12-15"
  },
  "dg:38795958": {
   "checked": "2026-12-13"
@@ -401,11 +1973,26 @@
  "dg:38796177": {
   "checked": "2026-12-15"
  },
+ "dg:38796195": {
+  "checked": "2026-12-15"
+ },
  "dg:38796462": {
   "checked": "2026-12-15",
   "id": 3466997965,
   "kind": "track",
   "url": "https://aboveandbeyond.bandcamp.com/track/quicksand-dont-go-ben-nicky-remix"
+ },
+ "dg:38796645": {
+  "checked": "2026-12-15",
+  "id": 297618919,
+  "kind": "album",
+  "url": "https://murex.bandcamp.com/album/inventio"
+ },
+ "dg:38796786": {
+  "checked": "2026-12-15",
+  "id": 1096204666,
+  "kind": "album",
+  "url": "https://fennelily.bandcamp.com/album/win-win"
  },
  "dg:38796816": {
   "checked": "2026-12-15",
@@ -421,6 +2008,12 @@
  },
  "dg:38796879": {
   "checked": "2026-12-15"
+ },
+ "dg:38797119": {
+  "checked": "2026-12-15",
+  "id": 619433886,
+  "kind": "album",
+  "url": "https://bonkersrave.bandcamp.com/album/dance-you-got-the-chance"
  },
  "dg:38797242": {
   "checked": "2026-12-13"
@@ -446,11 +2039,26 @@
  "dg:38799786": {
   "checked": "2026-12-15"
  },
+ "dg:38799987": {
+  "checked": "2026-12-15",
+  "id": 778648162,
+  "kind": "album",
+  "url": "https://bosskeloid.bandcamp.com/album/float-aperture"
+ },
+ "dg:38800098": {
+  "checked": "2026-12-15"
+ },
  "dg:38800182": {
   "checked": "2026-12-15",
   "id": 3396710991,
   "kind": "album",
   "url": "https://nailnail.bandcamp.com/album/mix-on-tax-e-p"
+ },
+ "dg:38800863": {
+  "checked": "2026-12-15",
+  "id": 72507029,
+  "kind": "album",
+  "url": "https://yorkshiremodularsociety.bandcamp.com/album/yms-0378"
  },
  "dg:38801187": {
   "checked": "2026-12-15"
@@ -461,10 +2069,49 @@
   "kind": "track",
   "url": "https://elevaterecordsuk.bandcamp.com/track/me-you"
  },
+ "dg:38801898": {
+  "checked": "2026-12-15",
+  "id": 2455878433,
+  "kind": "album",
+  "url": "https://lowertown.bandcamp.com/album/ugly-duckling-union"
+ },
+ "dg:38801940": {
+  "checked": "2026-12-15",
+  "id": 3846833501,
+  "kind": "album",
+  "url": "https://jamesacaster.bandcamp.com/album/stand-in-the-star-a-verse-and-a-chorus"
+ },
+ "dg:38801946": {
+  "checked": "2026-12-15",
+  "id": 2628140144,
+  "kind": "track",
+  "url": "https://rosscouch.bandcamp.com/track/getting-over-you"
+ },
+ "dg:38801985": {
+  "checked": "2026-12-15",
+  "id": 3090818063,
+  "kind": "track",
+  "url": "https://rosscouch.bandcamp.com/track/losing-yourself"
+ },
+ "dg:38802009": {
+  "checked": "2026-12-15",
+  "id": 467186119,
+  "kind": "track",
+  "url": "https://rosscouch.bandcamp.com/track/always-you"
+ },
+ "dg:38802087": {
+  "checked": "2026-12-15",
+  "id": 2798173086,
+  "kind": "track",
+  "url": "https://rosscouch.bandcamp.com/track/shelter-from-the-storm"
+ },
  "dg:38802345": {
   "checked": "2026-12-15"
  },
  "dg:38802378": {
+  "checked": "2026-12-15"
+ },
+ "dg:38802384": {
   "checked": "2026-12-15"
  },
  "dg:38802438": {

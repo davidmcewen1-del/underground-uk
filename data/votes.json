@@ -69,6 +69,20 @@
   ],
   "vote": -1
  },
+ "bc:1068553623": {
+  "at": "2026-12-15T11:12:30.979Z",
+  "label": "Maryos Syawish",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "experimental",
+   "ambient",
+   "downtempo",
+   "folk",
+   "middle eastern"
+  ],
+  "vote": -1
+ },
  "bc:1072519319": {
   "at": "2026-12-13T16:04:49.534Z",
   "label": "The Flying Hats",
@@ -128,6 +142,15 @@
   "label": "Strut",
   "section": "on the radio",
   "tags": [],
+  "vote": -1
+ },
+ "bc:111260296": {
+  "at": "2026-12-15T11:12:25.626Z",
+  "label": "Fantastic Man",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
   "vote": -1
  },
  "bc:111829762": {
@@ -471,6 +494,18 @@
   ],
   "vote": -1
  },
+ "bc:1448257145": {
+  "at": "2026-12-15T11:11:09.717Z",
+  "label": "Graham Coxon",
+  "section": "on the radio",
+  "tags": [
+   "rock",
+   "alternative",
+   "folk",
+   "indie rock"
+  ],
+  "vote": -1
+ },
  "bc:1463356125": {
   "at": "2026-12-13T15:46:50.088Z",
   "label": "Dansu Discs",
@@ -517,6 +552,16 @@
    "poetry and music"
   ],
   "vote": 1
+ },
+ "bc:149254450": {
+  "at": "2026-12-15T11:12:01.813Z",
+  "label": "Jorg Kuning",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "techno electro house dance"
+  ],
+  "vote": -1
  },
  "bc:1531082308": {
   "at": "2026-12-13T15:23:12.580Z",
@@ -980,6 +1025,15 @@
    "experimental",
    "pop",
    "underground"
+  ],
+  "vote": -1
+ },
+ "bc:1967948089": {
+  "at": "2026-12-15T11:11:57.111Z",
+  "label": "Sam Goku",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
   ],
   "vote": -1
  },
@@ -1726,6 +1780,22 @@
   ],
   "vote": -1
  },
+ "bc:2491970012": {
+  "at": "2026-12-15T11:11:45.966Z",
+  "label": "Common Ground International",
+  "section": "on the radio",
+  "tags": [
+   "reggae",
+   "conscious",
+   "dancehall",
+   "digital reggae",
+   "dub",
+   "reggae",
+   "roots",
+   "rub a dub"
+  ],
+  "vote": 1
+ },
  "bc:2493572942": {
   "at": "2026-12-13T15:48:11.238Z",
   "label": "utility pole",
@@ -2298,6 +2368,20 @@
    "uptempo hardcore"
   ],
   "vote": -1
+ },
+ "bc:2961673503": {
+  "at": "2026-12-15T11:12:39.873Z",
+  "label": "Stones Taro",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "jungle",
+   "techno",
+   "uk garage",
+   "breakbeats"
+  ],
+  "vote": 1
  },
  "bc:2993514497": {
   "at": "2026-12-13T15:43:33.251Z",
@@ -3136,6 +3220,20 @@
    "electronic",
    "uk garage",
    "speed garage"
+  ],
+  "vote": -1
+ },
+ "bc:3801798920": {
+  "at": "2026-12-15T11:12:05.646Z",
+  "label": "Donato Dozzy",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "experimental",
+   "acid",
+   "ambient",
+   "psychedelic",
+   "techno"
   ],
   "vote": -1
  },
@@ -5251,6 +5349,19 @@
   "tags": [
    "house",
    "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39281744": {
+  "at": "2026-12-15T11:18:13.566Z",
+  "label": "Mom + Pop",
+  "section": "crate digging",
+  "tags": [
+   "contemporary r&b",
+   "soul",
+   "downtempo",
+   "funk / soul",
+   "pop"
   ],
   "vote": -1
  },
