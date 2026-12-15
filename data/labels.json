@@ -4018,7 +4018,7 @@
     "url": "https://aotns.bandcamp.com/album/first-flight"
    }
   ],
-  "catalogue_checked": "2026-12-13",
+  "catalogue_checked": "2026-12-15",
   "city": "Edinburgh, UK",
   "excluded": null,
   "first_seen": "2026-10-16",
@@ -4291,7 +4291,7 @@
    "https://linkwood.bandcamp.com/album/stereo",
    "https://otherlands1.bandcamp.com/album/archipelagos"
   ],
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-15",
   "name": "Athens Of The North",
   "profile": {
    "bio": "Premium musical product\n\nAthens Of The North\nAOE\nOcean of Tears\n\nFor 3rd Party License please contact below",
@@ -7020,7 +7020,7 @@
     "url": "https://bbemusic.bandcamp.com/album/billy-bang-lucky-man"
    }
   ],
-  "catalogue_checked": "2026-12-13",
+  "catalogue_checked": "2026-12-15",
   "excluded": null,
   "first_seen": "2026-12-13",
   "followed": true,
@@ -7698,7 +7698,7 @@
    "https://ziggyfunk.bandcamp.com/album/brondesbury-park",
    "https://ziggyfunk.bandcamp.com/album/red-light-syndrome-ep"
   ],
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-15",
   "name": "BBE",
   "profile": {
    "bio": "Come say hello at our Record Store in London\n-----------------------\nThe BBE Store\nArch 376, 10 Helmsley Pl, London E8 3SB\n-Open Tuesday - Saturday 12-5pm\n-----------------------",
@@ -21561,7 +21561,7 @@
     "url": "https://jazzmanfunkcompilations.bandcamp.com/album/texas-funk-hard-texas-funk-1968-1975"
    }
   ],
-  "catalogue_checked": "2026-12-13",
+  "catalogue_checked": "2026-12-15",
   "excluded": null,
   "first_seen": "2026-12-13",
   "followed": true,
@@ -21665,7 +21665,7 @@
    "https://spiritualjazz.bandcamp.com/album/spiritual-jazz-9-blue-notes-part-2",
    "https://tumimogorosi.bandcamp.com/album/project-elo"
   ],
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-15",
   "name": "Jazzman Records",
   "profile": {
    "bio": "As dedicated record collectors, we at Jazzman love nothing more than discovering good and obscure soul, jazz and funk records. We also love making those records available to everyone else by reissuing them as high quality releases on LP, CD, 7” and as downloads. We continue to scour the world to find interesting and rare records to re-release... We Dig Deeper! ... more",
@@ -26854,7 +26854,7 @@
     "url": "https://mrbongo.bandcamp.com/album/omo-lewa"
    }
   ],
-  "catalogue_checked": "2026-12-13",
+  "catalogue_checked": "2026-12-15",
   "excluded": null,
   "first_seen": "2026-12-13",
   "followed": true,
@@ -27309,7 +27309,7 @@
    "https://transmissiontowers.bandcamp.com/album/crooked-transmissions",
    "https://transmissiontowers.bandcamp.com/album/transmission-one"
   ],
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-15",
   "name": "MR BONGO",
   "profile": {
    "bio": "Record label. Record shop. Film label. Since 1989.\n\nMore at  www.mrbongo.com",
@@ -33352,6 +33352,17 @@
   "source": "bandcamp",
   "url": "https://soulsouprecords.bandcamp.com"
  },
+ "bc:speedhearse": {
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "followed": true,
+  "kind": "artist",
+  "known": null,
+  "last_checked": null,
+  "name": "Speed Hearse",
+  "source": "bandcamp",
+  "url": "https://speedhearse.bandcamp.com"
+ },
  "bc:speedymanrecords": {
   "city": "Cambridge, UK",
   "first_seen": "2026-10-13",
@@ -35653,7 +35664,7 @@
     "url": "https://idrisackamoor.bandcamp.com/album/portrait"
    }
   ],
-  "catalogue_checked": "2026-12-13",
+  "catalogue_checked": "2026-12-15",
   "city": "London, UK",
   "excluded": null,
   "first_seen": "2026-10-13",
@@ -35939,7 +35950,7 @@
    "https://tonyallen.bandcamp.com/album/inspiration-information-4",
    "https://unitedsoundsofasia.bandcamp.com/album/life-is-a-heavy-burden-ghazals-poetry-from-afghanistan"
   ],
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-15",
   "name": "Strut",
   "profile": {
    "bio": "Strut is known as one of the leading labels worldwide for reissues, compilations and new studio albums in the field of African, Latin, and Caribbean music, soul, funk, jazz and disco.\nEstablished 1999.",
@@ -41862,6 +41873,17 @@
   "parents": [],
   "source": "discogs"
  },
+ "dg:102151": {
+  "city": "US",
+  "discogs_id": 102151,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Tuff Gong Worldwide",
+  "parents": [],
+  "source": "discogs"
+ },
  "dg:1024637": {
   "city": "UK",
   "city_checked": true,
@@ -46520,6 +46542,19 @@
   ],
   "source": "discogs"
  },
+ "dg:1217": {
+  "city": "US",
+  "discogs_id": 1217,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Stones Throw Records",
+  "parents": [
+   "Stones Throw Records LLC"
+  ],
+  "source": "discogs"
+ },
  "dg:121705": {
   "city": "UK",
   "city_checked": true,
@@ -46727,6 +46762,17 @@
   ],
   "last_checked": "2026-12-04",
   "name": "Where It's At Is Where You Are",
+  "parents": [],
+  "source": "discogs"
+ },
+ "dg:1222099": {
+  "city": "US",
+  "discogs_id": 1222099,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "5020 Records",
   "parents": [],
   "source": "discogs"
  },
@@ -66270,6 +66316,19 @@
   ],
   "source": "discogs"
  },
+ "dg:19271": {
+  "city": "Japan",
+  "discogs_id": 19271,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Kitty Records",
+  "parents": [
+   "Kitty Records, Inc."
+  ],
+  "source": "discogs"
+ },
  "dg:192785": {
   "city": "UK",
   "city_checked": true,
@@ -70858,6 +70917,19 @@
   "last_checked": "2026-11-06",
   "name": "Trunk Records",
   "parents": [],
+  "source": "discogs"
+ },
+ "dg:2227927": {
+  "city": "France",
+  "discogs_id": 2227927,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Malligator Préférence",
+  "parents": [
+   "Malligator"
+  ],
   "source": "discogs"
  },
  "dg:2228209": {
@@ -80540,6 +80612,17 @@
   ],
   "last_checked": "2026-10-15",
   "name": "Stereohype",
+  "parents": [],
+  "source": "discogs"
+ },
+ "dg:3151937": {
+  "city": "France",
+  "discogs_id": 3151937,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Voom Voom Records",
   "parents": [],
   "source": "discogs"
  },
@@ -91154,6 +91237,17 @@
   "parents": [],
   "source": "discogs"
  },
+ "dg:4005942": {
+  "city": "Europe",
+  "discogs_id": 4005942,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Ermitage Records",
+  "parents": [],
+  "source": "discogs"
+ },
  "dg:4008912": {
   "city": "UK",
   "city_checked": true,
@@ -91218,6 +91312,17 @@
   ],
   "last_checked": "2026-10-15",
   "name": "bitmapsounds",
+  "parents": [],
+  "source": "discogs"
+ },
+ "dg:4014930": {
+  "city": "France",
+  "discogs_id": 4014930,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Reissued Sounds",
   "parents": [],
   "source": "discogs"
  },
@@ -110489,6 +110594,17 @@
   "parents": [],
   "source": "discogs"
  },
+ "dg:70195": {
+  "city": "UK",
+  "discogs_id": 70195,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Flames Records",
+  "parents": [],
+  "source": "discogs"
+ },
  "dg:70249": {
   "city": "UK",
   "city_checked": true,
@@ -115722,6 +115838,17 @@
   "parents": [],
   "source": "discogs"
  },
+ "dg:86840": {
+  "city": "US",
+  "discogs_id": 86840,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "A Stable Sound",
+  "parents": [],
+  "source": "discogs"
+ },
  "dg:87": {
   "city": "UK",
   "city_checked": true,
@@ -117329,6 +117456,17 @@
   ],
   "last_checked": "2026-10-16",
   "name": "Microfunk Music",
+  "parents": [],
+  "source": "discogs"
+ },
+ "dg:93633": {
+  "city": "Europe",
+  "discogs_id": 93633,
+  "excluded": null,
+  "first_seen": "2026-12-15",
+  "known": null,
+  "last_checked": null,
+  "name": "Second Records",
   "parents": [],
   "source": "discogs"
  },

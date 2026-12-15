@@ -3181,18 +3181,6 @@
   ],
   "vote": 1
  },
- "bc:3516335767": {
-  "at": "2026-12-13T15:47:26.045Z",
-  "label": "R&S Records",
-  "section": "other",
-  "tags": [
-   "deep house",
-   "house",
-   "jazz house",
-   "jazzy house"
-  ],
-  "vote": 1
- },
  "bc:3526410947": {
   "at": "2026-12-13T15:27:20.508Z",
   "label": "Teletech",
@@ -4917,6 +4905,17 @@
   ],
   "vote": 1
  },
+ "dg:39021389": {
+  "at": "2026-12-15T20:00:53.189Z",
+  "label": "Tantrum Records",
+  "section": "electronic",
+  "tags": [
+   "punk",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
  "dg:39021716": {
   "at": "2026-12-13T14:50:28.275Z",
   "label": "Original Gravity",
@@ -4929,6 +4928,106 @@
   ],
   "vote": 1
  },
+ "dg:39024869": {
+  "at": "2026-12-15T20:02:50.312Z",
+  "label": "Fuzz Club Records",
+  "section": "electronic",
+  "tags": [
+   "noise rock",
+   "psychedelic rock",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
+ "dg:39033104": {
+  "at": "2026-12-15T19:51:43.618Z",
+  "label": "BrainRave Music",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39034157": {
+  "at": "2026-12-15T19:52:44.304Z",
+  "label": "Evergreen Jungle",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "jungle",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39035318": {
+  "at": "2026-12-15T19:51:38.138Z",
+  "label": "Venom Inc",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39036593": {
+  "at": "2026-12-15T19:53:02.071Z",
+  "label": "Critical Music",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39037451": {
+  "at": "2026-12-15T20:01:35.691Z",
+  "label": "Anjunadeep Explorations",
+  "section": "electronic",
+  "tags": [
+   "progressive breaks",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39038567": {
+  "at": "2026-12-15T20:00:57.371Z",
+  "label": "Fogged Entity",
+  "section": "electronic",
+  "tags": [
+   "dark ambient",
+   "dungeon synth",
+   "chiptune",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39049061": {
+  "at": "2026-12-15T20:01:44.308Z",
+  "label": "Cruel Nature Records",
+  "section": "electronic",
+  "tags": [
+   "synth-pop",
+   "dream pop",
+   "post rock",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
+ "dg:39049739": {
+  "at": "2026-12-15T20:07:05.984Z",
+  "label": "Pull Up Recordings",
+  "section": "garage & bass",
+  "tags": [
+   "bass music",
+   "house",
+   "garage house",
+   "electronic"
+  ],
+  "vote": 1
+ },
  "dg:39050966": {
   "at": "2026-12-13T14:49:58.284Z",
   "label": "Celestial Echo",
@@ -4937,6 +5036,128 @@
    "gospel",
    "boogie",
    "funk / soul"
+  ],
+  "vote": -1
+ },
+ "dg:39056057": {
+  "at": "2026-12-15T20:07:36.438Z",
+  "label": "FLDIN2",
+  "section": "garage & bass",
+  "tags": [
+   "uk garage",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39057299": {
+  "at": "2026-12-15T20:02:06.991Z",
+  "label": "Juggernaut City Records",
+  "section": "electronic",
+  "tags": [
+   "synthpunk",
+   "synth-pop",
+   "coldwave",
+   "no wave",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
+ "dg:39061913": {
+  "at": "2026-12-15T20:00:25.074Z",
+  "label": "Fuzz Club Records",
+  "section": "electronic",
+  "tags": [
+   "post-punk",
+   "goth rock",
+   "darkwave",
+   "psychedelic rock",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
+ "dg:39062111": {
+  "at": "2026-12-15T19:52:17.146Z",
+  "label": "Deep Jungle",
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39063341": {
+  "at": "2026-12-15T20:08:21.309Z",
+  "label": "Ingram",
+  "section": "garage & bass",
+  "tags": [
+   "bass music",
+   "techno",
+   "breaks",
+   "uk garage",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39063416": {
+  "at": "2026-12-15T20:08:15.629Z",
+  "label": "Ingram",
+  "section": "garage & bass",
+  "tags": [
+   "bass music",
+   "techno",
+   "breaks",
+   "uk garage",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39063620": {
+  "at": "2026-12-15T20:07:20.988Z",
+  "label": "Ingram",
+  "section": "garage & bass",
+  "tags": [
+   "uk garage",
+   "bass music",
+   "breaks",
+   "tech house",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39069227": {
+  "at": "2026-12-15T20:02:26.791Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "europop",
+   "electronic",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39069638": {
+  "at": "2026-12-15T20:03:01.054Z",
+  "label": "Infinite Expanse",
+  "section": "folk",
+  "tags": [
+   "ambient",
+   "minimal",
+   "free improvisation",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39069806": {
+  "at": "2026-12-15T19:51:52.719Z",
+  "label": "Full Cycle Records",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "jungle",
+   "electronic"
   ],
   "vote": -1
  },
@@ -4952,6 +5173,345 @@
   ],
   "vote": -1
  },
+ "dg:39078692": {
+  "at": "2026-12-15T20:01:51.305Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "chanson",
+   "alt-pop",
+   "electronic",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39079289": {
+  "at": "2026-12-15T19:51:23.294Z",
+  "label": "181 Recordings",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39079823": {
+  "at": "2026-12-15T20:01:02.165Z",
+  "label": "Bubblewrap Records",
+  "section": "electronic",
+  "tags": [
+   "alternative rock",
+   "art rock",
+   "electronic",
+   "rock",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39081173": {
+  "at": "2026-12-15T20:01:59.932Z",
+  "label": "Chrysalis",
+  "section": "electronic",
+  "tags": [
+   "synth-pop",
+   "electronic",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39082638": {
+  "at": "2026-12-15T19:52:03.793Z",
+  "label": "Neuroheadz",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39082863": {
+  "at": "2026-12-15T19:52:29.829Z",
+  "label": "Dream Schemes",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "jungle",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39095211": {
+  "at": "2026-12-15T20:01:11.217Z",
+  "label": "My Pet Flamingo",
+  "section": "electronic",
+  "tags": [
+   "hyperpop",
+   "synthwave",
+   "electronic",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39096129": {
+  "at": "2026-12-15T20:07:49.799Z",
+  "label": "Moveltraxx",
+  "section": "garage & bass",
+  "tags": [
+   "bass music",
+   "grime",
+   "footwork",
+   "experimental",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39099645": {
+  "at": "2026-12-15T19:49:57.235Z",
+  "label": "UKF Music",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39105336": {
+  "at": "2026-12-15T19:50:52.371Z",
+  "label": "Sonic Force Recordings",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "jungle",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39110967": {
+  "at": "2026-12-15T19:58:13.736Z",
+  "label": "Smugglers Way",
+  "section": "electronic",
+  "tags": [
+   "latin",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39113871": {
+  "at": "2026-12-15T19:51:07.495Z",
+  "label": "Transmute Recordings",
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39118917": {
+  "at": "2026-12-15T19:50:17.187Z",
+  "label": "MachineCode Recordings",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39118998": {
+  "at": "2026-12-15T19:50:37.614Z",
+  "label": "Drum&BassArena",
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39119010": {
+  "at": "2026-12-15T19:49:10.783Z",
+  "label": "Drum&BassArena",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39119031": {
+  "at": "2026-12-15T19:49:22.954Z",
+  "label": "Drum&BassArena",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39119109": {
+  "at": "2026-12-15T19:50:25.764Z",
+  "label": "C4C Limited",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39119853": {
+  "at": "2026-12-15T20:00:16.056Z",
+  "label": "Wrong Speed Records",
+  "section": "electronic",
+  "tags": [
+   "vaporwave",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39125394": {
+  "at": "2026-12-15T19:57:56.216Z",
+  "label": "Sokol Keep",
+  "section": "electronic",
+  "tags": [
+   "dungeon synth",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39128976": {
+  "at": "2026-12-15T19:59:50.744Z",
+  "label": "Centrik Records",
+  "section": "electronic",
+  "tags": [
+   "progressive breaks",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39135114": {
+  "at": "2026-12-15T19:49:33.610Z",
+  "label": "FabricLive",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "bass music",
+   "jungle",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39136545": {
+  "at": "2026-12-15T20:05:22.983Z",
+  "label": "Pond Life Party",
+  "section": "garage & bass",
+  "tags": [
+   "dubstep",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39138126": {
+  "at": "2026-12-15T20:00:07.736Z",
+  "label": "Hobby-Horse",
+  "section": "electronic",
+  "tags": [
+   "indie pop",
+   "synth-pop",
+   "theme",
+   "electronic",
+   "pop",
+   "stage & screen"
+  ],
+  "vote": -1
+ },
+ "dg:39139464": {
+  "at": "2026-12-15T20:06:38.067Z",
+  "label": "Tectonic",
+  "section": "garage & bass",
+  "tags": [
+   "dubstep",
+   "techno",
+   "leftfield",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39146472": {
+  "at": "2026-12-15T20:05:29.382Z",
+  "label": "Oscilla Sound",
+  "section": "garage & bass",
+  "tags": [
+   "dubstep",
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39146529": {
+  "at": "2026-12-15T20:05:37.838Z",
+  "label": "Pirate Cutz Records",
+  "section": "garage & bass",
+  "tags": [
+   "uk garage",
+   "garage house",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39149811": {
+  "at": "2026-12-15T20:00:12.130Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "noise",
+   "power electronics",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39150342": {
+  "at": "2026-12-15T19:58:04.270Z",
+  "label": "Armalyte Industries",
+  "section": "electronic",
+  "tags": [
+   "industrial metal",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
+ "dg:39150693": {
+  "at": "2026-12-15T20:06:48.498Z",
+  "label": "Wormwood Dubs",
+  "section": "garage & bass",
+  "tags": [
+   "uk garage",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39153168": {
+  "at": "2026-12-15T19:51:16.623Z",
+  "label": "R & S Records",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39155727": {
+  "at": "2026-12-15T19:59:39.058Z",
+  "label": "Rocket Recordings",
+  "section": "electronic",
+  "tags": [
+   "krautrock",
+   "space rock",
+   "avantgarde",
+   "electronic",
+   "rock"
+  ],
+  "vote": 1
+ },
  "dg:39156168": {
   "at": "2026-12-13T15:41:14.551Z",
   "label": "Westway Music",
@@ -4960,6 +5520,40 @@
    "vocal",
    "pop",
    "stage & screen"
+  ],
+  "vote": -1
+ },
+ "dg:39158370": {
+  "at": "2026-12-15T19:58:49.298Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "hip hop",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39164610": {
+  "at": "2026-12-15T20:00:03.442Z",
+  "label": "Straight Lines Are Fine",
+  "section": "electronic",
+  "tags": [
+   "indie pop",
+   "dream pop",
+   "synth-pop",
+   "electronic",
+   "rock",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39166308": {
+  "at": "2026-12-15T20:06:14.417Z",
+  "label": "The Moth Club",
+  "section": "garage & bass",
+  "tags": [
+   "dubstep",
+   "electronic"
   ],
   "vote": -1
  },
@@ -4979,6 +5573,30 @@
   ],
   "vote": -1
  },
+ "dg:39168696": {
+  "at": "2026-12-15T20:08:59.123Z",
+  "label": "fabric Originals",
+  "section": "house & disco",
+  "tags": [
+   "house",
+   "tech house",
+   "breaks",
+   "electro",
+   "techno",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39170031": {
+  "at": "2026-12-15T19:46:20.556Z",
+  "label": "Ibiza Records",
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39171537": {
   "at": "2026-12-13T15:42:47.919Z",
   "label": "Athens Of The North",
@@ -4986,6 +5604,27 @@
   "tags": [
    "soul",
    "funk / soul"
+  ],
+  "vote": -1
+ },
+ "dg:39173535": {
+  "at": "2026-12-15T19:57:13.588Z",
+  "label": "Psychic Data",
+  "section": "electronic",
+  "tags": [
+   "coldwave",
+   "electronic",
+   "rock"
+  ],
+  "vote": 1
+ },
+ "dg:39174255": {
+  "at": "2026-12-15T20:03:58.039Z",
+  "label": "Big Limbo Records",
+  "section": "folk",
+  "tags": [
+   "folk",
+   "folk, world, & country"
   ],
   "vote": -1
  },
@@ -5001,12 +5640,87 @@
   ],
   "vote": -1
  },
+ "dg:39176082": {
+  "at": "2026-12-15T19:53:36.335Z",
+  "label": "Invada",
+  "section": "electronic",
+  "tags": [
+   "soundtrack",
+   "electronic",
+   "stage & screen"
+  ],
+  "vote": -1
+ },
+ "dg:39177501": {
+  "at": "2026-12-15T20:02:55.460Z",
+  "label": "3 Daft Monkeys",
+  "section": "folk",
+  "tags": [
+   "folk",
+   "celtic",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
  "dg:39179592": {
   "at": "2026-12-13T15:34:33.616Z",
   "label": null,
   "section": "folk",
   "tags": [
    "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39183042": {
+  "at": "2026-12-15T19:54:37.291Z",
+  "label": "Turquoise Coal",
+  "section": "electronic",
+  "tags": [
+   "future pop",
+   "space rock",
+   "dream pop",
+   "psychedelic rock",
+   "art rock",
+   "ethereal",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
+ "dg:39183093": {
+  "at": "2026-12-15T19:55:47.900Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "sound art",
+   "field recording",
+   "free improvisation",
+   "electronic",
+   "jazz",
+   "non-music"
+  ],
+  "vote": 1
+ },
+ "dg:39183234": {
+  "at": "2026-12-15T19:57:43.404Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "darkwave",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39184392": {
+  "at": "2026-12-15T19:53:09.431Z",
+  "label": "LDN Records",
+  "section": "electronic",
+  "tags": [
+   "soul",
+   "neo soul",
+   "afrobeat",
+   "electronic",
+   "funk / soul"
   ],
   "vote": -1
  },
@@ -5050,6 +5764,77 @@
   ],
   "vote": -1
  },
+ "dg:39184581": {
+  "at": "2026-12-15T19:56:34.666Z",
+  "label": "Republic Of Music",
+  "section": "electronic",
+  "tags": [
+   "synth-pop",
+   "electronic",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39185151": {
+  "at": "2026-12-15T19:57:26.653Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "goth rock",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39185235": {
+  "at": "2026-12-15T19:57:21.407Z",
+  "label": null,
+  "section": "electronic",
+  "tags": [
+   "goth rock",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39185772": {
+  "at": "2026-12-15T19:47:11.278Z",
+  "label": "Lossless Music",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39188685": {
+  "at": "2026-12-15T19:54:41.519Z",
+  "label": "Tidy Two",
+  "section": "electronic",
+  "tags": [
+   "hard trance",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39188955": {
+  "at": "2026-12-15T19:46:46.914Z",
+  "label": "Twilight",
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39192636": {
+  "at": "2026-12-15T19:46:28.650Z",
+  "label": "Third Foundation",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39193569": {
   "at": "2026-12-13T14:32:02.239Z",
   "label": "Ariwa",
@@ -5062,6 +5847,30 @@
   ],
   "vote": 1
  },
+ "dg:39194154": {
+  "at": "2026-12-15T19:56:48.991Z",
+  "label": "Gob Nation",
+  "section": "electronic",
+  "tags": [
+   "synth-pop",
+   "electronic",
+   "pop"
+  ],
+  "vote": -1
+ },
+ "dg:39194952": {
+  "at": "2026-12-15T19:47:17.765Z",
+  "label": "Defected",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "dub",
+   "reggae",
+   "electronic",
+   "reggae"
+  ],
+  "vote": -1
+ },
  "dg:39198114": {
   "at": "2026-12-13T15:22:13.279Z",
   "label": "Pure Life Records",
@@ -5069,6 +5878,38 @@
   "tags": [
    "ambient",
    "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39198246": {
+  "at": "2026-12-15T19:56:25.037Z",
+  "label": "Saturday Night Sunday Morning Records",
+  "section": "electronic",
+  "tags": [
+   "krautrock",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39198399": {
+  "at": "2026-12-15T19:46:51.098Z",
+  "label": "BrainRave Music",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39198603": {
+  "at": "2026-12-15T19:56:55.722Z",
+  "label": "Leaf",
+  "section": "electronic",
+  "tags": [
+   "post-punk",
+   "coldwave",
+   "electronic",
+   "rock"
   ],
   "vote": -1
  },
@@ -5107,6 +5948,41 @@
   ],
   "vote": 1
  },
+ "dg:39203673": {
+  "at": "2026-12-15T20:04:02.368Z",
+  "label": "Hollow Hill Records",
+  "section": "folk",
+  "tags": [
+   "folk",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39205545": {
+  "at": "2026-12-15T19:53:22.513Z",
+  "label": "One Little Independent",
+  "section": "electronic",
+  "tags": [
+   "choral",
+   "electronic",
+   "pop",
+   "classical"
+  ],
+  "vote": 1
+ },
+ "dg:39205944": {
+  "at": "2026-12-15T19:55:59.821Z",
+  "label": "Resident",
+  "section": "electronic",
+  "tags": [
+   "post-punk",
+   "krautrock",
+   "psychedelic rock",
+   "electronic",
+   "rock"
+  ],
+  "vote": -1
+ },
  "dg:39212850": {
   "at": "2026-12-13T15:49:52.992Z",
   "label": "Dangervisit",
@@ -5140,6 +6016,27 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "dg:39214500": {
+  "at": "2026-12-15T19:55:32.996Z",
+  "label": "Defected",
+  "section": "electronic",
+  "tags": [
+   "tropical house",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39214635": {
+  "at": "2026-12-15T19:54:24.908Z",
+  "label": "Nearby Bear Recordings",
+  "section": "electronic",
+  "tags": [
+   "funk",
+   "electronic",
+   "funk / soul"
+  ],
+  "vote": 1
  },
  "dg:39214650": {
   "at": "2026-12-13T15:40:50.752Z",
@@ -5190,6 +6087,16 @@
   ],
   "vote": -1
  },
+ "dg:39220905": {
+  "at": "2026-12-15T20:05:08.760Z",
+  "label": "Moodswing",
+  "section": "garage & bass",
+  "tags": [
+   "uk garage",
+   "electronic"
+  ],
+  "vote": 1
+ },
  "dg:39223266": {
   "at": "2026-12-13T15:40:08.560Z",
   "label": "Hollywood Records",
@@ -5233,12 +6140,32 @@
   ],
   "vote": -1
  },
+ "dg:39225555": {
+  "at": "2026-12-15T20:03:06.420Z",
+  "label": "Domino",
+  "section": "folk",
+  "tags": [
+   "folk",
+   "folk, world, & country"
+  ],
+  "vote": -1
+ },
  "dg:39225768": {
   "at": "2026-12-15T10:47:55.164Z",
   "label": null,
   "section": "ambient & downtempo",
   "tags": [
    "experimental",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39225873": {
+  "at": "2026-12-15T19:46:32.755Z",
+  "label": "Stonx Music",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
    "electronic"
   ],
   "vote": -1
@@ -5253,6 +6180,28 @@
    "electronic"
   ],
   "vote": 1
+ },
+ "dg:39229638": {
+  "at": "2026-12-15T19:47:07.133Z",
+  "label": "Offkey",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39230916": {
+  "at": "2026-12-15T19:47:03.336Z",
+  "label": "Critical Music",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "dubstep",
+   "uk garage",
+   "electronic"
+  ],
+  "vote": -1
  },
  "dg:39232077": {
   "at": "2026-12-13T13:51:17.635Z",

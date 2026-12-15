@@ -853,9 +853,15 @@
       body.appendChild(meta);
       const notes = [];
       if (r.radio && r.radio.length) notes.push("Played on the radio by " + r.radio.join(" & "));
+      if (r.shop) notes.push((r.shop.pick ? "Pick of the week at " : "New in at ") + r.shop.names.join(" & "));
       if (r.crate) notes.push("Crate digging");
       notes.push("In the " + r.week + " digest, section: " + r.section);
       body.appendChild(el("p", "record-notes", notes.join(" · ")));
+      if (r.shop && r.shop.review) {
+        const review = el("blockquote", "shop-review", r.shop.review + (r.shop.review.length >= 400 ? "…" : ""));
+        if (r.shop.url) { review.append(" "); review.appendChild(link(r.shop.url, "", "Read it at " + r.shop.names[0])); }
+        body.appendChild(review);
+      }
       if (r.tags.length) {
         const tags = el("ul", "tags");
         r.tags.forEach((t) => tags.appendChild(el("li", "", t)));

@@ -13475,6 +13475,9 @@
   "kind": "track",
   "url": "https://ktownhardcorefest.bandcamp.com/track/una-mujer-trans-sin-pais"
  },
+ "dg:39399211": {
+  "checked": "2026-12-15"
+ },
  "dg:39399469": {
   "checked": "2026-12-13",
   "id": 3018934982,
@@ -13595,6 +13598,60 @@
  "dg:39417148": {
   "checked": "2026-12-13"
  },
+ "dg:39419425": {
+  "checked": "2026-12-15",
+  "id": 2348808040,
+  "kind": "album",
+  "url": "https://cerroneofficial.bandcamp.com/album/i-love-in-c-minor"
+ },
+ "dg:39419701": {
+  "checked": "2026-12-15"
+ },
+ "dg:39422140": {
+  "checked": "2026-12-15"
+ },
+ "dg:39428611": {
+  "checked": "2026-12-15"
+ },
+ "dg:39431872": {
+  "checked": "2026-12-15"
+ },
+ "dg:39432097": {
+  "checked": "2026-12-15",
+  "id": 1095381914,
+  "kind": "album",
+  "url": "https://deathisnot.bandcamp.com/album/cant-fight-against-jah"
+ },
+ "dg:39436052": {
+  "checked": "2026-12-15"
+ },
+ "dg:39436703": {
+  "checked": "2026-12-15"
+ },
+ "dg:39436718": {
+  "checked": "2026-12-15"
+ },
+ "dg:39436739": {
+  "checked": "2026-12-15",
+  "id": 798301647,
+  "kind": "album",
+  "url": "https://teaspoon-ndelu.bandcamp.com/album/ke-kopa-madulo-1981"
+ },
+ "dg:39439067": {
+  "checked": "2026-12-15"
+ },
+ "dg:39439145": {
+  "checked": "2026-12-15",
+  "id": 3100038889,
+  "kind": "album",
+  "url": "https://mrbongo.bandcamp.com/album/m-rio-castro-neves-samba-s-a"
+ },
+ "dg:39439916": {
+  "checked": "2026-12-15"
+ },
+ "dg:39441827": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:10cc|the worst band in the world": {
   "checked": "2026-12-13"
  },
@@ -13606,6 +13663,9 @@
  },
  "radio:sig:a patotinha|nao empurre nao force": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:abbie piper|world away": {
+  "checked": "2026-12-15"
  },
  "radio:sig:abdullah ibrahim dollar brand|asr": {
   "checked": "2026-12-13"
@@ -13637,6 +13697,15 @@
   "kind": "track",
   "url": "https://agbeko.bandcamp.com/track/know-how"
  },
+ "radio:sig:akufen daniel bell|my way": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:alex attias|moody": {
+  "checked": "2026-12-15",
+  "id": 2894603632,
+  "kind": "track",
+  "url": "https://alexattiasproductions.bandcamp.com/track/moody-instrumental"
+ },
  "radio:sig:alex attias|moody feat tarah petersen": {
   "checked": "2026-12-13",
   "id": 1534433975,
@@ -13649,8 +13718,17 @@
   "kind": "track",
   "url": "https://orkrecords.bandcamp.com/track/the-singer-not-the-song"
  },
+ "radio:sig:alex nut|the heat": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:alice coltrane|battle at armageddon": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:allysha joy|kiss it better": {
+  "checked": "2026-12-15",
+  "id": 4018269943,
+  "kind": "track",
+  "url": "https://allyshajoy.bandcamp.com/track/kiss-it-better"
  },
  "radio:sig:amo amo nico georis|wildwife wildlife": {
   "checked": "2026-12-13",
@@ -13658,8 +13736,32 @@
   "kind": "track",
   "url": "https://amoamonicogeoris.bandcamp.com/track/wildwife-wildlife"
  },
+ "radio:sig:andras maria minerva|undone": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:andre zimmer|when you groove": {
+  "checked": "2026-12-15",
+  "id": 3630827469,
+  "kind": "track",
+  "url": "https://bigtroublerecords.bandcamp.com/track/when-you-groove"
+ },
+ "radio:sig:andy stott|bad landing": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:anna marie johnson mark francis|shivers": {
+  "checked": "2026-12-15",
+  "id": 300058846,
+  "kind": "track",
+  "url": "https://makinmoves2.bandcamp.com/track/shivers-instrumental-mix"
+ },
  "radio:sig:anna wise mae sun daru jones maurice ii|arrogant": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:anneli drecker|sexy love": {
+  "checked": "2026-12-15",
+  "id": 2481678108,
+  "kind": "track",
+  "url": "https://aboveboardprojects.bandcamp.com/track/sexy-love-r-yksopp-romantiske-sl-yd"
  },
  "radio:sig:anthony nicholson william kurk the miquifaye allstars miquifaye|tell me a bedtime story": {
   "checked": "2026-12-13"
@@ -13684,6 +13786,9 @@
  },
  "radio:sig:asa tate|the root": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:b love wilba|something to tell you": {
+  "checked": "2026-12-15"
  },
  "radio:sig:badly drawn boy|born in the uk": {
   "checked": "2026-12-13"
@@ -13754,11 +13859,29 @@
   "kind": "track",
   "url": "https://blumitsu.bandcamp.com/track/professional"
  },
+ "radio:sig:bobby lee|broken prayer stick": {
+  "checked": "2026-12-15",
+  "id": 2526715664,
+  "kind": "track",
+  "url": "https://bobbyleeplaysitslow.bandcamp.com/track/broken-prayer-stick"
+ },
  "radio:sig:bomb the bass justin warfield|bug powder dust": {
   "checked": "2026-12-13"
  },
+ "radio:sig:brennan|history": {
+  "checked": "2026-12-15",
+  "id": 1323871066,
+  "kind": "track",
+  "url": "https://limousinedream.bandcamp.com/track/history"
+ },
  "radio:sig:brian jackson masters at work raheem devaughn j ivy|it s your world": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:brisa|behind the veil": {
+  "checked": "2026-12-15",
+  "id": 3575835102,
+  "kind": "album",
+  "url": "https://brisa.bandcamp.com/album/behind-the-veil-dave-sam-remix"
  },
  "radio:sig:britney spears|my big secret": {
   "checked": "2026-12-13"
@@ -13769,11 +13892,23 @@
  "radio:sig:brother jim all stars|soulful strut": {
   "checked": "2026-12-13"
  },
+ "radio:sig:bruce|antler": {
+  "checked": "2026-12-15",
+  "id": 612615647,
+  "kind": "track",
+  "url": "https://timedance.bandcamp.com/track/antler-bruces-theme-tune-insanity-dub"
+ },
+ "radio:sig:bucci|black coffee": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:burning spear|my roots": {
   "checked": "2026-12-13"
  },
  "radio:sig:byard lancaster|over the rainbow": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:byron stingily|so grateful": {
+  "checked": "2026-12-15"
  },
  "radio:sig:calvin keys|trade winds": {
   "checked": "2026-12-13"
@@ -13847,6 +13982,12 @@
  "radio:sig:chakra|scarlet woman": {
   "checked": "2026-12-13"
  },
+ "radio:sig:charles gideon|afterdub": {
+  "checked": "2026-12-15",
+  "id": 3096554613,
+  "kind": "track",
+  "url": "https://gideonuk.bandcamp.com/track/afterdub"
+ },
  "radio:sig:charlie p o b f|rainbow": {
   "checked": "2026-12-13"
  },
@@ -13858,6 +13999,15 @@
  },
  "radio:sig:cheebah s latin brothers|soul sista": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:chez damier ralph lawson|the moment": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:children of zeus|good light": {
+  "checked": "2026-12-15",
+  "id": 2032097719,
+  "kind": "track",
+  "url": "https://childrenofzeus.bandcamp.com/track/good-light"
  },
  "radio:sig:chris isaak|dubby games": {
   "checked": "2026-12-13"
@@ -13907,11 +14057,29 @@
   "kind": "track",
   "url": "https://crackazat.bandcamp.com/track/watchu-say-2"
  },
+ "radio:sig:crackhaus|akufen s mornin dump in the bush of god": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:dahi amber mark kendrick lamar|how to pray": {
+  "checked": "2026-12-15",
+  "id": 167332587,
+  "kind": "track",
+  "url": "https://dahi.bandcamp.com/track/how-to-pray-ft-kendrick-lamar-and-amber-mark"
+ },
  "radio:sig:dan the drums chris bangs|my tune": {
   "checked": "2026-12-13"
  },
+ "radio:sig:daniel bell|beep": {
+  "checked": "2026-12-15",
+  "id": 3824649906,
+  "kind": "track",
+  "url": "https://logistic-records.bandcamp.com/track/beep"
+ },
  "radio:sig:daniel johnston yo la tengo|speeding motorcycle": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:dapayk|naughty broken drums": {
+  "checked": "2026-12-15"
  },
  "radio:sig:david lynch|good day today": {
   "checked": "2026-12-13",
@@ -13952,6 +14120,12 @@
  "radio:sig:delano smith|nebula": {
   "checked": "2026-12-13"
  },
+ "radio:sig:dennis ferrer sasse|transitions": {
+  "checked": "2026-12-15",
+  "id": 3493279893,
+  "kind": "track",
+  "url": "https://kingstreetsounds.bandcamp.com/track/transitions-sasse-re-edit"
+ },
  "radio:sig:disco king chris williams|keep on dancing": {
   "checked": "2026-12-13"
  },
@@ -13961,11 +14135,32 @@
   "kind": "track",
   "url": "https://selvadiscos.bandcamp.com/track/tobina-voilaaa-remix"
  },
+ "radio:sig:distant strangers|do anything": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:dj akee|blue shift": {
   "checked": "2026-12-13",
   "id": 3817786028,
   "kind": "track",
   "url": "https://akimusic2.bandcamp.com/track/blue-shift"
+ },
+ "radio:sig:dj alone again|in your orbit": {
+  "checked": "2026-12-15",
+  "id": 1263216149,
+  "kind": "track",
+  "url": "https://djaloneagain.bandcamp.com/track/in-your-orbit-2"
+ },
+ "radio:sig:dj minx|a walk in the park": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:dj normal 4 bufiman|wind spell": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:dj ojo|cylinder": {
+  "checked": "2026-12-15",
+  "id": 1498304782,
+  "kind": "track",
+  "url": "https://twinsystem.bandcamp.com/track/cylinder"
  },
  "radio:sig:dj ram|saat samundar": {
   "checked": "2026-12-13",
@@ -13979,8 +14174,20 @@
   "kind": "track",
   "url": "https://djspivey.bandcamp.com/track/nights-over-egypt-spiveys-4am-rework"
  },
+ "radio:sig:dj split|the wild": {
+  "checked": "2026-12-15",
+  "id": 3914365688,
+  "kind": "track",
+  "url": "https://djsplit1.bandcamp.com/track/the-wild"
+ },
  "radio:sig:dj yoda|hello louie": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:dleesa|healer": {
+  "checked": "2026-12-15",
+  "id": 3757292778,
+  "kind": "album",
+  "url": "https://dleesa.bandcamp.com/album/healer-official-stem-pack"
  },
  "radio:sig:dog on acid|i hate who i am but i can learn to live with it": {
   "checked": "2026-12-13",
@@ -14051,6 +14258,12 @@
   "kind": "track",
   "url": "https://zrecords.bandcamp.com/track/going-up-in-smoke-joey-negro-big-smoke-mix"
  },
+ "radio:sig:eira haul|resin": {
+  "checked": "2026-12-15",
+  "id": 1648525058,
+  "kind": "track",
+  "url": "https://eirahaul.bandcamp.com/track/resin"
+ },
  "radio:sig:element|eye of the monolith": {
   "checked": "2026-12-13",
   "id": 3821261850,
@@ -14072,11 +14285,41 @@
  "radio:sig:eric dolphy david baker|inner flight 1": {
   "checked": "2026-12-13"
  },
+ "radio:sig:escape artist|absenia": {
+  "checked": "2026-12-15",
+  "id": 1972245668,
+  "kind": "track",
+  "url": "https://couchacidrecordings.bandcamp.com/track/abesenia"
+ },
  "radio:sig:eternal love|heat motel": {
   "checked": "2026-12-13"
  },
  "radio:sig:eva may and pat benjamin pat benjamin|softly": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:eva may pat benjamin|softly": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:evm128|123 bounce": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:exotic gardens|manifest xtc": {
+  "checked": "2026-12-15",
+  "id": 1007997774,
+  "kind": "track",
+  "url": "https://invisible-inc.bandcamp.com/track/manifest-xtc"
+ },
+ "radio:sig:f man|rock the boat": {
+  "checked": "2026-12-15",
+  "id": 1827740924,
+  "kind": "track",
+  "url": "https://fantasticman.bandcamp.com/track/rock-the-boat"
+ },
+ "radio:sig:facta k lone|miniskrrrt": {
+  "checked": "2026-12-15",
+  "id": 3367325522,
+  "kind": "album",
+  "url": "https://ausmusic.bandcamp.com/album/miniskrrrt"
  },
  "radio:sig:fantasna jamez manuel|f a t": {
   "checked": "2026-12-13"
@@ -14087,11 +14330,23 @@
   "kind": "track",
   "url": "https://fantasticman.bandcamp.com/track/genesis-dub-26"
  },
+ "radio:sig:far out monster disco|vendetta": {
+  "checked": "2026-12-15",
+  "id": 2070081088,
+  "kind": "track",
+  "url": "https://faroutmonsterdiscoorchestra.bandcamp.com/track/vendetta-mark-pritchard-remix-2"
+ },
  "radio:sig:felice taylor|i can feel your love": {
   "checked": "2026-12-13",
   "id": 1161250530,
   "kind": "track",
   "url": "https://acemusics.bandcamp.com/track/i-can-feel-your-love"
+ },
+ "radio:sig:ferrari|heavy duty": {
+  "checked": "2026-12-15",
+  "id": 1193130827,
+  "kind": "track",
+  "url": "https://faithbeat.bandcamp.com/track/heavy-duty"
  },
  "radio:sig:frank foster|e w beautiful people": {
   "checked": "2026-12-13",
@@ -14101,6 +14356,12 @@
  },
  "radio:sig:fred wesley|four play": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:froid dub|minamatos": {
+  "checked": "2026-12-15",
+  "id": 162369385,
+  "kind": "track",
+  "url": "https://delodiolabel.bandcamp.com/track/minamatos"
  },
  "radio:sig:funky four|the joint": {
   "checked": "2026-12-13"
@@ -14189,6 +14450,12 @@
  "radio:sig:ham music luis garcia|el vacile de luis garcia": {
   "checked": "2026-12-13"
  },
+ "radio:sig:headless ghost dorisburg|swept illusions": {
+  "checked": "2026-12-15",
+  "id": 1064584529,
+  "kind": "track",
+  "url": "https://cloneroyaloak.bandcamp.com/track/swept-illusions-dorisburg-808-dance-mix"
+ },
  "radio:sig:helen ikume and her young timbers band|music": {
   "checked": "2026-12-13"
  },
@@ -14207,6 +14474,12 @@
  "radio:sig:horace silver|strange vibes": {
   "checked": "2026-12-13"
  },
+ "radio:sig:hot toddy ron basejam|i need love": {
+  "checked": "2026-12-15",
+  "id": 1124108665,
+  "kind": "track",
+  "url": "https://nteibint.bandcamp.com/track/i-need-love-morgan-geist-s-love-dub"
+ },
  "radio:sig:i mitri vibronics|warfare": {
   "checked": "2026-12-13"
  },
@@ -14216,6 +14489,15 @@
   "kind": "track",
   "url": "https://ifeogunjobi.bandcamp.com/track/face-your-front"
  },
+ "radio:sig:invt|salsa swing": {
+  "checked": "2026-12-15",
+  "id": 990720455,
+  "kind": "track",
+  "url": "https://invt.bandcamp.com/track/salsa-swing"
+ },
+ "radio:sig:isaac carter|bad girl": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:j dilla|workinonit": {
   "checked": "2026-12-13",
   "id": 3452547472,
@@ -14224,6 +14506,9 @@
  },
  "radio:sig:j2 fusion javonntte jenious|cuba to cali": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:jacek sienkiewicz|pocket control": {
+  "checked": "2026-12-15"
  },
  "radio:sig:jack de johnette|for jane": {
   "checked": "2026-12-13"
@@ -14252,6 +14537,9 @@
  "radio:sig:jarreau vandal|suriname": {
   "checked": "2026-12-13"
  },
+ "radio:sig:jarrod lawson|midas touch": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:jay sound|what if": {
   "checked": "2026-12-13",
   "id": 3189137411,
@@ -14260,6 +14548,15 @@
  },
  "radio:sig:jeanluc ponty|savannah": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:jeff samuel|owow": {
+  "checked": "2026-12-15",
+  "id": 3278178782,
+  "kind": "track",
+  "url": "https://jeffsamuel.bandcamp.com/track/owow"
+ },
+ "radio:sig:jeffrey silverstein joe harvey whyte|no hesitation": {
+  "checked": "2026-12-15"
  },
  "radio:sig:jesus caunedo|guaguanrock": {
   "checked": "2026-12-13"
@@ -14270,11 +14567,32 @@
  "radio:sig:joanne grauer|see you later": {
   "checked": "2026-12-13"
  },
+ "radio:sig:jocelyn enriquez eddie baez jonathan peters|a little bit of ecstasy": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:joe armon jones|interouternational": {
+  "checked": "2026-12-15",
+  "id": 3886568833,
+  "kind": "album",
+  "url": "https://joearmon-jones.bandcamp.com/album/interouternational-feat-footsie"
+ },
  "radio:sig:joe farrell|outback": {
   "checked": "2026-12-13"
  },
  "radio:sig:joe gibbs the professionals|rockers dub": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:joe harvey whyte bobby lee|the hired hand": {
+  "checked": "2026-12-15",
+  "id": 110540400,
+  "kind": "track",
+  "url": "https://joeharveywhyte.bandcamp.com/track/the-hired-hand"
+ },
+ "radio:sig:joe harvey whyte bobby lee|twin peaks theme": {
+  "checked": "2026-12-15",
+  "id": 607519310,
+  "kind": "track",
+  "url": "https://joeharveywhyte.bandcamp.com/track/twin-peaks-theme"
  },
  "radio:sig:johnny nicol|time is running out": {
   "checked": "2026-12-13"
@@ -14288,11 +14606,17 @@
  "radio:sig:joshua idehen|eaao": {
   "checked": "2026-12-13"
  },
+ "radio:sig:journeymann trax khotin|arboreal harp jam": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:julion de angelo|karma": {
   "checked": "2026-12-13",
   "id": 2776338472,
   "kind": "track",
   "url": "https://jdeangles.bandcamp.com/track/karma"
+ },
+ "radio:sig:jump source|endlessly": {
+  "checked": "2026-12-15"
  },
  "radio:sig:junior dell the d lites|i second that emotion": {
   "checked": "2026-12-13",
@@ -14315,6 +14639,12 @@
   "kind": "album",
   "url": "https://aboveboardprojects.bandcamp.com/album/azimuth-expanded-edition"
  },
+ "radio:sig:kenny thomas|such a feeling": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:kepler|so much": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:khruangbin|dance of maria": {
   "checked": "2026-12-13"
  },
@@ -14336,6 +14666,9 @@
   "kind": "track",
   "url": "https://kleomusic4.bandcamp.com/track/sand-waves-d-j-deckwitz-remix"
  },
+ "radio:sig:kofi stone|flowers flow": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:kurt vile|lost my head there": {
   "checked": "2026-12-13",
   "id": 3993578880,
@@ -14350,6 +14683,9 @@
  },
  "radio:sig:l t d|one on one": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:lalah hathaway|47th street": {
+  "checked": "2026-12-15"
  },
  "radio:sig:lance furguson|cold bear": {
   "checked": "2026-12-13",
@@ -14378,6 +14714,9 @@
   "kind": "track",
   "url": "https://leroyhutson.bandcamp.com/track/betting-on-my-love-radio-edit-2"
  },
+ "radio:sig:liv east max sinl|sugar rush": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:ll cool j|headsprung": {
   "checked": "2026-12-13"
  },
@@ -14399,11 +14738,20 @@
   "kind": "track",
   "url": "https://lrain.bandcamp.com/track/elmyra"
  },
+ "radio:sig:luciano mathew johnson|mr chancleta": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:luciano|madre": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:luis gasca|motherless child": {
   "checked": "2026-12-13"
  },
  "radio:sig:luke gomm jayahadadream|put in the work": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:luther vine|for nick": {
+  "checked": "2026-12-15"
  },
  "radio:sig:luther vine|thinkin about it": {
   "checked": "2026-12-13",
@@ -14453,11 +14801,32 @@
  "radio:sig:maceo the macks|soul power 74": {
   "checked": "2026-12-13"
  },
+ "radio:sig:madteo|to know those who": {
+  "checked": "2026-12-15",
+  "id": 912458106,
+  "kind": "track",
+  "url": "https://madteo.bandcamp.com/track/to-know-those-who"
+ },
+ "radio:sig:make a dance|dub wise fashun": {
+  "checked": "2026-12-15",
+  "id": 4057397870,
+  "kind": "track",
+  "url": "https://makeadance.bandcamp.com/track/b-dub-wise-fashun"
+ },
  "radio:sig:malcolm strachan|let love lead the way": {
   "checked": "2026-12-13",
   "id": 2799228686,
   "kind": "track",
   "url": "https://malcolmstrachan.bandcamp.com/track/let-love-lead-the-way"
+ },
+ "radio:sig:mance|pressure": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:marc houle|pepper": {
+  "checked": "2026-12-15",
+  "id": 1675733567,
+  "kind": "track",
+  "url": "https://marchoule.bandcamp.com/track/pepper"
  },
  "radio:sig:marcia hines|you gotta let it go": {
   "checked": "2026-12-13"
@@ -14477,6 +14846,9 @@
  "radio:sig:martin brodin|babading": {
   "checked": "2026-12-13"
  },
+ "radio:sig:marva king|another heartbreak": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:marvellous cain dj choppah joe ariwa|special kind of love": {
   "checked": "2026-12-13"
  },
@@ -14488,6 +14860,9 @@
   "id": 1068553623,
   "kind": "track",
   "url": "https://msyawish.bandcamp.com/track/mother-tongue"
+ },
+ "radio:sig:maryos syawish|mothertongue a4 04originalpeopleversion maryossyawish a5 05piscesson maryossyawish a6 06sandy maryossyawish a7 07identitycrisis maryossyawish a8 08eternalbattlefeatabbysundborn maryossyawish": {
+  "checked": "2026-12-15"
  },
  "radio:sig:mauskovic dance band|bebecito": {
   "checked": "2026-12-13"
@@ -14513,8 +14888,17 @@
  "radio:sig:melba moore|magic touch": {
   "checked": "2026-12-13"
  },
+ "radio:sig:meshell ndegeocello|dont look any further": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:me|bleed": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:mf robots|thats the way": {
+  "checked": "2026-12-15",
+  "id": 282761804,
+  "kind": "track",
+  "url": "https://mfrobots.bandcamp.com/track/thats-the-way"
  },
  "radio:sig:michelle david the true tones|you ll never know": {
   "checked": "2026-12-13",
@@ -14522,8 +14906,20 @@
   "kind": "track",
   "url": "https://michelledavidandthetruetones.bandcamp.com/track/youll-never-know"
  },
+ "radio:sig:midland|none of this is real": {
+  "checked": "2026-12-15",
+  "id": 282512895,
+  "kind": "track",
+  "url": "https://midlandsound.bandcamp.com/track/none-of-this-is-real"
+ },
  "radio:sig:mike d|i don t care": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:milio|overdub": {
+  "checked": "2026-12-15",
+  "id": 1113391308,
+  "kind": "track",
+  "url": "https://milio.bandcamp.com/track/overdub-morsal-remix"
  },
  "radio:sig:millie jackson|go out and get some": {
   "checked": "2026-12-13"
@@ -14533,6 +14929,9 @@
   "id": 1396022528,
   "kind": "track",
   "url": "https://lolamachine.bandcamp.com/track/el-mundo-se-acab-feat-machiran"
+ },
+ "radio:sig:model 500|ocean to ocean juans magic mix": {
+  "checked": "2026-12-15"
  },
  "radio:sig:monroe|hold on": {
   "checked": "2026-12-13",
@@ -14548,6 +14947,12 @@
  },
  "radio:sig:montana|esto parese amor": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:mori ra|nariyama sumiyama trance age disco edit": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:mountain people|gom jabbar": {
+  "checked": "2026-12-15"
  },
  "radio:sig:mungo s hi fi and aziza jaye|that thing": {
   "checked": "2026-12-13"
@@ -14566,6 +14971,9 @@
  },
  "radio:sig:nboj tespo|amniotic fluid": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:nde|higher flyer": {
+  "checked": "2026-12-15"
  },
  "radio:sig:neema nekesa|i could": {
   "checked": "2026-12-13"
@@ -14618,6 +15026,27 @@
  "radio:sig:norecall|oracular body": {
   "checked": "2026-12-13"
  },
+ "radio:sig:novelist|answered prayer": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:novelist|diamonds dancing": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:novelist|dun know": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:novelist|invasion": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:novelist|prime": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:novelist|unsolved mysteries": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:novelist|when it pours": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:nubya garcia|set it free musclecars remix": {
   "checked": "2026-12-13"
  },
@@ -14626,6 +15055,15 @@
  },
  "radio:sig:o v wright|everybody knows": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:o yuki conjugate philipp otterbach|surfacing": {
+  "checked": "2026-12-15",
+  "id": 78314019,
+  "kind": "track",
+  "url": "https://oyukiconjugate.bandcamp.com/track/surfacing"
+ },
+ "radio:sig:october london|pencil me in": {
+  "checked": "2026-12-15"
  },
  "radio:sig:oddball creatives|wondering and wishing like me": {
   "checked": "2026-12-13"
@@ -14657,8 +15095,23 @@
   "kind": "track",
   "url": "https://otismensah.bandcamp.com/track/the-night-was-wet-and-enduring-feat-lie-ning"
  },
+ "radio:sig:p lauer|free entry for girls": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:pan amsterdam spice programmers|hot potato": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:pancratio|are you listening": {
+  "checked": "2026-12-15",
+  "id": 2080018102,
+  "kind": "track",
+  "url": "https://faithbeat.bandcamp.com/track/are-you-listening"
+ },
+ "radio:sig:pancratio|be yourself": {
+  "checked": "2026-12-15",
+  "id": 2376633462,
+  "kind": "track",
+  "url": "https://faithbeat.bandcamp.com/track/be-yourself"
  },
  "radio:sig:parliament|mothership connection": {
   "checked": "2026-12-13"
@@ -14687,6 +15140,9 @@
   "kind": "track",
   "url": "https://paurro.bandcamp.com/track/go-berry"
  },
+ "radio:sig:pheek|anticipation part 1": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:phlash friends|time": {
   "checked": "2026-12-13"
  },
@@ -14696,11 +15152,20 @@
  "radio:sig:picasso|feet amongst the clouds": {
   "checked": "2026-12-13"
  },
+ "radio:sig:ploy|mystical sound": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:polvo|vibracobra": {
   "checked": "2026-12-13",
   "id": 1285595821,
   "kind": "track",
   "url": "https://polvonc.bandcamp.com/track/vibracobra-2"
+ },
+ "radio:sig:presence|gettin lifted": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:professor doppler|cook up rice": {
+  "checked": "2026-12-15"
  },
  "radio:sig:r r|lessentiel": {
   "checked": "2026-12-13",
@@ -14768,17 +15233,29 @@
   "kind": "track",
   "url": "https://jacksaidwhat.bandcamp.com/track/underground-chemist-dreadzone-rewire"
  },
+ "radio:sig:reynold|deepstatic": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:ricardo villalobos|spritzcussion": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:richard ashcroft|lover": {
   "checked": "2026-12-13"
  },
  "radio:sig:richard davis|fugue n": {
   "checked": "2026-12-13"
  },
+ "radio:sig:ricky morrison|rescue me": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:rim kwaku obeng kasa|love me for real": {
   "checked": "2026-12-13",
   "id": 2425966174,
   "kind": "track",
   "url": "https://rimkwaku.bandcamp.com/track/love-me-for-real-nik-weston-edit"
+ },
+ "radio:sig:rob pearson vs chris pascoe|shadow maker": {
+  "checked": "2026-12-15"
  },
  "radio:sig:roland brival|creole gypsy": {
   "checked": "2026-12-13",
@@ -14804,6 +15281,9 @@
   "kind": "track",
   "url": "https://romaalkultan.bandcamp.com/track/untitled"
  },
+ "radio:sig:roman flugel|gehts noch": {
+  "checked": "2026-12-15"
+ },
  "radio:sig:ron trent|sensual": {
   "checked": "2026-12-13",
   "id": 3832538639,
@@ -14816,6 +15296,12 @@
  "radio:sig:royal trux|spike cyclone": {
   "checked": "2026-12-13"
  },
+ "radio:sig:ruf dug|manctalo beach vcersion": {
+  "checked": "2026-12-15",
+  "id": 3976501755,
+  "kind": "track",
+  "url": "https://rufdug.bandcamp.com/track/manctalo-beach-version"
+ },
  "radio:sig:sam binga fracture|bad operation": {
   "checked": "2026-12-13",
   "id": 105082205,
@@ -14825,11 +15311,23 @@
  "radio:sig:sam binga fracture|worm": {
   "checked": "2026-12-13"
  },
+ "radio:sig:sam crowe|atlantis": {
+  "checked": "2026-12-15",
+  "id": 4147090371,
+  "kind": "track",
+  "url": "https://eglorecords.bandcamp.com/track/atlantis"
+ },
  "radio:sig:sam goku|x plor14": {
   "checked": "2026-12-13",
   "id": 1967948089,
   "kind": "track",
   "url": "https://samgoku.bandcamp.com/track/x-plor14-gardens"
+ },
+ "radio:sig:scarlett omalley|clean slate": {
+  "checked": "2026-12-15",
+  "id": 3400945629,
+  "kind": "track",
+  "url": "https://moxiemox.bandcamp.com/track/clean-slate"
  },
  "radio:sig:screaming trees|time speaks her golden tongue": {
   "checked": "2026-12-13"
@@ -14839,6 +15337,9 @@
  },
  "radio:sig:sdk ferrari|hiding my love": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:second nature|below the surface": {
+  "checked": "2026-12-15"
  },
  "radio:sig:seo|tobasco": {
   "checked": "2026-12-13",
@@ -14863,6 +15364,12 @@
  },
  "radio:sig:shriekback|my spine is the bass line": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:shy one|moonlight": {
+  "checked": "2026-12-15",
+  "id": 3020010282,
+  "kind": "track",
+  "url": "https://shyone.bandcamp.com/track/moonlight-feat-private-joy"
  },
  "radio:sig:silhouette brown|check it": {
   "checked": "2026-12-13",
@@ -14900,6 +15407,30 @@
   "kind": "track",
   "url": "https://burningsolerecords.bandcamp.com/track/don-t-kiss-me-with-a-lie"
  },
+ "radio:sig:soul of hex|feel the power of love": {
+  "checked": "2026-12-15",
+  "id": 2129638310,
+  "kind": "track",
+  "url": "https://soulofhex.bandcamp.com/track/feel-the-power-of-love"
+ },
+ "radio:sig:space ghost|escapism": {
+  "checked": "2026-12-15",
+  "id": 3823400160,
+  "kind": "track",
+  "url": "https://space-ghost.bandcamp.com/track/escapism"
+ },
+ "radio:sig:space ghost|motion": {
+  "checked": "2026-12-15",
+  "id": 369316738,
+  "kind": "track",
+  "url": "https://space-ghost.bandcamp.com/track/motion"
+ },
+ "radio:sig:sparklmami|fajas": {
+  "checked": "2026-12-15",
+  "id": 1179035674,
+  "kind": "track",
+  "url": "https://sparklmami.bandcamp.com/track/fajas"
+ },
  "radio:sig:spencer jones|how high": {
   "checked": "2026-12-13"
  },
@@ -14921,6 +15452,21 @@
   "kind": "track",
   "url": "https://standingonthecorner.bandcamp.com/track/the-word"
  },
+ "radio:sig:stanley clarke yussef dayes robert glasper|overtown lights": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:stephen beaupre|little cosmonaut": {
+  "checked": "2026-12-15",
+  "id": 3710838499,
+  "kind": "track",
+  "url": "https://stephenbeaupre.bandcamp.com/track/little-cosmonaut"
+ },
+ "radio:sig:steve spacek|still waiting": {
+  "checked": "2026-12-15",
+  "id": 603382105,
+  "kind": "track",
+  "url": "https://stevespacek.bandcamp.com/track/still-waiting"
+ },
  "radio:sig:stones taro|acid fog ritual": {
   "checked": "2026-12-13",
   "id": 2961673503,
@@ -14936,8 +15482,23 @@
  "radio:sig:sunbear|let love flow for peace": {
   "checked": "2026-12-13"
  },
+ "radio:sig:swoose|sweet gum": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:t jacques|against the wall": {
+  "checked": "2026-12-15",
+  "id": 2701766843,
+  "kind": "track",
+  "url": "https://moxiemox.bandcamp.com/track/against-the-wall"
+ },
  "radio:sig:t0dd sonic|thankful": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:tadeo|granada granada": {
+  "checked": "2026-12-15",
+  "id": 2000894006,
+  "kind": "album",
+  "url": "https://cmykmusik.bandcamp.com/album/granate-granada"
  },
  "radio:sig:talking heads|this must be the place": {
   "checked": "2026-12-13",
@@ -14956,6 +15517,12 @@
   "id": 561047967,
   "kind": "track",
   "url": "https://teenagefanclub.bandcamp.com/track/primary-education"
+ },
+ "radio:sig:telemakus|revival with mndsgn karriem riggins": {
+  "checked": "2026-12-15",
+  "id": 3436982317,
+  "kind": "track",
+  "url": "https://telemakus.bandcamp.com/track/revival-with-mndsgn-karriem-riggins"
  },
  "radio:sig:ten city|that s the way love is": {
   "checked": "2026-12-13",
@@ -15053,6 +15620,12 @@
  "radio:sig:the replacements|alex chilton": {
   "checked": "2026-12-13"
  },
+ "radio:sig:the sunburst band|reach for my love": {
+  "checked": "2026-12-15",
+  "id": 1731718094,
+  "kind": "album",
+  "url": "https://zrecords.bandcamp.com/album/reach-for-my-love"
+ },
  "radio:sig:the sundays|i won": {
   "checked": "2026-12-13"
  },
@@ -15131,6 +15704,15 @@
   "kind": "track",
   "url": "https://soundsignature.bandcamp.com/track/a-i-can-take-it"
  },
+ "radio:sig:thomas melchior luciano|father": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:tiptoes|gimme some mo": {
+  "checked": "2026-12-15",
+  "id": 2182424134,
+  "kind": "track",
+  "url": "https://moxiemox.bandcamp.com/track/gimme-some-mo"
+ },
  "radio:sig:tiwayo|up for soul": {
   "checked": "2026-12-13",
   "id": 1201890749,
@@ -15142,6 +15724,18 @@
   "id": 3436130884,
   "kind": "track",
   "url": "https://toddrundgren.bandcamp.com/track/real-man-3"
+ },
+ "radio:sig:tokio ono|ital soup reduction": {
+  "checked": "2026-12-15",
+  "id": 2159980683,
+  "kind": "track",
+  "url": "https://accidentalmeetings.bandcamp.com/track/ital-soup-reduction-skrsintl"
+ },
+ "radio:sig:tomoki sanders|tranquil memories": {
+  "checked": "2026-12-15",
+  "id": 4045987440,
+  "kind": "track",
+  "url": "https://tomokisanders1.bandcamp.com/track/tranquil-memories-memories-of-rodney-james"
  },
  "radio:sig:treepeople|in my head": {
   "checked": "2026-12-13",
@@ -15161,6 +15755,12 @@
  "radio:sig:umbo|love potion": {
   "checked": "2026-12-13"
  },
+ "radio:sig:unknown artist|unknown track": {
+  "checked": "2026-12-15",
+  "id": 1398448184,
+  "kind": "album",
+  "url": "https://publicationsconcrete.bandcamp.com/album/unknown-track"
+ },
  "radio:sig:ur|transition": {
   "checked": "2026-12-13"
  },
@@ -15170,11 +15770,26 @@
   "kind": "track",
   "url": "https://victordavies.bandcamp.com/track/be-the-one-acoustic"
  },
+ "radio:sig:vinzoo qosqi|nattey": {
+  "checked": "2026-12-15",
+  "id": 2840316975,
+  "kind": "track",
+  "url": "https://earthlymeasures.bandcamp.com/track/nattey"
+ },
  "radio:sig:voyage|lady america": {
   "checked": "2026-12-13",
   "id": 1093513018,
   "kind": "track",
   "url": "https://strut.bandcamp.com/track/lady-america"
+ },
+ "radio:sig:vsan|figatell": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:w b|somewhere over the slippybergun": {
+  "checked": "2026-12-15"
+ },
+ "radio:sig:wallace|blues": {
+  "checked": "2026-12-15"
  },
  "radio:sig:war|you got the power": {
   "checked": "2026-12-13",
@@ -15187,6 +15802,9 @@
  },
  "radio:sig:we smile|tour de france": {
   "checked": "2026-12-13"
+ },
+ "radio:sig:will downing|fight for love": {
+  "checked": "2026-12-15"
  },
  "radio:sig:will ho ho hofbauer|glepp the halls": {
   "checked": "2026-12-13",
@@ -15229,5 +15847,410 @@
   "id": 2148435995,
   "kind": "track",
   "url": "https://astralsynthtransmitters.bandcamp.com/track/myhaka-mousso"
+ },
+ "shop:sig:2 brothers on the 4th floor|never alone": {
+  "checked": "2026-12-15",
+  "id": 77529209,
+  "kind": "track",
+  "url": "https://eurodanceforever.bandcamp.com/track/never-alone-dj-rebel-remix"
+ },
+ "shop:sig:aaron frazer|same old game let your love grow": {
+  "checked": "2026-12-15",
+  "id": 1977110234,
+  "kind": "album",
+  "url": "https://aaronfrazermusic.bandcamp.com/album/same-old-game-let-your-love-grow"
+ },
+ "shop:sig:adam curtain|lapse003": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:ae hutch|boulder ep": {
+  "checked": "2026-12-15",
+  "id": 4152328175,
+  "kind": "album",
+  "url": "https://aehutch.bandcamp.com/album/boulder-ep"
+ },
+ "shop:sig:alkahest|twisted up": {
+  "checked": "2026-12-15",
+  "id": 507890739,
+  "kind": "track",
+  "url": "https://alkahestlogm.bandcamp.com/track/twisted-up"
+ },
+ "shop:sig:alpha omega meets wellette seyon|daughter of zion": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:another channel|behind the glow": {
+  "checked": "2026-12-15",
+  "id": 2519157742,
+  "kind": "album",
+  "url": "https://moonshinerecordings.bandcamp.com/album/behind-the-glow"
+ },
+ "shop:sig:arkajo dj honesty|unknown pleasures ep arkajo remix": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:barbatuques|baiana brasingles vol 2": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:barry white john morales|john morales presents barry white love unlimited orchestra remixed reworked reimagined": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:beatrice m tim reaper|bmtr002": {
+  "checked": "2026-12-15",
+  "id": 1540371050,
+  "kind": "album",
+  "url": "https://timreaper.bandcamp.com/album/bmtr001"
+ },
+ "shop:sig:bob james david matthews|small hold version": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:bohren der club of gore|black earth": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:bohren der club of gore|dolores": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:bohren der club of gore|patchouli blue": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:bohren der club of gore|piano nights": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:bohren der club of gore|sunset mission": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:cadik|proof": {
+  "checked": "2026-12-15",
+  "id": 2888833006,
+  "kind": "track",
+  "url": "https://whitepeach.bandcamp.com/track/proof"
+ },
+ "shop:sig:captain yossarian|fela kuti in dub": {
+  "checked": "2026-12-15",
+  "id": 1098349027,
+  "kind": "album",
+  "url": "https://captainyossarian.bandcamp.com/album/fela-kuti-in-dub"
+ },
+ "shop:sig:channel one matic horns|a taste of horns": {
+  "checked": "2026-12-15",
+  "id": 795194665,
+  "kind": "album",
+  "url": "https://channelonesoundsystem.bandcamp.com/album/a-taste-of-horns"
+ },
+ "shop:sig:christine niney|one saturday night observer style": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:congi|inner dimensions": {
+  "checked": "2026-12-15",
+  "id": 1051130358,
+  "kind": "album",
+  "url": "https://congi.bandcamp.com/album/inner-dimensions"
+ },
+ "shop:sig:cromby|jackin shit": {
+  "checked": "2026-12-15",
+  "id": 3076499128,
+  "kind": "track",
+  "url": "https://cromby.bandcamp.com/track/jackin-shit"
+ },
+ "shop:sig:curtis mayfield|move on up": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:cyril cyril|la morsure ancienne moon": {
+  "checked": "2026-12-15",
+  "id": 195309251,
+  "kind": "album",
+  "url": "https://cyrilcyrilband.bandcamp.com/album/la-morsure-ancienne-moon"
+ },
+ "shop:sig:dj goce|goce reworks vol 1": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:dj harrison|electrosoul": {
+  "checked": "2026-12-15",
+  "id": 739613800,
+  "kind": "album",
+  "url": "https://djharrison.bandcamp.com/album/electrosoul"
+ },
+ "shop:sig:dj soopasoul|good edits": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:dj strawberry|appx lp04 resampledelia": {
+  "checked": "2026-12-15",
+  "id": 53250349,
+  "kind": "album",
+  "url": "https://djstrawberry.bandcamp.com/album/appx-lp04-resampledelia"
+ },
+ "shop:sig:dj supreme durrty goodz shortee blitz|who don t hear": {
+  "checked": "2026-12-15",
+  "id": 376746644,
+  "kind": "track",
+  "url": "https://djsupremeuk.bandcamp.com/track/who-dont-hear"
+ },
+ "shop:sig:dold|staircase blues": {
+  "checked": "2026-12-15",
+  "id": 1204188006,
+  "kind": "album",
+  "url": "https://blindharmonies.bandcamp.com/album/dold-staircase-blues"
+ },
+ "shop:sig:dorothy ashby|hip harp": {
+  "checked": "2026-12-15",
+  "id": 1084636249,
+  "kind": "album",
+  "url": "https://dorothyashby.bandcamp.com/album/hip-harp"
+ },
+ "shop:sig:dubkasm|the return dubplate pieces": {
+  "checked": "2026-12-15",
+  "id": 2924834049,
+  "kind": "album",
+  "url": "https://dubkasm.bandcamp.com/album/the-return-dubplate-pieces"
+ },
+ "shop:sig:el michels affair|lavender buds nettle leaves": {
+  "checked": "2026-12-15",
+  "id": 1326345073,
+  "kind": "album",
+  "url": "https://elmichelsaffair.bandcamp.com/album/lavender-buds-b-w-nettle-leaves"
+ },
+ "shop:sig:ely combo|vol ii": {
+  "checked": "2026-12-15",
+  "id": 3321743508,
+  "kind": "album",
+  "url": "https://vampisoul.bandcamp.com/album/vol-ii"
+ },
+ "shop:sig:erykah badu the alchemist|before the world blows": {
+  "checked": "2026-12-15",
+  "id": 3732417257,
+  "kind": "album",
+  "url": "https://controlfreaq.bandcamp.com/album/before-the-world-blows"
+ },
+ "shop:sig:fila brazillia|maim that tune": {
+  "checked": "2026-12-15",
+  "id": 2982174459,
+  "kind": "album",
+  "url": "https://filabraz.bandcamp.com/album/maim-that-tune-30th-anniversary-re-master"
+ },
+ "shop:sig:frenk dublin|come on ft tenor love": {
+  "checked": "2026-12-15",
+  "id": 2398612463,
+  "kind": "track",
+  "url": "https://frenkdublin.bandcamp.com/track/come-on-ft-tenor-love-original-mix"
+ },
+ "shop:sig:funkadelic|maggot brain": {
+  "checked": "2026-12-15",
+  "id": 2063426599,
+  "kind": "track",
+  "url": "https://maggotbrainrock.bandcamp.com/track/maggot-brain"
+ },
+ "shop:sig:giuliano palma the bluebeaters|i ve been hurt keep on running": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:graham de wilde|clouds": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:groove theory|groove theory": {
+  "checked": "2026-12-15",
+  "id": 3745164601,
+  "kind": "album",
+  "url": "https://rawgroovetheory.bandcamp.com/album/raw-groove-theory"
+ },
+ "shop:sig:harrell singers prof james w davis the sensational cloud davis specials|there is a land he s real to me": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:haseeb iqbal|noting voices contemplating london s culture": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:helena casella|tumult": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:hoavi|711falx": {
+  "checked": "2026-12-15",
+  "id": 1216856845,
+  "kind": "album",
+  "url": "https://foveaspecs.bandcamp.com/album/711falx"
+ },
+ "shop:sig:iration steppas o b f|trials tribulation in a babylon": {
+  "checked": "2026-12-15",
+  "id": 238837569,
+  "kind": "track",
+  "url": "https://obf-dubquake-records.bandcamp.com/track/trials-tribulation-in-a-babylon-flute-mix-digital-exclusive-mix"
+ },
+ "shop:sig:j b de carvalho|o rei da macumba 1953 1973": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:jayse steve p|boogie cuts": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:karriem riggins|alone together": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:kolinga|light love flesh blood": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:lyn colins maceo the macks|mama feelgood": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:malik moore tony greene the coolmoods|dreamin what you gon do": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:marko nastic bosko balos present mooshoo clan|a journey to hyperspace pt 1": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:marlena shaw|live at montreux": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:misled convoy|apply the dub": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:o b f mark iration mr williamz lady ice|ring the alarm skanking": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:ome|made of gold ep": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:otis mensah|come beautify the night": {
+  "checked": "2026-12-15",
+  "id": 874713782,
+  "kind": "album",
+  "url": "https://otismensah.bandcamp.com/album/come-beautify-the-night"
+ },
+ "shop:sig:pat kalla le super mojo|lacher le controle": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:pure sleek|chocolate milk ep": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:purple penguin|de tuned": {
+  "checked": "2026-12-15",
+  "id": 1467632535,
+  "kind": "album",
+  "url": "https://purplepenguin.bandcamp.com/album/de-tuned"
+ },
+ "shop:sig:quasar|organismic ep": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:radikal guru|power hungry": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:rammellzee k rob|beat bop": {
+  "checked": "2026-12-15",
+  "id": 2053254357,
+  "kind": "album",
+  "url": "https://mrbongo.bandcamp.com/album/beat-bop"
+ },
+ "shop:sig:ronin|rhythm provide ep": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:rubis daniel|rubis daniel": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:sammy gold x tapes|ital food": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:sinj clarke|the apartment": {
+  "checked": "2026-12-15",
+  "id": 4254384598,
+  "kind": "album",
+  "url": "https://sinjclarke.bandcamp.com/album/the-apartment"
+ },
+ "shop:sig:sista lexxy x jerry lionz|crisis": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:sky joose|sky baby ep": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:soul sugar dub shepherds|blue house rockin vol 2": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:space ghost teddy bryant|majestic fantasies": {
+  "checked": "2026-12-15",
+  "id": 937312640,
+  "kind": "track",
+  "url": "https://space-ghost.bandcamp.com/track/majestic-fantasies"
+ },
+ "shop:sig:speng bond x disrupt|dead dem a go dead": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:sta|cobra y la hermandad de la uva": {
+  "checked": "2026-12-15",
+  "id": 3358257205,
+  "kind": "album",
+  "url": "https://standrius.bandcamp.com/album/cobra-y-la-hermandad-de-la-uva"
+ },
+ "shop:sig:sta|donyet ep": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:tammo hesselink|beam": {
+  "checked": "2026-12-15",
+  "id": 411724369,
+  "kind": "album",
+  "url": "https://nousklaer.bandcamp.com/album/beam"
+ },
+ "shop:sig:target demographic mindchime hatt d|dogs on the loose": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:the 18th parallel|misty morning": {
+  "checked": "2026-12-15",
+  "id": 107319226,
+  "kind": "track",
+  "url": "https://fruitsrecords.bandcamp.com/track/misty-morning"
+ },
+ "shop:sig:the disciples|the peacemaker bushman": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:thomas decock artan buleshkaj|frontier people": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:trebunie tutki mario activator|kiedy gory wolaja in dub": {
+  "checked": "2026-12-15",
+  "id": 3611479761,
+  "kind": "album",
+  "url": "https://moonshinerecordings.bandcamp.com/album/kiedy-gory-wolaja-in-dub"
+ },
+ "shop:sig:trustee|uu014": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:unknown|one dollar brief encounter": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:upsetters|upsetters 14 dub black board jungle": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:various artists|cherub drums vol 1": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:various artists|disco reggae vol 7": {
+  "checked": "2026-12-15",
+  "id": 595424603,
+  "kind": "album",
+  "url": "https://favoriterecordings.bandcamp.com/album/disco-reggae-vol-7"
+ },
+ "shop:sig:various artists|dub crudo y fresco": {
+  "checked": "2026-12-15",
+  "id": 997101729,
+  "kind": "album",
+  "url": "https://crotoestudio.bandcamp.com/album/dub-crudo-y-fresco"
+ },
+ "shop:sig:various artists|new world": {
+  "checked": "2026-12-15",
+  "id": 2379588995,
+  "kind": "album",
+  "url": "https://fmattack.bandcamp.com/album/new-world"
+ },
+ "shop:sig:various artists|soundcity joburg south africa s township soul 1969 1981": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:various|friends and lovers": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:various|instant ambient excursions": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:violinbwoy meets laboratorium piesni|piesn iv": {
+  "checked": "2026-12-15"
+ },
+ "shop:sig:wagon christ|planet roll": {
+  "checked": "2026-12-15",
+  "id": 1881716676,
+  "kind": "album",
+  "url": "https://detunedrecords.bandcamp.com/album/planet-roll"
+ },
+ "shop:sig:wyclef jean|q theory quantum leap vol 2": {
+  "checked": "2026-12-15"
  }
 }
