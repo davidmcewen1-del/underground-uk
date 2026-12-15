@@ -162,7 +162,7 @@ def _asset_version():
     """A short fingerprint of the script and styles. Added to their links so browsers (Safari
     on the iPad especially) fetch them again whenever they change, instead of a kept copy."""
     digest = hashlib.sha1()
-    for name in ("app.js", "style.css", "dj.js", "eq.js"):
+    for name in ("app.js", "style.css", "dj.js", "eq.js", "beats.js"):
         digest.update((ROOT / "static" / name).read_bytes())
     return digest.hexdigest()[:8]
 
@@ -477,6 +477,7 @@ def dj_page(cfg):
   <div id="dj-tracks" class="dj-tracks"><p class="none">Loading your crate…</p></div>
  </section>
 </main>
+<script src="assets/beats.js?v={_asset_version()}"></script>
 <script src="assets/dj.js?v={_asset_version()}"></script>"""
     return _page("Decks", body, "", cfg["votes"]["worker_url"])
 
