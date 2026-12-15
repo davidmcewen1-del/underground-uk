@@ -375,6 +375,8 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .d-play.on { background: var(--up); color: var(--bg); border-color: var(--up); }
 .d-cue { color: #e11d48; }
 .d-lock[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+.shop-review { margin: 10px 0; padding: 8px 12px; border-left: 3px solid var(--accent); color: var(--muted); font-size: 0.9rem; }
+.shop-review a { color: var(--accent); }
 .d-sync.on { background: #f59e0b; color: #1c1b19; border-color: #f59e0b; }
 .d-gridinfo { font-size: 0.75rem; color: var(--muted); margin-left: 4px; }
 .d-tempo { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-weight: 700; font-size: 0.85rem; }

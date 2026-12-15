@@ -5,6 +5,7 @@ import logging
 import os
 import re
 import time
+from itertools import zip_longest
 import tomllib
 from datetime import date, datetime, timedelta, timezone
 
@@ -12,6 +13,7 @@ from . import majors, render, votes
 from .bandcamp import Bandcamp, label_key, site_root
 from .discogs import Discogs, chain_is_major, uk_city
 from .radio import Radio
+from .shops import Shops
 from .spotify import Spotify, SpotifyBlocked
 from .util import DATA, ROOT, load_json, log, norm, save_json
 
@@ -458,7 +460,7 @@ class Run:
                 break
 
         seen = self.seen(releases)
-        extras = self.crate_reissues(dg, seen) + self.from_radio(bc, seen)
+        extras = self.crate_reissues(dg, seen) + self.from_radio(bc, seen) + self.from_shops(bc, seen)
         self.mark_crate(releases + extras)
         self.match_on_bandcamp(bc, releases + extras)
         playlists = self.spotify(releases + extras)
@@ -666,6 +668,84 @@ class Run:
             rel.update(radio=names, pick="radio", label_url=rel.get("label_url") or site_root(hit["url"]))
             new.append(rel)
         self.note(f"Radio: {len(played)} different tracks, {len(new)} found on Bandcamp ({searched} new searches)")
+        return new
+
+    def from_shops(self, bc, seen):
+        """Records shops' staff put in this week's new releases, where they're on Bandcamp
+        (majors left out). Kept with the shop's name, its review and its pick-of-the-week flag."""
+        sc = self.cfg.get("shops", {})
+        if not sc.get("shops"):
+            return []
+        shops = Shops(sc)
+        stocked = {}  # signature -> record, with the shops that have it
+        for shop in sc["shops"]:
+            try:
+                records = shops.new_releases(shop)
+            except Exception as exc:
+                log.warning("Shop %s failed: %s", shop["name"], exc)
+                self.note(f"Shops: {shop['name']} failed ({exc})")
+                continue
+            for rec in records:
+                item = stocked.setdefault(signature(rec), dict(rec, shops=[], urls={}))
+                if shop["name"] not in item["shops"]:
+                    item["shops"].append(shop["name"])
+                    item["urls"][shop["name"]] = rec["url"]
+                item["pick"] = item["pick"] or rec["pick"]
+                item["review"] = item["review"] or rec["review"]
+                item["styles"] = list(dict.fromkeys(item["styles"] + rec["styles"]))
+            self.note(f"Shops: {shop['name']} has {len(records)} new records this week")
+        # Your vibe first: records on labels and in styles you've liked, ones two shops have
+        # picked and picks of the week, so those are looked up before time runs out.
+        labels_pref, tags_pref = votes.preference_model(getattr(self, "all_votes", None) or {})
+        def priority(rec):
+            taste = votes.score({"label": rec["label"], "tags": rec["styles"]}, labels_pref, tags_pref)
+            return taste + 1.5 * (len(rec["shops"]) - 1) + (0.5 if rec["pick"] else 0)
+        order = sorted(stocked.items(), key=lambda kv: -priority(kv[1]))
+        # Then take turns between shops, so each one's vibe gets in.
+        by_shop = {}
+        for sig, rec in order:
+            by_shop.setdefault(rec["shops"][0], []).append((sig, rec))
+        turns = [pair for group in zip_longest(*by_shop.values()) for pair in group if pair]
+        top = [pair for pair in order if priority(pair[1]) > 0]
+        queue = top + [pair for pair in turns if pair not in top]
+        retry_misses_before = (date.today() - timedelta(days=14)).isoformat()
+        stop_at = time.monotonic() + 60 * sc.get("max_minutes", 20)
+        new, searched = [], 0
+        for sig, rec in queue:
+            if len(new) >= sc.get("max_records", 40):
+                break
+            if sig in seen:
+                continue
+            hit = self.bandcamp_cache.get("shop:" + sig)
+            if not hit or (not hit.get("url") and hit.get("checked", "") < retry_misses_before):
+                if time.monotonic() > stop_at:
+                    break
+                try:
+                    found = bc.search_release(rec["artist"], rec["title"])
+                except Exception as exc:
+                    log.warning("Bandcamp search failed for %s: %s", rec["title"], exc)
+                    continue
+                searched += 1
+                hit = dict(found or {}, checked=self.today)
+                self.bandcamp_cache["shop:" + sig] = hit
+            if not hit.get("url"):
+                continue
+            try:
+                rel = bc.release_from_page(hit["url"])
+            except Exception as exc:
+                log.warning("Bandcamp page %s failed: %s", hit["url"], exc)
+                continue
+            if not rel:
+                continue
+            self.track_label(rel)
+            if self.excluded(rel) or not self._take(rel, seen):
+                continue
+            seen.add(sig)
+            rel.update(shop={"names": rec["shops"], "pick": rec["pick"], "review": rec["review"], "url": rec["url"],
+                             "urls": rec.get("urls", {})},
+                       pick="shop", label_url=rel.get("label_url") or site_root(hit["url"]))
+            new.append(rel)
+        self.note(f"Shops: {len(stocked)} different records, {len(new)} found on Bandcamp ({searched} new searches)")
         return new
 
     def trim_to_playable(self, releases, size):
@@ -948,7 +1028,8 @@ def crate_only(cfg):
     bc = Bandcamp(cfg["bandcamp"])
     token = os.environ.get("DISCOGS_TOKEN")
     dg = Discogs(run.discogs_cfg(), token) if token else None
-    new = run.dig_crate_labels(bc, seen) + run.crate_reissues(dg, seen) + run.from_radio(bc, seen)
+    new = (run.dig_crate_labels(bc, seen) + run.crate_reissues(dg, seen) + run.from_radio(bc, seen)
+           + run.from_shops(bc, seen))
     run.match_on_bandcamp(bc, new)
     clean = [{k: v for k, v in r.items() if k not in ("enriched", "upcoming", "added")} for r in new]
     releases.extend(clean)

@@ -37,6 +37,7 @@ def label_link(rel, prefix):
 
 CRATE = "crate digging"
 RADIO = "on the radio"
+SHOPS = "in the shops"
 
 
 # "Electronic" is most of the digest, so it's split by each release's main style: the first of
@@ -61,6 +62,8 @@ _STYLE_GROUP = {style: group for group, styles in ELECTRONIC_GROUPS.items() for 
 def _genre(rel):
     if rel.get("radio"):
         return RADIO
+    if rel.get("shop"):
+        return SHOPS
     if rel.get("crate"):
         return CRATE
     tag_genre = next((t for t in rel.get("tags") or [] if t in BANDCAMP_GENRES), None)
@@ -84,7 +87,7 @@ def _sections(releases, prefix="", play_all=False, groups=None):
         groups = {}
         for rel in releases:
             groups.setdefault(_genre(rel), []).append(rel)
-        first = {RADIO: 0, CRATE: 1}  # On the radio, then Crate digging, then genres A-Z, "other" last
+        first = {RADIO: 0, SHOPS: 1, CRATE: 2}  # Radio, shops, crate digging, then genres A-Z, "other" last
         names = sorted(groups, key=lambda g: (first.get(g, 2), g == "other", g))
     else:
         names = [g for g in groups if groups[g]]
@@ -125,6 +128,10 @@ def _card(rel, prefix=""):
             "followed": '<span class="badge fl">Following</span>'}.get(rel.get("pick"), "")
     if rel.get("radio"):
         pick = f'<span class="badge fy">Played by {escape(" & ".join(rel["radio"]))}</span>'
+    elif rel.get("shop"):
+        shop = rel["shop"]
+        pick = (f'<span class="badge fy" title="{escape(shop.get("review") or "")}">'
+                f'{escape(" & ".join(shop["names"]))}: {"pick of the week" if shop.get("pick") else "new in"}</span>')
     player = _player_ref(rel)
     play = (f'<button type="button" class="btn play" data-player="{escape(player)}" '
             f'aria-label="Play {escape(rel["title"])}">▶ Play</button>') if player else ""
@@ -238,7 +245,7 @@ KINDS = {"labels": "Labels", "self-released": "Self-released"}
 
 
 def is_label_release(rel):
-    return bool(rel.get("label")) or bool(rel.get("radio"))  # radio plays all go on the main page
+    return bool(rel.get("label")) or bool(rel.get("radio")) or bool(rel.get("shop"))  # all go on the main page
 
 
 def split_releases(releases):
@@ -393,7 +400,7 @@ def release_data(digests):
                 "save": list(target) if target else None,
                 "city": r.get("city"), "date": r.get("release_date"), "art": r.get("artwork"),
                 "tags": r.get("tags") or [], "playlists": playlist_tags(r), "section": _genre(r),
-                "radio": r.get("radio"), "crate": bool(r.get("crate")), "week": week, "pick": r.get("pick"),
+                "radio": r.get("radio"), "shop": r.get("shop"), "crate": bool(r.get("crate")), "week": week, "pick": r.get("pick"),
                 "bandcamp": r.get("bandcamp_url") or (r.get("bandcamp_match") or {}).get("url"),
                 "discogs": r.get("discogs_url"), "spotify": spotify,
                 "player": _player_ref(dict(r, spotify_url=spotify)),
@@ -539,7 +546,7 @@ def liked_page(cfg, digests, all_votes):
     placed = {r["key"] for name, g in groups.items() if name != "all likes" for r in g}
     for rel in releases:
         if rel["key"] not in placed:
-            genre = _genre({k: v for k, v in rel.items() if k not in ("radio", "crate")})
+            genre = _genre({k: v for k, v in rel.items() if k not in ("radio", "shop", "crate")})
             groups.setdefault(genre, []).append(rel)
     jump, sections = _sections([], play_all=True, groups=groups)
     sections = sections or '<p class="none">Nothing liked yet: tap 👍 on a release you love.</p>'
@@ -722,11 +729,11 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
         # Bandcamp or Spotify later (the Friday/Saturday lookups) appears when the page is next made.
         releases = [r for r in releases if _player_ref(r)]
     if all_votes:
-        # Crate digging and the radio: best match for your taste first (by the labels and styles
+        # Crate digging, the radio and the shops: best match for your taste first (by the labels and styles
         # you've liked). Other sections keep their order.
         from .votes import preference_model, score
         labels_pref, tags_pref = preference_model(all_votes)
-        ranked = {r["key"]: score(r, labels_pref, tags_pref) for r in releases if _genre(r) in (CRATE, RADIO)}
+        ranked = {r["key"]: score(r, labels_pref, tags_pref) for r in releases if _genre(r) in (CRATE, RADIO, SHOPS)}
         releases = sorted(releases, key=lambda r: -ranked.get(r["key"], 0))
     parts = split_releases(releases)
     for prefix, folder, names in (("", DOCS, {"labels": "index.html", "self-released": "self-released.html"}),
