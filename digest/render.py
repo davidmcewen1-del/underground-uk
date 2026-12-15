@@ -228,7 +228,7 @@ PLAYER = """<div id="player" class="player" hidden>
    <button type="button" id="au-toggle" class="pl-btn au-main" aria-label="Pause">⏸</button>
    <button type="button" id="au-next" class="pl-btn" aria-label="Next track">⏭</button>
    <div class="au-info">
-    <div id="au-name" class="au-name"></div>
+    <button type="button" id="au-name" class="au-name" aria-expanded="false" aria-controls="au-list"></button>
     <div class="au-seek-row">
      <span id="au-at" class="au-time">0:00</span>
      <input id="au-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Position in track">
@@ -236,6 +236,7 @@ PLAYER = """<div id="player" class="player" hidden>
     </div>
    </div>
   </div>
+  <ol id="au-list" class="au-list" hidden></ol>
  </div>
  <div id="pl-frame"></div>
 </div>"""
