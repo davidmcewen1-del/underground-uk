@@ -1,25 +1,51 @@
 {
  "bc:album:2615485247:0": {
   "art": "https://f4.bcbits.com/img/a3732261064_2.jpg",
-  "bpm": 112.3,
+  "bpm": 113.51,
   "camelot": "2A",
   "checked": "2026-12-15",
   "digital": "£6.99",
   "formats": [
    "Vinyl LP £19.16"
   ],
+  "grid": 0.302,
   "key": "Eb minor",
   "seconds": 258
  },
+ "bc:album:3036734425:0": {
+  "art": "https://f4.bcbits.com/img/a3899103392_2.jpg",
+  "bpm": 129.16,
+  "camelot": "1A",
+  "checked": "2026-12-15",
+  "digital": "£5.00",
+  "formats": [],
+  "grid": 0.364,
+  "key": "Ab minor",
+  "seconds": 281
+ },
+ "bc:album:4009322754:0": {
+  "art": "https://f4.bcbits.com/img/a1865240354_2.jpg",
+  "bpm": 127.51,
+  "camelot": "6A",
+  "checked": "2026-12-15",
+  "digital": "£6.00",
+  "formats": [
+   "Vinyl LP £12.00"
+  ],
+  "grid": 0.24,
+  "key": "G minor",
+  "seconds": 334
+ },
  "bc:track:1870249745:0": {
   "art": "https://f4.bcbits.com/img/a1486002434_2.jpg",
-  "bpm": 129.2,
+  "bpm": 132.0,
   "camelot": "10A",
   "checked": "2026-12-15",
   "digital": "$2.00",
   "formats": [
    "Vinyl LP $16.00"
   ],
+  "grid": 0.037,
   "key": "B minor",
   "seconds": 342
  }
