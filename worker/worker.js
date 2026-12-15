@@ -31,7 +31,7 @@ export default {
 
     const url = new URL(request.url);
     if (url.pathname === "/tracks" && request.method === "GET") {
-      try { return reply(await bandcampTracks(url.searchParams.get("ref"))); }
+      try { return reply(await bandcampTracks(url.searchParams.get("ref"), url.searchParams.has("fresh"))); }
       catch (e) { return reply({ error: String(e.message || e) }, 502); }
     }
 
@@ -124,22 +124,22 @@ export default {
 };
 
 // Reads the track list from Bandcamp's own embedded player page for one release.
-async function bandcampTracks(ref) {
+async function bandcampTracks(ref, fresh) {
   const m = /^bc:(album|track):(\d{1,15})$/.exec(ref || "");
   if (!m) throw new Error("bad ref");
   const res = await fetch(`https://bandcamp.com/EmbeddedPlayer/${m[1]}=${m[2]}/`, {
     headers: { "User-Agent": "Mozilla/5.0 (compatible; underground-uk player)" },
-    cf: { cacheTtl: 3600, cacheEverything: true }, // links last about a day; keep them an hour
+    cf: fresh ? { cacheTtl: 0 } : { cacheTtl: 3600, cacheEverything: true }, // links last about a day; keep them an hour
   });
   if (!res.ok) throw new Error("bandcamp " + res.status);
   const found = /data-player-data="([^"]+)"/.exec(await res.text());
-  if (!found) throw new Error("no player data");
+  if (!found) return { tracks: [], formats: [], link: "", art: "", noStream: true }; // streaming turned off
   const data = JSON.parse(unescapeHtml(found[1]));
   const tracks = (data.tracks || [])
     .filter((t) => t.file && t.file["mp3-128"])
     .map((t) => ({ title: t.title || "", artist: t.artist || "", duration: t.duration || 0, url: t.file["mp3-128"] }));
   const formats = [...new Set((data.packages || []).map((p) => p.type_name).filter(Boolean))];
-  return { tracks, formats, link: data.linkback || "", art: data.album_art_lg || "" };
+  return { tracks, formats, link: data.linkback || "", art: data.album_art_lg || "", noStream: !tracks.length };
 }
 
 function unescapeHtml(text) {
