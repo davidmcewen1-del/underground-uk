@@ -162,14 +162,14 @@ def _asset_version():
     """A short fingerprint of the script and styles. Added to their links so browsers (Safari
     on the iPad especially) fetch them again whenever they change, instead of a kept copy."""
     digest = hashlib.sha1()
-    for name in ("app.js", "style.css"):
+    for name in ("app.js", "style.css", "dj.js"):
         digest.update((ROOT / "static" / name).read_bytes())
     return digest.hexdigest()[:8]
 
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("mixes.html", "Mixes")]),
-    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("taste.html", "My taste")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks"), ("taste.html", "My taste")]),
     ("Browse", [("labels.html", "Labels"), ("archive.html", "Archive")]),
 ]
 
@@ -408,6 +408,35 @@ def release_page(cfg):
 <span id="vote-status" class="status" role="status"></span>
 {PLAYER}"""
     return _page("Record", body, "", cfg["votes"]["worker_url"])
+
+
+def dj_page(cfg):
+    """Decks: two decks and a mixer for practising mixes with the set crate (built by dj.js)."""
+    body = f"""<header class="top compact">
+ <div>
+  <h1>Decks</h1>
+  <p class="sub">Practise mixes with your Set crate: tempo with keylock, sync, EQ, crossfader, and record the mix.
+  One output only (no headphone cue), so it's for practising on speakers.</p>
+ </div>
+ <nav class="tabs-in"><button type="button" class="btn" id="dj-rec">● Record mix</button><span id="dj-recout"></span></nav>
+</header>
+<main class="dj">
+ <div class="dj-row">
+  <section class="deck" data-deck="a" aria-label="Deck A"></section>
+  <section class="mixer" aria-label="Mixer"></section>
+  <section class="deck" data-deck="b" aria-label="Deck B"></section>
+ </div>
+ <section class="dj-lib" aria-label="Tracks">
+  <div class="dj-lib-bar">
+   <label>Tracks from <select id="dj-source"><option value="">All saved tracks</option></select></label>
+   <input type="search" id="dj-find" placeholder="Find a track…" aria-label="Find a track">
+   <span id="vote-status" class="status" role="status"></span>
+  </div>
+  <div id="dj-tracks" class="dj-tracks"><p class="none">Loading your crate…</p></div>
+ </section>
+</main>
+<script src="assets/dj.js?v={_asset_version()}"></script>"""
+    return _page("Decks", body, "", cfg["votes"]["worker_url"])
 
 
 def set_page(cfg):
@@ -671,6 +700,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "backlog.html").write_text(backlog_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "set.html").write_text(set_page(cfg), encoding="utf-8")
+    (DOCS / "dj.html").write_text(dj_page(cfg), encoding="utf-8")
     (DOCS / "release.html").write_text(release_page(cfg), encoding="utf-8")
     # Record data in 100 small files by the key's last two characters, so a record page
     # loads about 35 KB instead of everything.

@@ -20,6 +20,7 @@
 //   - adding a track to the set crate starts a quick "set only" run (tempo, key, price);
 //   - a Cron Trigger (e.g. "17 * * * *") starts the hourly update 08:00-23:59 UK time, because
 //     GitHub's own schedule only fires now and then.
+//   GET  /audio?u=<Bandcamp stream link>  -> the audio itself, with CORS (for the Decks page). No PIN.
 //   GET  /tracks?ref=bc:album:123  -> {"tracks": [{"title", "artist", "duration", "url"}, ...], "formats": [...],
 //                                      "link": release page, "art": large artwork}
 //        No PIN needed. Looks up a Bandcamp release's audio links for the site's own player;
@@ -52,7 +53,8 @@ export default {
   async fetch(request, env, ctx) {
     const cors = {
       "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
-      "Access-Control-Allow-Headers": "Content-Type, Authorization",
+      "Access-Control-Allow-Headers": "Content-Type, Authorization, Range",
+      "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges",
       "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
       "Access-Control-Max-Age": "86400",
     };
@@ -62,6 +64,22 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
 
     const url = new URL(request.url);
+    // The Decks page: Bandcamp's audio passed through with CORS, so the page can put it through
+    // EQ, faders and a waveform (Bandcamp's own links only allow plain playing). Stream links only.
+    if (url.pathname === "/audio" && request.method === "GET") {
+      const src = url.searchParams.get("u") || "";
+      if (!/^https:\/\/t\d+\.bcbits\.com\/stream\/[^\s"<>]{1,400}$/.test(src)) return reply({ error: "bad link" }, 400);
+      const headers = { "User-Agent": "Mozilla/5.0", Referer: "https://bandcamp.com/" };
+      if (request.headers.get("Range")) headers.Range = request.headers.get("Range");
+      const res = await fetch(src, { headers });
+      const out = new Headers(cors);
+      for (const h of ["Content-Type", "Content-Length", "Content-Range", "Accept-Ranges"]) {
+        if (res.headers.get(h)) out.set(h, res.headers.get(h));
+      }
+      out.set("Cache-Control", "private, max-age=3600");
+      return new Response(res.body, { status: res.status, headers: out });
+    }
+
     if (url.pathname === "/tracks" && request.method === "GET") {
       try { return reply(await bandcampTracks(url.searchParams.get("ref"), url.searchParams.has("fresh"))); }
       catch (e) { return reply({ error: String(e.message || e) }, 502); }
