@@ -187,7 +187,7 @@ def site_nav(prefix):
         + "".join(f'<a href="{prefix}{href}" data-page="{href}">{escape(text)}</a>' for href, text in links)
         + "</div>"
         for g, links in SITE_NAV)
-    return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Underground UK</a>'
+    return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Crate Digging</a>'
             f'<div class="nav-links">{groups}</div>'
             f'<a class="nav-settings" href="{prefix}settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>')
 

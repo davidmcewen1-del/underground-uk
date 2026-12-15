@@ -1,8 +1,8 @@
-# Settings for the weekly Underground UK digest.
+# Settings for the weekly Crate Digging digest (formerly Underground UK).
 # Edit this file on GitHub (pencil icon) to change how the digest behaves.
 
 [digest]
-title = "Underground UK"
+title = "Crate Digging"
 size = 500                    # releases per weekly digest
 random_share = 0.2            # share of each digest picked at random, ignoring your votes
 max_per_label = 4             # stops one busy label filling the page
@@ -163,8 +163,8 @@ make_playlists = false        # only look releases up (for the player); no weekl
 tracks_per_release = 1        # 0 = add whole releases
 max_searches_per_day = 200    # Spotify blocks the app for a day if we search too much
 public = false
-liked_playlist_name = "Underground UK – Liked"   # every 👍 release, kept up to date each week
-playlist_name = "Underground UK – {kind} – {week}"   # two a week: Labels and Self-released
+liked_playlist_name = "Crate Digging – Liked"   # every 👍 release, kept up to date each week
+playlist_name = "Crate Digging – {kind} – {week}"   # two a week: Labels and Self-released
 
 [votes]
 # Your Cloudflare Worker address, filled in during setup (SETUP.md step 4).

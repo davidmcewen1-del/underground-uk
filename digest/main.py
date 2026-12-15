@@ -894,7 +894,7 @@ class Run:
             return self.state.get("liked_playlist")
         try:
             url = sp.make_playlist(self.cfg["spotify"]["liked_playlist_name"],
-                                   "Every release you gave a thumbs up in the Underground UK digest.",
+                                   "Every release you gave a thumbs up in the Crate Digging digest.",
                                    uris[:10000], existing_url=self.state.get("liked_playlist"))
         except Exception as exc:
             self.note(f"Spotify Liked playlist failed: {exc}")
@@ -1053,7 +1053,7 @@ def crate_only(cfg):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Build the weekly Underground UK digest.")
+    parser = argparse.ArgumentParser(description="Build the weekly Crate Digging digest.")
     parser.add_argument("--rebuild", action="store_true", help="only re-render the latest digest page")
     parser.add_argument("--playlists", action="store_true",
                         help="only look up the latest digest on Spotify and make its playlists")

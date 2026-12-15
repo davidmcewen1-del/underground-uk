@@ -1,4 +1,4 @@
-# Underground UK
+# Crate Digging (formerly Underground UK)
 
 A weekly digest of new releases from small UK labels, any genre. It runs every Friday
 at 7am UK time on GitHub Actions and is published to GitHub Pages, with a matching
