@@ -10,9 +10,13 @@ ranks them by your taste, then looks them up on Bandcamp, as it does with the ra
 - Rush Hour (Amsterdam): /new-this-week.
 - Clone (Rotterdam): /all/new, with a description and style tags.
 - Redeye Records (Sheffield): /<section>/new-releases, one page per section.
+- Juno (London): /<style>/this-week/, the first page (50 records) of each style, read 5 seconds
+  apart as its robots.txt asks. No reviews, so it relies on your taste for the order.
+(Phonica, Norman Records and Bleep block automated readers, so they're left out.)
 """
 import html
 import re
+from urllib.parse import unquote_plus
 
 from .util import PoliteSession
 
@@ -29,6 +33,15 @@ REDEYE_STYLES = {
     "balearic-and-downtempo": ["balearic", "downtempo"], "reggae": ["reggae", "dub"],
     "techno-electro": ["techno", "electro"], "experimental": ["experimental", "ambient"],
 }
+JUNO_STYLES = {
+    "house": ["house"], "deep-house": ["deep house", "house"], "techno-music": ["techno"],
+    "drumandbass": ["drum & bass", "jungle"], "garage": ["uk garage"], "bass": ["bass"],
+    "disco": ["disco"], "broken-beat": ["broken beat"], "jazz": ["jazz"], "soul": ["soul"],
+    "hip-hop": ["hip-hop"], "electro": ["electro"], "leftfield": ["leftfield", "electronic"],
+    "downtempo": ["downtempo", "balearic"],
+}
+JUNO_COUNTRY = re.compile(r"\s+(US|UK|Germany|France|Italy|Netherlands|Holland|Japan|Spain|Belgium|Sweden|"
+                          r"Canada|Australia|Switzerland|Austria|Denmark|Norway|Portugal|Greece|Poland|Europe)$")
 # "Hip Harp - 2026 Reissue" -> "Hip Harp", for the Bandcamp search
 EDITION = re.compile(r"\s+[-(\[][^()\[\]]*?\b(reissue|repress|remaster(ed)?|edition|deluxe|limited|anniversary)\b.*$", re.I)
 
@@ -57,10 +70,11 @@ class Shops:
     def __init__(self, cfg):
         self.cfg = cfg
         self.http = PoliteSession(cfg.get("delay_seconds", 1.5))
+        self.slow = PoliteSession(5)  # for Juno: its robots.txt asks for 5 seconds between pages
 
     def new_releases(self, shop):
         """This week's records at one shop in config, without repeats."""
-        for kind in ("piccadilly", "hardwax", "rushhour", "clone", "redeye"):
+        for kind in ("piccadilly", "hardwax", "rushhour", "clone", "redeye", "juno"):
             if kind in shop:
                 records = getattr(self, "_" + kind)(shop[kind])
                 break
@@ -138,4 +152,23 @@ class Shops:
                 link = re.search(r"href='(https://www\.redeyerecords\.co\.uk/vinyl/[^']+)'", item)
                 records.append(_record(artist, title, _find(r"<p class=\"label\">.*?<a[^>]*>(.*?)</a>", item),
                                        url=link.group(1) if link else "", styles=REDEYE_STYLES.get(section, [])))
+        return records
+
+    def _juno(self, styles):
+        records = []
+        for style in styles:
+            page = self.slow.get(f"https://www.juno.co.uk/{style}/this-week/").text
+            for item in page.split('class="dv-item dv-item-music"')[1:]:
+                item = re.sub(r'<span class="text-primary">.*?</span>', "", item)  # the format: (12" repress)
+                parts = re.findall(r'<div class="vi-text[^"]*">(.*?)</div>', item, re.S)
+                if len(parts) < 3:
+                    continue
+                # The artist link holds the name in its proper case ("Dan ANDREI" on the page)
+                names = [unquote_plus(n) for n in re.findall(r'href="/artists/([^/"]+)/"', parts[0])]
+                artist = " & ".join(names) if names else _text(parts[0])
+                link = re.search(r'href="(/products/[^"]+)"', item)
+                label = JUNO_COUNTRY.sub("", _text(parts[2])) or _text(parts[2])  # "Tresor Germany" -> "Tresor"
+                records.append(_record(artist, _text(parts[1]), label,
+                                       url="https://www.juno.co.uk" + link.group(1) if link else "",
+                                       styles=JUNO_STYLES.get(style, [style.replace("-", " ")])))
         return records
