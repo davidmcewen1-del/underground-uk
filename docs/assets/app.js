@@ -21,6 +21,17 @@
   let renderSet = null;           // set on the Set crate page
   let playAt = () => {};          // play a card from track n (set in the player section) // set further down: loads your votes once the PIN is known
 
+  // Mark the page you're on in the site bar (a weekly page or label page counts as its parent).
+  (function markPage() {
+    const path = location.pathname;
+    let page = path.split("/").pop() || "index.html";
+    if (/\/(digests|labels)\//.test(path)) page = /\/digests\//.test(path) ? "archive.html" : "labels.html";
+    if (page === "self-released.html") page = "index.html";
+    document.querySelectorAll(".site-nav a[data-page]").forEach((a) => {
+      if (a.dataset.page === page) a.setAttribute("aria-current", "page");
+    });
+  })();
+
   function say(text) { if (status) status.textContent = text; }
 
   function paint(card) {
