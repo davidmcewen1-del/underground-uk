@@ -10,5 +10,17 @@
   ],
   "key": "Eb minor",
   "seconds": 258
+ },
+ "bc:track:1870249745:0": {
+  "art": "https://f4.bcbits.com/img/a1486002434_2.jpg",
+  "bpm": 129.2,
+  "camelot": "10A",
+  "checked": "2026-12-15",
+  "digital": "$2.00",
+  "formats": [
+   "Vinyl LP $16.00"
+  ],
+  "key": "B minor",
+  "seconds": 342
  }
 }
