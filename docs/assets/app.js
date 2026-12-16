@@ -229,11 +229,14 @@
   const city = document.getElementById("f-city");
   const show = document.getElementById("f-show");
   const empty = document.querySelector(".empty");
+  // Settings > "Records only on Spotify: hide them": only records that play in the site's own player.
+  const bcOnly = (() => { try { return localStorage.getItem("bc-only") === "on"; } catch (e) { return false; } })();
+  const spotifyOnly = (c) => { const b = c.querySelector("button.play"); return !!b && /^sp:/.test(b.dataset.player || ""); };
   function applyFilters() {
-    if (!city && !show) return;
+    if (!city && !show && !bcOnly) return;
     let visible = 0;
     cards.forEach((c) => {
-      const ok = (!city || !city.value || c.dataset.city === city.value) &&
+      const ok = !(bcOnly && spotifyOnly(c)) && (!city || !city.value || c.dataset.city === city.value) &&
         (!show || !show.value || (show.value === "unvoted" ? !votes[c.dataset.key]
           : show.value === "liked" ? votes[c.dataset.key] === 1 : c.dataset.pick === show.value));
       c.hidden = !ok;

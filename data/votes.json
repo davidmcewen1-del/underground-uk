@@ -1141,6 +1141,22 @@
   ],
   "vote": -1
  },
+ "bc:1860116296": {
+  "at": "2026-12-16T00:19:06.408Z",
+  "label": "Yamatai Records",
+  "section": "drum & bass",
+  "tags": [
+   "drum & bass",
+   "electronic",
+   "dnb",
+   "dnbmusic",
+   "dnbnation",
+   "drum and bass",
+   "drum n bass",
+   "music"
+  ],
+  "vote": -1
+ },
  "bc:1870249745": {
   "at": "2026-12-15T17:30:27.051Z",
   "label": "PAURRO",
@@ -2515,6 +2531,22 @@
    "electronic"
   ],
   "vote": 1
+ },
+ "bc:2825216943": {
+  "at": "2026-12-16T00:21:00.758Z",
+  "label": "Freshly Squeezed Music",
+  "section": "electronic",
+  "tags": [
+   "dance",
+   "electro swing",
+   "electronic",
+   "freshly squeezed music",
+   "swing",
+   "vintage",
+   "instrumental",
+   "jazzy"
+  ],
+  "vote": -1
  },
  "bc:2828237951": {
   "at": "2026-12-13T15:24:10.457Z",
@@ -4998,6 +5030,22 @@
   "tags": [],
   "vote": 1
  },
+ "bc:995388221": {
+  "at": "2026-12-16T00:18:58.204Z",
+  "label": "Hospital Records",
+  "section": "drum & bass",
+  "tags": [
+   "dancefloor drum & bass",
+   "drum & bass",
+   "electronic",
+   "dancefloor dnb",
+   "dnb",
+   "drum & bass",
+   "drum and bass",
+   "electronic"
+  ],
+  "vote": 1
+ },
  "dg:38697546": {
   "at": "2026-12-13T13:50:32.478Z",
   "label": "Z Records",
@@ -6801,6 +6849,30 @@
   ],
   "vote": -1
  },
+ "dg:39267159": {
+  "at": "2026-12-16T00:18:16.773Z",
+  "label": "Individual",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39267189": {
+  "at": "2026-12-16T00:18:10.958Z",
+  "label": "MEGALODON RECORDINGS",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "acid",
+   "industrial",
+   "minimal",
+   "techno",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39267318": {
   "at": "2026-12-13T13:59:45.543Z",
   "label": "Artikal Music UK",
@@ -6809,6 +6881,16 @@
    "bass music",
    "dubstep",
    "electro",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39267519": {
+  "at": "2026-12-16T00:19:12.606Z",
+  "label": "Intense Records",
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
    "electronic"
   ],
   "vote": -1
@@ -7023,6 +7105,16 @@
   ],
   "vote": -1
  },
+ "dg:39286346": {
+  "at": "2026-12-16T00:19:03.628Z",
+  "label": "Kemet",
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "electronic"
+  ],
+  "vote": -1
+ },
  "dg:39287111": {
   "at": "2026-12-13T16:42:09.691Z",
   "label": "BBE Music",
@@ -7110,6 +7202,17 @@
    "electronic"
   ],
   "vote": 1
+ },
+ "dg:39292075": {
+  "at": "2026-12-16T00:18:42.605Z",
+  "label": "Steel City Dance Discs",
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "drum n bass",
+   "electronic"
+  ],
+  "vote": -1
  },
  "dg:39294562": {
   "at": "2026-12-13T13:59:39.689Z",

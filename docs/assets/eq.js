@@ -340,6 +340,7 @@
     pref("set-view", "view", "cards");
     pref("set-show", "show-filter", "unvoted");
     pref("set-advance", "advance-vote", "on");
+    pref("set-bconly", "bc-only", "off");
 
     paintPresets("");
     render();
