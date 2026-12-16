@@ -8086,6 +8086,7 @@
   "url": "https://aotns.bandcamp.com"
  },
  "bc:apollorecords": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -8250,7 +8251,12 @@
      "text": "Instagram",
      "url": "https://www.instagram.com/apollorecords/"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "Apollo Records was a record company and label founded in New York City by Hy Siegel and Ted Gottlieb in 1944. A year later it was sold to Ike and Bess Berman. Apollo was known for blues, doo-wop, gospel, jazz, and rock and roll.",
+    "title": "Apollo Records (1944)",
+    "url": "https://en.wikipedia.org/wiki/Apollo_Records_(1944)"
+   }
   },
   "source": "bandcamp",
   "url": "https://apollorecords.bandcamp.com"
@@ -14438,6 +14444,7 @@
     "art": "https://f4.bcbits.com/img/a1438431509_2.jpg",
     "artist": "Daymé Arocena",
     "player": "bc:album:2026855997",
+    "streams": 4,
     "title": "Nueva Era",
     "url": "https://daymearocena.bandcamp.com/album/nueva-era"
    },
@@ -14445,6 +14452,7 @@
     "art": "https://f4.bcbits.com/img/a4174149016_2.jpg",
     "artist": "Daymé Arocena",
     "player": "bc:album:635506006",
+    "streams": 1,
     "title": "The Havana Cultura Sessions EP",
     "url": "https://daymearocena.bandcamp.com/album/the-havana-cultura-sessions-ep"
    },
@@ -14452,6 +14460,7 @@
     "art": "https://f4.bcbits.com/img/a2858902730_2.jpg",
     "artist": "Gilles Peterson Presents: Sonzeira",
     "player": "bc:album:2441844883",
+    "streams": 27,
     "title": "Gilles Peterson Presents: Sonzeira Brasil Bam Bam Bass",
     "url": "https://gillespetersonpresentssonzeira.bandcamp.com/album/gilles-peterson-presents-sonzeira-brasil-bam-bam-bass"
    },
@@ -14459,6 +14468,7 @@
     "art": "https://f4.bcbits.com/img/a0941032172_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:719812459",
+    "streams": 3,
     "title": "Kisses",
     "url": "https://anushka.bandcamp.com/album/kisses"
    },
@@ -14466,6 +14476,7 @@
     "art": "https://f4.bcbits.com/img/a2920294474_2.jpg",
     "artist": "Zara Mcfarlane",
     "player": "bc:album:554325793",
+    "streams": 2,
     "title": "Plain Gold Ring",
     "url": "https://zara-mcfarlane.bandcamp.com/album/plain-gold-ring"
    },
@@ -14473,6 +14484,7 @@
     "art": "https://f4.bcbits.com/img/a3513409204_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:2568892584",
+    "streams": 12,
     "title": "Havana Cultura Mix - The Soundclash!",
     "url": "https://havanacultura.bandcamp.com/album/havana-cultura-mix-the-soundclash"
    },
@@ -14480,6 +14492,7 @@
     "art": "https://f4.bcbits.com/img/a0883249002_2.jpg",
     "artist": "Swindle",
     "player": "bc:album:2659930103",
+    "streams": 3,
     "title": "Swindle - Walter's Call",
     "url": "https://swindleuk.bandcamp.com/album/swindle-walters-call"
    },
@@ -14487,6 +14500,7 @@
     "art": "https://f4.bcbits.com/img/a2360373258_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:846576878",
+    "streams": 4,
     "title": "Atom Bombs",
     "url": "https://anushka.bandcamp.com/album/atom-bombs"
    },
@@ -14494,6 +14508,7 @@
     "art": "https://f4.bcbits.com/img/a1137632888_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:3040335627",
+    "streams": 6,
     "title": "Brownswood's 20k Mixtape",
     "url": "https://brownswoodrecordings.bandcamp.com/album/brownswoods-20k-mixtape"
    },
@@ -14501,6 +14516,7 @@
     "art": "https://f4.bcbits.com/img/a0214995901_2.jpg",
     "artist": "Diggs Duke",
     "player": "bc:album:500629573",
+    "streams": 6,
     "title": "The Upper Hand & Other Grand Illusions",
     "url": "https://diggsduke.bandcamp.com/album/the-upper-hand-other-grand-illusions"
    },
@@ -14508,6 +14524,7 @@
     "art": "https://f4.bcbits.com/img/a2699020884_2.jpg",
     "artist": "Ghostpoet",
     "player": "bc:album:286682702",
+    "streams": 12,
     "title": "Peanut Butter Blues & Melancholy Jam",
     "url": "https://ghostpoet.bandcamp.com/album/peanut-butter-blues-melancholy-jam"
    },
@@ -14515,6 +14532,7 @@
     "art": "https://f4.bcbits.com/img/a1516826245_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:1995773562",
+    "streams": 4,
     "title": "Broken Circuit",
     "url": "https://anushka.bandcamp.com/album/broken-circuit"
    },
@@ -14522,6 +14540,7 @@
     "art": "https://f4.bcbits.com/img/a0234632147_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:3374922839",
+    "streams": 3,
     "title": "Mansion's",
     "url": "https://anushka.bandcamp.com/album/mansions"
    },
@@ -14529,6 +14548,7 @@
     "art": "https://f4.bcbits.com/img/a3895615989_2.jpg",
     "artist": "Zara Mcfarlane",
     "player": "bc:album:3840079655",
+    "streams": 3,
     "title": "Move",
     "url": "https://zara-mcfarlane.bandcamp.com/album/move"
    },
@@ -14536,6 +14556,7 @@
     "art": "https://f4.bcbits.com/img/a0605799078_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:3595709728",
+    "streams": 3,
     "title": "Gold, Women & Wine",
     "url": "https://troumaca-music.bandcamp.com/album/gold-women-wine"
    },
@@ -14543,6 +14564,7 @@
     "art": "https://f4.bcbits.com/img/a2242494289_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:967419048",
+    "streams": 4,
     "title": "Distorted Air EP",
     "url": "https://anushka.bandcamp.com/album/distorted-air-ep"
    },
@@ -14550,6 +14572,7 @@
     "art": "https://f4.bcbits.com/img/a1015101297_2.jpg",
     "artist": "Gilles Peterson Presents: Sonzeira",
     "player": "bc:album:1040928027",
+    "streams": 13,
     "title": "Gilles Peterson Presents: Sonzeira - Brasil Bam Bam Bam",
     "url": "https://gillespetersonpresentssonzeira.bandcamp.com/album/gilles-peterson-presents-sonzeira-brasil-bam-bam-bam"
    },
@@ -14557,6 +14580,7 @@
     "art": "https://f4.bcbits.com/img/a1537556884_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:3384941509",
+    "streams": 0,
     "title": "Sonzeira - Southern Freeez",
     "url": "https://brownswoodrecordings.bandcamp.com/album/sonzeira-southern-freeez"
    },
@@ -14564,6 +14588,7 @@
     "art": "https://f4.bcbits.com/img/a3004927005_2.jpg",
     "artist": "Zara Mcfarlane",
     "player": "bc:album:4147331111",
+    "streams": 4,
     "title": "Open Heart EP",
     "url": "https://zara-mcfarlane.bandcamp.com/album/open-heart-ep"
    },
@@ -14571,6 +14596,7 @@
     "art": "https://f4.bcbits.com/img/a2505945717_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:3364721713",
+    "streams": 2,
     "title": "Yukimwi",
     "url": "https://owinysigomaband.bandcamp.com/album/yukimwi-2"
    },
@@ -14578,6 +14604,7 @@
     "art": "https://f4.bcbits.com/img/a1322176319_2.jpg",
     "artist": "Mala",
     "player": "bc:album:1485299641",
+    "streams": 2,
     "title": "Cuba Electronic b​/​w Calle F",
     "url": "https://mala-music.bandcamp.com/album/cuba-electronic-b-w-calle-f"
    },
@@ -14585,6 +14612,7 @@
     "art": "https://f4.bcbits.com/img/a0612183371_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:794861493",
+    "streams": 30,
     "title": "Gilles Peterson Presents Havana Cultura: The Search Continues",
     "url": "https://havanacultura.bandcamp.com/album/gilles-peterson-presents-havana-cultura-the-search-continues"
    },
@@ -14592,6 +14620,7 @@
     "art": "https://f4.bcbits.com/img/a0359541978_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:2390132928",
+    "streams": 5,
     "title": "Gilles Peterson Presents: Havana Cultura Orisa (Remixes)",
     "url": "https://havanacultura.bandcamp.com/album/gilles-peterson-presents-havana-cultura-orisa-remixes"
    },
@@ -14599,6 +14628,7 @@
     "art": "https://f4.bcbits.com/img/a1943811762_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:2861569695",
+    "streams": 4,
     "title": "Gilles Peterson Presents: Havana Cultura Session's",
     "url": "https://havanacultura.bandcamp.com/album/gilles-peterson-presents-havana-cultura-sessions"
    },
@@ -14606,6 +14636,7 @@
     "art": "https://f4.bcbits.com/img/a1341371934_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:4283615793",
+    "streams": 4,
     "title": "Gilles Peterson Presents: Roforofo Fight",
     "url": "https://havanacultura.bandcamp.com/album/gilles-peterson-presents-roforofo-fight"
    },
@@ -14613,6 +14644,7 @@
     "art": "https://f4.bcbits.com/img/a4046215491_2.jpg",
     "artist": "Mala",
     "player": "bc:album:1268902179",
+    "streams": 1,
     "title": "Noches Sueños (Mala & Simbad Super Dub Mix)",
     "url": "https://mala-music.bandcamp.com/album/noches-sue-os-mala-simbad-super-dub-mix"
    },
@@ -14620,6 +14652,7 @@
     "art": "https://f4.bcbits.com/img/a2518762915_2.jpg",
     "artist": "The Heritage Orchestra",
     "player": "bc:album:3169219831",
+    "streams": 3,
     "title": "Skybreaks",
     "url": "https://theheritageorchestra.bandcamp.com/album/skybreaks"
    },
@@ -14627,6 +14660,7 @@
     "art": "https://f4.bcbits.com/img/a2545526191_2.jpg",
     "artist": "The Heritage Orchestra",
     "player": "bc:album:3881404015",
+    "streams": 8,
     "title": "The Heritage Orchestra",
     "url": "https://theheritageorchestra.bandcamp.com/album/the-heritage-orchestra"
    },
@@ -14634,6 +14668,7 @@
     "art": "https://f4.bcbits.com/img/a3010539898_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:587567023",
+    "streams": 28,
     "title": "Gilles Peterson Presents Havana Cultura: New Cuba Sound",
     "url": "https://havanacultura.bandcamp.com/album/gilles-peterson-presents-havana-cultura-new-cuba-sound"
    },
@@ -14641,6 +14676,7 @@
     "art": "https://f4.bcbits.com/img/a2593576314_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:3519073486",
+    "streams": 11,
     "title": "Gilles Peterson Presents Havana Cultura: Remixed",
     "url": "https://havanacultura.bandcamp.com/album/gilles-peterson-presents-havana-cultura-remixed"
    },
@@ -14648,6 +14684,7 @@
     "art": "https://f4.bcbits.com/img/a0260998179_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:1178161948",
+    "streams": 3,
     "title": "Gilles Peterson Presents: Havana Cultura Remixed",
     "url": "https://havanacultura.bandcamp.com/album/gilles-peterson-presents-havana-cultura-remixed-2"
    },
@@ -14655,6 +14692,7 @@
     "art": "https://f4.bcbits.com/img/a4039775124_2.jpg",
     "artist": "Elan Mehler",
     "player": "bc:album:2039742451",
+    "streams": 3,
     "title": "Scheme For Thought",
     "url": "https://elanmehler.bandcamp.com/album/scheme-for-thought"
    },
@@ -14662,6 +14700,7 @@
     "art": "https://f4.bcbits.com/img/a1982048900_2.jpg",
     "artist": "Elan Mehler",
     "player": "bc:album:4084640335",
+    "streams": 11,
     "title": "The After Suite",
     "url": "https://elanmehler.bandcamp.com/album/the-after-suite"
    },
@@ -14669,6 +14708,7 @@
     "art": "https://f4.bcbits.com/img/a0387634437_2.jpg",
     "artist": "Zara Mcfarlane",
     "player": "bc:album:4003455607",
+    "streams": 3,
     "title": "Angie La La",
     "url": "https://zara-mcfarlane.bandcamp.com/album/angie-la-la"
    },
@@ -14676,6 +14716,7 @@
     "art": "https://f4.bcbits.com/img/a0563367513_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:1231043594",
+    "streams": 4,
     "title": "Fancy Restaurant",
     "url": "https://gangcolours.bandcamp.com/album/fancy-restaurant"
    },
@@ -14683,6 +14724,7 @@
     "art": "https://f4.bcbits.com/img/a2603331808_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:492293772",
+    "streams": 4,
     "title": "In Your Gut Like A Knife (Remixes)",
     "url": "https://gangcolours.bandcamp.com/album/in-your-gut-like-a-knife-remixes"
    },
@@ -14690,6 +14732,7 @@
     "art": "https://f4.bcbits.com/img/a4101784214_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:934084259",
+    "streams": 2,
     "title": "Never Can Decide (Exist Remixes)",
     "url": "https://anushka.bandcamp.com/album/never-can-decide-exist-remixes"
    },
@@ -14697,6 +14740,7 @@
     "art": "https://f4.bcbits.com/img/a1100564259_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:2652564623",
+    "streams": 3,
     "title": "Why Didn't You Call? feat Lulu James (Remixes)",
     "url": "https://gangcolours.bandcamp.com/album/why-didnt-you-call-feat-lulu-james-remixes"
    },
@@ -14704,6 +14748,7 @@
     "art": "https://f4.bcbits.com/img/a0680838446_2.jpg",
     "artist": "Diggs Duke",
     "player": "bc:album:3962802821",
+    "streams": 2,
     "title": "Something In My Soul (Alex Patchwork Remix)",
     "url": "https://diggsduke.bandcamp.com/album/something-in-my-soul-alex-patchwork-remix"
    },
@@ -14711,6 +14756,7 @@
     "art": "https://f4.bcbits.com/img/a2037759082_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:2349754291",
+    "streams": 4,
     "title": "In Your Gut Like A Knife EP",
     "url": "https://gangcolours.bandcamp.com/album/in-your-gut-like-a-knife-ep"
    },
@@ -14718,6 +14764,7 @@
     "art": "https://f4.bcbits.com/img/a0312644246_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:136152495",
+    "streams": 2,
     "title": "My Love",
     "url": "https://troumaca-music.bandcamp.com/album/my-love"
    },
@@ -14725,6 +14772,7 @@
     "art": "https://f4.bcbits.com/img/a3738186810_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:1874191413",
+    "streams": 3,
     "title": "Never Can Decide",
     "url": "https://anushka.bandcamp.com/album/never-can-decide"
    },
@@ -14732,6 +14780,7 @@
     "art": "https://f4.bcbits.com/img/a1255117941_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:2782030631",
+    "streams": 10,
     "title": "Owiny Sigoma Band",
     "url": "https://owinysigomaband.bandcamp.com/album/owiny-sigoma-band"
    },
@@ -14739,6 +14788,7 @@
     "art": "https://f4.bcbits.com/img/a2560028417_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:2465056530",
+    "streams": 2,
     "title": "Sunken Wrecks",
     "url": "https://owinysigomaband.bandcamp.com/album/sunken-wrecks"
    },
@@ -14746,6 +14796,7 @@
     "art": "https://f4.bcbits.com/img/a0127831691_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:491181954",
+    "streams": 4,
     "title": "Tafsiri Sound",
     "url": "https://owinysigomaband.bandcamp.com/album/tafsiri-sound"
    },
@@ -14753,6 +14804,7 @@
     "art": "https://f4.bcbits.com/img/a0468981063_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:4121463346",
+    "streams": 11,
     "title": "The Grace",
     "url": "https://troumaca-music.bandcamp.com/album/the-grace"
    },
@@ -14760,6 +14812,7 @@
     "art": "https://f4.bcbits.com/img/a3407470315_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:409064355",
+    "streams": 10,
     "title": "The Keychain Collection",
     "url": "https://gangcolours.bandcamp.com/album/the-keychain-collection"
    },
@@ -14767,6 +14820,7 @@
     "art": "https://f4.bcbits.com/img/a0758483332_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:3236896176",
+    "streams": 4,
     "title": "Virgin Island EP",
     "url": "https://troumaca-music.bandcamp.com/album/virgin-island-ep"
    },
@@ -14774,6 +14828,7 @@
     "art": "https://f4.bcbits.com/img/a1354824012_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:1506056038",
+    "streams": 2,
     "title": "Wires",
     "url": "https://owinysigomaband.bandcamp.com/album/wires"
    },
@@ -14781,6 +14836,7 @@
     "art": "https://f4.bcbits.com/img/a4209717498_2.jpg",
     "artist": "Anushka",
     "player": "bc:album:1351433522",
+    "streams": 4,
     "title": "Yes Guess EP",
     "url": "https://anushka.bandcamp.com/album/yes-guess-ep"
    },
@@ -14788,6 +14844,7 @@
     "art": "https://f4.bcbits.com/img/a1914097914_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:1067616399",
+    "streams": 2,
     "title": "Never Can Decide (Exist Remixes)",
     "url": "https://brownswoodrecordings.bandcamp.com/album/never-can-decide-exist-remixes"
    },
@@ -14795,6 +14852,7 @@
     "art": "https://f4.bcbits.com/img/a1002033912_2.jpg",
     "artist": "Zara Mcfarlane",
     "player": "bc:album:2670324524",
+    "streams": 11,
     "title": "If You Knew Her",
     "url": "https://zara-mcfarlane.bandcamp.com/album/if-you-knew-her-2"
    },
@@ -14802,6 +14860,7 @@
     "art": "https://f4.bcbits.com/img/a1579770618_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:2098293960",
+    "streams": 3,
     "title": "Never Can Decide",
     "url": "https://brownswoodrecordings.bandcamp.com/album/never-can-decide"
    },
@@ -14809,6 +14868,7 @@
     "art": "https://f4.bcbits.com/img/a1108557229_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:1952364627",
+    "streams": 0,
     "title": "Nyiduonge Drums (Champion Remix)",
     "url": "https://owinysigomaband.bandcamp.com/album/nyiduonge-drums-champion-remix-2"
    },
@@ -14816,6 +14876,7 @@
     "art": "https://f4.bcbits.com/img/a1359092343_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:1539750113",
+    "streams": 3,
     "title": "Why Didn't You Call? feat. Lulu James",
     "url": "https://gangcolours.bandcamp.com/album/why-didnt-you-call-feat-lulu-james"
    },
@@ -14823,6 +14884,7 @@
     "art": "https://f4.bcbits.com/img/a3989651246_2.jpg",
     "artist": "Diggs Duke",
     "player": "bc:album:3568243972",
+    "streams": 10,
     "title": "Offering For Anxious",
     "url": "https://diggsduke.bandcamp.com/album/offering-for-anxious"
    },
@@ -14830,6 +14892,7 @@
     "art": "https://f4.bcbits.com/img/a3541798954_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:1598647272",
+    "streams": 3,
     "title": "Angie La La",
     "url": "https://brownswoodrecordings.bandcamp.com/album/angie-la-la"
    },
@@ -14837,6 +14900,7 @@
     "art": "https://f4.bcbits.com/img/a4281277518_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:2184270612",
+    "streams": 2,
     "title": "The Grace (Single)",
     "url": "https://troumaca-music.bandcamp.com/album/the-grace-single"
    },
@@ -14844,6 +14908,7 @@
     "art": "https://f4.bcbits.com/img/a1324702018_2.jpg",
     "artist": "Mala",
     "player": "bc:album:2905601346",
+    "streams": 2,
     "title": "Como Como feat. Dreiser & Sexto Sentido (Theo Parrish Remix)",
     "url": "https://mala-music.bandcamp.com/album/como-como-feat-dreiser-sexto-sentido-theo-parrish-remix-3"
    },
@@ -14851,6 +14916,7 @@
     "art": "https://f4.bcbits.com/img/a1907906007_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:2873113012",
+    "streams": 3,
     "title": "Harpoon Land",
     "url": "https://owinysigomaband.bandcamp.com/album/harpoon-land-2"
    },
@@ -14858,6 +14924,7 @@
     "art": "https://f4.bcbits.com/img/a2951609441_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:1717780031",
+    "streams": 10,
     "title": "Invisible In Your City",
     "url": "https://gangcolours.bandcamp.com/album/invisible-in-your-city-3"
    },
@@ -14865,6 +14932,7 @@
     "art": "https://f4.bcbits.com/img/a3657861599_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:3958817141",
+    "streams": 1,
     "title": "Invisible In Your City",
     "url": "https://gangcolours.bandcamp.com/album/invisible-in-your-city-2"
    },
@@ -14872,6 +14940,7 @@
     "art": "https://f4.bcbits.com/img/a1629226139_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:track:1934506431",
+    "streams": 1,
     "title": "Invisible In Your City",
     "url": "https://gangcolours.bandcamp.com/track/invisible-in-your-city-3"
    },
@@ -14879,6 +14948,7 @@
     "art": "https://f4.bcbits.com/img/a2851117681_2.jpg",
     "artist": "Ben Westbeech",
     "player": "bc:album:2345590764",
+    "streams": 2,
     "title": "Get Closer",
     "url": "https://benwestbeech.bandcamp.com/album/get-closer"
    },
@@ -14886,6 +14956,7 @@
     "art": "https://f4.bcbits.com/img/a1331365331_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:296015384",
+    "streams": 11,
     "title": "The Grace",
     "url": "https://troumaca-music.bandcamp.com/album/the-grace-3"
    },
@@ -14893,6 +14964,7 @@
     "art": "https://f4.bcbits.com/img/a1831138156_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:3718153757",
+    "streams": 11,
     "title": "The Grace",
     "url": "https://troumaca-music.bandcamp.com/album/the-grace-2"
    },
@@ -14900,6 +14972,7 @@
     "art": "https://f4.bcbits.com/img/a2453545235_2.jpg",
     "artist": "Ben Westbeech",
     "player": "bc:album:657459049",
+    "streams": 15,
     "title": "Welcome to the Best Years of Your Life",
     "url": "https://benwestbeech.bandcamp.com/album/welcome-to-the-best-years-of-your-life"
    },
@@ -14907,6 +14980,7 @@
     "art": "https://f4.bcbits.com/img/a2132214112_2.jpg",
     "artist": "The Heritage Orchestra",
     "player": "bc:album:333190681",
+    "streams": 3,
     "title": "Skybreaks",
     "url": "https://theheritageorchestra.bandcamp.com/album/skybreaks-2"
    },
@@ -14914,6 +14988,7 @@
     "art": "https://f4.bcbits.com/img/a3061581592_2.jpg",
     "artist": "MIddlewood Sessions",
     "player": "bc:album:3020755348",
+    "streams": 2,
     "title": "Fall Back",
     "url": "https://brownswoodrecordings.bandcamp.com/album/fall-back"
    },
@@ -14921,6 +14996,7 @@
     "art": "https://f4.bcbits.com/img/a2162554422_2.jpg",
     "artist": "Elan Mehler",
     "player": "bc:album:413165353",
+    "streams": 3,
     "title": "Scheme For Thought",
     "url": "https://elanmehler.bandcamp.com/album/scheme-for-thought-2"
    },
@@ -14928,6 +15004,7 @@
     "art": "https://f4.bcbits.com/img/a0733880904_2.jpg",
     "artist": "The Heritage Orchestra",
     "player": "bc:album:3871838923",
+    "streams": 3,
     "title": "Skybreaks",
     "url": "https://theheritageorchestra.bandcamp.com/album/skybreaks-3"
    },
@@ -14935,6 +15012,7 @@
     "art": "https://f4.bcbits.com/img/a2070102366_2.jpg",
     "artist": "Ben Westbeech",
     "player": "bc:album:2031793759",
+    "streams": 0,
     "title": "So Good Today",
     "url": "https://benwestbeech.bandcamp.com/album/so-good-today-2"
    },
@@ -14942,6 +15020,7 @@
     "art": "https://f4.bcbits.com/img/a0122500233_2.jpg",
     "artist": "Ben Westbeech",
     "player": "bc:album:3541578079",
+    "streams": 8,
     "title": "Welcome To The Remixes",
     "url": "https://benwestbeech.bandcamp.com/album/welcome-to-the-remixes"
    },
@@ -14949,6 +15028,7 @@
     "art": "https://f4.bcbits.com/img/a4248219294_2.jpg",
     "artist": "Troumaca",
     "player": "bc:album:4053426262",
+    "streams": 3,
     "title": "Layou b/w LV Remix",
     "url": "https://troumaca-music.bandcamp.com/album/layou-b-w-lv-remix"
    },
@@ -14956,6 +15036,7 @@
     "art": "https://f4.bcbits.com/img/a4161022934_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:3183864992",
+    "streams": 2,
     "title": "Park Bench People / Visions Of Violet feat. Flying Lotus",
     "url": "https://brownswoodrecordings.bandcamp.com/album/park-bench-people-visions-of-violet-feat-flying-lotus"
    },
@@ -14963,6 +15044,7 @@
     "art": "https://f4.bcbits.com/img/a0409881495_2.jpg",
     "artist": "J.A.M.",
     "player": "bc:album:2469322214",
+    "streams": 13,
     "title": "Just A Maestro",
     "url": "https://justamaestro.bandcamp.com/album/just-a-maestro"
    },
@@ -14970,6 +15052,7 @@
     "art": "https://f4.bcbits.com/img/a0485356341_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:4237209033",
+    "streams": 3,
     "title": "Havana Cultura: Remixed",
     "url": "https://brownswoodrecordings.bandcamp.com/album/havana-cultura-remixed-2"
    },
@@ -14977,6 +15060,7 @@
     "art": "https://f4.bcbits.com/img/a0403800095_2.jpg",
     "artist": "Owiny Sigoma Band",
     "player": "bc:album:1299610133",
+    "streams": 2,
     "title": "Doyoi Nyajo Nam b/w Jalako Onyoono Paka",
     "url": "https://owinysigomaband.bandcamp.com/album/doyoi-nyajo-nam-b-w-jalako-onyoono-paka-2"
    },
@@ -14984,6 +15068,7 @@
     "art": "https://f4.bcbits.com/img/a0943124831_2.jpg",
     "artist": "B. Bravo / Eliphino",
     "player": "bc:album:2498529675",
+    "streams": 2,
     "title": "Computa Love / Let Me Love You Forever",
     "url": "https://brownswoodrecordings.bandcamp.com/album/computa-love-let-me-love-you-forever"
    },
@@ -14991,6 +15076,7 @@
     "art": "https://f4.bcbits.com/img/a1910457451_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:3537312738",
+    "streams": 4,
     "title": "Havana Cultura Sessions",
     "url": "https://havanacultura.bandcamp.com/album/havana-cultura-sessions"
    },
@@ -14998,6 +15084,7 @@
     "art": "https://f4.bcbits.com/img/a1567574318_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:2953992475",
+    "streams": 4,
     "title": "Roforofo Fight (Louie Vega Remixes)",
     "url": "https://havanacultura.bandcamp.com/album/roforofo-fight-louie-vega-remixes"
    },
@@ -15005,6 +15092,7 @@
     "art": "https://f4.bcbits.com/img/a1169675475_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:668597346",
+    "streams": 4,
     "title": "In Your Gut Like A Knife EP",
     "url": "https://gangcolours.bandcamp.com/album/in-your-gut-like-a-knife-ep-2"
    },
@@ -15012,6 +15100,7 @@
     "art": "https://f4.bcbits.com/img/a0821682431_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:3939839315",
+    "streams": 10,
     "title": "The Keychain Collection",
     "url": "https://gangcolours.bandcamp.com/album/the-keychain-collection-2"
    },
@@ -15019,6 +15108,7 @@
     "art": "https://f4.bcbits.com/img/a0846145739_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:3057618760",
+    "streams": 2,
     "title": "Here On The Line",
     "url": "https://brownswoodrecordings.bandcamp.com/album/here-on-the-line"
    },
@@ -15026,6 +15116,7 @@
     "art": "https://f4.bcbits.com/img/a2902729381_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:3955383657",
+    "streams": 4,
     "title": "Fancy Restaurant",
     "url": "https://brownswoodrecordings.bandcamp.com/album/fancy-restaurant"
    },
@@ -15033,6 +15124,7 @@
     "art": "https://f4.bcbits.com/img/a1310353654_2.jpg",
     "artist": "Zara Mcfarlane",
     "player": "bc:album:1771832025",
+    "streams": 2,
     "title": "More Than Mine",
     "url": "https://zara-mcfarlane.bandcamp.com/album/more-than-mine-3"
    },
@@ -15040,6 +15132,7 @@
     "art": "https://f4.bcbits.com/img/a4292316437_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:829577096",
+    "streams": 4,
     "title": "Agita (Remixes)",
     "url": "https://brownswoodrecordings.bandcamp.com/album/agita-remixes"
    },
@@ -15047,6 +15140,7 @@
     "art": "https://f4.bcbits.com/img/a0252851793_2.jpg",
     "artist": "Various",
     "player": "bc:album:2171479016",
+    "streams": 21,
     "title": "Kutmah Presents Worldwide Family Vol. 2",
     "url": "https://brownswoodrecordings.bandcamp.com/album/kutmah-presents-worldwide-family-vol-2"
    },
@@ -15054,6 +15148,7 @@
     "art": "https://f4.bcbits.com/img/a1823677040_2.jpg",
     "artist": "Havana Cultura",
     "player": "bc:album:4145429891",
+    "streams": 5,
     "title": "Orisa (Remixes)",
     "url": "https://havanacultura.bandcamp.com/album/orisa-remixes"
    },
@@ -15061,6 +15156,7 @@
     "art": "https://f4.bcbits.com/img/a0104669738_2.jpg",
     "artist": "Brownswood Recordings",
     "player": "bc:album:587674527",
+    "streams": 4,
     "title": "Tafsiri Sound",
     "url": "https://brownswoodrecordings.bandcamp.com/album/tafsiri-sound"
    },
@@ -15068,6 +15164,7 @@
     "art": "https://f4.bcbits.com/img/a1171435506_2.jpg",
     "artist": "Gang Colours",
     "player": "bc:album:613827959",
+    "streams": 4,
     "title": "To Repel Ghosts",
     "url": "https://gangcolours.bandcamp.com/album/to-repel-ghosts"
    },
@@ -30289,6 +30386,7 @@
   "url": "https://molluscrecordings.bandcamp.com"
  },
  "bc:momentsintime": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -30360,7 +30458,8 @@
      "text": "Twitter",
      "url": "https://twitter.com/MomentsInTime19"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://momentsintime.bandcamp.com"
@@ -53040,6 +53139,7 @@
   "source": "discogs"
  },
  "dg:1178624": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1178624,
@@ -53102,6 +53202,23 @@
   "parents": [
    "SharpTone Records, INC"
   ],
+  "profile": {
+   "bio": "American rock label launched in June 2016 by Nuclear Blast CEO  and . Headquarters are in Los Angeles, CA with satellite offices in the UK, Germany and Australia.",
+   "image": "https://i.discogs.com/OwFJ4cezqGHVzda3icCej_lB-EIL_lexRChLwuDyMoo/rs:fit/g:sm/q:90/h:330/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzg2/MjQtMTQ4ODU1MDYz/OS02NDQzLmpwZWc.jpeg",
+   "location": null,
+   "parent": "SharpTone Records, INC",
+   "websites": [
+    {
+     "text": "sharptonerecords.co",
+     "url": "http://sharptonerecords.co/"
+    }
+   ],
+   "wiki": {
+    "extract": "SharpTone Records is an American independent record label started on September 11, 2013. The label was founded by Nuclear Blast CEO Markus Staiger and former vice president of Sumerian Records Shawn Keith.",
+    "title": "SharpTone Records",
+    "url": "https://en.wikipedia.org/wiki/SharpTone_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:118134": {
@@ -54338,6 +54455,7 @@
   "source": "discogs"
  },
  "dg:121705": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 121705,
@@ -54373,6 +54491,14 @@
   "last_checked": "2026-10-16",
   "name": "Hi-Lo Records",
   "parents": [],
+  "profile": {
+   "bio": "Hi-Lo Records also identified as Hi-Lo on some record labels is the brain child of brothers Anthony & Kevin Meynell, of English mod band Squire, to release recordings of the band and sometimes other bands.",
+   "image": "https://i.discogs.com/SWW9YfRIbh1jleEgSmZ-5RcuFCpcAGKZqOA4CG6_pS0/rs:fit/g:sm/q:90/h:181/w:278/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTcw/NS0xNTY3OTM3OTgy/LTk2NzEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:12181": {
@@ -56274,6 +56400,7 @@
   "source": "discogs"
  },
  "dg:128229": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 128229,
@@ -56331,6 +56458,35 @@
   "last_checked": "2026-10-16",
   "name": "Distiller Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent Record Label based in London, part of Distiller Music Group",
+   "image": "https://i.discogs.com/oO8fz1qVX_kLP8rjyg38r8aVaxrDDClycSgJQfEvMOk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyODIy/OS0xNDcxMjU2OTUy/LTI2NDUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "distillermusic.com",
+     "url": "http://www.distillermusic.com/"
+    },
+    {
+     "text": "facebook.com/distillerrecords",
+     "url": "https://www.facebook.com/distillerrecords/"
+    },
+    {
+     "text": "twitter.com/distillermusic",
+     "url": "https://twitter.com/distillermusic"
+    },
+    {
+     "text": "instagram.com/distillermusic",
+     "url": "https://instagram.com/distillermusic"
+    },
+    {
+     "text": "youtube.com/@DistillerRecords",
+     "url": "https://www.youtube.com/@DistillerRecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1287": {
@@ -57028,6 +57184,7 @@
   "source": "discogs"
  },
  "dg:1332351": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "city_checked": true,
   "discogs_id": 1332351,
@@ -57080,6 +57237,31 @@
   "last_checked": "2026-10-16",
   "name": "Scruff Of The Neck",
   "parents": [],
+  "profile": {
+   "bio": "Manchester (UK) record label, music publisher, concert & festival promoter, and creative services company.",
+   "image": "https://i.discogs.com/s5l_3-6ZkmVrbtox55Hcz226jUP79H5MBEUluvFbl88/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzIz/NTEtMTc3MDQ0Mzgy/MC05NDU2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "scruffoftheneck.com",
+     "url": "https://scruffoftheneck.com/"
+    },
+    {
+     "text": "facebook.com/scruffoftheneck",
+     "url": "https://www.facebook.com/scruffoftheneck"
+    },
+    {
+     "text": "instagram.com/scruffoftheneck",
+     "url": "https://www.instagram.com/scruffoftheneck/"
+    },
+    {
+     "text": "youtube.com/channel/UC--sXp26sPhoDmXQpFx4nAw",
+     "url": "https://www.youtube.com/channel/UC--sXp26sPhoDmXQpFx4nAw"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:133253": {
@@ -66186,6 +66368,7 @@
   "source": "discogs"
  },
  "dg:159039": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 159039,
@@ -66232,6 +66415,19 @@
   "last_checked": "2026-12-04",
   "name": "Atomic Heart Records",
   "parents": [],
+  "profile": {
+   "bio": "New York, NY.",
+   "image": "https://i.discogs.com/sPxEXcdxZ_baNm_ir2I5ZDeGwG2OBmhRoPbcZvqEhp4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1OTAz/OS0xNzY3MjkwNDQ5/LTM4MjgucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "atomicheart.com",
+     "url": "http://www.atomicheart.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1590757": {
@@ -71524,6 +71720,7 @@
   "source": "discogs"
  },
  "dg:1770891": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1770891,
@@ -71571,6 +71768,27 @@
   "last_checked": "2026-12-04",
   "name": "Brainrotter Records",
   "parents": [],
+  "profile": {
+   "bio": "Hardcore/punk label founded in Dagenham, Essex, currently based in Leeds, West Yorkshire. Operated by Bobby Cole (7).",
+   "image": "https://i.discogs.com/LTx2-CIXtoaYOC7XT9fSTi0kfZnvYvEK0ISi-T8oqPI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NzA4/OTEtMTY1MDM2OTAz/Ni01NjMzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "brainrotterrecords.bigcartel.com",
+     "url": "http://www.brainrotterrecords.bigcartel.com"
+    },
+    {
+     "text": "instagram.com/brainrotter_records",
+     "url": "https://www.instagram.com/brainrotter_records/"
+    },
+    {
+     "text": "brainrotterrecords.bandcamp.com",
+     "url": "https://www.brainrotterrecords.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1772016": {
@@ -81310,6 +81528,7 @@
   "source": "discogs"
  },
  "dg:2193064": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2193064,
@@ -81354,6 +81573,31 @@
   "last_checked": "2026-10-16",
   "name": "Precious Recordings Of London",
   "parents": [],
+  "profile": {
+   "bio": "Independent label / record company based in Putney, London, UK. Run by former horse racing journalist Nick Godfrey, Precious Recordings Of London specialises in releasing \"historical\" BBC radio sessions (formerly on double 7\" vinyl, now 10\"). The brand / name is inspired by the ' song \"Let's Make This Precious\".",
+   "image": "https://i.discogs.com/MMWwHa1S9EObF6LJC_O93f0gmdftaPMc4FonQzx9q78/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxOTMw/NjQtMTYxOTc4NzUx/My0zMDI3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "preciousrecordingsoflondon.bandcamp.com",
+     "url": "https://preciousrecordingsoflondon.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/PrecRecs",
+     "url": "https://www.facebook.com/PrecRecs/"
+    },
+    {
+     "text": "twitter.com/PrecRecs",
+     "url": "https://twitter.com/PrecRecs"
+    },
+    {
+     "text": "preciousrecordingsoflondon.myshopify.com",
+     "url": "https://preciousrecordingsoflondon.myshopify.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2193385": {
@@ -82690,6 +82934,7 @@
   "source": "discogs"
  },
  "dg:227549": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 227549,
@@ -82741,6 +82986,23 @@
   "last_checked": "2026-10-16",
   "name": "Enjoy The Ride Records",
   "parents": [],
+  "profile": {
+   "bio": "Founded in the summer of 2008 and based out of Merrick, New York. The label specializes in vinyl re-releases of all genres",
+   "image": "https://i.discogs.com/WiFTzQSFvkeYgk8wdNxIgSY-M3f8m_fD2jTnaGpcspM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyNzU0/OS0xNDk5MTk4MjA1/LTc2MjkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "enjoytheriderecords.com",
+     "url": "http://www.enjoytheriderecords.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Enjoy the Ride is the second studio album by American country music duo Sugarland, released on November 7, 2006, on Mercury Nashville Records. The album is the first one released with Sugarland as a duo, as former member Kristen Hall had departed earlier in 2006.",
+    "title": "Enjoy the Ride (Sugarland album)",
+    "url": "https://en.wikipedia.org/wiki/Enjoy_the_Ride_(Sugarland_album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:22763": {
@@ -85000,6 +85262,7 @@
   "source": "discogs"
  },
  "dg:2432815": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2432815,
@@ -85046,6 +85309,23 @@
   "last_checked": "2026-10-15",
   "name": "Broadside Hacks",
   "parents": [],
+  "profile": {
+   "bio": "A London-based collective and record label committed to the celebration and perpetuation of folk music.",
+   "image": "https://i.discogs.com/8AZQX8lgxQpQiDpa9xsz-rBn2uHaoyDkbrxsBiFk3JY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0MzI4/MTUtMTY0MjUzNjg3/My05NzMzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "broadsidehacks.bandcamp.com",
+     "url": "https://broadsidehacks.bandcamp.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Broadside Hacks is a London-based folk music collective, independent record label, and live music promoter founded in 2020 by Campbell Baum. The group is associated with the 2020s British folk revival and focuses on programming, performing, and releasing traditional folk music. The collective features a rotating roster of musicians and was the subject of the 2022 documentary film The Broadside Hack.",
+    "title": "Broadside Hacks",
+    "url": "https://en.wikipedia.org/wiki/Broadside_Hacks"
+   }
+  },
   "source": "discogs"
  },
  "dg:243287": {
@@ -95838,6 +96118,7 @@
   "source": "discogs"
  },
  "dg:33456": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 33456,
@@ -95881,6 +96162,35 @@
   "last_checked": "2026-10-15",
   "name": "Rise Above Records",
   "parents": [],
+  "profile": {
+   "bio": "Rise Above Records was founded in 1988 by then Napalm Death vocalist Lee Dorrian\t. It was started as part of the Enterprise Allowance Scheme and its initial aim was to release a few very limited edition hardcore punk 7\"s. \n\nAs time has moved on Rise Above Records nowadays releases an eclectic mix of underground rock from Doom Metal to Acid Folk and classic styled Progressive rock and Proto Metal. The prime motive of the label is to put out interesting releases by bands that they actually like!\n\nSubsidiary label Rise Above Relics specialises in detailed reissues and unreleased recordings from the golden days of underground rock and folk music (late 60s/early 70s).\n\nRise Above Records main artists include Electric Wizard, Ghost, Witchcraft, Blood Ceremony as well as recent signings Uncle Acid & the Deabeats and Admiral Sir Cloudesley Shovell.\n\nThe label recently went independent in the USA and has an exclusive distribution deal through The Orchard. Rise Above Records is also distributed in the UK and most of Europe via PHD. Several titles are licensed in Japan to Trooper Entertainment.",
+   "image": "https://i.discogs.com/FVREDlIFdRWran_ypYZqn0o3xgBjTjoP7o4m60TItPE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzNDU2/LTE1MDAxMzk1NTkt/ODQyNS5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/riseaboverecords",
+     "url": "https://www.facebook.com/riseaboverecords"
+    },
+    {
+     "text": "youtube.com/user/RiseAboveRecordsTV",
+     "url": "https://www.youtube.com/user/RiseAboveRecordsTV"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Rise_Above_Records",
+     "url": "http://en.wikipedia.org/wiki/Rise_Above_Records"
+    },
+    {
+     "text": "riseaboverecords.com",
+     "url": "https://riseaboverecords.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Rise Above Records is a London-based independent record label owned by Lee Dorrian, former member of Cathedral and Napalm Death.",
+    "title": "Rise Above Records",
+    "url": "https://en.wikipedia.org/wiki/Rise_Above_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:3347892": {
@@ -98011,6 +98321,7 @@
   "source": "discogs"
  },
  "dg:348453": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 348453,
@@ -98036,6 +98347,14 @@
   "last_checked": "2026-10-15",
   "name": "Staple Diet Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3484801": {
@@ -98200,6 +98519,7 @@
   "source": "discogs"
  },
  "dg:3487360": {
+  "about_checked": "2026-12-16",
   "city": "Glasgow, UK",
   "city_checked": true,
   "discogs_id": 3487360,
@@ -98227,6 +98547,31 @@
   "last_checked": "2026-10-16",
   "name": "Errol's Hot Wax",
   "parents": [],
+  "profile": {
+   "bio": "Glasgow, UK label run out of a pizza shop (Errol's Hot Pizza)",
+   "image": "https://i.discogs.com/rdFdd5FyAory9NfVssxMw4tiSYzTVnZ607Z9n-3AO2Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0ODcz/NjAtMTc0ODE5NTk1/Mi02NTE5LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "errolshotwax.bandcamp.com",
+     "url": "https://errolshotwax.bandcamp.com"
+    },
+    {
+     "text": "errolshotwax.com",
+     "url": "https://www.errolshotwax.com"
+    },
+    {
+     "text": "instagram.com/errolshotwax",
+     "url": "https://www.instagram.com/errolshotwax"
+    },
+    {
+     "text": "instagram.com/errolshotpizzashop",
+     "url": "https://www.instagram.com/errolshotpizzashop"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:348990": {
@@ -100779,6 +101124,7 @@
   "source": "discogs"
  },
  "dg:3701542": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3701542,
@@ -100811,6 +101157,14 @@
   "parents": [
    "Rise Above Records"
   ],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": "Rise Above Records",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3702175": {
@@ -103817,6 +104171,7 @@
   "source": "discogs"
  },
  "dg:387485": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 387485,
@@ -103873,6 +104228,27 @@
   "last_checked": "2026-10-16",
   "name": "Haus Of Pins",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/Wjz7AybW0DRcFxpSF9PcKV9IE7j9ajSa4juyYPGeruo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NzQ4/NS0xNTIyODA2NTQ0/LTY1NzUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "hausofpins.co.uk/ [obsolete]",
+     "url": "http://www.hausofpins.co.uk/ [obsolete]"
+    },
+    {
+     "text": "hausofpins.com",
+     "url": "https://www.hausofpins.com"
+    },
+    {
+     "text": "vimeo.com/hausofpins",
+     "url": "https://vimeo.com/hausofpins"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3875571": {
@@ -105761,6 +106137,7 @@
   "source": "discogs"
  },
  "dg:4000533": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4000533,
@@ -105788,6 +106165,14 @@
   "last_checked": "2026-10-15",
   "name": "Sadcøre Records",
   "parents": [],
+  "profile": {
+   "bio": "Record label run by .",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4005942": {
@@ -106305,6 +106690,7 @@
   "source": "discogs"
  },
  "dg:4050404": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4050404,
@@ -106362,6 +106748,19 @@
   "last_checked": "2026-10-15",
   "name": "Deathgod Records",
   "parents": [],
+  "profile": {
+   "bio": "Record label formerly known as .",
+   "image": "https://i.discogs.com/AAZZpavbIHtqSg2xboqucA32D6wM-lJ2nYcJmKV1UZg/rs:fit/g:sm/q:90/h:746/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwNTA0/MDQtMTc0MjQ3MTQw/Ny04MTMwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/deathgodrecords",
+     "url": "https://www.instagram.com/deathgodrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4051685": {
@@ -107629,6 +108028,7 @@
   "source": "discogs"
  },
  "dg:4128106": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4128106,
@@ -107684,6 +108084,14 @@
   "parents": [
    "Frontiers Records S.r.l."
   ],
+  "profile": {
+   "bio": "Associated with",
+   "image": "https://i.discogs.com/264NYFfLGT9uaZbqK1-JolQmvP-eg3JOrM3xT1Ug5Mw/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQxMjgx/MDYtMTc4NDIyNTQy/NS01NDMxLmpwZWc.jpeg",
+   "location": null,
+   "parent": "Frontiers Records S.r.l.",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:413132": {
@@ -110136,6 +110544,7 @@
   "source": "discogs"
  },
  "dg:43180": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 43180,
@@ -110181,6 +110590,23 @@
   "parents": [
    "Easy Action Recordings Ltd."
   ],
+  "profile": {
+   "bio": "A British record label that releases archival recordings as well as a substantial amount of new music from new artists.",
+   "image": "https://i.discogs.com/rIYxwNSvxLkCuTfHzCogbp1OPUAl0zrPnaQT609gBF8/rs:fit/g:sm/q:90/h:343/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMTgw/LTE1NzA2MDI2Njct/MTA1MS5qcGVn.jpeg",
+   "location": null,
+   "parent": "Easy Action Recordings Ltd.",
+   "websites": [
+    {
+     "text": "easyaction.co.uk",
+     "url": "http://www.easyaction.co.uk"
+    }
+   ],
+   "wiki": {
+    "extract": "Easy Action is the second studio album by the American rock band Alice Cooper, released by Straight Records in March 1970. The title comes from a line from one of the band's favorite films, the musical West Side Story. As with Pretties for You, the band's debut from the previous year, Easy Action was neither a commercial nor critical success. Singles include \"Shoe Salesman\" with \"Return of the Spiders\".",
+    "title": "Easy Action",
+    "url": "https://en.wikipedia.org/wiki/Easy_Action"
+   }
+  },
   "source": "discogs"
  },
  "dg:431831": {
@@ -111520,6 +111946,7 @@
   "source": "discogs"
  },
  "dg:4438183": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4438183,
@@ -111532,6 +111959,23 @@
   "last_checked": "2026-10-16",
   "name": "The Bird Records",
   "parents": [],
+  "profile": {
+   "bio": "Run by Charlie Wayne (Black Country New Road) and Mita releasing new brilliant alternative music.",
+   "image": "https://i.discogs.com/c3OZucS-6OxCky3PN7iNnCF_GZE4ad905noOkx69djo/rs:fit/g:sm/q:90/h:440/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Mzgx/ODMtMTc5MTYzMTE3/My0yNzA1LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/thebirdrecords",
+     "url": "https://www.instagram.com/thebirdrecords"
+    },
+    {
+     "text": "thebirdrecords.bandcamp.com",
+     "url": "https://thebirdrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4442320": {
@@ -112588,6 +113032,7 @@
   "source": "discogs"
  },
  "dg:4495975": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4495975,
@@ -112600,6 +113045,23 @@
   "last_checked": "2026-10-16",
   "name": "Final Submission Records",
   "parents": [],
+  "profile": {
+   "bio": "Athens, Georgia-based label founded by Ivy Anderson (3) in 2022.",
+   "image": "https://i.discogs.com/-1dqOuCMHkRrhPtMMGRbmMdKav6BJzlNaVSrU26-9Mc/rs:fit/g:sm/q:90/h:360/w:410/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0OTU5/NzUtMTc5MjQxODkz/Ny0zMjgzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "elasticstage.com/fsr",
+     "url": "https://elasticstage.com/fsr"
+    },
+    {
+     "text": "metal-archives.com/labels/Final_Submission_Records/65749",
+     "url": "https://www.metal-archives.com/labels/Final_Submission_Records/65749"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4498270": {
@@ -113559,6 +114021,7 @@
   "source": "discogs"
  },
  "dg:4577751": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4577751,
@@ -113573,6 +114036,14 @@
   "last_checked": "2026-10-16",
   "name": "Grin Audio",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4583268": {
@@ -113975,6 +114446,7 @@
   "source": "discogs"
  },
  "dg:4613160": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4613160,
@@ -113989,6 +114461,18 @@
   "last_checked": "2026-10-16",
   "name": "Uprising Records (16)",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "Uprising Records is a record label founded in 1994 by Sean Muttaqi. It has released records by Fall Out Boy, 7 Angels 7 Plagues, Cipher, Red Knife Lottery, Underminded, Amir Sulaiman, iCON the Mic King, The Crest and more. The label released the mini-LP Fall Out Boy's Evening Out with Your Girlfriend, which has gone on to sell over 127,000 copies in the United States.",
+    "title": "Uprising Records",
+    "url": "https://en.wikipedia.org/wiki/Uprising_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:4615677": {
@@ -114884,6 +115368,7 @@
   "source": "discogs"
  },
  "dg:4711938": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4711938,
@@ -114896,6 +115381,14 @@
   "last_checked": "2026-10-16",
   "name": "St Wrongbow Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4714809": {
@@ -115381,6 +115874,7 @@
   "source": "discogs"
  },
  "dg:4739133": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4739133,
@@ -115392,6 +115886,14 @@
   "last_checked": "2026-10-16",
   "name": "Elastic Age",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4739148": {
@@ -115425,6 +115927,7 @@
   "source": "discogs"
  },
  "dg:4739637": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4739637,
@@ -115436,6 +115939,14 @@
   "last_checked": "2026-10-16",
   "name": "Foxico Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:473973": {
@@ -115703,6 +116214,7 @@
   "source": "discogs"
  },
  "dg:4743549": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4743549,
@@ -115714,6 +116226,14 @@
   "last_checked": "2026-10-16",
   "name": "Believe.",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4744722": {
@@ -121464,6 +121984,7 @@
   "source": "discogs"
  },
  "dg:53506": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 53506,
@@ -121515,6 +122036,35 @@
   "last_checked": "2026-10-16",
   "name": "Dark Horse Records",
   "parents": [],
+  "profile": {
+   "bio": "Record label founded by .\n\nAfter the problems that The Beatles encountered at Apple, George Harrison was the first member of the band to venture back into the record business in a solo capacity, founding his own Dark Horse label in the mid '70s. Home to Harrison's own recordings (although he was technically signed to EMI), Dark Horse's only major chart success came with the duo Splinter, who in 1974 had a top 20 hit with 'Costafine Town'.The label continued to thrive throughout the '80s after Harrison left EMI and signed to Warner Bros Records, while his solo albums continued to carry the Dark Horse logo, which also appeared on his final album, Brainwashed, issued on Parlophone through EMI. In early 2020, the label was relaunched by Harrison's son Dhani and manager David Zonshine, through a global partnership with BMG.\n\nAttention! There are frequently pressing plant variations, so please providing the runouts.\nLW = Capitol Records Pressing Plant, Los Angeles\nJW = Capitol Records Pressing Plant, Jacksonville\nWW = Capitol Records Pressing Plant, Winchester\nThere is usually also an engraved horn for the Winchester plant.\n\nFor unofficial releases using the Dark Horse Records name, see Dark Horse Records (4).",
+   "image": "https://i.discogs.com/VONWfm_bdpac5YKxNno39J-XBH36LUJhqODDObasfeo/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzNTA2/LTE3Njc2NTAxNzQt/MTkxNi5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "darkhorserecords.com",
+     "url": "http://www.darkhorserecords.com"
+    },
+    {
+     "text": "onamrecords.com/labels/dark-horse-records",
+     "url": "https://www.onamrecords.com/labels/dark-horse-records"
+    },
+    {
+     "text": "bmg.com/us/news/Dark-Horse-Records-partners-with-BMG.html?fbclid=IwAR0rB5-LNti_ZqNybSXR1sOSHbsu-NWIIGJ1_GZ4cC8wTdgWSXrbCNEp5vs",
+     "url": "https://www.bmg.com/us/news/Dark-Horse-Records-partners-with-BMG.html?fbclid=IwAR0rB5-LNti_ZqNybSXR1sOSHbsu-NWIIGJ1_GZ4cC8wTdgWSXrbCNEp5vs"
+    },
+    {
+     "text": "instagram.com/darkhorserecords",
+     "url": "https://www.instagram.com/darkhorserecords/"
+    }
+   ],
+   "wiki": {
+    "extract": "Dark Horse Records is an independent record label founded by former Beatle George Harrison in 1974. In 2020, Harrison’s son Dhani Harrison and David Zonshine reactivated the label, making available its back catalog and becoming the new home of Yusuf Cat Stevens, Steve Perry, Billy Idol, Joe Strummer, and other artists.",
+    "title": "Dark Horse Records",
+    "url": "https://en.wikipedia.org/wiki/Dark_Horse_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:5352": {
@@ -122912,6 +123462,7 @@
   "source": "discogs"
  },
  "dg:567649": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 567649,
@@ -122958,6 +123509,14 @@
   "last_checked": "2026-10-16",
   "name": "White Knight Records",
   "parents": [],
+  "profile": {
+   "bio": "Progressive rock label out of the United Kingdom.\nRussian unofficial releases are used by .",
+   "image": "https://i.discogs.com/AAGM_R3gzcy2CtNB9a6qqsZtkNbaCvHuCS_LYDmeuis/rs:fit/g:sm/q:90/h:191/w:160/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2NzY0/OS0xNDA5MjEyOTcx/LTEzMTYuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:569675": {
@@ -123977,6 +124536,7 @@
   "source": "discogs"
  },
  "dg:601180": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 601180,
@@ -123991,6 +124551,14 @@
   "last_checked": "2026-10-16",
   "name": "Sonic Terror Discs",
   "parents": [],
+  "profile": {
+   "bio": "Started late 2013",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:602850": {
@@ -132401,6 +132969,7 @@
   "source": "discogs"
  },
  "dg:811359": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 811359,
@@ -132461,6 +133030,14 @@
   "parents": [
    "Hell & Back AB"
   ],
+  "profile": {
+   "bio": "Previously known as .",
+   "image": "https://i.discogs.com/m4vJ7TJnylzx2SV7VnypRnyvDJNm-COguQMWDt8EmFM/rs:fit/g:sm/q:90/h:150/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgxMTM1/OS0xNDI1MzA0MjI1/LTI0OTkuanBlZw.jpeg",
+   "location": null,
+   "parent": "Hell & Back AB",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:81208": {
@@ -133673,6 +134250,7 @@
   "source": "discogs"
  },
  "dg:856981": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 856981,
@@ -133701,6 +134279,14 @@
   "last_checked": "2026-10-16",
   "name": "Sunn Creative",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/kNHC6xXnNxaFiujg2kCQ9lxaqLixV2izucSDvS7nIYQ/rs:fit/g:sm/q:90/h:436/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg1Njk4/MS0xNTk4MzI5NzQ3/LTU4NDQuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:85934": {
@@ -134241,6 +134827,7 @@
   "source": "discogs"
  },
  "dg:876327": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 876327,
@@ -134301,6 +134888,39 @@
   "last_checked": "2026-10-15",
   "name": "Indica Dubs",
   "parents": [],
+  "profile": {
+   "bio": "Independent UK based Dub/Roots label, producer, DJ and record shop established in 2010 and run by Sukh Gill.",
+   "image": "https://i.discogs.com/P7uGyHoRoYbD51_3tQjEzYNxdhkPzXKxu9B2gk8ADwo/rs:fit/g:sm/q:90/h:280/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3NjMy/Ny0xNDgwNTAwMDIz/LTc4OTguanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "indicadubs.com",
+     "url": "http://www.indicadubs.com"
+    },
+    {
+     "text": "indicadubs.bandcamp.com",
+     "url": "http://indicadubs.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/IndicaDubs",
+     "url": "https://www.facebook.com/IndicaDubs"
+    },
+    {
+     "text": "soundcloud.com/indicadubs",
+     "url": "https://soundcloud.com/indicadubs"
+    },
+    {
+     "text": "twitter.com/indicadubs",
+     "url": "https://twitter.com/indicadubs"
+    },
+    {
+     "text": "youtube.com/user/indicadubs",
+     "url": "https://www.youtube.com/user/indicadubs"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:885931": {
@@ -135294,6 +135914,7 @@
   "source": "discogs"
  },
  "dg:918190": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 918190,
@@ -135324,6 +135945,27 @@
   "last_checked": "2026-10-16",
   "name": "Test Pressing",
   "parents": [],
+  "profile": {
+   "bio": "London-based music and culture website.\nFounded in October 2008 by  a.k.a . The site originally posted tracks and mixes across the genres, loosely fitting into the “Balearic” genre, but has slowly developed with reviews, articles, videos, interviews and music across the board.",
+   "image": "https://i.discogs.com/ONgzZKonSzGbC1CwEKtqHOuj4VEIqYXo2RWcF1l302s/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkxODE5/MC0xNjYzMTgxNjg1/LTU0NDYucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "testpressing.org",
+     "url": "http://testpressing.org/"
+    },
+    {
+     "text": "facebook.com/TestPressing",
+     "url": "https://www.facebook.com/TestPressing"
+    },
+    {
+     "text": "twitter.com/Test_Pressing",
+     "url": "https://twitter.com/Test_Pressing"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:918588": {
