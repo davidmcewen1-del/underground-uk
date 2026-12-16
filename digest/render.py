@@ -173,13 +173,15 @@ def _style(rel):
     return _genre({k: v for k, v in rel.items() if k not in ("radio", "shop", "crate")})
 
 
-def _group(cid, name, groups, prefix="", play_all=False, open_=False):
+def _group(cid, name, groups, prefix="", play_all=False, open_=False, links=None):
     """A folded group (a jump chip and a <details class="cat">) holding a folded section per entry of
     `groups` ({name: releases}, in order). Returns (chip, html)."""
     button = '<button type="button" class="btn play play-all">▶ Play all</button>' if play_all else ""
     inner = "".join(
         f'<details class="genre" id="g-{cid}-{_slug(g)}"><summary><h3>{escape(g)}</h3>'
-        f'<span class="count">{len(rs)}</span>{button}</summary>'
+        f'<span class="count">{len(rs)}</span>{button}'
+        + (f'<a class="btn shop-site" href="{escape(links[g])}" target="_blank" rel="noopener">Shop ↗</a>' if links and links.get(g) else "")
+        + f'</summary>'
         f'<div class="grid">{"".join(_card(r, prefix) for r in rs)}</div></details>'
         for g, rs in groups.items() if rs)
     total = sum(len(rs) for rs in groups.values())
@@ -208,6 +210,21 @@ def _category_sections(releases, prefix=""):
                 best = max(rel.get("radio") or ["Radio"], key=lift)
                 shows.setdefault(best, []).append(rel)
             chip, part = _group(c, name, {d: shows[d] for d in sorted(shows, key=lambda d: (-lift(d), -len(shows[d]), d))}, prefix)
+            jump.append(chip)
+            html.append(part)
+            continue
+        if c == "shop":
+            # By shop, like walking into each one: the busiest first. A record several shops list goes
+            # under the first of them.
+            shops, sites = {}, {}
+            for rel in groups[c]:
+                info = rel.get("shop") if isinstance(rel.get("shop"), dict) else {}
+                name_ = (info.get("names") or ["Other shops"])[0]
+                shops.setdefault(name_, []).append(rel)
+                url = (info.get("urls") or {}).get(name_) or info.get("url") or ""
+                if url and name_ not in sites:
+                    sites[name_] = "/".join(url.split("/")[:3]) + "/"
+            chip, part = _group(c, name, {k: shops[k] for k in sorted(shops, key=lambda k: (-len(shops[k]), k))}, prefix, links=sites)
             jump.append(chip)
             html.append(part)
             continue
