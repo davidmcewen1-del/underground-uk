@@ -564,8 +564,6 @@ body.dj-full .site-nav, body.dj-full header.top { display: none; }
 body.dj-full main.dj { max-width: none; height: 100vh; height: 100dvh; padding: 8px 8px var(--bag-peek, 56px); box-sizing: border-box; overflow: auto; }
 body.dj-full .dj-row { gap: 8px; }
 body.dj-full .deck, body.dj-full .mixer { padding: 10px; }
-body.dj-full .ch-bottom { height: clamp(80px, calc(100dvh - 610px), 150px); }
-body.dj-full .fader { height: clamp(90px, calc(100dvh - 600px), 150px); }
 body.dj-full .dj-lib { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; margin: 0; height: 78dvh; overflow: auto;
   background: var(--bg); border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; box-shadow: 0 -6px 20px rgb(0 0 0 / 0.25);
   padding: 0 12px 16px; transform: translateY(calc(100% - var(--bag-peek, 56px))); transition: transform 0.25s ease; overscroll-behavior: contain; }
@@ -604,3 +602,25 @@ body.dj-full .dj-out { position: fixed; top: 8px; left: 8px; right: 8px; z-index
 .dj-next-tile.arm { outline: 3px solid var(--down); position: relative; }
 .dj-next-tile.arm::after { content: attr(data-arm); position: absolute; left: 4px; right: 4px; bottom: 4px; padding: 4px; border-radius: 6px;
   background: var(--down); color: var(--bg); font-size: 0.75rem; font-weight: 800; text-align: center; }
+
+/* Rotary mixer: knobs instead of sliders (the sliders stay, hidden, holding the values) */
+input.rk-input { position: absolute !important; width: 1px !important; height: 1px !important; opacity: 0; pointer-events: none; }
+.rk { position: relative; flex: none; width: 40px; height: 40px; border-radius: 50%; touch-action: none; cursor: ns-resize; user-select: none; -webkit-user-select: none; }
+.rk-mid { width: 52px; height: 52px; }
+.rk-big { width: 88px; height: 88px; }
+.rk-cap { position: absolute; inset: 5px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 2px 4px rgb(0 0 0 / 0.25); }
+.rk-big .rk-cap { inset: 7px; }
+.rk b { position: absolute; inset: 0; }
+.rk i { position: absolute; left: 50%; top: 7px; width: 3px; height: 28%; margin-left: -1.5px; border-radius: 2px; background: var(--text); }
+.rk-big i { top: 10px; width: 4px; margin-left: -2px; }
+.rk.turning .rk-cap { border-color: var(--accent); }
+.mix-ch .knob { position: relative; display: grid; grid-template-columns: 1fr auto; grid-template-areas: "name dial" "kill dial"; align-items: center; column-gap: 4px; }
+.mix-ch .knob > .knob-name, .mix-ch .knob > span { grid-area: name; align-self: end; }
+.mix-ch .knob > .kill { grid-area: kill; align-self: start; min-height: 22px; padding: 0 4px; }
+.mix-ch .knob > .rk { grid-area: dial; }
+.mix-ch { gap: 4px; }
+.ch-bottom { height: auto; align-items: center; justify-content: center; gap: 8px; margin-top: 4px; }
+.ch-bottom .meter { height: 88px; }
+.mixer label.master { flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; }
+.phones label.master { margin-top: 6px; }
+body.dj-full #dj-fullbtn { display: none; }
