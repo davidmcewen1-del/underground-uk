@@ -285,7 +285,8 @@
       const n = {};
       shown.forEach((c) => { n[c.dataset.kind] = (n[c.dataset.kind] || 0) + 1; });
       const parts = [["new", "new releases"], ["crate", "reissues & label digs"], ["radio", "played on the radio"],
-        ["shop", "new in the shops"], ["self", "self-released"]]
+        ["shop", "new in the shops"], ["artists", "from artists you liked"], ["because", "because you liked"],
+        ["daily", "from Bandcamp Daily"], ["self", "self-released"]]
         .filter(([k]) => n[k]).map(([k, w]) => n[k] + " " + w);
       line.textContent = shown.length + " records" + (parts.length > 1 && !line.dataset.plain ? ": " + parts.join(" · ") : "") + (line.dataset.after || "");
     }

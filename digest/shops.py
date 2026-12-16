@@ -18,7 +18,7 @@ import html
 import re
 from urllib.parse import unquote_plus
 
-from .util import PoliteSession
+from .util import PoliteSession, norm
 
 PICCADILLY = "https://www.piccadillyrecords.com/counter/catalogue.php"
 PICCADILLY_STYLES = {
@@ -74,7 +74,7 @@ class Shops:
 
     def new_releases(self, shop):
         """This week's records at one shop in config, without repeats."""
-        for kind in ("piccadilly", "hardwax", "rushhour", "clone", "redeye", "juno"):
+        for kind in ("piccadilly", "hardwax", "rushhour", "clone", "redeye", "juno", "shopify"):
             if kind in shop:
                 records = getattr(self, "_" + kind)(shop[kind])
                 break
@@ -87,6 +87,27 @@ class Shops:
                 seen.add(sig)
                 out.append(r)
         return out
+
+    def _shopify(self, url):
+        """A shop on Shopify (its public product list): records added in the last fortnight.
+        The artist is the product's vendor, its tags are the styles."""
+        from datetime import datetime, timedelta, timezone
+        since = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
+        data = self.http.get(url.rstrip("/") + "/products.json", params={"limit": 250}).json()
+        records = []
+        for p in data.get("products", []):
+            if (p.get("published_at") or "") < since[:10] or (p.get("product_type") or "Music") not in ("Music", "Album", "Vinyl", ""):
+                continue
+            title = re.split(r"\s+[–—-]\s+(?:Vinyl|CD|Cassette|LP|12|7|10|2LP|3LP)\b", p.get("title") or "")[0].strip()
+            artist = (p.get("vendor") or "").replace("\u200e", "").strip()
+            if " - " in title and norm(artist) in ("", "various artists", "various"):
+                artist, title = title.split(" - ", 1)
+            tags = p.get("tags") or []
+            if isinstance(tags, str):
+                tags = [t.strip() for t in tags.split(",")]
+            records.append(_record(artist, title, styles=[t for t in tags if t and not re.match(r"^[A-Z0-9]+\d", t)],
+                                   url=f"{url.rstrip('/')}/products/{p.get('handle')}"))
+        return records
 
     def _piccadilly(self, genres):
         records = []

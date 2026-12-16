@@ -469,7 +469,9 @@ class Run:
                 break
 
         seen = self.seen(releases)
-        extras = self.crate_reissues(dg, seen) + self.from_radio(bc, seen) + self.from_shops(bc, seen)
+        from .sources import Sources
+        extras = (self.crate_reissues(dg, seen) + self.from_radio(bc, seen) + self.from_shops(bc, seen)
+                  + Sources(self, bc).all(seen))
         self.mark_crate(releases + extras)
         self.match_on_bandcamp(bc, releases + extras)
         playlists = self.spotify(releases + extras)
@@ -1134,8 +1136,9 @@ def crate_only(cfg):
     bc = Bandcamp(cfg["bandcamp"])
     token = os.environ.get("DISCOGS_TOKEN")
     dg = Discogs(run.discogs_cfg(), token) if token else None
+    from .sources import Sources
     new = (run.dig_crate_labels(bc, seen) + run.crate_reissues(dg, seen) + run.from_radio(bc, seen)
-           + run.from_shops(bc, seen, kept_shop))
+           + run.from_shops(bc, seen, kept_shop) + Sources(run, bc).all(seen))
     run.match_on_bandcamp(bc, new)
     clean = [{k: v for k, v in r.items() if k not in ("enriched", "upcoming", "added")} for r in new]
     releases.extend(clean)

@@ -122,12 +122,19 @@ def _player_ref(rel):
 
 def _kind(rel):
     """Where a record came from: the radio, a shop, crate digging (reissues and label digs) or the new-release feeds."""
-    return "radio" if rel.get("radio") else "shop" if rel.get("shop") else "crate" if rel.get("crate") else "new"
+    for flag, kind in (("radio", "radio"), ("shop", "shop"), ("artist_liked", "artists"), ("because", "because"),
+                       ("daily", "daily"), ("crate", "crate")):
+        if rel.get(flag):
+            return kind
+    return "new"
 
 
 # The groups on a week's page, in order; each opens into its genres.
 CATEGORIES = [("new", "New releases", "new releases"), ("crate", "Reissues & label digs", "reissues & label digs"),
               ("radio", "Played on the radio", "played on the radio"), ("shop", "New in the shops", "new in the shops"),
+              ("artists", "Artists you liked", "from artists you liked"),
+              ("because", "Because you liked", "because you liked"),
+              ("daily", "Bandcamp Daily", "from Bandcamp Daily"),
               ("self", "Self-released", "self-released")]
 
 
@@ -194,6 +201,13 @@ def _card(rel, prefix=""):
     pick = {"random": '<span class="badge">Random pick</span>',
             "for-you": '<span class="badge fy">For you</span>',
             "followed": '<span class="badge fl">Following</span>'}.get(rel.get("pick"), "")
+    if rel.get("artist_liked"):
+        pick = '<span class="badge fy">New from an artist you liked</span>'
+    elif rel.get("because"):
+        pick = (f'<span class="badge fy" title="Fans who own your likes own this too">Because you liked '
+                f'{escape(" & ".join(rel["because"][:2]))}</span>')
+    elif rel.get("daily"):
+        pick = f'<span class="badge fy">Bandcamp Daily: {escape(rel["daily"])}</span>'
     if rel.get("radio"):
         pick = f'<span class="badge fy">Played by {escape(" & ".join(rel["radio"]))}</span>'
     elif rel.get("shop"):

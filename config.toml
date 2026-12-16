@@ -101,6 +101,12 @@ labels = [
   "https://mrbongo.bandcamp.com",           # Mr Bongo, Brighton
   "https://jazzmanrecords.bandcamp.com",    # Jazzman Records
   "https://strut.bandcamp.com",             # Strut, London
+  "https://analogafrica.bandcamp.com",      # Analog Africa: African and Latin reissues
+  "https://wewantsounds.bandcamp.com",      # WEWANTSOUNDS, Paris: soul, jazz, Japanese reissues
+  "https://rocafortrecords.bandcamp.com",   # Rocafort, Barcelona: Brazilian, African, Latin
+  "https://kalitarecords.bandcamp.com",     # Kalita, London: soul and funk reissues
+  "https://acidjazz.bandcamp.com",          # Acid Jazz, London
+  "https://lightintheattic.bandcamp.com",   # Light in the Attic, Seattle: soul, folk, Japanese reissues
 ]
 country = ""                  # "" = reissues from anywhere in the world; "UK" = UK only
 # (Soul Jazz Records' Bandcamp page is empty; their reissues can still come in through Discogs.)
@@ -129,6 +135,8 @@ shows = [
   { name = "Moxie",                nts = "moxie", days = 35 },              # NTS, house
   { name = "Alexander Nut",        nts = "alexander-nut", days = 35 },      # NTS, Eglo Records: soul, broken beat, beats
   { name = "Mi-Soul",              misoul = "https://mi-soul.com/playlist/" },   # the station's current playlist
+  { name = "Jamma-Dee",            nts = "jamma-dee", days = 35 },          # NTS: funk, jazz, soul
+  { name = "Mafalda",              nts = "mafalda", days = 35 },            # NTS: soul, disco, Brazilian, Latin
 ]
 
 [shops]
@@ -152,6 +160,7 @@ shops = [
   { name = "Clone",              clone = "https://clone.nl/all/new" },            # Rotterdam
   { name = "Redeye Records",     redeye = ["drum-and-bass", "bass-music", "house-disco", "funk-hip-hop-soul",
                                            "balearic-and-downtempo", "reggae", "techno-electro"] },   # Sheffield
+  { name = "Mr Bongo",           shopify = "https://www.mrbongo.com" },          # Brighton: reggae, soul, jazz, Latin reissues
 ]
 # Juno (London) is left out: it lets home connections in but blocks GitHub's servers, where the
 # weekly run happens (a "Just a moment..." check, 2026-12-16). Its reader stays in shops.py.
@@ -174,3 +183,17 @@ playlist_name = "Crate Digging – {kind} – {week}"   # two a week: Labels and
 [votes]
 # Your Cloudflare Worker address, filled in during setup (SETUP.md step 4).
 worker_url = ""
+
+[sources]
+# More places to find records, each its own group on the week's page. Set any to false to stop it.
+because_you_liked = true      # the "you may also like" row on the Bandcamp pages of records you liked
+per_like = 4                  # suggestions taken from each liked record's page
+because_max = 40              # records a week, best match for your taste first
+because_minutes = 10
+recheck_days = 60             # read a liked record's page again after this long
+bandcamp_daily = true         # records written up by Bandcamp Daily's editors
+daily_genres = ["funk", "r-b-soul", "reggae", "jazz", "latin", "world", "hip-hop-rap", "electronic"]
+daily_max = 40
+daily_minutes = 10
+artists_you_liked = true      # new releases from artists whose records you liked (their own Bandcamp page)
+artist_minutes = 8
