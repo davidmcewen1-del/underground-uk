@@ -210,6 +210,8 @@ body.player-open { padding-bottom: 200px; }
 .au { max-width: 900px; margin: 0 auto; }
 .au[hidden] { display: none; }
 summary .play-all { margin-left: auto; min-height: 40px; padding: 0 14px; }
+summary .shop-site { margin-left: auto; min-height: 40px; padding: 0 14px; display: inline-flex; align-items: center; text-decoration: none; }
+summary .play-all + .shop-site { margin-left: 8px; }
 .set-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 4px 20px 0; max-width: 1400px; margin: 0 auto; }
 .set-bar select { min-height: 40px; font: inherit; font-weight: 700; padding: 0 8px; border-radius: 8px;
   border: 1px solid var(--line); background: var(--surface); color: var(--text); max-width: 70vw; }

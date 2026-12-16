@@ -1472,6 +1472,22 @@
   ],
   "vote": -1
  },
+ "bc:17524606": {
+  "artist": "Justin Bieber (First to Eleven Stems)",
+  "at": "2026-12-16T17:32:08.003Z",
+  "kind": "radio",
+  "label": "First To Eleven Stems",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "pop",
+   "rock"
+  ],
+  "vote": -1
+ },
  "bc:1761446884": {
   "artist": "BurningSoleRecords",
   "at": "2026-12-13T16:08:31.549Z",
@@ -1812,6 +1828,24 @@
    "electronic",
    "r&b",
    "soul"
+  ],
+  "vote": -1
+ },
+ "bc:1921000418": {
+  "artist": "Rasputina",
+  "at": "2026-12-16T17:31:34.773Z",
+  "kind": "radio",
+  "label": "Rasputina",
+  "radio": [
+   "Carolina Soul"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "chamber folk",
+   "cello-rock",
+   "singing cellist",
+   "steam-goth"
   ],
   "vote": -1
  },
@@ -4481,6 +4515,22 @@
   ],
   "vote": -1
  },
+ "bc:3301928068": {
+  "artist": "Treepeople",
+  "at": "2026-12-16T17:31:18.733Z",
+  "kind": "radio",
+  "label": "Treepeople",
+  "radio": [
+   "Carolina Soul"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "grunge",
+   "indie rock"
+  ],
+  "vote": -1
+ },
  "bc:3317660410": {
   "artist": "Lance Ferguson",
   "at": "2026-12-13T16:07:43.637Z",
@@ -4932,6 +4982,25 @@
   ],
   "vote": 1
  },
+ "bc:3510856877": {
+  "artist": "The Damned",
+  "at": "2026-12-16T17:31:28.434Z",
+  "kind": "radio",
+  "label": "The Damned",
+  "radio": [
+   "Carolina Soul"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "goth punk",
+   "gothic rock",
+   "post-punk",
+   "psychedelic pop rock",
+   "punk rock"
+  ],
+  "vote": -1
+ },
  "bc:3515135923": {
   "artist": "Endlec",
   "at": "2026-12-16T09:00:52.749Z",
@@ -5261,6 +5330,27 @@
   ],
   "vote": -1
  },
+ "bc:3703879608": {
+  "artist": "Smog",
+  "at": "2026-12-16T17:31:23.935Z",
+  "kind": "radio",
+  "label": "Smog",
+  "radio": [
+   "Carolina Soul"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "alternative rock",
+   "singer-songwriter",
+   "avant",
+   "bill callahan",
+   "drag city",
+   "rock",
+   "singer-songwriter"
+  ],
+  "vote": -1
+ },
  "bc:3712864105": {
   "artist": "Reginald Omas Mamode IV",
   "at": "2026-12-15T17:30:07.689Z",
@@ -5475,6 +5565,28 @@
    "united states"
   ],
   "vote": -1
+ },
+ "bc:3815553108": {
+  "artist": "Sarah Heneghan",
+  "at": "2026-12-16T17:31:08.210Z",
+  "kind": "radio",
+  "label": "Sarah Heneghan",
+  "radio": [
+   "Soweto Kinch"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "contemporary jazz",
+   "edm",
+   "european jazz",
+   "experimental",
+   "jazz fusion",
+   "improvisation",
+   "jazz and improvised music",
+   "uk jazz"
+  ],
+  "vote": 1
  },
  "bc:3817786028": {
   "artist": "DJ AKEE",
@@ -6158,6 +6270,22 @@
    "rock",
    "indie",
    "post-punk"
+  ],
+  "vote": -1
+ },
+ "bc:4212089666": {
+  "artist": "Brenda Lee (First to Eleven Stems)",
+  "at": "2026-12-16T17:32:09.720Z",
+  "kind": "radio",
+  "label": "First To Eleven Stems",
+  "radio": [
+   "Heartless Crew"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "pop",
+   "rock"
   ],
   "vote": -1
  },
