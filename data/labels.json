@@ -4018,7 +4018,7 @@
     "url": "https://aotns.bandcamp.com/album/first-flight"
    }
   ],
-  "catalogue_checked": "2026-12-15",
+  "catalogue_checked": "2026-12-16",
   "city": "Edinburgh, UK",
   "excluded": null,
   "first_seen": "2026-10-16",
@@ -4291,7 +4291,7 @@
    "https://linkwood.bandcamp.com/album/stereo",
    "https://otherlands1.bandcamp.com/album/archipelagos"
   ],
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-16",
   "name": "Athens Of The North",
   "profile": {
    "bio": "Premium musical product\n\nAthens Of The North\nAOE\nOcean of Tears\n\nFor 3rd Party License please contact below",
@@ -7020,7 +7020,7 @@
     "url": "https://bbemusic.bandcamp.com/album/billy-bang-lucky-man"
    }
   ],
-  "catalogue_checked": "2026-12-15",
+  "catalogue_checked": "2026-12-16",
   "excluded": null,
   "first_seen": "2026-12-13",
   "followed": true,
@@ -7698,7 +7698,7 @@
    "https://ziggyfunk.bandcamp.com/album/brondesbury-park",
    "https://ziggyfunk.bandcamp.com/album/red-light-syndrome-ep"
   ],
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-16",
   "name": "BBE",
   "profile": {
    "bio": "Come say hello at our Record Store in London\n-----------------------\nThe BBE Store\nArch 376, 10 Helmsley Pl, London E8 3SB\n-Open Tuesday - Saturday 12-5pm\n-----------------------",
@@ -21561,7 +21561,7 @@
     "url": "https://jazzmanfunkcompilations.bandcamp.com/album/texas-funk-hard-texas-funk-1968-1975"
    }
   ],
-  "catalogue_checked": "2026-12-15",
+  "catalogue_checked": "2026-12-16",
   "excluded": null,
   "first_seen": "2026-12-13",
   "followed": true,
@@ -21665,7 +21665,7 @@
    "https://spiritualjazz.bandcamp.com/album/spiritual-jazz-9-blue-notes-part-2",
    "https://tumimogorosi.bandcamp.com/album/project-elo"
   ],
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-16",
   "name": "Jazzman Records",
   "profile": {
    "bio": "As dedicated record collectors, we at Jazzman love nothing more than discovering good and obscure soul, jazz and funk records. We also love making those records available to everyone else by reissuing them as high quality releases on LP, CD, 7” and as downloads. We continue to scour the world to find interesting and rare records to re-release... We Dig Deeper! ... more",
@@ -26854,7 +26854,7 @@
     "url": "https://mrbongo.bandcamp.com/album/omo-lewa"
    }
   ],
-  "catalogue_checked": "2026-12-15",
+  "catalogue_checked": "2026-12-16",
   "excluded": null,
   "first_seen": "2026-12-13",
   "followed": true,
@@ -27309,7 +27309,7 @@
    "https://transmissiontowers.bandcamp.com/album/crooked-transmissions",
    "https://transmissiontowers.bandcamp.com/album/transmission-one"
   ],
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-16",
   "name": "MR BONGO",
   "profile": {
    "bio": "Record label. Record shop. Film label. Since 1989.\n\nMore at  www.mrbongo.com",
@@ -34838,7 +34838,7 @@
     "url": "https://patthomasstrut.bandcamp.com/album/obiaa"
    },
    {
-    "art": "https://f4.bcbits.com/img/a2526603669_2.jpg",
+    "art": "https://f4.bcbits.com/img/a0002440226_2.jpg",
     "artist": "The Souljazz Orchestra",
     "player": "bc:album:205607921",
     "title": "Chaos Theories",
@@ -35664,7 +35664,7 @@
     "url": "https://idrisackamoor.bandcamp.com/album/portrait"
    }
   ],
-  "catalogue_checked": "2026-12-15",
+  "catalogue_checked": "2026-12-16",
   "city": "London, UK",
   "excluded": null,
   "first_seen": "2026-10-13",
@@ -35950,7 +35950,7 @@
    "https://tonyallen.bandcamp.com/album/inspiration-information-4",
    "https://unitedsoundsofasia.bandcamp.com/album/life-is-a-heavy-burden-ghazals-poetry-from-afghanistan"
   ],
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-16",
   "name": "Strut",
   "profile": {
    "bio": "Strut is known as one of the leading labels worldwide for reissues, compilations and new studio albums in the field of African, Latin, and Caribbean music, soul, funk, jazz and disco.\nEstablished 1999.",
@@ -43386,6 +43386,8 @@
   "discogs_id": 109,
   "excluded": null,
   "first_seen": "2026-10-13",
+  "followed": true,
+  "kind": "label",
   "known": [
    "36674335",
    "36855622",
