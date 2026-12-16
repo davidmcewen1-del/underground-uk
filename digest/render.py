@@ -247,7 +247,7 @@ def _asset_version():
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("radio.html", "📻 Radio")]),
     ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
-    ("Browse", [("search.html", "🔍 Search"), ("labels.html", "Labels")]),
+    ("Browse", [("labels.html", "Labels")]),
 ]
 # Pages used now and then: listed on the Settings page (⚙) instead of the bar.
 MORE_PAGES = [("recent.html", "Played", "what you've played on this device"),
@@ -263,7 +263,8 @@ def site_nav(prefix):
         for g, links in SITE_NAV)
     return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Crate Digging</a>'
             f'<div class="nav-links">{groups}</div>'
-            f'<a class="nav-settings" href="{prefix}settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>')
+            f'<a class="nav-settings nav-search" href="{prefix}search.html" data-page="search.html" aria-label="Search">🔍</a>'
+            f'<a class="nav-settings nav-gear" href="{prefix}settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>')
 
 
 def _page(title, body, prefix, worker_url):
@@ -960,7 +961,49 @@ def _label_url(entry):
     return f"https://www.discogs.com/label/{entry['discogs_id']}" if entry.get("discogs_id") else ""
 
 
-def label_page(cfg, key, entry, releases, featured):
+def _long_text(text, cls):
+    """A paragraph that folds after its first few sentences (tap "more" for the rest)."""
+    text = (text or "").strip()
+    if len(text) <= 420:
+        return f'<p class="{cls}">{escape(text)}</p>' if text else ""
+    cut = text.rfind(". ", 0, 380)
+    cut = cut + 1 if cut > 150 else 380
+    return (f'<details class="{cls} fold"><summary>{escape(text[:cut])} <span class="more">more ▾</span></summary>'
+            f'<p>{escape(text[cut:].strip())}</p></details>')
+
+
+def _label_facts(releases, catalogue, profile, all_votes, related, name=""):
+    """Facts about a label from the site's own records: styles, artists, radio, your votes, kin."""
+    from .discogs import UK_CITIES
+    places = {norm(c) for c in UK_CITIES} | {"uk", "united kingdom", "england", "britain", "great britain", "scotland",
+                                             "wales", "northern ireland", "ireland", "radio", "shop", "crate", norm(name)}
+    tags = Counter(t for r in releases for t in set(r.get("tags") or []) if norm(t) not in places)
+    artists = Counter(clean_name(r.get("artist")) for r in releases if r.get("artist"))
+    artists.update(clean_name(c.get("artist")) for c in catalogue or [] if c.get("artist"))
+    shows = Counter(s for r in releases for s in r.get("radio") or [])
+    ups = sum(1 for r in releases if (all_votes.get(r["key"]) or {}).get("vote", 0) > 0)
+    downs = sum(1 for r in releases if (all_votes.get(r["key"]) or {}).get("vote", 0) < 0)
+    years = sorted(int(c["year"]) for c in catalogue or [] if str(c.get("year") or "").isdigit() and int(c["year"]) > 1900)
+    rows = []
+    if profile.get("parent"):
+        rows.append(("Part of", escape(profile["parent"])))
+    if years:
+        rows.append(("Releases from", f"{years[0]}" + (f" to {years[-1]}" if years[-1] != years[0] else "")))
+    if tags:
+        rows.append(("Styles", escape(", ".join(t for t, _ in tags.most_common(8)))))
+    names = [a for a, _ in artists.most_common(14) if a and norm(a) not in ("various", "various artists", norm(name))]
+    if names:
+        rows.append(("Artists", escape(", ".join(names[:10]))))
+    if shows:
+        rows.append(("On the radio", escape(", ".join(f"{s} ({n})" if n > 1 else s for s, n in shows.most_common(6)))))
+    if ups or downs:
+        rows.append(("Your votes", f"{ups} 👍" + (f" · {downs} 👎" if downs else "") + f" of {len(releases)} here"))
+    if related:
+        rows.append(("Shares artists with", " · ".join(f'<a href="{escape(slug)}.html">{escape(n)}</a>' for slug, n in related)))
+    return "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
+
+
+def label_page(cfg, key, entry, releases, featured, all_votes=None, related=()):
     name = clean_name(entry.get("name")) or key
     profile = entry.get("profile") or {}
     kind = entry.get("kind", "label")
@@ -974,8 +1017,15 @@ def label_page(cfg, key, entry, releases, featured):
     city = profile.get("location") or entry.get("city") or "UK"
     image = (f'<img class="label-pic" src="{escape(profile["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
              if profile.get("image") else "")
-    bio = f'<p class="bio">{escape(profile["bio"])}</p>' if profile.get("bio") else ""
-    about = f'<section class="label-about">{image}<div>{bio}<div class="links">{home}{links}</div>{save}</div></section>'
+    bio = _long_text(profile.get("bio"), "bio")
+    wiki = profile.get("wiki") or {}
+    if wiki.get("extract"):
+        bio += (f'<p class="wiki-head">From Wikipedia</p>' if bio else "") + _long_text(wiki["extract"], "bio wiki")
+        links += _link(wiki.get("url"), "Wikipedia", "")
+    facts = _label_facts(releases, entry.get("catalogue"), profile, all_votes or {}, related, name)
+    facts = f'<dl class="label-facts">{facts}</dl>' if facts else ""
+    about = (f'<section class="label-about">{image}<div>{bio}<div class="links">{home}{links}</div>{save}</div></section>'
+             f'{facts}')
     digest_part = ""
     if releases:
         cards = "".join(_card(r, "../") for r in releases)
@@ -1044,6 +1094,12 @@ def _merged(keys, labels, featured):
         for field, value in labels[k].items():
             if field == "catalogue" and k not in featured:
                 continue
+            if field == "profile" and isinstance(value, dict):  # bio, links, picture: each from whichever has it
+                mine = merged.setdefault("profile", {})
+                for f, v in value.items():
+                    if not mine.get(f) and v:
+                        mine[f] = v
+                continue
             if merged.get(field) in (None, "", "UK", [], {}):
                 merged[field] = value
     return order[0], merged
@@ -1068,14 +1124,25 @@ def write_labels(cfg, labels, digests, saved, all_votes):
     folder = DOCS / "labels"
     folder.mkdir(parents=True, exist_ok=True)
     rows, index_featured = [], set()
+    # Which labels share artists: artist -> {group's main key}, from the records on the site.
+    built, by_artist = [], {}
     for keys in groups.values():
         main_key, merged = _merged(keys, labels, featured)
         releases = sorted((r for k in keys for r in by_label.get(k, [])),
                           key=lambda r: r.get("release_date") or "", reverse=True)
+        built.append((keys, main_key, merged, releases))
+        for r in releases:
+            a = norm(clean_name(r.get("artist")))
+            if a and a not in ("various", "various artists", norm(clean_name(merged.get("name")))):
+                by_artist.setdefault(a, set()).add(main_key)
+    names = {m: clean_name(e.get("name")) or m for _, m, e, _ in built}
+    for keys, main_key, merged, releases in built:
+        kin = Counter(o for r in releases for o in by_artist.get(norm(clean_name(r.get("artist"))), ()) if o != main_key)
+        related = [(label_slug(o), names[o]) for o, _ in kin.most_common(6)]
         is_featured = featured & set(keys)
         for key in keys:
             entry = dict(merged, followed=labels[key].get("followed") or merged.get("followed"))
-            page = label_page(cfg, key, entry, releases, {key} if is_featured else set())
+            page = label_page(cfg, key, entry, releases, {key} if is_featured else set(), all_votes, related)
             (folder / f"{label_slug(key)}.html").write_text(page, encoding="utf-8")
         rows.append((main_key, merged, len(releases)))
         if is_featured:

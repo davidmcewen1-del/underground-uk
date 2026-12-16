@@ -1053,6 +1053,15 @@ def rebuild(cfg):
     except Exception as exc:
         log.warning("Bandcamp search of older weeks failed: %s", exc)
     save_json("bandcamp_cache.json", run.bandcamp_cache)
+    # A batch of label pages get a bio, picture, links and their Wikipedia article.
+    try:
+        from . import labelinfo
+        token = os.environ.get("DISCOGS_TOKEN")
+        dg = Discogs(run.discogs_cfg(), token) if token else None
+        if labelinfo.fill(cfg, run.labels, digests, all_votes, dg, cfg["labels"].get("about_minutes", 4)):
+            save_json("labels.json", run.labels)
+    except Exception as exc:
+        log.warning("Label info failed: %s", exc)
     render.write_site(cfg, week, saved["label"], saved["releases"], playlists, digests, saved_labels, all_votes)
     for old in sorted(digests):  # older weeks' archive pages too
         if old != week:
