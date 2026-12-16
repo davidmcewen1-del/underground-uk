@@ -1141,7 +1141,7 @@
   const mixer = root.querySelector(".mixer");
   const vuPos = (db) => Math.max(0, Math.min(100, ((db + 36) / 39) * 100)); // -36 dB .. +3 dB
   const knob = (d, k, min, max, kill) => `
-    <label class="knob"><button type="button" class="knob-name" data-zero="${k}" aria-label="${d.letter} ${k}: tap to reset">${k}</button><input type="range" data-eq="${k}" min="${min}" max="${max}" step="${max <= 1 ? 0.01 : 0.5}" value="0" aria-label="${d.letter} ${k}">
+    <label class="knob"><span class="knob-name">${k}</span><input type="range" data-eq="${k}" min="${min}" max="${max}" step="${max <= 1 ? 0.01 : 0.5}" value="0" aria-label="${d.letter} ${k}">
     ${kill ? `<button type="button" class="kill" data-kill="${k}" aria-pressed="false">KILL</button>` : ""}</label>`;
   const strip = (d) => `
     <div class="mix-ch" data-ch="${d.letter}">
@@ -1266,13 +1266,11 @@
     }));
     ch.addEventListener("input", () => { audio(); apply(); });
     ch.addEventListener("change", () => { audio(); apply(); });
-    ch.querySelectorAll("input[data-eq], .echo").forEach((r) => r.addEventListener("dblclick", () => { r.value = 0; apply(); }));
-    // Tap a knob's name to put it back to zero (killing its kill too).
-    ch.querySelectorAll(".knob-name").forEach((b) => b.addEventListener("click", (e) => {
-      e.preventDefault();
-      const k = b.dataset.zero;
-      ch.querySelector(`input[data-eq="${k}"]`).value = 0;
-      if (kills[k]) { kills[k] = false; ch.querySelector(`.kill[data-kill="${k}"]`).setAttribute("aria-pressed", "false"); }
+    // Double-tap a knob: back to 12 o'clock (and its KILL off).
+    ch.querySelectorAll("input[data-eq], .echo").forEach((r) => r.addEventListener("dblclick", () => {
+      r.value = 0;
+      const k = r.dataset.eq;
+      if (k && kills[k]) { kills[k] = false; ch.querySelector(`.kill[data-kill="${k}"]`).setAttribute("aria-pressed", "false"); }
       apply();
     }));
     // RESET: EQ, kills, filter and echo back to zero (GAIN and the fader stay as they are).
@@ -1695,7 +1693,7 @@
   // Your hands on the mix: the auto mix lets go.
   const takeOver = (e) => {
     if (!auto || !e.isTrusted || !e.target.closest) return;
-    if (e.target.closest("#dj-master, .phones, .ch-cue, .knob-name")) return;
+    if (e.target.closest("#dj-master, .phones, .ch-cue")) return;
     if (e.type === "click" && !e.target.closest("button")) return;
     autoStop("Auto mix off: you took over.");
   };
