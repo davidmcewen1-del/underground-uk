@@ -467,7 +467,7 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .nav-settings { margin-left: auto; font-size: 1.3rem; text-decoration: none; color: var(--text); min-width: 44px; min-height: 40px;
   display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; flex: none; }
 .nav-settings[aria-current="page"] { background: var(--text); color: var(--bg); }
-.nav-search { font-size: 1.1rem; }
+.nav-settings.nav-search, .nav-settings.nav-gear { font-size: .95rem; padding: 0 10px; }
 .nav-search + .nav-gear { margin-left: 0; }
 .settings { max-width: 980px; margin: 0 auto; padding: 0 16px 40px; display: grid; gap: 16px; }
 .set-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }

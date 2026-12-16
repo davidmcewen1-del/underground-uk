@@ -953,6 +953,7 @@
   "url": "https://2tuf4u.com"
  },
  "bc:2tuf4u.com": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -1198,6 +1199,9 @@
   ],
   "last_checked": "2026-10-16",
   "name": "2TUF4U Records",
+  "profile": {
+   "wiki": null
+  },
   "source": "bandcamp",
   "url": "https://2tuf4u.com"
  },
@@ -12873,6 +12877,7 @@
   "url": "https://crannbethadhtriskelion.bandcamp.com"
  },
  "bc:criticalmusic": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -13262,7 +13267,8 @@
      "text": "criticalmusic.com",
      "url": "https://criticalmusic.com/"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://criticalmusic.bandcamp.com"
@@ -13506,6 +13512,7 @@
   "url": "https://danspeed.bandcamp.com"
  },
  "bc:dansudiscsuk": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -13685,7 +13692,8 @@
      "text": "tiktok.com",
      "url": "https://www.tiktok.com/@dansudiscs"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://dansudiscsuk.bandcamp.com"
@@ -17259,6 +17267,7 @@
   "url": "https://fr33zehead.bandcamp.com"
  },
  "bc:freshlysqueezedmusic": {
+  "about_checked": "2026-12-16",
   "city": "Brighton, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -17654,7 +17663,8 @@
      "text": "SoundCloud",
      "url": "https://soundcloud.com/freshlysqueezed"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://freshlysqueezedmusic.bandcamp.com"
@@ -22323,6 +22333,7 @@
   "url": "https://kemikali.bandcamp.com"
  },
  "bc:kiamusic666": {
+  "about_checked": "2026-12-16",
   "city": "Glasgow, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -22355,7 +22366,12 @@
    "bio": "FLOODLAND INDUSTRY collects all musical works of Aleister Flood\n\nBased\nGlasgow, Scotland",
    "image": "https://f4.bcbits.com/img/0047420109_10.jpg",
    "location": "Glasgow, UK",
-   "websites": []
+   "websites": [],
+   "wiki": {
+    "extract": "Kia is a DJ, producer, and record label owner, based in Melbourne, Australia.",
+    "title": "Kia (DJ)",
+    "url": "https://en.wikipedia.org/wiki/Kia_(DJ)"
+   }
   },
   "source": "bandcamp",
   "url": "https://kiamusic666.bandcamp.com"
@@ -22941,6 +22957,7 @@
   "url": "https://lattepirate.bandcamp.com"
  },
  "bc:lavidaesunmus": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -23260,7 +23277,8 @@
      "text": "lavidaesunmus.com",
      "url": "http://www.lavidaesunmus.com"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://lavidaesunmus.bandcamp.com"
@@ -31239,6 +31257,7 @@
   "url": "https://rewindrecordsbfs.bandcamp.com"
  },
  "bc:robpeters1": {
+  "about_checked": "2026-12-16",
   "city": "Birmingham, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -31269,7 +31288,8 @@
      "text": "Facebook",
      "url": "http://www.facebook.com/whenwefall"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://robpeters1.bandcamp.com"
@@ -31893,6 +31913,7 @@
   "url": "https://shadowrunnerrecordings.bandcamp.com"
  },
  "bc:shaolinsound": {
+  "about_checked": "2026-12-16",
   "city": "Norwich, UK",
   "first_seen": "2026-10-30",
   "known": [
@@ -32087,7 +32108,8 @@
    "bio": "UK based label, releasing quality Reggae music in all styles! Shaolin / Vital Mix / Deeper Tone / Culture Shock / JUST-IS / Planets",
    "image": "https://f4.bcbits.com/img/0036102014_10.jpg",
    "location": "Norwich, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://shaolinsound.bandcamp.com"
@@ -33399,6 +33421,7 @@
   "url": "https://soma-records.bandcamp.com"
  },
  "bc:soulsouprecords": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -33431,7 +33454,8 @@
    "bio": "Independent record label dedicated to showcasing fresh and diverse talent whilst staying true to the origins of underground house music rooted in Chicago, Detroit and New York. For more information, please contact:  info@soulsouprecords.com",
    "image": "https://f4.bcbits.com/img/0048093237_10.jpg",
    "location": "Manchester, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://soulsouprecords.bandcamp.com"
@@ -36400,6 +36424,7 @@
   "url": "https://tantrumrecords.bandcamp.com"
  },
  "bc:tastyrecordings": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -36890,7 +36915,12 @@
    "bio": "",
    "image": "https://f4.bcbits.com/img/0028516281_10.jpg",
    "location": "Manchester, UK",
-   "websites": []
+   "websites": [],
+   "wiki": {
+    "extract": "Tasty is the third studio album by American singer Kelis, released on December 5, 2003, by Star Trak Entertainment and Arista Records. As executive producer, Kelis enlisted previous collaborators the Neptunes to produce the album, as well as new collaborators such as Raphael Saadiq, Dallas Austin, André 3000, Rockwilder, and Dame Blackmon \"Grease\". It also features guest vocals from Saadiq, André 3000, and then-boyfriend Nas.",
+    "title": "Tasty (Kelis album)",
+    "url": "https://en.wikipedia.org/wiki/Tasty_(Kelis_album)"
+   }
   },
   "source": "bandcamp",
   "url": "https://tastyrecordings.bandcamp.com"
@@ -38902,6 +38932,7 @@
   "url": "https://undergroundservices.bandcamp.com"
  },
  "bc:unlawfulbeats": {
+  "about_checked": "2026-12-16",
   "city": "Birmingham, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -39026,7 +39057,8 @@
      "text": "unlawfulbeats.co.uk",
      "url": "http://www.unlawfulbeats.co.uk"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://unlawfulbeats.bandcamp.com"
@@ -41666,6 +41698,7 @@
   "source": "discogs"
  },
  "dg:10106": {
+  "about_checked": "2026-12-16",
   "city": "Salford, UK",
   "city_checked": true,
   "discogs_id": 10106,
@@ -41728,6 +41761,35 @@
   "parents": [
    "Toolbox Music (2)"
   ],
+  "profile": {
+   "bio": "UK Hard House label initially set up by Nik Denton & Jay Cox and later relaunched in January 2003 solely by Denton. Dave Owens joined the label and now handles the Hammerheads sub-label, A&R, Distribution & Internet Sales. As of June 2020, Paul King took full control of the label, including A&R.\n\nDuring the latter half of 2005, Toolbox Recordings expanded into Toolbox Music which now includes a Toolbox Distribution division, a vinyl pressing service & of course the Toolbox Recordings, Toolbox House, Hammerheads & Footloose Records labels.\n\n\nToolbox Distribution handles pressing and/or distribution for Flashpoint Records, Corrupted Recordings, Contact Recordings, Toasted Recordings, Infekted, Infectious Recordings, Zero One Two Productions, Beat Teknique, Killer Hurts Recordings, Hammerheads & Toolbox Recordings.",
+   "image": "https://i.discogs.com/eA7p4YB9pEeV9U9fK_k68v4RhXgJ_NEmALqlFC7JlYY/rs:fit/g:sm/q:90/h:106/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMTA2/LTAwMS5qcGc.jpeg",
+   "location": null,
+   "parent": "Toolbox Music",
+   "websites": [
+    {
+     "text": "toolboxdigitalshop.com",
+     "url": "http://www.toolboxdigitalshop.com"
+    },
+    {
+     "text": "facebook.com/ToolboxDigital",
+     "url": "http://www.facebook.com/ToolboxDigital"
+    },
+    {
+     "text": "soundcloud.com/toolboxdigital",
+     "url": "http://soundcloud.com/toolboxdigital"
+    },
+    {
+     "text": "twitter.com/TBDigitalShop",
+     "url": "http://twitter.com/TBDigitalShop"
+    },
+    {
+     "text": "youtube.com/user/ToolboxDigital",
+     "url": "http://www.youtube.com/user/ToolboxDigital"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:10128": {
@@ -43662,6 +43724,7 @@
   "source": "discogs"
  },
  "dg:1093361": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1093361,
@@ -43718,6 +43781,31 @@
   "parents": [
    "AVA Recordings"
   ],
+  "profile": {
+   "bio": "Digital sublabel of AVA Recordings, dedicated to Uplifting & Classic Trance.\nA&R is A.R.D.I. alongside Andy Moor & Somna (2).",
+   "image": "https://i.discogs.com/84QX7A1T5lh-RvIXkcpjWVw7rlSSE6lpQxhca75eyIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwOTMz/NjEtMTQ3OTgyMzc4/Ny0yODU3LmpwZWc.jpeg",
+   "location": null,
+   "parent": "AVA Recordings",
+   "websites": [
+    {
+     "text": "avarecordings.com/comingsoon.html",
+     "url": "http://www.avarecordings.com/comingsoon.html"
+    },
+    {
+     "text": "facebook.com/avarecordingswhite",
+     "url": "http://www.facebook.com/avarecordingswhite"
+    },
+    {
+     "text": "soundcloud.com/avarecordings/sets/ava-white-releases",
+     "url": "http://soundcloud.com/avarecordings/sets/ava-white-releases"
+    },
+    {
+     "text": "blackholerecordings.com/labels/ava-white",
+     "url": "http://www.blackholerecordings.com/labels/ava-white/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1093554": {
@@ -49042,6 +49130,7 @@
   "source": "discogs"
  },
  "dg:131670": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 131670,
@@ -49102,6 +49191,39 @@
   "last_checked": "2026-10-23",
   "name": "24/7 Hardcore",
   "parents": [],
+  "profile": {
+   "bio": "UK Hardcore record label presented by Al Storm in association with Raver Baby.",
+   "image": "https://i.discogs.com/37zi5Uq0qoollr7ns3Gp0hq9WJiMg5qADPHgDIcrXCI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMTY3/MC0xNzA5NTY5NDQ2/LTc5NDcucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "247hardcore.co.uk",
+     "url": "http://247hardcore.co.uk/"
+    },
+    {
+     "text": "facebook.com/247hardcore",
+     "url": "http://www.facebook.com/247hardcore"
+    },
+    {
+     "text": "instagram.com/247hardcore",
+     "url": "http://www.instagram.com/247hardcore/"
+    },
+    {
+     "text": "myspace.com/247hardcore",
+     "url": "http://myspace.com/247hardcore"
+    },
+    {
+     "text": "247hardcore.bandcamp.com",
+     "url": "http://247hardcore.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/alstorm",
+     "url": "http://soundcloud.com/alstorm"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1318526": {
@@ -49785,6 +49907,7 @@
   "source": "discogs"
  },
  "dg:1342547": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1342547,
@@ -49845,6 +49968,14 @@
   "last_checked": "2026-10-16",
   "name": "REALM Records",
   "parents": [],
+  "profile": {
+   "bio": "UK\nLaunched by Gorgon City in late 2017 to act as a platform for their more club focused tracks and underground sounds.",
+   "image": "https://i.discogs.com/6I3xrDY1se-3dEhZP12pnIEELvAlAbYIMIVgfEa3kJU/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNDI1/NDctMTU4MTkzMzc5/Mi01NDU0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1347311": {
@@ -52162,6 +52293,7 @@
   "source": "discogs"
  },
  "dg:1416776": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1416776,
@@ -52222,6 +52354,39 @@
   "last_checked": "2026-10-16",
   "name": "Spinout Nuggets",
   "parents": [],
+  "profile": {
+   "bio": "Label based in Newquay & Medway in England, UK",
+   "image": "https://i.discogs.com/g2TikrVgeMjAzCjTmj5Z_Gj7wHzjJjR4RD_DhTtkEE4/rs:fit/g:sm/q:90/h:308/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MTY3/NzYtMTU3MzUwODg2/Mi00MDQzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "spinoutnuggets.com",
+     "url": "https://www.spinoutnuggets.com/"
+    },
+    {
+     "text": "spinoutnuggets.bandcamp.com",
+     "url": "https://spinoutnuggets.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/spinoutnuggets",
+     "url": "https://www.facebook.com/spinoutnuggets"
+    },
+    {
+     "text": "instagram.com/spinoutnuggets",
+     "url": "https://www.instagram.com/spinoutnuggets/"
+    },
+    {
+     "text": "linkedin.com/company/spinout-nuggets",
+     "url": "https://www.linkedin.com/company/spinout-nuggets/"
+    },
+    {
+     "text": "soundcloud.com/leegrimmersgrimshaw",
+     "url": "https://soundcloud.com/leegrimmersgrimshaw"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1417430": {
@@ -62362,6 +62527,7 @@
   "source": "discogs"
  },
  "dg:178270": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 178270,
@@ -62427,6 +62593,19 @@
   "parents": [
    "Polytechnic Youth"
   ],
+  "profile": {
+   "bio": "UK-based label. Folk, psych, kraut, kosmische releases in small runs with unconventional packaging. The label will dissolve upon its 100th release.",
+   "image": "https://i.discogs.com/oetmPIM9MZz00bPZi8c50R8dLnDH3kVkoSiqnTotwMI/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3ODI3/MC0xNDcxNTIwMjIy/LTMxNDQuanBlZw.jpeg",
+   "location": null,
+   "parent": "Polytechnic Youth",
+   "websites": [
+    {
+     "text": "facebook.com/fcrecordings",
+     "url": "https://www.facebook.com/fcrecordings"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1783304": {
@@ -64812,6 +64991,7 @@
   "source": "discogs"
  },
  "dg:1871124": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1871124,
@@ -64867,6 +65047,19 @@
   "last_checked": "2026-10-30",
   "name": "Library Of The Occult",
   "parents": [],
+  "profile": {
+   "bio": "Library Of The Occult is a U.K.-based record label that offers soundtracks for late night incantations, world building, and mystical realms.\n\nLabel owner Tom McDowell has been pushing the limits of dark synth and imagined soundtracks since he first began making music as Dream Division. He expects nothing less from his own record label. Since its introduction in the summer of 2020 we have seen new music from Dream Division, Ogre, and Timothy Fife that has delved into classic Gothic literature, occult themes, D&D, and contact with worlds beyond our own.\n\nEach release is a chapter in an ongoing tale of the beyond, curated for those that seek what’s behind the veil. Every album is an artist locking into synth-heavy worlds, establishing all-encompassing musical narratives which share a common goal of atmosphere and dark escape.  Library Of The Occult invites you to delve into their analog tales, spin their black circles, and follow along as they form a musical yarn for the ages.",
+   "image": "https://i.discogs.com/apPAnqfDzu0sv_A6DkRztooVona4iQJLSJwRbx_Jjs4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NzEx/MjQtMTU5NTY5MTk1/Mi0yMDE3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "libraryoftheoccult.bandcamp.com",
+     "url": "https://libraryoftheoccult.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:187161": {
@@ -65111,6 +65304,7 @@
   "source": "discogs"
  },
  "dg:187532": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 187532,
@@ -65185,6 +65379,39 @@
   "last_checked": "2026-12-12",
   "name": "Lab Records (5)",
   "parents": [],
+  "profile": {
+   "bio": "LAB Records Ltd is a Manchester, UK-based pop-rock record label, established 2007.",
+   "image": "https://i.discogs.com/tOYCpvg7fEP6swcNwQde_mDk8_dp2TlEt5l68QGwmSU/rs:fit/g:sm/q:90/h:313/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NzUz/Mi0xNTAzNDkyOTA1/LTkzNzIuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "labrecs.com",
+     "url": "http://labrecs.com/"
+    },
+    {
+     "text": "lab.tmstor.es",
+     "url": "https://lab.tmstor.es/"
+    },
+    {
+     "text": "labrecords.bandcamp.com",
+     "url": "https://labrecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/labrecords",
+     "url": "https://www.facebook.com/labrecords"
+    },
+    {
+     "text": "labrecords.bigcartel.com",
+     "url": "http://labrecords.bigcartel.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "LAB Records is an independent record label operating from Manchester, England, and founded by Mark Orr and Nathen McVittie in 2007. The company also has a creative and distribution division, LAB Exposure, as well as a New York–based management company, LAB Partners.",
+    "title": "LAB Records",
+    "url": "https://en.wikipedia.org/wiki/LAB_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1876033": {
@@ -67466,6 +67693,7 @@
   "source": "discogs"
  },
  "dg:193988": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 193988,
@@ -67529,6 +67757,14 @@
   "last_checked": "2026-12-12",
   "name": "R-Bennig",
   "parents": [],
+  "profile": {
+   "bio": "A very eccentric independent label run by DJ Johnny R from his Gwalchmai residence on Anglesey. This label consistently produced innovative material, which at times was ruthlessly anti-commercial. (not entirely on purpose either). The label has worked with many artists using or fusing many styles of music. Apart from the underground groups and collaborations, the label’s other projects are the Waw Ffactor and Pic Nic, that are more commercially appealing. Yet both groups can be listened to on two (or more) levels, which is why an R-Bennig record is always intriguing and becomes even more so when listened to repeatedly. The Waw Ffactor, which is fronted by actress and singer Rachel Carpenter, has achieved success in both Wales and on the European continent.\nThere was also another off-shoot of this label called Wili Nili that had at least 4 releases, including an album by an Italian mod band called Smodati. However, you never quite trusted Johnny R as it may have been a complete wind up, and the band could have been from Llangefni...!\nAnother note: R-BEN 052 – Mank LP – Ben Powell (Mank) says, ‘Love the fact that the “Mank LP” was withdrawn, that was actually a demo CD I sent Johnny, I later found out that the songs had been registered on PRS without my knowledge and not in my name.’",
+   "image": "https://i.discogs.com/608MdK1LEkY16CTUemu4eo7-TNmioNcLMSEEYj6GuI0/rs:fit/g:sm/q:90/h:161/w:318/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5Mzk4/OC0xMjk3NTk1MTcw/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:194": {
@@ -79630,6 +79866,7 @@
   "source": "discogs"
  },
  "dg:2980060": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2980060,
@@ -79690,6 +79927,31 @@
   "last_checked": "2026-10-15",
   "name": "When Stars Align",
   "parents": [],
+  "profile": {
+   "bio": "Label founded by  in 2022.",
+   "image": "https://i.discogs.com/-AlxnH_RNSpQLXy7D7S7zwP1UzHPspaIAq8qoKdqEaM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5ODAw/NjAtMTcyMTY1OTA1/Mi01NTI5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/whenstarsalignofficial",
+     "url": "https://soundcloud.com/whenstarsalignofficial"
+    },
+    {
+     "text": "youtube.com/@WhenStarsAlign",
+     "url": "https://www.youtube.com/@WhenStarsAlign"
+    },
+    {
+     "text": "instagram.com/wsa.music",
+     "url": "https://www.instagram.com/wsa.music/"
+    },
+    {
+     "text": "facebook.com/Whenstarsalign.music",
+     "url": "https://www.facebook.com/Whenstarsalign.music/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:298986": {
@@ -83303,6 +83565,7 @@
   "source": "discogs"
  },
  "dg:3345": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3345,
@@ -83361,6 +83624,27 @@
   "last_checked": "2026-10-30",
   "name": "Kniteforce Records",
   "parents": [],
+  "profile": {
+   "bio": "UK label founded in late 1992, having the first release early 1993, by Luna-C (part of Smart E's who made that Sesame's Treat tune) and produced a mixture of dark and happy hardcore moving toward a purely happy direction by 1994. Mostly known for uplifting anthems like \"High On Life\", \"Shining Bright\" , \"Most Uplifting\". KF records were very successful in Germany as well.\nIn 1997 Luna-C was in debt and had to sell the rights of Kniteforce and some sublabels to Death Becomes Me.\nDJ Force & The Evolution and DJ Ham were going their own way. The label ended in 1998. In 2002 Kniteforce was revived as \"Kniteforce Again\" trying to bring back the Old Skool attitude, not just the sound, because Old Skool Hardcore was about experimenting and pushing the boundaries.",
+   "image": "https://i.discogs.com/dJAn8XDrmyRmEsebon-j6uWJwx-sx9mgksZBze4ELDU/rs:fit/g:sm/q:90/h:354/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzNDUt/MDAxLmdpZg.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "kniteforcerevolution.com",
+     "url": "http://www.kniteforcerevolution.com"
+    },
+    {
+     "text": "kniteforce-radio.com",
+     "url": "https://www.kniteforce-radio.com"
+    },
+    {
+     "text": "kniteforce.bandcamp.com",
+     "url": "https://kniteforce.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:33456": {
@@ -87831,6 +88115,7 @@
   "source": "discogs"
  },
  "dg:3711": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3711,
@@ -87884,6 +88169,23 @@
   "last_checked": "2026-10-15",
   "name": "Riddim Track Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent UK Jungle label, founded in 1993 by Teebone\n\nSeries:",
+   "image": "https://i.discogs.com/7w8Pt2Fi9oKN8Msx007ZV1I00y3R5wuf4vOAkIzm6iM/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3MTEt/MTc5MTMwMDI2OC02/OTcxLnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "riddimtrackrecords.bandcamp.com",
+     "url": "https://riddimtrackrecords.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/riddimtrackrecords",
+     "url": "https://www.facebook.com/riddimtrackrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:371101": {
@@ -90145,6 +90447,7 @@
   "source": "discogs"
  },
  "dg:3870": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 3870,
@@ -90210,6 +90513,43 @@
    "Involved Productions",
    "Involved Productions Ltd."
   ],
+  "profile": {
+   "bio": "UK EDM label, established in 2000 by Above & Beyond. Originally started as a strictly trance label, but around 2010, they opened and widened their repertoir to various styles.\nIn 2005, the trio and Jono Grant's brother, James Grant (4) started a sister label Anjunadeep for deep and progressive house.\n\nFormat guidelines:\nCDrs were manufactured on demand, so the packaging varied as well. Therefore, a different sleeve does not automatically qualify for a unique release.\n\nThe packaging variants for CDrs are:\n- white Anjunabeats cardboard sleeve with sticker\n- plastic sleeve\n- release-specific cardboard sleeve\n- grey Anjunabeats cardboard sleeve\n- blue Anjunabeats cardboard sleeve (promos with sticker).\n\nFor unofficial variants, use Anjunabeats (2).\nFor label mix compilations, use Anjunabeats (3).\n\nFor unknown reasons, there are no releases with the catalog numbers ANJ724D, ANJ728D, ANJ739D, ANJ742D, ANJ849D, ANJ913D, ANJ1086D and ANJ1096D.\n\nCatalog number matches:\nANJ770D and ANJ785D: .\nANJ771D and ANJ786D: .\nANJ772D and ANJ787D: .",
+   "image": "https://i.discogs.com/0OgdxAqEz2rq6bNM3ZkB7Y5z_objZqij-n6TxlbW258/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NzAt/MTczNjk1ODY0Mi04/MzI5LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Involved Productions",
+   "websites": [
+    {
+     "text": "anjunabeats.com",
+     "url": "http://www.anjunabeats.com"
+    },
+    {
+     "text": "instagram.com/anjunabeats",
+     "url": "https://www.instagram.com/anjunabeats"
+    },
+    {
+     "text": "anjunanews.blogspot.com",
+     "url": "http://anjunanews.blogspot.com"
+    },
+    {
+     "text": "myspace.com/anjunabeats",
+     "url": "http://www.myspace.com/anjunabeats"
+    },
+    {
+     "text": "facebook.com/pages/Anjunabeats/13382596818",
+     "url": "http://www.facebook.com/pages/Anjunabeats/13382596818"
+    },
+    {
+     "text": "twitter.com/anjunabeats",
+     "url": "http://twitter.com/anjunabeats"
+    }
+   ],
+   "wiki": {
+    "extract": "Anjunabeats is a British record label started in 2000 by producers Jonathan \"Jono\" Grant and Paavo Siljamäki of Above & Beyond. Initially, Anjunabeats was only a trance music label, and it started releasing trance-edged house in 2011. The name Anjuna comes from the name of a beach in Goa, India.",
+    "title": "Anjunabeats",
+    "url": "https://en.wikipedia.org/wiki/Anjunabeats"
+   }
+  },
   "source": "discogs"
  },
  "dg:3872202": {
@@ -90518,6 +90858,7 @@
   "source": "discogs"
  },
  "dg:3887964": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3887964,
@@ -90578,6 +90919,23 @@
   "last_checked": "2026-10-15",
   "name": "Stonx Music",
   "parents": [],
+  "profile": {
+   "bio": "Drum & Bass label based in London, UK",
+   "image": "https://i.discogs.com/sq0kW1orB6TCrZsS2TQixNh3WedMsADgKvH0LsJqlXE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4ODc5/NjQtMTc2NzAzMTM0/Mi0yNzQxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "stonxmusic.co.uk",
+     "url": "https://stonxmusic.co.uk/"
+    },
+    {
+     "text": "stonxmusic.bandcamp.com",
+     "url": "https://stonxmusic.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3890322": {
@@ -91613,6 +91971,7 @@
   "source": "discogs"
  },
  "dg:3975030": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3975030,
@@ -91666,6 +92025,31 @@
    "Involved Productions",
    "Involved Productions Ltd."
   ],
+  "profile": {
+   "bio": "In January 2025, 's label  was rebranded to Anjunachill, focusing on ambient, downtempo and other kinds of \"chill out\" music.\n\nFor the mix series of the label, see Anjunachill (2).",
+   "image": "https://i.discogs.com/Xbg4GsqCyNc1kA-yHLqa35vi1UT9kTbB-71lasCqak8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5NzUw/MzAtMTczNjk1ODkx/My01ODE0LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Involved Productions",
+   "websites": [
+    {
+     "text": "anjunachill.com",
+     "url": "https://www.anjunachill.com/"
+    },
+    {
+     "text": "facebook.com/anjunachill",
+     "url": "https://www.facebook.com/anjunachill"
+    },
+    {
+     "text": "youtube.com/@anjunachill",
+     "url": "https://www.youtube.com/@anjunachill"
+    },
+    {
+     "text": "soundcloud.com/anjunachill",
+     "url": "https://soundcloud.com/anjunachill/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3980625": {
@@ -92953,6 +93337,7 @@
   "source": "discogs"
  },
  "dg:40756": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 40756,
@@ -93015,6 +93400,27 @@
   "parents": [
    "Enhanced Music Limited"
   ],
+  "profile": {
+   "bio": "General electronic dance music label based in Leeds, UK. \nLabel created in early 2007 by producers', Will Holland (2) and Simon Brisk, directed by Tritonal since 2013.\nDigital releases currently distributed by Label Worx.",
+   "image": "https://i.discogs.com/PlEDHN9QlCW5snwxwKb9IIe_ku-bLkGYdGFSY6_Jcgg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwNzU2/LTE1MDMyMTg1Mjgt/NTIzOC5wbmc.jpeg",
+   "location": null,
+   "parent": "Enhanced Music Limited",
+   "websites": [
+    {
+     "text": "enhancedmusic.com",
+     "url": "https://www.enhancedmusic.com/"
+    },
+    {
+     "text": "facebook.com/group.php?gid=12287951285",
+     "url": "http://www.facebook.com/group.php?gid=12287951285"
+    },
+    {
+     "text": "youtube.com/EnhancedRecordings",
+     "url": "http://www.youtube.com/EnhancedRecordings"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4075629": {
@@ -94004,6 +94410,7 @@
   "source": "discogs"
  },
  "dg:4184": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 4184,
@@ -94065,6 +94472,39 @@
    "Cooking Vinyl Ltd.",
    "Exceleration Music Partners, LLC"
   ],
+  "profile": {
+   "bio": "British indie label, formerly managed by Pete Lawrence.\nLabel Code: LC 7180 / LC 07180.\n\nPurchased by Exceleration Music Partners, LLC in June 2025.",
+   "image": "https://i.discogs.com/42ivj4e1AY68ICCXCP5ZkCe-5cckz2SEkUavg1Tvgbc/rs:fit/g:sm/q:90/h:483/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQxODQt/MTU0MjMxODg5OC02/MjU4LnBuZw.jpeg",
+   "location": null,
+   "parent": "Cooking Vinyl Ltd.",
+   "websites": [
+    {
+     "text": "cookingvinyl.com",
+     "url": "https://www.cookingvinyl.com/"
+    },
+    {
+     "text": "facebook.com/cookingvinylrecords",
+     "url": "https://www.facebook.com/cookingvinylrecords"
+    },
+    {
+     "text": "instagram.com/cookingvinyl",
+     "url": "https://www.instagram.com/cookingvinyl/"
+    },
+    {
+     "text": "youtube.com/user/cookingvinylrecords",
+     "url": "https://www.youtube.com/user/cookingvinylrecords"
+    },
+    {
+     "text": "twitter.com/cookingvinyl",
+     "url": "https://twitter.com/cookingvinyl"
+    }
+   ],
+   "wiki": {
+    "extract": "Cooking Vinyl is a British independent record label, based in Camden, London. It was founded in 1986 by former manager and booking agent Martin Goldschmidt and his business partner Pete Lawrence. Goldschmidt remains the current owner and chairman, while Rob Collins is managing director.",
+    "title": "Cooking Vinyl",
+    "url": "https://en.wikipedia.org/wiki/Cooking_Vinyl"
+   }
+  },
   "source": "discogs"
  },
  "dg:4184911": {
@@ -94860,6 +95300,7 @@
   "source": "discogs"
  },
  "dg:426228": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 426228,
@@ -94919,6 +95360,39 @@
   "last_checked": "2026-10-16",
   "name": "Gearbox Digital",
   "parents": [],
+  "profile": {
+   "bio": "Hardstyle music label from Scotland, UK.\nLabel Code: LC 86942\nManaged by Desudo.",
+   "image": "https://i.discogs.com/iBCnV0Oz3IOb_NolffvOtFkJxavUprCDPMLB2Mj9rU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyNjIy/OC0xNTQyMzI2MDI3/LTYxMzYucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "gearboxdigital.com",
+     "url": "http://www.gearboxdigital.com/"
+    },
+    {
+     "text": "facebook.com/GearboxDigital",
+     "url": "http://www.facebook.com/GearboxDigital"
+    },
+    {
+     "text": "soundcloud.com/gearbox-digital",
+     "url": "https://soundcloud.com/gearbox-digital"
+    },
+    {
+     "text": "youtube.com/GearboxDigital",
+     "url": "http://www.youtube.com/GearboxDigital/"
+    },
+    {
+     "text": "twitter.com/GearboxDigital1",
+     "url": "https://twitter.com/GearboxDigital1"
+    },
+    {
+     "text": "instagram.com/gearboxdigital",
+     "url": "https://www.instagram.com/gearboxdigital/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4262861": {
@@ -95441,6 +95915,7 @@
   "source": "discogs"
  },
  "dg:4298446": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4298446,
@@ -95472,6 +95947,14 @@
   "last_checked": "2026-10-16",
   "name": "Cash Carrera",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/4U7lJXesmexc821z09x2NfyyQTccLCX5iGw-AabmakU/rs:fit/g:sm/q:90/h:335/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyOTg0/NDYtMTc2MTM5MjAw/OC0yMDk1LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4299160": {
@@ -98871,6 +99354,7 @@
   "source": "discogs"
  },
  "dg:45909": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 45909,
@@ -98934,6 +99418,35 @@
    "Involved Productions",
    "Involved Productions Ltd."
   ],
+  "profile": {
+   "bio": "Anjunadeep is an independent record label based in London, founded in 2005 by Above & Beyond & James Grant (4) as the deeper brother of Anjunabeats, functioning as an outlet for deep and progressive house.\n\nFor label mix compilations, please use Anjunadeep (2).\n\nFor an unkown reason, there is no release with the catalog number ANJDEE605D.",
+   "image": "https://i.discogs.com/-NFYXICN9-E2Phb6rxyQQCy7_cATSmErRSZ-ZmBzkm0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ1OTA5/LTE3MzY5NTg3NDct/MTc2My5qcGVn.jpeg",
+   "location": null,
+   "parent": "Involved Productions",
+   "websites": [
+    {
+     "text": "anjunadeep.com",
+     "url": "http://www.anjunadeep.com/"
+    },
+    {
+     "text": "facebook.com/anjunadeep",
+     "url": "http://www.facebook.com/anjunadeep"
+    },
+    {
+     "text": "soundcloud.com/anjunadeep",
+     "url": "http://soundcloud.com/anjunadeep"
+    },
+    {
+     "text": "youtube.com/anjunadeep",
+     "url": "http://www.youtube.com/anjunadeep"
+    },
+    {
+     "text": "anjunadeep.bandcamp.com",
+     "url": "https://anjunadeep.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:45924": {
@@ -103734,6 +104247,7 @@
   "source": "discogs"
  },
  "dg:48857": {
+  "about_checked": "2026-12-16",
   "city": "Leeds, UK",
   "city_checked": true,
   "discogs_id": 48857,
@@ -103780,6 +104294,19 @@
   "parents": [
    "Enhanced Music Limited"
   ],
+  "profile": {
+   "bio": "Progressive Trance & House sublabel of Enhanced Music",
+   "image": "https://i.discogs.com/kmGPvAOILwa9woMiBOsrTNtB04vWrquH9V2f-c8MlU4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4ODU3/LTEyNTM0NDUyMDQu/anBlZw.jpeg",
+   "location": null,
+   "parent": "Enhanced Music Limited",
+   "websites": [
+    {
+     "text": "enhancedmusic.com/releases/label/76",
+     "url": "http://www.enhancedmusic.com/releases/label/76"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:48905": {
@@ -105128,6 +105655,7 @@
   "source": "discogs"
  },
  "dg:5174": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 5174,
@@ -105190,6 +105718,43 @@
   "parents": [
    "Cherry Red Records Ltd."
   ],
+  "profile": {
+   "bio": "British label founded by Iain McNay in 1978.\nAssociated with the company Cherry Red Records Ltd. / Cherry Red Records (2).\nLabel code: LC 6730\n\nAlso should be used for company roles assigned to \"Cherry Red\", without the \"Records\" or \"Records Ltd.\" suffix.\n\nNot to be confused with the US label Cherry Red Records.",
+   "image": "https://i.discogs.com/hx7BWg1AKElWjY92ve4hZ0U6xNlC6ne6nNnJ_1UaK7w/rs:fit/g:sm/q:90/h:331/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUxNzQt/MTQ5ODM0MTExNS00/MTEzLmpwZWc.jpeg",
+   "location": null,
+   "parent": "Cherry Red Records Ltd.",
+   "websites": [
+    {
+     "text": "cherryred.co.uk",
+     "url": "https://www.cherryred.co.uk/"
+    },
+    {
+     "text": "facebook.com/CherryRedRecords",
+     "url": "https://www.facebook.com/CherryRedRecords/"
+    },
+    {
+     "text": "instagram.com/cherryredrecords",
+     "url": "https://www.instagram.com/cherryredrecords/"
+    },
+    {
+     "text": "x.com/CherryRedGroup",
+     "url": "https://x.com/CherryRedGroup/"
+    },
+    {
+     "text": "bsky.app/profile/cherryredrecords.bsky.social",
+     "url": "https://bsky.app/profile/cherryredrecords.bsky.social"
+    },
+    {
+     "text": "tiktok.com/@cherryredrecords",
+     "url": "https://www.tiktok.com/@cherryredrecords"
+    }
+   ],
+   "wiki": {
+    "extract": "Cherry Red Records is a British independent record label founded in Malvern, Worcestershire, by Iain McNay in 1978. The label has released recordings by Dead Kennedys, Everything but the Girl, The Monochrome Set, and Felt, among others, as well as the compilation album Pillows & Prayers. In addition to releasing new music, Cherry Red also acts as an umbrella for individual imprints and catalogue specialists.",
+    "title": "Cherry Red Records",
+    "url": "https://en.wikipedia.org/wiki/Cherry_Red_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:519003": {
@@ -105889,6 +106454,7 @@
   "source": "discogs"
  },
  "dg:534543": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 534543,
@@ -105949,6 +106515,39 @@
   "last_checked": "2026-10-16",
   "name": "Cruel Nature Records",
   "parents": [],
+  "profile": {
+   "bio": "UK Independent label. \nChannelling sonic diversity since 2013",
+   "image": "https://i.discogs.com/70bOY2siu5a-PePlNd6i9RUHNVbt8e_81210YbFGLw0/rs:fit/g:sm/q:90/h:1016/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzNDU0/My0xNjM3NjAwMDIx/LTgwMzEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "cruelnaturerecordings.bandcamp.com",
+     "url": "http://cruelnaturerecordings.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/cruelnaturerecords",
+     "url": "http://www.facebook.com/cruelnaturerecords"
+    },
+    {
+     "text": "instagram.com/cruelnaturerecs",
+     "url": "http://www.instagram.com/cruelnaturerecs"
+    },
+    {
+     "text": ".twitter.com/CruelNature",
+     "url": "http://www..twitter.com/CruelNature"
+    },
+    {
+     "text": "cruel-nature-records.tumblr.com",
+     "url": "http://cruel-nature-records.tumblr.com"
+    },
+    {
+     "text": "soundcloud.com/cruelnature",
+     "url": "https://soundcloud.com/cruelnature"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:53506": {
@@ -106069,6 +106668,7 @@
   "source": "discogs"
  },
  "dg:536046": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 536046,
@@ -106133,6 +106733,19 @@
   "parents": [
    "Signum Records"
   ],
+  "profile": {
+   "bio": "British label by .\n\nLabel Code: LC 15723.",
+   "image": "https://i.discogs.com/3L0R6F2FhEjj8fBKH0iU1YX1g6oLojXTixttzodOUB8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzNjA0/Ni0xNDI2NTIwNDA2/LTQ2OTcuanBlZw.jpeg",
+   "location": null,
+   "parent": "Signum Records",
+   "websites": [
+    {
+     "text": "signumrecords.com",
+     "url": "https://signumrecords.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:53797": {
@@ -108413,6 +109026,7 @@
   "source": "discogs"
  },
  "dg:608651": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 608651,
@@ -108473,6 +109087,27 @@
   "last_checked": "2026-11-13",
   "name": "Lost Map Records",
   "parents": [],
+  "profile": {
+   "bio": "Established in 2013, from the caravan home of  AKA  on the Scottish Island of Eigg (56°54’N, 06°10’W).",
+   "image": "https://i.discogs.com/j-ylZ1xm82LL795rlb_XmwyRPqhgSb8u-7hzIeSPgVg/rs:fit/g:sm/q:90/h:480/w:476/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYwODY1/MS0xMzg4NjA2NTc4/LTU1MzQucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "lostmap.com",
+     "url": "http://lostmap.com/"
+    },
+    {
+     "text": "lostmap.bandcamp.com",
+     "url": "https://lostmap.bandcamp.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Lost Map is a British independent record label set up in 2013 by Johnny Lynch. The label was established following the dissolution of Fence Records Limited in August 2013.",
+    "title": "Lost Map Records",
+    "url": "https://en.wikipedia.org/wiki/Lost_Map_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:60872": {
@@ -109464,6 +110099,7 @@
   "source": "discogs"
  },
  "dg:64090": {
+  "about_checked": "2026-12-16",
   "city": "Stoke-on-Trent, UK",
   "city_checked": true,
   "discogs_id": 64090,
@@ -109515,6 +110151,39 @@
   "last_checked": "2026-11-06",
   "name": "AVA Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Trance & Progressive Trance label founded in early 2006 by UK DJ & producer Andy Moor.\nWas a sublabel of Armada Music B.V. from December 10, 2008 to August 2014.\nDistributed by Black Hole Recordings since September 2014.",
+   "image": "https://i.discogs.com/BB3wo_LgoZ2_zNwfy5Su-YTqA7yjFqclM1fhCeMoMUI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY0MDkw/LTE0MzE5NzU3NjIt/ODE2MS5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "avarecordings.com",
+     "url": "http://www.avarecordings.com/"
+    },
+    {
+     "text": "blackholerecordings.com/labels/ava-recordings",
+     "url": "https://www.blackholerecordings.com/labels/ava-recordings/"
+    },
+    {
+     "text": "facebook.com/avarecordings",
+     "url": "http://www.facebook.com/avarecordings"
+    },
+    {
+     "text": "twitter.com/AVARecordings",
+     "url": "http://twitter.com/AVARecordings"
+    },
+    {
+     "text": "youtube.com/avarecordingstv",
+     "url": "http://www.youtube.com/avarecordingstv"
+    }
+   ],
+   "wiki": {
+    "extract": "AVA Recordings is an electronic dance music record label founded in early 2006 by UK producer & DJ Andy Moor. In 2014, Vancouver based producer & DJ Somna joined the label as Moor's partner and co-owner. AVA Recordings was a sub label of Armada Music from December 2008 until 2014, at which point the label joined Black Hole Recordings.",
+    "title": "AVA Recordings",
+    "url": "https://en.wikipedia.org/wiki/AVA_Recordings"
+   }
+  },
   "source": "discogs"
  },
  "dg:642250": {
