@@ -245,8 +245,8 @@ def _asset_version():
 
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
-    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("radio.html", "📻 Radio")]),
-    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
+    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "📻 Radio"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
     ("Browse", [("labels.html", "Labels")]),
 ]
 # Pages used now and then: listed on the Settings page (⚙) instead of the bar.
