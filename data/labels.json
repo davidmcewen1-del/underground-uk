@@ -89,6 +89,7 @@
   "url": "https://2016dimension.bandcamp.com"
  },
  "bc:2020vision": {
+  "about_checked": "2026-12-16",
   "city": "Leeds, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -269,12 +270,18 @@
      "text": "2020recordings.com",
      "url": "https://www.2020recordings.com/"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "20/20 Vision is the twelfth studio album by American punk rock band Anti-Flag from Pittsburgh, Pennsylvania. It was released on January 17, 2020, via Spinefarm Records. Recording sessions took place at Dog House Studios and at MDDN Studio from July to August 2019. Production was handled by Matt Good.",
+    "title": "20/20 Vision (Anti-Flag album)",
+    "url": "https://en.wikipedia.org/wiki/20%2F20_Vision_(Anti-Flag_album)"
+   }
   },
   "source": "bandcamp",
   "url": "https://2020vision.bandcamp.com"
  },
  "bc:22amusic": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a4068376661_2.jpg",
@@ -690,7 +697,8 @@
    "bio": "",
    "image": "https://f4.bcbits.com/img/0007341915_10.jpg",
    "location": "London, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://22amusic.bandcamp.com"
@@ -2161,6 +2169,7 @@
   "url": "https://anthonyreynolds.bandcamp.com"
  },
  "bc:aotns": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a3871698221_2.jpg",
@@ -4302,7 +4311,8 @@
      "text": "athensofthenorth.com",
      "url": "http://www.athensofthenorth.com"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://aotns.bandcamp.com"
@@ -4918,6 +4928,7 @@
   "url": "https://battlebox.bandcamp.com"
  },
  "bc:bbemusic": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a4266285841_2.jpg",
@@ -7721,7 +7732,8 @@
      "text": "Instagram",
      "url": "https://www.instagram.com/bbemusic"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://bbemusic.bandcamp.com"
@@ -11714,6 +11726,7 @@
   "url": "https://chalksounds.bandcamp.com"
  },
  "bc:chesterperry": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-30",
   "known": [
@@ -11735,7 +11748,8 @@
      "text": "SoundCloud",
      "url": "https://soundcloud.com/chesterperryy"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://chesterperry.bandcamp.com"
@@ -11977,6 +11991,7 @@
   "url": "https://clamrecords.bandcamp.com"
  },
  "bc:clandestinerecords": {
+  "about_checked": "2026-12-16",
   "city": "Glasgow, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -12397,7 +12412,8 @@
      "text": "SoundCloud",
      "url": "http://soundcloud.com/carl-clan-d"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://clandestinerecords.bandcamp.com"
@@ -15533,6 +15549,7 @@
   "url": "https://doitanywayrecords.bandcamp.com"
  },
  "bc:dougthomas": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-14",
   "known": [
@@ -15833,7 +15850,8 @@
      "text": "YouTube",
      "url": "https://www.youtube.com/user/dougthomasofficial"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://dougthomas.bandcamp.com"
@@ -16780,6 +16798,7 @@
   "url": "https://factoryfloordiy.bandcamp.com"
  },
  "bc:fatbelly": {
+  "about_checked": "2026-12-16",
   "city": "Bristol, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -16798,7 +16817,8 @@
    "bio": "",
    "image": "https://f4.bcbits.com/img/0047069764_10.jpg",
    "location": "Bristol, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://fatbelly.bandcamp.com"
@@ -16853,6 +16873,7 @@
   "url": "https://ffinrecords.bandcamp.com"
  },
  "bc:flexoutaudio": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -17163,7 +17184,8 @@
      "text": "Instagram",
      "url": "https://www.instagram.com/flexoutaudio"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://flexoutaudio.bandcamp.com"
@@ -18164,6 +18186,7 @@
   "url": "https://futurebounce.bandcamp.com"
  },
  "bc:gammenterprises": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -18296,7 +18319,8 @@
    "bio": "",
    "image": "https://f4.bcbits.com/img/0048143117_10.jpg",
    "location": "Manchester, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://gammenterprises.bandcamp.com"
@@ -19252,6 +19276,7 @@
   "url": "https://hivemindrecords.bandcamp.com"
  },
  "bc:hospitalrecords": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -19880,7 +19905,12 @@
      "text": "hospitalrecords.com",
      "url": "https://www.hospitalrecords.com"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "Hospital Records is a British independent record label based in East London. Primarily releasing drum and bass, the label was started in 1996 by Tony Colman and Chris Goss and has grown to become one of the most well-known labels within UK dance music. The label has been home to artists including Netsky, Camo & Krooked, Logistics, Nu:Tone, Metrik, Fred V & Grafix, High Contrast, and S. P. Y and releases music from across the DnB genre. In Shoreditch, East London, Hospital runs the publishing company Songs in the Key of Knife and their worldwide events brand, Hospitality. Until the end of 2019, Hospital also ran an experimental label called Med School Music.",
+    "title": "Hospital Records",
+    "url": "https://en.wikipedia.org/wiki/Hospital_Records"
+   }
   },
   "source": "bandcamp",
   "url": "https://hospitalrecords.bandcamp.com"
@@ -20880,6 +20910,7 @@
   "url": "https://jazzcatrecords.bandcamp.com"
  },
  "bc:jazzmanrecords": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a2967109330_2.jpg",
@@ -21684,7 +21715,8 @@
      "text": "Twitter",
      "url": "http://www.twitter.com/jazzmanrecords"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://jazzmanrecords.bandcamp.com"
@@ -24752,6 +24784,7 @@
   "url": "https://moodsupplierrecords.bandcamp.com"
  },
  "bc:mrbongo": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a3857044497_2.jpg",
@@ -27328,7 +27361,12 @@
      "text": "Instagram",
      "url": "http://instagram.com/mrbongoworldwide"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "Mr Bongo is a British, Brighton based independent record label, independent film and publishing company specialising in world music and art house/world cinema.",
+    "title": "Mr Bongo Records",
+    "url": "https://en.wikipedia.org/wiki/Mr_Bongo_Records"
+   }
   },
   "source": "bandcamp",
   "url": "https://mrbongo.bandcamp.com"
@@ -28325,6 +28363,7 @@
   "url": "https://nothingworx.bandcamp.com"
  },
  "bc:nukg247": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -28753,12 +28792,14 @@
      "text": "YouTube",
      "url": "https://www.youtube.com/@NUKG247"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://nukg247.bandcamp.com"
  },
  "bc:oceaninabottle": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-14",
   "known": [
@@ -29028,7 +29069,8 @@
      "text": "SoundCloud",
      "url": "https://soundcloud.com/andynpoet/"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://oceaninabottle.bandcamp.com"
@@ -29080,6 +29122,7 @@
   "url": "https://offkeyindustries.bandcamp.com"
  },
  "bc:offlicenserecords": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -29229,7 +29272,8 @@
      "text": "Instagram",
      "url": "https://www.instagram.com/offlicenserecords/"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://offlicenserecords.bandcamp.com"
@@ -30312,6 +30356,7 @@
   "url": "https://pressurepointaudio.bandcamp.com"
  },
  "bc:profoundsound3": {
+  "about_checked": "2026-12-16",
   "city": "Newcastle Upon Tyne, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -30378,7 +30423,8 @@
      "text": "YouTube",
      "url": "https://youtube.com/@Profound_Sound?si=Gfa4-OtAnlZlMz3l"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://profoundsound3.bandcamp.com"
@@ -31294,6 +31340,7 @@
   "url": "https://safesuburbanhomerecords.bandcamp.com"
  },
  "bc:scatterarchive": {
+  "about_checked": "2026-12-16",
   "city": "Glasgow, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -31655,7 +31702,8 @@
    "bio": "since 1994\n\npay what you can afford / all money goes to the artists",
    "image": "https://f4.bcbits.com/img/0021518490_10.jpg",
    "location": "Glasgow, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://scatterarchive.bandcamp.com"
@@ -32142,6 +32190,7 @@
   "url": "https://shop.efpirecords.com"
  },
  "bc:shorediverecords": {
+  "about_checked": "2026-12-16",
   "city": "Brighton, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -32452,7 +32501,8 @@
      "text": "tonethreads.com",
      "url": "https://tonethreads.com/shorediverecords/"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://shorediverecords.bandcamp.com"
@@ -32490,6 +32540,7 @@
   "url": "https://sixofswordslabel.bandcamp.com"
  },
  "bc:slavestudios": {
+  "about_checked": "2026-12-16",
   "city": "Belfast, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -32548,7 +32599,8 @@
      "text": "SoundCloud",
      "url": "https://soundcloud.com/slavestudios"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://slavestudios.bandcamp.com"
@@ -32757,6 +32809,7 @@
   "url": "https://slr-recs.bandcamp.com"
  },
  "bc:sneakersocialclub": {
+  "about_checked": "2026-12-16",
   "city": "Bristol, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -32905,7 +32958,8 @@
      "text": "Twitter",
      "url": "https://twitter.com/sneakersocial"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://sneakersocialclub.bandcamp.com"
@@ -33723,6 +33777,7 @@
   "url": "https://stompersrecords.bandcamp.com"
  },
  "bc:strut": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a2232182135_2.jpg",
@@ -35973,7 +36028,12 @@
      "text": "Twitter",
      "url": "https://twitter.com/strutrecords"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "Strut Records is a British record label that started in 1999. The label focuses on releasing dance music, jazz and afrobeat including artists Patrice Rushen, Sun Ra Arkestra and Mulatu Astatke.",
+    "title": "Strut Records",
+    "url": "https://en.wikipedia.org/wiki/Strut_Records"
+   }
   },
   "source": "bandcamp",
   "url": "https://strut.bandcamp.com"
@@ -36996,6 +37056,7 @@
   "url": "https://thechikaraproject.bandcamp.com"
  },
  "bc:thedruidsofdub": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-16",
   "known": [
@@ -37021,7 +37082,8 @@
      "text": "SoundCloud",
      "url": "https://soundcloud.com/thedruidsofdub"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://thedruidsofdub.bandcamp.com"
@@ -37510,6 +37572,7 @@
   "url": "https://timedance.bandcamp.com"
  },
  "bc:tir-na-nog-productions": {
+  "about_checked": "2026-12-16",
   "city": "Aberdeen, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -37552,7 +37615,8 @@
      "text": "Blogger",
      "url": "https://tirnanogproduction.blogspot.com/"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://tir-na-nog-productions.bandcamp.com"
@@ -42774,6 +42838,7 @@
   "source": "discogs"
  },
  "dg:1060949": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1060949,
@@ -42824,6 +42889,35 @@
   "last_checked": "2026-10-16",
   "name": "Last Night From Glasgow",
   "parents": [],
+  "profile": {
+   "bio": "Last Night From Glasgow is a not-for-profit independent record label based in Glasgow, Scotland. \nIt was established in 2016 by .",
+   "image": "https://i.discogs.com/85snGZJcl7Mumyt1vnU3D5eSzuYunKOxq6jp6Hai9VI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNjA5/NDktMTU5NjgxMjM5/MS0yMjQzLnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "lastnightfromglasgow.com",
+     "url": "http://www.lastnightfromglasgow.com/"
+    },
+    {
+     "text": "facebook.com/LastNightFromGlasgow",
+     "url": "https://www.facebook.com/LastNightFromGlasgow/"
+    },
+    {
+     "text": "twitter.com/LNFGlasgow",
+     "url": "https://twitter.com/LNFGlasgow"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Last_Night_From_Glasgow",
+     "url": "https://en.wikipedia.org/wiki/Last_Night_From_Glasgow"
+    }
+   ],
+   "wiki": {
+    "extract": "Last Night from Glasgow is an independent record label based in Glasgow, Scotland. It was established in 2016 and relies on a crowdfunding business model to operate.",
+    "title": "Last Night from Glasgow",
+    "url": "https://en.wikipedia.org/wiki/Last_Night_from_Glasgow"
+   }
+  },
   "source": "discogs"
  },
  "dg:1063080": {
@@ -63115,6 +63209,7 @@
   "source": "discogs"
  },
  "dg:1832": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 1832,
@@ -63176,6 +63271,39 @@
   "parents": [
    "Z Records Ltd."
   ],
+  "profile": {
+   "bio": "Dave Lee's successor label to Republic Records (2), founded in 1990.\nManufactured and distributed by Azuli Records / Azuli Distribution between 1993 and 1999.\nDistributed by Prime Direct Distribution / www.primedirectdist.co.uk between 2014 and mid-2023.\nVinyl distribution is currently via Juno Distribution.\nLabel manager: Danny Ashenden.\nLicensing: Tim Burnett.",
+   "image": "https://i.discogs.com/VbcJwMsQgZmyakOPsP3NE4RpCK14W0FVnlxkkPh3flQ/rs:fit/g:sm/q:90/h:424/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4MzIt/MTc3MjExNjAzNS01/NTA2LnBuZw.jpeg",
+   "location": null,
+   "parent": "Z Records Ltd.",
+   "websites": [
+    {
+     "text": "zrecords.ltd.uk",
+     "url": "https://www.zrecords.ltd.uk"
+    },
+    {
+     "text": "facebook.com/thezrecords",
+     "url": "https://www.facebook.com/thezrecords"
+    },
+    {
+     "text": "mixcloud.com/ZRecords",
+     "url": "https://www.mixcloud.com/ZRecords"
+    },
+    {
+     "text": "soundcloud.com/daveleezr",
+     "url": "https://www.soundcloud.com/daveleezr"
+    },
+    {
+     "text": "youtube.com/user/TheZRecords",
+     "url": "https://www.youtube.com/user/TheZRecords"
+    },
+    {
+     "text": "youtube.com/@ZRecords",
+     "url": "https://www.youtube.com/@ZRecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:183340": {
@@ -66389,6 +66517,7 @@
   "source": "discogs"
  },
  "dg:1928025": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1928025,
@@ -66449,6 +66578,27 @@
   "last_checked": "2026-11-27",
   "name": "Pond Life Party",
   "parents": [],
+  "profile": {
+   "bio": "Label from Nottingham, UK",
+   "image": "https://i.discogs.com/MtaHJuiHWoyKEHbZnt3QbRCHUoLcSLkIxs8g-zBpXz4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5Mjgw/MjUtMTYwNDM1NTgy/OC04ODQ5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "pondlifeparty.com",
+     "url": "https://pondlifeparty.com/"
+    },
+    {
+     "text": "youtube.com/c/PondLifeParty",
+     "url": "https://www.youtube.com/c/PondLifeParty"
+    },
+    {
+     "text": "pondlifeparty.bandcamp.com",
+     "url": "https://pondlifeparty.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1928935": {
@@ -70281,6 +70431,7 @@
   "source": "discogs"
  },
  "dg:2194": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2194,
@@ -70341,6 +70492,31 @@
   "last_checked": "2026-10-30",
   "name": "Asymmetric",
   "parents": [],
+  "profile": {
+   "bio": "Asymmetric, a label specifically designed to output Inigo Kennedy's material, was formed In January 1999. It is the home to his most personal music and releases.",
+   "image": "https://i.discogs.com/3N1d51-lOBGw4SI8tKSTyR0ETvL9iQZ0Rg6VJ-KonaA/rs:fit/g:sm/q:90/h:83/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxOTQt/MTI3ODk1MDM5OC5n/aWY.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "asymmetric.co.uk",
+     "url": "http://www.asymmetric.co.uk"
+    },
+    {
+     "text": "myspace.com/asymmetricrecords",
+     "url": "http://www.myspace.com/asymmetricrecords"
+    },
+    {
+     "text": "last.fm/label/Asymmetric",
+     "url": "http://www.last.fm/label/Asymmetric/"
+    },
+    {
+     "text": "inigokennedy.bandcamp.com",
+     "url": "https://inigokennedy.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2197075": {
@@ -78632,6 +78808,7 @@
   "source": "discogs"
  },
  "dg:2938553": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2938553,
@@ -78693,6 +78870,39 @@
   "parents": [
    "Fabric Records"
   ],
+  "profile": {
+   "bio": "Fabric (2)-derived record label \"aiming to showcase the best in premiere talent both established and rising from across genres\".",
+   "image": "https://i.discogs.com/U0gyKIWiZdmvJLNlYiw5cGsdSJpBNOMRWf9lFxvvKRY/rs:fit/g:sm/q:90/h:501/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5Mzg1/NTMtMTY2NDM3OTIy/Ni0zNzc5LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Fabric Records",
+   "websites": [
+    {
+     "text": "facebook.com/fabriclondon",
+     "url": "http://www.facebook.com/fabriclondon"
+    },
+    {
+     "text": "instagram.com/fabric_records",
+     "url": "http://www.instagram.com/fabric_records/"
+    },
+    {
+     "text": "twitter.com/fabriclondon",
+     "url": "http://twitter.com/fabriclondon"
+    },
+    {
+     "text": "fabricoriginals.bandcamp.com",
+     "url": "http://fabricoriginals.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/fabric",
+     "url": "http://soundcloud.com/fabric"
+    },
+    {
+     "text": "store.fabriclondon.com/collections/fabric-originals",
+     "url": "http://store.fabriclondon.com/collections/fabric-originals"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:294547": {
@@ -80404,6 +80614,7 @@
   "source": "discogs"
  },
  "dg:31362": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 31362,
@@ -80464,6 +80675,35 @@
   "last_checked": "2026-10-15",
   "name": "Deep Jungle",
   "parents": [],
+  "profile": {
+   "bio": "North West London, UK\nRelaunched in 2017 with a focus on previous unreleased tunes from the 90's era, as well as repressing select rarities and releasing new tunes in the classic 93-96 style",
+   "image": "https://i.discogs.com/cY5zJEt8LLB9j78nPgTJQw195ICZhAqNeBgX0Jc8j0U/rs:fit/g:sm/q:90/h:587/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMzYy/LTE1MDYyNjIzODIt/NDcyMy5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/deepjunglerecords",
+     "url": "https://www.facebook.com/deepjunglerecords/"
+    },
+    {
+     "text": "deepjungle.bandcamp.com",
+     "url": "https://deepjungle.bandcamp.com"
+    },
+    {
+     "text": "twitter.com/Deepjunglerec",
+     "url": "https://twitter.com/Deepjunglerec"
+    },
+    {
+     "text": "soundcloud.com/dubplates-vinyls",
+     "url": "https://soundcloud.com/dubplates-vinyls"
+    },
+    {
+     "text": "instagram.com/deepjunglerecords",
+     "url": "https://www.instagram.com/deepjunglerecords/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3137936": {
@@ -84627,6 +84867,7 @@
   "source": "discogs"
  },
  "dg:348645": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 348645,
@@ -84689,6 +84930,39 @@
   "parents": [
    "AEI Media Ltd"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/jI9-Mbr7DDHpWodP5EYT5JIteLeybacKhtPgmsN0Lyw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0ODY0/NS0xNzIwOTY0NTQx/LTMwMjguanBlZw.jpeg",
+   "location": null,
+   "parent": "AEI Media Ltd",
+   "websites": [
+    {
+     "text": "breakbeat.co.uk",
+     "url": "http://breakbeat.co.uk"
+    },
+    {
+     "text": "dnba.bandcamp.com",
+     "url": "http://dnba.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/officialdnba",
+     "url": "http://www.facebook.com/officialdnba"
+    },
+    {
+     "text": "instagram.com/officialdnba",
+     "url": "http://instagram.com/officialdnba"
+    },
+    {
+     "text": "twitter.com/officialdnba",
+     "url": "http://twitter.com/officialdnba"
+    },
+    {
+     "text": "youtube.com/officialdnbtv",
+     "url": "http://www.youtube.com/officialdnbtv"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3487360": {
@@ -86795,6 +87069,7 @@
   "source": "discogs"
  },
  "dg:3694618": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3694618,
@@ -86830,6 +87105,27 @@
   "last_checked": "2026-10-30",
   "name": "181 Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label co-founded by UK legends  and",
+   "image": "https://i.discogs.com/RZ-aUrgyenMnXkWVq_MVAVSasvylPvBaU2lWJ66lKe8/rs:fit/g:sm/q:90/h:717/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2OTQ2/MTgtMTcyOTExNjc3/MS0zMTk1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/181_recordings",
+     "url": "https://www.instagram.com/181_recordings/"
+    },
+    {
+     "text": "181-records.myshopify.com",
+     "url": "https://181-records.myshopify.com"
+    },
+    {
+     "text": "181recordings.bandcamp.com",
+     "url": "https://181recordings.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3698143": {
@@ -88096,6 +88392,7 @@
   "source": "discogs"
  },
  "dg:3781123": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3781123,
@@ -88139,6 +88436,14 @@
    "Involved Productions",
    "Involved Productions Ltd."
   ],
+  "profile": {
+   "bio": "Sister label of Anjunadeep named after the EP series of the same name which ran from 2016-2023 on Anjunadeep.",
+   "image": "https://i.discogs.com/5CoewKvpMrt4le83Z3DZQ_o3jwcRa4YRl6UZqLoQhA0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3ODEx/MjMtMTczNDg3OTI4/My0xNTY1LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Anjunadeep",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3781270": {
@@ -90499,6 +90804,7 @@
   "source": "discogs"
  },
  "dg:3936051": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3936051,
@@ -90559,6 +90865,19 @@
   "last_checked": "2026-10-15",
   "name": "House Fire Records",
   "parents": [],
+  "profile": {
+   "bio": "Digital label started by  in 2024.",
+   "image": "https://i.discogs.com/JJDxsthVQngJbn5jdqi75T-ZpOuce8_bfnJl0OXpDWo/rs:fit/g:sm/q:90/h:103/w:377/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzYw/NTEtMTc2NzA0MDYx/My0yMTcxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "nailnail.bandcamp.com",
+     "url": "https://nailnail.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3937758": {
@@ -91451,6 +91770,7 @@
   "source": "discogs"
  },
  "dg:40294": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 40294,
@@ -91513,6 +91833,43 @@
   "parents": [
    "Tectonic Recordings"
   ],
+  "profile": {
+   "bio": "Label Code: LC 14609",
+   "image": "https://i.discogs.com/lIH6H0IIHX2T3rzC5fcWxlDORvcgg7nsXklncjZVRQc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwMjk0/LTE1OTc2Njc3Mjkt/OTY2OC5wbmc.jpeg",
+   "location": null,
+   "parent": "Tectonic Recordings",
+   "websites": [
+    {
+     "text": "tectonicrecordings.com",
+     "url": "http://tectonicrecordings.com/"
+    },
+    {
+     "text": "facebook.com/TectonicRecordings",
+     "url": "http://www.facebook.com/TectonicRecordings"
+    },
+    {
+     "text": "twitter.com/TectonicPinch",
+     "url": "http://twitter.com/TectonicPinch"
+    },
+    {
+     "text": "myspace.com/tectonicrecordings",
+     "url": "http://myspace.com/tectonicrecordings"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Tectonic_(record_label)",
+     "url": "http://en.wikipedia.org/wiki/Tectonic_(record_label)"
+    },
+    {
+     "text": "soundcloud.com/tectonic-recordings",
+     "url": "http://soundcloud.com/tectonic-recordings"
+    }
+   ],
+   "wiki": {
+    "extract": "Tectonic  is a British electronic music label, founded and run by Rob Ellis (Pinch) which focuses primarily on dubstep and its related genres. As one of the founding dubstep labels, alongside Tempa, DMZ, Hyperdub, and Hotflush, Tectonic became a focal point for the Bristol scene, as well as introducing artists and releases that were among the first to bridge a gap between dubstep and techno.",
+    "title": "Tectonic (record label)",
+    "url": "https://en.wikipedia.org/wiki/Tectonic_(record_label)"
+   }
+  },
   "source": "discogs"
  },
  "dg:4034541": {
@@ -95752,6 +96109,7 @@
   "source": "discogs"
  },
  "dg:4376215": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4376215,
@@ -95782,6 +96140,23 @@
   "last_checked": "2026-10-16",
   "name": "Ingram",
   "parents": [],
+  "profile": {
+   "bio": "affiliated label from London UK, founded in 2025.",
+   "image": "https://i.discogs.com/ZeHIUfn3n3UuOrm9C3hNfsFxJ_Ft2p22FxrJBmaM6cg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzNzYy/MTUtMTc2ODAwMTI0/OS05MzAyLmpwZWc.jpeg",
+   "location": null,
+   "parent": "Rinse",
+   "websites": [
+    {
+     "text": "instagram.com/ingramrecords",
+     "url": "https://www.instagram.com/ingramrecords/"
+    },
+    {
+     "text": "ingramrecords.bandcamp.com",
+     "url": "https://ingramrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4376233": {
@@ -101366,6 +101741,7 @@
   "source": "discogs"
  },
  "dg:4781066": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4781066,
@@ -101409,6 +101785,14 @@
   "last_checked": "2026-11-27",
   "name": "Centrik Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/6dW0758uhqML9fGrrRdhkAn9nbcZyAaYCxGDfm6BzRo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3ODEw/NjYtMTc5NTU0NTk2/Mi0zNjI2LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4781609": {
@@ -101465,6 +101849,7 @@
   "source": "discogs"
  },
  "dg:4783058": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4783058,
@@ -101477,6 +101862,14 @@
   "last_checked": "2026-11-27",
   "name": "Evergreen Jungle",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4783412": {
@@ -108740,6 +109133,7 @@
   "source": "discogs"
  },
  "dg:64867": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 64867,
@@ -108775,6 +109169,39 @@
   "last_checked": "2026-10-30",
   "name": "Rocket Recordings",
   "parents": [],
+  "profile": {
+   "bio": "UK based independent record label run by Chris Reeder and John O'Carroll.",
+   "image": "https://i.discogs.com/iQF3G7RUStpHtCONJOh-a9iHt8BCwa5m9wI22QR-_iw/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY0ODY3/LTE0Nzg4OTA4MzQt/NzAxMC5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "rocketrecordings.com",
+     "url": "https://rocketrecordings.com/"
+    },
+    {
+     "text": "rocketrecordings.bandcamp.com",
+     "url": "http://rocketrecordings.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/rocket.recordings.uk",
+     "url": "https://www.facebook.com/rocket.recordings.uk"
+    },
+    {
+     "text": "twitter.com/RocketRecording",
+     "url": "https://twitter.com/RocketRecording"
+    },
+    {
+     "text": "youtube.com/user/RocketRecordings",
+     "url": "https://www.youtube.com/user/RocketRecordings"
+    },
+    {
+     "text": "soundcloud.com/rocket-recordings",
+     "url": "https://soundcloud.com/rocket-recordings"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:65012": {
@@ -115192,6 +115619,7 @@
   "source": "discogs"
  },
  "dg:847": {
+  "about_checked": "2026-12-16",
   "city": "Gloucester, UK",
   "city_checked": true,
   "discogs_id": 847,
@@ -115250,6 +115678,43 @@
   "parents": [
    "Mr Bongo Worldwide Ltd."
   ],
+  "profile": {
+   "bio": "British label founded in 1989. \nOriginally a record shop of the same name located on Berwick Street in Soho, London.\nOver the next few years, Mr Bongo moved three times in Soho and opened an outlet in Shibuya, Japan.\nThe label's office moved to Brighton in 1999 and the London and Shibuya shops were closed in 2003; a new shop opened in Brighton in 2016. \nIn 2004 the label moved into films and founded a publishing division that produces and licenses music for use by third parties.\nPrevious copyright companies: Mr Bongo Music (1996) and Mr Bongo Recordings (2000 to 2009).\n\nLabel Code 12527",
+   "image": "https://i.discogs.com/04S28F7TucD5YIhFMBar317xk_eH9Ou4YClnS8X8IL4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg0Ny0x/NTAxMDE2NTAxLTU1/ODQucG5n.jpeg",
+   "location": null,
+   "parent": "Mr Bongo Worldwide Ltd.",
+   "websites": [
+    {
+     "text": "mrbongo.com",
+     "url": "https://www.mrbongo.com/"
+    },
+    {
+     "text": "mrbongo.bandcamp.com",
+     "url": "https://mrbongo.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/mrbongoworldwide",
+     "url": "https://www.facebook.com/mrbongoworldwide"
+    },
+    {
+     "text": "instagram.com/mrbongoworldwide",
+     "url": "https://www.instagram.com/mrbongoworldwide/"
+    },
+    {
+     "text": "mixcloud.com/mrbongo",
+     "url": "https://www.mixcloud.com/mrbongo/"
+    },
+    {
+     "text": "soundcloud.com/mrbongo",
+     "url": "https://soundcloud.com/mrbongo"
+    }
+   ],
+   "wiki": {
+    "extract": "Mr Bongo is a British, Brighton based independent record label, independent film and publishing company specialising in world music and art house/world cinema.",
+    "title": "Mr Bongo Records",
+    "url": "https://en.wikipedia.org/wiki/Mr_Bongo_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:84796": {
@@ -116442,6 +116907,7 @@
   "source": "discogs"
  },
  "dg:8943": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 8943,
@@ -116500,6 +116966,23 @@
   "last_checked": "2026-10-23",
   "name": "Ariwa",
   "parents": [],
+  "profile": {
+   "bio": "Mad Professor's label. For the company see Ariwa Sounds Ltd.\nThe Ariwa Studios are at the same address. See also Ariwa Posse. Ariwa translates as \"North\" in the Yoruba language.\n\nAmerican Distribution on RAS Records Inc.\nInternational distribution (as of Jan 1996):\nUK: Jet Star/SRD/Ariwa\nUS: RAS/Ariwa US\nJapan: Eugene Music/Ariwa Japan\nGermany: Fotofon/Irie\nNetherlands: Runn Nederlands\nFrance: Musidisc\nItaly: Goodstuff.",
+   "image": "https://i.discogs.com/f0O8WGuU7Q_SI6yH6lzhsPcIY5Xt6IraZ2gX4viF6zc/rs:fit/g:sm/q:90/h:207/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NDMt/MTU2MzQ4MDc5Ny05/NjQxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "ariwa.com",
+     "url": "http://www.ariwa.com/"
+    },
+    {
+     "text": "ariwa.bandcamp.com/music",
+     "url": "https://ariwa.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:894468": {
@@ -118771,6 +119254,7 @@
   "source": "discogs"
  },
  "dg:98": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 98,
@@ -118833,6 +119317,43 @@
   "parents": [
    "Defected Records Ltd."
   ],
+  "profile": {
+   "bio": "British dance music label founded by Simon Dunmore.\nFormer Cooltempo and AM:PM A&R Dunmore incorporated parent company Defected Records Ltd. in September 1998 and launched Defected, with funding from Ministry Of Sound, on 1 January 1999, when A&M's owner PolyGram formally merged with Universal Music Group.\nJanet Bell, Dunmore's promotions partner at AM:PM, with whom he launched the label, departed in December 2001 to run Big Love.\nA&R manager from 2004 to 2019: Andy Daniell.\nFormer MD Wez Saunders acquired the label and its subsidiaries via a management buyout in July 2022 and became the company's CEO.\nHead of A&R from 2023: Allan Nicoll aka Kid Fonque.\nDirector of Music from 2024: Andy Daniell.\nThe label marked its 25th anniversary in 2024 with a special logo designed by Trevor Jackson.\nDefected has various sublabels with separate A&Rs and musical identities and owns the catalogues of a number of heritage house labels from the 1990s.\n\nCurrent sublabels\nGlitterbox Recordings (label: Glitterbox) (A&R: Seamus Haji / Director of music: Melvo Baptiste)\nClassic Music Company (2010-) (label: Classic) (A&R: Luke Solomon)\nDFTD\nD4 D4NCE\nFaith (18) (A&R: Terry Farley, Stuart Patterson and Dave Jarvis)\nBad Decisions (A&R: Wez Saunders)\nBig Love Music (label: Big Love) (A&R: Seamus Haji)\nD-Vine Sounds (A&R: Sam Divine)\nThe Remedy Project (A&R: Melvo Baptiste)\nMahaba (A&R: Kitty Amor)\nStay True Sounds (A&R: Allan Nicoll)\nOne People (2) (A&R: Allan Nicoll)\n4 To The Floor Records (label: 4 ",
+   "image": "https://i.discogs.com/d67Kb108jAO1nKnE6PjwXv6GXKCeZIIdkVayo_ULwkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk4LTE3/MzgyODkzNzUtNjQ4/OS5qcGVn.jpeg",
+   "location": null,
+   "parent": "Defected Records Ltd.",
+   "websites": [
+    {
+     "text": "defected.com",
+     "url": "http://defected.com"
+    },
+    {
+     "text": "defected.bandcamp.com",
+     "url": "http://defected.bandcamp.com"
+    },
+    {
+     "text": "housemusic3.bandcamp.com",
+     "url": "http://housemusic3.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/DefectedRecords",
+     "url": "http://www.facebook.com/DefectedRecords"
+    },
+    {
+     "text": "instagram.com/defectedrecords",
+     "url": "http://www.instagram.com/defectedrecords"
+    },
+    {
+     "text": "linkedin.com/company/defected-records",
+     "url": "http://www.linkedin.com/company/defected-records"
+    }
+   ],
+   "wiki": {
+    "extract": "Defected Records, or simply Defected, is a British independent record label specialising in house music recordings, compilation albums, events, publishing, artist bookings and management.",
+    "title": "Defected Records",
+    "url": "https://en.wikipedia.org/wiki/Defected_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:980758": {
