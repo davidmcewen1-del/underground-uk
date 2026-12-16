@@ -48,11 +48,45 @@ def sync_set(worker_url, vote_key):
     except Exception as exc:
         log.warning("Set crate: could not reach the Worker (%s), using saved copy", exc)
         return crate
+    # Everyone else's set tracks too (vote server 6), so their Decks get tempo and key as well.
+    try:
+        every = PoliteSession(0).get(worker_url.rstrip("/") + "/all?what=set",
+                                     headers={"Authorization": f"Bearer {vote_key}"}).json()
+        if isinstance(crate, dict) and isinstance(every, dict) and "people" in every:
+            for items in every["people"].values():
+                for k, v in (items or {}).items():
+                    crate.setdefault(k, v)
+    except Exception as exc:
+        log.info("Set crate: no one else's tracks (%s)", exc)
     if isinstance(crate, dict) and "error" not in crate:
         save_json("set.json", crate)
     else:
         crate = load_json("set.json", {})
     return crate
+
+
+def backup(worker_url, vote_key):
+    """Everyone's votes, saved labels, set crate and named sets, person by person, in data/backup.json
+    (committed every hour, so GitHub keeps each version). Needs vote server 6; skipped otherwise."""
+    if not worker_url or not vote_key:
+        return
+    out = {}
+    try:
+        for what in ("votes", "saved", "set", "lists"):
+            got = PoliteSession(0).get(worker_url.rstrip("/") + "/all?what=" + what,
+                                       headers={"Authorization": f"Bearer {vote_key}"}).json()
+            if not isinstance(got, dict) or "owner" not in got:
+                raise ValueError(got.get("error") if isinstance(got, dict) else "unexpected answer")
+            out[what] = got
+    except Exception as exc:
+        log.warning("Backup: skipped (%s)", exc)
+        return
+    if not out["votes"]["owner"]:  # never replace a good backup with an empty one
+        log.warning("Backup: the vote server sent no votes, keeping the last backup")
+        return
+    save_json("backup.json", out)
+    log.info("Backup: %d of your votes, %d sets; %d other people", len(out["votes"]["owner"]),
+             len(out["lists"]["owner"]), len(out["votes"]["people"]))
 
 
 def sync_saved(worker_url, vote_key):

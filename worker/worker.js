@@ -1,4 +1,12 @@
 // Cloudflare Worker that stores thumbs up/down votes in Workers KV.
+//
+// People (version 6): the owner's PIN is the secret VOTE_KEY and their data has no prefix, as before.
+// Anyone else the owner adds gets their own PIN; the PIN alone says who is asking, and their votes,
+// saved labels, set crate and sets live under "p:<name>:". The owner manages people with /people.
+//   GET  /check   -> {ok, user}  ("owner" or the person's name)
+//   GET  /people  -> {"Sam": {"at": "..."}, ...}                       (owner only)
+//   POST /people  {"name": "Sam", "pin": "4821"} or {"name": "Sam", "remove": true}   (owner only)
+//   GET  /all?what=votes|saved|set|lists -> {"owner": {...}, "people": {"Sam": {...}}}   (owner only: the hourly update)
 // Needs: a KV namespace bound as VOTES, and a secret VOTE_KEY (your voting PIN).
 // Optional: a variable ALLOWED_ORIGIN, e.g. https://yourname.github.io
 //
@@ -91,17 +99,63 @@ export default {
       catch (e) { return reply({ error: String(e.message || e) }, 502); }
     }
 
-    if (!env.VOTE_KEY || request.headers.get("Authorization") !== `Bearer ${env.VOTE_KEY}`) {
-      return reply({ error: "unauthorised" }, 401);
+    // Who is asking: the owner (VOTE_KEY) or a person the owner added (found by their PIN).
+    const auth = request.headers.get("Authorization") || "";
+    const given = auth.startsWith("Bearer ") ? auth.slice(7) : "";
+    let user = null, P = "";
+    if (env.VOTE_KEY && given === env.VOTE_KEY) user = "owner";
+    else if (given.length >= 4 && given.length <= 40) {
+      const name = await env.VOTES.get("k:" + await pinHash(given));
+      if (name) { user = name; P = "p:" + name + ":"; }
     }
+    if (!user) return reply({ error: "unauthorised" }, 401);
+    const owner = user === "owner";
 
     const path = new URL(request.url).pathname;
 
-    if (path === "/check" && request.method === "GET") return reply({ ok: true });
+    if (path === "/check" && request.method === "GET") return reply({ ok: true, user });
+
+    // People: owner only.
+    if (path === "/people" && request.method === "GET") {
+      if (!owner) return reply({ error: "owner only" }, 403);
+      const out = {};
+      let cursor;
+      do {
+        const page = await env.VOTES.list({ prefix: "u:", cursor });
+        for (const k of page.keys) out[k.name.slice(2)] = { at: (k.metadata || {}).at || "" };
+        cursor = page.list_complete ? undefined : page.cursor;
+      } while (cursor);
+      return reply(out);
+    }
+    if (path === "/people" && request.method === "POST") {
+      if (!owner) return reply({ error: "owner only" }, 403);
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const b = body || {};
+      if (typeof b.name !== "string" || !/^[A-Za-z][A-Za-z0-9 _-]{0,19}$/.test(b.name) || b.name.toLowerCase() === "owner") {
+        return reply({ error: "Names: letters, numbers, spaces, - or _, up to 20, starting with a letter." }, 400);
+      }
+      const old = await env.VOTES.getWithMetadata("u:" + b.name);
+      if (b.remove) {  // their votes and crate stay (add them again with a PIN to get it all back)
+        if (old.metadata && old.metadata.hash) await env.VOTES.delete("k:" + old.metadata.hash);
+        await env.VOTES.delete("u:" + b.name);
+        return reply({ ok: true });
+      }
+      if (typeof b.pin !== "string" || !/^[0-9A-Za-z]{4,20}$/.test(b.pin)) return reply({ error: "PINs: 4 to 20 letters or numbers." }, 400);
+      if (b.pin === env.VOTE_KEY) return reply({ error: "That PIN is taken." }, 400);
+      const hash = await pinHash(b.pin);
+      const taken = await env.VOTES.get("k:" + hash);
+      if (taken && taken !== b.name) return reply({ error: "That PIN is taken." }, 400);
+      if (old.metadata && old.metadata.hash && old.metadata.hash !== hash) await env.VOTES.delete("k:" + old.metadata.hash);
+      await env.VOTES.put("k:" + hash, b.name);
+      await env.VOTES.put("u:" + b.name, "", { metadata: { hash, at: (old.metadata && old.metadata.at) || new Date().toISOString() } });
+      return reply({ ok: true });
+    }
 
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
-      const out = { version: 5, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      if (!owner) return reply({ error: "owner only" }, 403);
+      const out = { version: 6, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -142,8 +196,33 @@ export default {
       await env.VOTES.put("x:copy:" + prefix, JSON.stringify(copy));
     };
 
-    if (path === "/votes" && request.method === "GET") return reply(await readAll("v:"));
-    if (path === "/saved" && request.method === "GET") return reply(await readAll("s:"));
+    if (path === "/votes" && request.method === "GET") return reply(await readAll(P + "v:"));
+    if (path === "/saved" && request.method === "GET") return reply(await readAll(P + "s:"));
+
+    // Everyone's data for the hourly update (owner only).
+    const readLists = async (prefix) => {
+      const out = {};
+      let cursor;
+      do {
+        const page = await env.VOTES.list({ prefix, cursor });
+        for (const k of page.keys) {
+          const value = await env.VOTES.get(k.name, "json");
+          if (value) out[k.name.slice(prefix.length)] = value;
+        }
+        cursor = page.list_complete ? undefined : page.cursor;
+      } while (cursor);
+      return out;
+    };
+    if (path === "/all" && request.method === "GET") {
+      if (!owner) return reply({ error: "owner only" }, 403);
+      const what = { votes: "v:", saved: "s:", set: "t:", lists: "l:" }[url.searchParams.get("what")];
+      if (!what) return reply({ error: "what?" }, 400);
+      const read = (prefix) => (what === "l:" ? readLists(prefix) : what === "t:" ? listAll(prefix) : readAll(prefix));
+      const out = { owner: await read(what), people: {} };
+      const people = await env.VOTES.list({ prefix: "u:" });
+      for (const k of people.keys) out.people[k.name.slice(2)] = await read("p:" + k.name.slice(2) + ":" + what);
+      return reply(out);
+    }
 
     if (path === "/save" && request.method === "POST") {
       let body;
@@ -153,20 +232,20 @@ export default {
         return reply({ error: "bad save" }, 400);
       }
       if (!save) {
-        await env.VOTES.delete("s:" + key);
-        await changeCopy("s:", key, null);
+        await env.VOTES.delete(P + "s:" + key);
+        await changeCopy(P + "s:", key, null);
         return reply({ ok: true });
       }
       if (typeof url !== "string" || !/^https:\/\/[^\s"<>]{1,300}$/.test(url) || !["label", "artist"].includes(kind)) {
         return reply({ error: "bad save" }, 400);
       }
       const meta = { name: String(name || key).slice(0, 200), url, kind, at: new Date().toISOString() };
-      await env.VOTES.put("s:" + key, "", { metadata: meta });
-      await changeCopy("s:", key, meta);
+      await env.VOTES.put(P + "s:" + key, "", { metadata: meta });
+      await changeCopy(P + "s:", key, meta);
       return reply({ ok: true });
     }
 
-    if (path === "/set" && request.method === "GET") return reply(await listAll("t:"));
+    if (path === "/set" && request.method === "GET") return reply(await listAll(P + "t:"));
 
     if (path === "/set" && request.method === "POST") {
       let body;
@@ -176,10 +255,10 @@ export default {
         return reply({ error: "bad id" }, 400);
       }
       if (b.remove) {
-        await env.VOTES.delete("t:" + b.id);
+        await env.VOTES.delete(P + "t:" + b.id);
         return reply({ ok: true });
       }
-      const found = await env.VOTES.getWithMetadata("t:" + b.id);
+      const found = await env.VOTES.getWithMetadata(P + "t:" + b.id);
       const old = found.metadata || {};
       if (!found.metadata) ctx.waitUntil(startRun(env, { set_only: "true" })); // new track: get its tempo and key now
       const text = (v, n, fallback) => (typeof v === "string" ? v.slice(0, n) : fallback);
@@ -192,23 +271,11 @@ export default {
         bought: typeof b.bought === "boolean" ? b.bought : Boolean(old.bought),
         at: old.at || new Date().toISOString(),
       };
-      await env.VOTES.put("t:" + b.id, "", { metadata: meta });
+      await env.VOTES.put(P + "t:" + b.id, "", { metadata: meta });
       return reply({ ok: true, item: meta });
     }
 
-    if (path === "/lists" && request.method === "GET") {
-      const out = {};
-      let cursor;
-      do {
-        const page = await env.VOTES.list({ prefix: "l:", cursor });
-        for (const k of page.keys) {
-          const value = await env.VOTES.get(k.name, "json");
-          if (value) out[k.name.slice(2)] = value;
-        }
-        cursor = page.list_complete ? undefined : page.cursor;
-      } while (cursor);
-      return reply(out);
-    }
+    if (path === "/lists" && request.method === "GET") return reply(await readLists(P + "l:"));
 
     if (path === "/lists" && request.method === "POST") {
       let body;
@@ -216,10 +283,10 @@ export default {
       const b = body || {};
       if (typeof b.id !== "string" || !/^[a-z0-9-]{1,60}$/.test(b.id)) return reply({ error: "bad id" }, 400);
       if (b.remove) {
-        await env.VOTES.delete("l:" + b.id);
+        await env.VOTES.delete(P + "l:" + b.id);
         return reply({ ok: true });
       }
-      const old = (await env.VOTES.get("l:" + b.id, "json")) || {};
+      const old = (await env.VOTES.get(P + "l:" + b.id, "json")) || {};
       const tracks = Array.isArray(b.tracks) ? b.tracks : (old.tracks || []);
       if (tracks.length > 300 || !tracks.every((t) => typeof t === "string" && /^bc:(album|track):\d{1,15}:\d{1,3}$/.test(t))) {
         return reply({ error: "bad tracks" }, 400);
@@ -229,7 +296,7 @@ export default {
         tracks: [...new Set(tracks)],
         at: old.at || new Date().toISOString(),
       };
-      await env.VOTES.put("l:" + b.id, JSON.stringify(list));
+      await env.VOTES.put(P + "l:" + b.id, JSON.stringify(list));
       return reply({ ok: true, list });
     }
 
@@ -241,14 +308,14 @@ export default {
         return reply({ error: "bad vote" }, 400);
       }
       if (vote === 0) {
-        await env.VOTES.delete("v:" + key);
-        await changeCopy("v:", key, null);
+        await env.VOTES.delete(P + "v:" + key);
+        await changeCopy(P + "v:", key, null);
       } else {
         const meta = { vote, at: new Date().toISOString() };
         // A record found with Search (not on any weekly page): its Bandcamp link, so the hourly update can add it.
         if (typeof found === "string" && /^https:\/\/[^\s"<>\/]{3,100}\/(album|track)\/[^\s"<>]{1,200}$/.test(found)) meta.url = found;
-        await env.VOTES.put("v:" + key, "", { metadata: meta });
-        await changeCopy("v:", key, meta);
+        await env.VOTES.put(P + "v:" + key, "", { metadata: meta });
+        await changeCopy(P + "v:", key, meta);
       }
       return reply({ ok: true });
     }
@@ -256,6 +323,13 @@ export default {
     return reply({ error: "not found" }, 404);
   },
 };
+
+// A PIN is never stored: only this hash of it, to find whose it is.
+async function pinHash(pin) {
+  const data = new TextEncoder().encode("underground-votes:" + pin);
+  const digest = await crypto.subtle.digest("SHA-256", data);
+  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
 
 // Bandcamp's search (the suggestions under its search box): albums and tracks only, up to 24.
 async function bandcampFind(q) {

@@ -637,3 +637,8 @@ input.rk-input { position: absolute !important; width: 1px !important; height: 1
 .mixer label.master { flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; }
 .phones label.master { margin-top: 6px; }
 body.dj-full #dj-fullbtn { display: none; }
+
+/* Settings: People */
+.people { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; }
+.people li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-weight: 700; }
+.guest-note { margin: 0 20px 12px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--surface); border-radius: 8px; font-size: 0.9rem; }
