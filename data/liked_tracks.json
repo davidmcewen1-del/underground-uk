@@ -317,6 +317,35 @@
    }
   ]
  },
+ "bc:1276247787": {
+  "ref": "bc:album:1276247787",
+  "tracks": [
+   {
+    "bpm": 118.7,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 261,
+    "title": "Melkweg Bass [REFIX]"
+   },
+   {
+    "bpm": 138.34,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 1,
+    "seconds": 237,
+    "title": "Spongebob [REFIX]"
+   },
+   {
+    "bpm": 108.81,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 2,
+    "seconds": 166,
+    "title": "Bongo Dub [REFIX]"
+   }
+  ]
+ },
  "bc:1293843879": {
   "ref": "bc:album:1293843879",
   "tracks": [
@@ -454,6 +483,9 @@
     "title": "Let Me See Where You're Coming From"
    },
    {
+    "bpm": 99.45,
+    "camelot": "5A",
+    "key": "C minor",
     "n": 6,
     "seconds": 392,
     "title": "Shake Your Thang"
@@ -977,6 +1009,19 @@
    }
   ]
  },
+ "bc:1832650262": {
+  "ref": "bc:track:1832650262",
+  "tracks": [
+   {
+    "bpm": 137.01,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 235,
+    "title": "Phat Beat"
+   }
+  ]
+ },
  "bc:1870249745": {
   "ref": "bc:track:1870249745",
   "tracks": [
@@ -1397,6 +1442,32 @@
    }
   ]
  },
+ "bc:2236585292": {
+  "ref": "bc:track:2236585292",
+  "tracks": [
+   {
+    "bpm": 139.99,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 282,
+    "title": "Stargazin'"
+   }
+  ]
+ },
+ "bc:228255937": {
+  "ref": "bc:album:228255937",
+  "tracks": [
+   {
+    "bpm": 139.71,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 175,
+    "title": "ACTIVATE!"
+   }
+  ]
+ },
  "bc:2350290568": {
   "ref": "bc:album:2350290568",
   "tracks": [
@@ -1802,6 +1873,19 @@
     "n": 3,
     "seconds": 450,
     "title": "Feel The Sun (Close Counters Remix)"
+   }
+  ]
+ },
+ "bc:2743389610": {
+  "ref": "bc:album:2743389610",
+  "tracks": [
+   {
+    "bpm": 129.95,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 0,
+    "seconds": 103,
+    "title": "Vinyl Only Previews"
    }
   ]
  },
@@ -2254,6 +2338,27 @@
     "n": 0,
     "seconds": 245,
     "title": "Mincura"
+   }
+  ]
+ },
+ "bc:3135049798": {
+  "ref": "bc:album:3135049798",
+  "tracks": [
+   {
+    "bpm": 118.56,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 1193,
+    "title": "II"
+   },
+   {
+    "bpm": 143.79,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 1,
+    "seconds": 1127,
+    "title": "IV"
    }
   ]
  },
@@ -2817,6 +2922,43 @@
     "n": 1,
     "seconds": 334,
     "title": "Ssslink"
+   }
+  ]
+ },
+ "bc:3398513380": {
+  "ref": "bc:album:3398513380",
+  "tracks": [
+   {
+    "bpm": 133.15,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 296,
+    "title": "Let The Games Begin"
+   },
+   {
+    "bpm": 131.0,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 1,
+    "seconds": 310,
+    "title": "Pump Up The Power"
+   },
+   {
+    "bpm": 131.56,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 331,
+    "title": "Check This Out"
+   },
+   {
+    "bpm": 130.62,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 3,
+    "seconds": 326,
+    "title": "Internal Destruction"
    }
   ]
  },
@@ -3764,6 +3906,27 @@
     "n": 3,
     "seconds": 236,
     "title": "Metamorphs"
+   }
+  ]
+ },
+ "dg:38697546": {
+  "ref": "bc:album:793488483",
+  "tracks": [
+   {
+    "bpm": 124.0,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 430,
+    "title": "Lookin' Good (Dave 'Love' Lee's Cheeba Cheeba Mix)"
+   },
+   {
+    "bpm": 123.99,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 1,
+    "seconds": 361,
+    "title": "Lookin' Good (Dave 'Love' Lee's Key II The Groove Mix )"
    }
   ]
  },
@@ -5769,6 +5932,91 @@
    }
   ]
  },
+ "dg:39275061": {
+  "ref": "bc:album:201253789",
+  "tracks": [
+   {
+    "bpm": 121.99,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 280,
+    "title": "Boulder Mountain"
+   },
+   {
+    "bpm": 110.15,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 275,
+    "title": "Catania"
+   },
+   {
+    "bpm": 111.0,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 2,
+    "seconds": 235,
+    "title": "Footprints In The Clearing"
+   },
+   {
+    "bpm": 135.25,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 3,
+    "seconds": 192,
+    "title": "Hot Springs"
+   },
+   {
+    "bpm": 90.14,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 4,
+    "seconds": 225,
+    "title": "Airspace"
+   },
+   {
+    "bpm": 81.34,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 5,
+    "seconds": 259,
+    "title": "Oasis Of Calm"
+   },
+   {
+    "bpm": 124.99,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 6,
+    "seconds": 240,
+    "title": "Difference Of Birds"
+   },
+   {
+    "bpm": 96.71,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 7,
+    "seconds": 279,
+    "title": "Sirendipity"
+   },
+   {
+    "bpm": 90.02,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 8,
+    "seconds": 223,
+    "title": "Polygon Sunrise"
+   },
+   {
+    "bpm": 83.01,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 9,
+    "seconds": 210,
+    "title": "Bauble Dawdle"
+   }
+  ]
+ },
  "dg:39287225": {
   "ref": "bc:album:4187836240",
   "tracks": [
@@ -5887,6 +6135,66 @@
     "n": 5,
     "seconds": 404,
     "title": "It Dread"
+   }
+  ]
+ },
+ "dg:39290972": {
+  "ref": "bc:track:3895111457",
+  "tracks": [
+   {
+    "bpm": 159.99,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 249,
+    "title": "Voyage"
+   }
+  ]
+ },
+ "dg:39294664": {
+  "ref": "bc:album:3287051047",
+  "tracks": [
+   {
+    "bpm": 119.99,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 274,
+    "title": "Clarity"
+   },
+   {
+    "bpm": 120.42,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 578,
+    "title": "Clarity (Extended Mix)"
+   }
+  ]
+ },
+ "dg:39295963": {
+  "ref": "bc:track:3598102098",
+  "tracks": [
+   {
+    "bpm": 132.0,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 354,
+    "title": "Void Assumptions"
+   }
+  ]
+ },
+ "dg:39303484": {
+  "ref": "bc:track:3549627901",
+  "tracks": [
+   {
+    "bpm": 134.0,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 0,
+    "seconds": 206,
+    "title": "Formula"
    }
   ]
  },
