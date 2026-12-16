@@ -25,6 +25,171 @@
    }
   ]
  },
+ "bc:1085301429": {
+  "ref": "bc:album:1085301429",
+  "tracks": [
+   {
+    "bpm": 112.37,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 362,
+    "title": "Bath of forgiveness in the moonlight (Duet Version)"
+   },
+   {
+    "bpm": 123.48,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 1,
+    "seconds": 250,
+    "title": "Skyview"
+   },
+   {
+    "bpm": 138.98,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 2,
+    "seconds": 259,
+    "title": "Work of Art"
+   },
+   {
+    "bpm": 160.03,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 3,
+    "seconds": 183,
+    "title": "Prisme Latin"
+   },
+   {
+    "bpm": 116.42,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 4,
+    "seconds": 191,
+    "title": "Please Have Something to Say"
+   },
+   {
+    "bpm": 117.43,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 5,
+    "seconds": 242,
+    "title": "Nuova Magia"
+   },
+   {
+    "bpm": 100.0,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 6,
+    "seconds": 228,
+    "title": "Futuro"
+   },
+   {
+    "bpm": 121.24,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 7,
+    "seconds": 335,
+    "title": "High Tide"
+   },
+   {
+    "bpm": 125.01,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 8,
+    "seconds": 316,
+    "title": "Divine Intervention"
+   },
+   {
+    "bpm": 124.92,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 9,
+    "seconds": 210,
+    "title": "Got A"
+   },
+   {
+    "bpm": 122.36,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 10,
+    "seconds": 144,
+    "title": "Willow (feat. Miguel Atwood-Ferguson)"
+   },
+   {
+    "bpm": 99.99,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 11,
+    "seconds": 231,
+    "title": "A Path To You"
+   },
+   {
+    "bpm": 119.16,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 12,
+    "seconds": 278,
+    "title": "Tide"
+   },
+   {
+    "bpm": 164.56,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 13,
+    "seconds": 262,
+    "title": "Landro"
+   },
+   {
+    "bpm": 139.97,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 14,
+    "seconds": 192,
+    "title": "Les vagues"
+   },
+   {
+    "bpm": 100.03,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 15,
+    "seconds": 182,
+    "title": "New Faces"
+   },
+   {
+    "bpm": 101.21,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 16,
+    "seconds": 139,
+    "title": "Ahşap Kutu"
+   },
+   {
+    "bpm": 118.5,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 17,
+    "seconds": 274,
+    "title": "Good Times"
+   },
+   {
+    "bpm": 122.97,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 18,
+    "seconds": 368,
+    "title": "OUTLAW"
+   },
+   {
+    "bpm": 113.81,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 19,
+    "seconds": 412,
+    "title": "Be On My Side"
+   }
+  ]
+ },
  "bc:111829762": {
   "ref": "bc:album:111829762",
   "tracks": [
@@ -234,6 +399,64 @@
     "n": 9,
     "seconds": 282,
     "title": "Gold of the Gods"
+   }
+  ]
+ },
+ "bc:1295347200": {
+  "ref": "bc:album:1295347200",
+  "tracks": [
+   {
+    "bpm": 138.17,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 318,
+    "title": "I Know Yo' Game"
+   },
+   {
+    "bpm": 131.6,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 1,
+    "seconds": 228,
+    "title": "You Made Me A Fool"
+   },
+   {
+    "bpm": 127.39,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 2,
+    "seconds": 567,
+    "title": "My Babys Gone"
+   },
+   {
+    "bpm": 170.25,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 3,
+    "seconds": 149,
+    "title": "Very Special Girl (feat. Elusions)"
+   },
+   {
+    "bpm": 158.82,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 4,
+    "seconds": 313,
+    "title": "Stolen Love (feat. Elusions)"
+   },
+   {
+    "bpm": 93.39,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 5,
+    "seconds": 533,
+    "title": "Let Me See Where You're Coming From"
+   },
+   {
+    "n": 6,
+    "seconds": 392,
+    "title": "Shake Your Thang"
    }
   ]
  },
@@ -862,6 +1085,75 @@
    }
   ]
  },
+ "bc:2021596179": {
+  "ref": "bc:album:2021596179",
+  "tracks": [
+   {
+    "bpm": 92.8,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 161,
+    "title": "El Arco"
+   },
+   {
+    "bpm": 120.06,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 180,
+    "title": "En Reversa"
+   },
+   {
+    "bpm": 120.0,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 2,
+    "seconds": 202,
+    "title": "Pasajero"
+   },
+   {
+    "bpm": 100.03,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 3,
+    "seconds": 195,
+    "title": "Imágenes & Semejanzas"
+   },
+   {
+    "bpm": 150.02,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 4,
+    "seconds": 236,
+    "title": "Sin Razón"
+   },
+   {
+    "bpm": 104.92,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 5,
+    "seconds": 213,
+    "title": "Al Caer"
+   },
+   {
+    "bpm": 107.17,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 6,
+    "seconds": 204,
+    "title": "Linares"
+   },
+   {
+    "bpm": 77.49,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 7,
+    "seconds": 197,
+    "title": "Andrómeda"
+   }
+  ]
+ },
  "bc:203386439": {
   "ref": "bc:album:203386439",
   "tracks": [
@@ -915,6 +1207,19 @@
    }
   ]
  },
+ "bc:2047232926": {
+  "ref": "bc:track:2047232926",
+  "tracks": [
+   {
+    "bpm": 140.69,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 333,
+    "title": "El Chisme"
+   }
+  ]
+ },
  "bc:2063426599": {
   "ref": "bc:track:2063426599",
   "tracks": [
@@ -928,6 +1233,120 @@
    }
   ]
  },
+ "bc:2069944108": {
+  "ref": "bc:album:2069944108",
+  "tracks": [
+   {
+    "bpm": 172.0,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 183,
+    "title": "Kawa- 川"
+   },
+   {
+    "bpm": 104.94,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 185,
+    "title": "Murasaki - 紫"
+   },
+   {
+    "bpm": 120.0,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 2,
+    "seconds": 152,
+    "title": "Sukippu - スキップ"
+   },
+   {
+    "bpm": 89.44,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 3,
+    "seconds": 185,
+    "title": "Jōhatsu - 蒸発"
+   },
+   {
+    "bpm": 97.0,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 4,
+    "seconds": 209,
+    "title": "Shinobi - 忍"
+   },
+   {
+    "bpm": 137.12,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 5,
+    "seconds": 153,
+    "title": "Yín chuí - 银锤"
+   },
+   {
+    "bpm": 119.78,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 6,
+    "seconds": 242,
+    "title": "Shuidiao Getou Ft. Yoli - 水调歌头"
+   },
+   {
+    "bpm": 94.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 7,
+    "seconds": 182,
+    "title": "Gyōkai - 業界"
+   },
+   {
+    "bpm": 91.0,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 8,
+    "seconds": 203,
+    "title": "Go Yon - 五四"
+   },
+   {
+    "bpm": 119.81,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 9,
+    "seconds": 203,
+    "title": "Yǔ. -  湯"
+   }
+  ]
+ },
+ "bc:2109722423": {
+  "ref": "bc:album:2109722423",
+  "tracks": [
+   {
+    "bpm": 104.02,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 290,
+    "title": "Flesh"
+   },
+   {
+    "bpm": 120.79,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 1,
+    "seconds": 275,
+    "title": "Even Now"
+   },
+   {
+    "bpm": 123.04,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 2,
+    "seconds": 303,
+    "title": "Headhunter (V1.0)"
+   }
+  ]
+ },
  "bc:2148435995": {
   "ref": "bc:track:2148435995",
   "tracks": [
@@ -938,6 +1357,43 @@
     "n": 0,
     "seconds": 336,
     "title": "Myhaka Mousso"
+   }
+  ]
+ },
+ "bc:2195011202": {
+  "ref": "bc:album:2195011202",
+  "tracks": [
+   {
+    "bpm": 94.65,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 0,
+    "seconds": 178,
+    "title": "California Soul"
+   },
+   {
+    "bpm": 114.34,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 1,
+    "seconds": 122,
+    "title": "Liberation Conversation"
+   },
+   {
+    "bpm": 139.42,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 2,
+    "seconds": 207,
+    "title": "Let's Wade in the Water"
+   },
+   {
+    "bpm": 99.13,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 3,
+    "seconds": 185,
+    "title": "Woman of the Ghetto"
    }
   ]
  },
@@ -1159,6 +1615,19 @@
     "n": 3,
     "seconds": 189,
     "title": "alex song"
+   }
+  ]
+ },
+ "bc:2501006952": {
+  "ref": "bc:album:2501006952",
+  "tracks": [
+   {
+    "bpm": 119.45,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 506,
+    "title": "King Satva"
    }
   ]
  },
@@ -2237,6 +2706,99 @@
    }
   ]
  },
+ "bc:3367091013": {
+  "ref": "bc:album:3367091013",
+  "tracks": [
+   {
+    "bpm": 95.68,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 399,
+    "title": "James Clay - New Delhi"
+   },
+   {
+    "bpm": 125.97,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 209,
+    "title": "Werner-Rosengren Swedish Jazz Quartet - Bombastica"
+   },
+   {
+    "bpm": 158.56,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 2,
+    "seconds": 354,
+    "title": "Sal Nistico Quintet - Ariscene"
+   },
+   {
+    "bpm": 124.98,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 3,
+    "seconds": 334,
+    "title": "Frank Strozier - The Crystal Ball"
+   },
+   {
+    "bpm": 121.62,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 4,
+    "seconds": 555,
+    "title": "Cannonball Adderley Sextet - Primitivo"
+   },
+   {
+    "bpm": 120.64,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 5,
+    "seconds": 299,
+    "title": "Blue Mitchell - Turquoise"
+   },
+   {
+    "bpm": 124.79,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 6,
+    "seconds": 533,
+    "title": "Sonny Red - The Mode"
+   },
+   {
+    "bpm": 160.78,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 7,
+    "seconds": 366,
+    "title": "Clifford Jordan - Sunrise in Mexico"
+   },
+   {
+    "bpm": 118.83,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 8,
+    "seconds": 196,
+    "title": "Lee Konitz Quintet - Thumb Under"
+   },
+   {
+    "bpm": 161.37,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 9,
+    "seconds": 319,
+    "title": "McCoy Tyner - Valley of Life"
+   },
+   {
+    "bpm": 125.02,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 10,
+    "seconds": 796,
+    "title": "Joe Henderson feat. Alice Coltrane - Earth"
+   }
+  ]
+ },
  "bc:3367325522": {
   "ref": "bc:album:3367325522",
   "tracks": [
@@ -2835,6 +3397,43 @@
    }
   ]
  },
+ "bc:541506524": {
+  "ref": "bc:album:541506524",
+  "tracks": [
+   {
+    "bpm": 117.3,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 0,
+    "seconds": 508,
+    "title": "Love Me for Real"
+   },
+   {
+    "bpm": 119.69,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 1,
+    "seconds": 331,
+    "title": "I'm Ready"
+   },
+   {
+    "bpm": 140.32,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 2,
+    "seconds": 489,
+    "title": "Unity in Africa (Kasowopo Kasekan)"
+   },
+   {
+    "bpm": 95.42,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 3,
+    "seconds": 408,
+    "title": "Afro Beat Blues"
+   }
+  ]
+ },
  "bc:563042151": {
   "ref": "bc:track:563042151",
   "tracks": [
@@ -2933,6 +3532,27 @@
    }
   ]
  },
+ "bc:642707213": {
+  "ref": "bc:album:642707213",
+  "tracks": [
+   {
+    "bpm": 139.97,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 1792,
+    "title": "A"
+   },
+   {
+    "bpm": 70.24,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 1,
+    "seconds": 1795,
+    "title": "B"
+   }
+  ]
+ },
  "bc:678047812": {
   "ref": "bc:track:678047812",
   "tracks": [
@@ -2958,36 +3578,57 @@
     "title": "FT"
    },
    {
+    "bpm": 111.77,
+    "camelot": "9B",
+    "key": "G major",
     "n": 1,
     "seconds": 450,
     "title": "Kiokya"
    },
    {
+    "bpm": 128.03,
+    "camelot": "10B",
+    "key": "D major",
     "n": 2,
     "seconds": 530,
     "title": "Horizon"
    },
    {
+    "bpm": 139.95,
+    "camelot": "12A",
+    "key": "Db minor",
     "n": 3,
     "seconds": 391,
     "title": "Imposition"
    },
    {
+    "bpm": 143.78,
+    "camelot": "10A",
+    "key": "B minor",
     "n": 4,
     "seconds": 333,
     "title": "Currere"
    },
    {
+    "bpm": 117.98,
+    "camelot": "5A",
+    "key": "C minor",
     "n": 5,
     "seconds": 344,
     "title": "Finders Keepers"
    },
    {
+    "bpm": 95.25,
+    "camelot": "11B",
+    "key": "A major",
     "n": 6,
     "seconds": 380,
     "title": "Come As You Are"
    },
    {
+    "bpm": 127.6,
+    "camelot": "5A",
+    "key": "C minor",
     "n": 7,
     "seconds": 598,
     "title": "Note Salad"
@@ -3123,6 +3764,273 @@
     "n": 3,
     "seconds": 236,
     "title": "Metamorphs"
+   }
+  ]
+ },
+ "dg:38883546": {
+  "ref": "bc:album:321507415",
+  "tracks": [
+   {
+    "bpm": 125.06,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 251,
+    "title": "Juggernaut"
+   },
+   {
+    "bpm": 131.0,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 1,
+    "seconds": 463,
+    "title": "Fa Ward"
+   }
+  ]
+ },
+ "dg:38888832": {
+  "ref": "bc:track:3798079052",
+  "tracks": [
+   {
+    "bpm": 129.01,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 0,
+    "seconds": 249,
+    "title": "Warrior Rock Dub"
+   }
+  ]
+ },
+ "dg:38888934": {
+  "ref": "bc:track:3796436172",
+  "tracks": [
+   {
+    "bpm": 126.0,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 0,
+    "seconds": 252,
+    "title": "Samsara"
+   }
+  ]
+ },
+ "dg:38950695": {
+  "ref": "bc:track:2108206384",
+  "tracks": [
+   {
+    "bpm": 120.0,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 254,
+    "title": "Babylon Ambush (Dubkasm Mix)"
+   }
+  ]
+ },
+ "dg:39004601": {
+  "ref": "bc:album:1690465300",
+  "tracks": [
+   {
+    "bpm": 134.63,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 255,
+    "title": "Weight"
+   },
+   {
+    "bpm": 125.08,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 1,
+    "seconds": 327,
+    "title": "Can't You See Me"
+   },
+   {
+    "bpm": 105.12,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 2,
+    "seconds": 183,
+    "title": "Celebration"
+   },
+   {
+    "bpm": 114.13,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 3,
+    "seconds": 356,
+    "title": "Boogie Kaiso"
+   },
+   {
+    "bpm": 133.52,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 4,
+    "seconds": 394,
+    "title": "'79 Is Mine"
+   },
+   {
+    "bpm": 117.56,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 5,
+    "seconds": 126,
+    "title": "Passing Time"
+   },
+   {
+    "bpm": 124.96,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 6,
+    "seconds": 272,
+    "title": "Yoga Styling"
+   },
+   {
+    "bpm": 114.66,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 7,
+    "seconds": 337,
+    "title": "Punk Party"
+   }
+  ]
+ },
+ "dg:39008837": {
+  "ref": "bc:album:3998522437",
+  "tracks": [
+   {
+    "bpm": 114.73,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 170,
+    "title": "Folk Song Tony & Howie"
+   },
+   {
+    "bpm": 102.76,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 1,
+    "seconds": 159,
+    "title": "Thing of the Past Phyliss Dillon"
+   },
+   {
+    "bpm": 99.25,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 2,
+    "seconds": 171,
+    "title": "Girl I've got a date Alton Ellis"
+   },
+   {
+    "bpm": 159.74,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 3,
+    "seconds": 145,
+    "title": "I fell in love The Conquerors"
+   },
+   {
+    "bpm": 91.15,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 4,
+    "seconds": 177,
+    "title": "Tommy Rocksteady Tommy Mcckook"
+   },
+   {
+    "bpm": 153.0,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 5,
+    "seconds": 121,
+    "title": "Maybe Someday The Paragons"
+   },
+   {
+    "bpm": 174.6,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 6,
+    "seconds": 186,
+    "title": "Angel In the Morning Joya Landis"
+   },
+   {
+    "bpm": 132.08,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 7,
+    "seconds": 192,
+    "title": "Revelation Mind Body Soul"
+   },
+   {
+    "bpm": 163.2,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 8,
+    "seconds": 179,
+    "title": "Last Train To Ecstasy The Melodians"
+   },
+   {
+    "bpm": 100.36,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 9,
+    "seconds": 164,
+    "title": "Dedicate My Song The Jamaicans"
+   },
+   {
+    "bpm": 164.23,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 10,
+    "seconds": 151,
+    "title": "These Eyes Stranger Cole"
+   },
+   {
+    "bpm": 90.8,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 11,
+    "seconds": 201,
+    "title": "Our Man Flint Tommy Mcckook"
+   },
+   {
+    "bpm": 117.6,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 12,
+    "seconds": 189,
+    "title": "Woman A Come Margareeta"
+   },
+   {
+    "bpm": 83.72,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 13,
+    "seconds": 174,
+    "title": "We Belong Together  Phyliss Dillon"
+   },
+   {
+    "bpm": 160.37,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 14,
+    "seconds": 139,
+    "title": "Black River Tommy Mcckook"
+   }
+  ]
+ },
+ "dg:39021716": {
+  "ref": "bc:track:194308863",
+  "tracks": [
+   {
+    "bpm": 101.4,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 220,
+    "title": "You Gotta Set Me Free"
    }
   ]
  },
@@ -4059,6 +4967,123 @@
    }
   ]
  },
+ "dg:39193569": {
+  "ref": "bc:album:111115529",
+  "tracks": [
+   {
+    "bpm": 88.22,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 264,
+    "title": "ChucuSteady"
+   },
+   {
+    "bpm": 160.02,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 312,
+    "title": "Bestiales 77"
+   },
+   {
+    "bpm": 86.46,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 2,
+    "seconds": 332,
+    "title": "Ariwacumbé"
+   },
+   {
+    "bpm": 94.44,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 3,
+    "seconds": 221,
+    "title": "La Bocachico"
+   },
+   {
+    "bpm": 117.51,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 4,
+    "seconds": 180,
+    "title": "Gaita del Profesor Loco"
+   },
+   {
+    "bpm": 89.17,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 5,
+    "seconds": 245,
+    "title": "CumbiEtiope"
+   },
+   {
+    "bpm": 144.43,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 6,
+    "seconds": 490,
+    "title": "Analógica"
+   },
+   {
+    "bpm": 88.24,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 7,
+    "seconds": 267,
+    "title": "ChucuSteady DUB"
+   },
+   {
+    "bpm": 160.15,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 8,
+    "seconds": 318,
+    "title": "Bestiales 77 DUB"
+   },
+   {
+    "bpm": 86.55,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 9,
+    "seconds": 270,
+    "title": "Ariwacumbé DUB"
+   },
+   {
+    "bpm": 94.43,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 10,
+    "seconds": 223,
+    "title": "La Bocachico DUB"
+   },
+   {
+    "bpm": 89.57,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 11,
+    "seconds": 247,
+    "title": "CumbiEtiope DUB"
+   },
+   {
+    "bpm": 78.38,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 12,
+    "seconds": 334,
+    "title": "Analógica DUB"
+   },
+   {
+    "bpm": 86.48,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 13,
+    "seconds": 334,
+    "title": "Ariwacumbé ShaunVox DUB (Bonus Track)"
+   }
+  ]
+ },
  "dg:39203277": {
   "ref": "bc:album:1576072976",
   "tracks": [
@@ -4809,6 +5834,152 @@
     "n": 11,
     "seconds": 26,
     "title": "Monkey Fight"
+   }
+  ]
+ },
+ "dg:39288605": {
+  "ref": "bc:album:1415895463",
+  "tracks": [
+   {
+    "bpm": 85.64,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 324,
+    "title": "When I Fall In Love"
+   },
+   {
+    "bpm": 133.33,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 514,
+    "title": "Repatriation"
+   },
+   {
+    "bpm": 138.19,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 2,
+    "seconds": 450,
+    "title": "Reggae Music"
+   },
+   {
+    "bpm": 138.8,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 3,
+    "seconds": 595,
+    "title": "Give Thanks & Praise"
+   },
+   {
+    "bpm": 124.0,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 4,
+    "seconds": 446,
+    "title": "Come Back To Me"
+   },
+   {
+    "bpm": 84.16,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 5,
+    "seconds": 404,
+    "title": "It Dread"
+   }
+  ]
+ },
+ "dg:39398221": {
+  "ref": "bc:album:1486004318",
+  "tracks": [
+   {
+    "bpm": 102.06,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 271,
+    "title": "The Sun and Moon"
+   },
+   {
+    "bpm": 100.05,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 1,
+    "seconds": 164,
+    "title": "Stonegoat"
+   },
+   {
+    "bpm": 116.8,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 2,
+    "seconds": 169,
+    "title": "Dreambuilding"
+   },
+   {
+    "bpm": 89.66,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 3,
+    "seconds": 191,
+    "title": "Dig My Grave"
+   },
+   {
+    "bpm": 127.22,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 4,
+    "seconds": 237,
+    "title": "It's Time For Fun"
+   },
+   {
+    "bpm": 160.63,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 5,
+    "seconds": 245,
+    "title": "Relax"
+   },
+   {
+    "bpm": 89.68,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 6,
+    "seconds": 187,
+    "title": "Union of Mind and Soul"
+   },
+   {
+    "bpm": 105.88,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 7,
+    "seconds": 223,
+    "title": "The Snake of Addis Ababa"
+   },
+   {
+    "bpm": 150.43,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 8,
+    "seconds": 284,
+    "title": "Goatfizz"
+   },
+   {
+    "bpm": 149.54,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 9,
+    "seconds": 222,
+    "title": "Let it Burn (Edit)"
+   },
+   {
+    "bpm": 108.22,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 10,
+    "seconds": 250,
+    "title": "Friday Pt.1"
    }
   ]
  },

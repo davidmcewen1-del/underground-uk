@@ -3643,8 +3643,9 @@
  },
  "bc:2493572942": {
   "album": null,
-  "checked": "2026-12-14",
-  "tracks": []
+  "checked": "2026-12-16",
+  "tracks": [],
+  "v": 2
  },
  "bc:249535883": {
   "album": "https://open.spotify.com/album/3Kjachc389rqgTN74CbetI",
@@ -4739,9 +4740,20 @@
   "tracks": []
  },
  "bc:2982174459": {
-  "album": null,
-  "checked": "2026-12-15",
-  "tracks": []
+  "album": "https://open.spotify.com/album/32zzAP1nnJ09pzm7AT5BPD",
+  "checked": "2026-12-16",
+  "tracks": [
+   "spotify:track:1uvMXsLw1tby8jKT9TnjSq",
+   "spotify:track:4xYat8aAiLzMOGsXWB5igA",
+   "spotify:track:6EZXYnS5OWtlG2BCg9x6W0",
+   "spotify:track:27ZlFVQr7odhCbRwyMtjBI",
+   "spotify:track:2WNVEcgZ3n1RWo4EKajyzF",
+   "spotify:track:4XcfQ2ErqwNuZ1hcqwQ14J",
+   "spotify:track:609tEqzSdVSdPPskVSlYdI",
+   "spotify:track:0vCQjTUs1aRBYDujDI0Klh",
+   "spotify:track:62kPMVTauTyn3HmCP5aQNH"
+  ],
+  "v": 2
  },
  "bc:2986024847": {
   "album": "https://open.spotify.com/album/43wxPS7878l9sP8ZbTzs9U",
