@@ -585,6 +585,20 @@
         return i >= 0 ? timeAt(i) : null;
       },
       level: () => (nodes.xf ? nodes.xf.gain.value * nodes.fader.gain.value : 0),
+      speed: () => media.playbackRate || 1,
+      // Loudness bar by bar (from the waveform), from the first downbeat: [{t, e}], for finding intros and outros.
+      bars() {
+        if (!hasGrid() || !peaks) return null;
+        const out = [], end = media.duration || 0;
+        for (let i = ((bar0 % 4) + 4) % 4; timeAt(i + 4) <= end + 0.01; i += 4) {
+          const t0 = timeAt(i), t1 = timeAt(i + 4);
+          const a = Math.max(0, Math.floor(t0 * peaks.rate)), b = Math.min(peaks.length, Math.ceil(t1 * peaks.rate));
+          let sum = 0;
+          for (let k = a; k < b; k++) sum += peaks[k];
+          out.push({ t: t0, e: b > a ? sum / (b - a) : 0 });
+        }
+        return out.length >= 8 ? out : null;
+      },
       wire() {
         nodes.trim = ctx.createGain();
         nodes.low = ctx.createBiquadFilter(); nodes.low.type = "lowshelf"; nodes.low.frequency.value = 250;
@@ -1103,6 +1117,7 @@
     let y0 = 0, x0 = 0, a0 = 0, tapAt = 0, moved = false;
     dial.addEventListener("pointerdown", (e) => {
       e.preventDefault();
+      root.dispatchEvent(new CustomEvent("dj-hands", { detail: input }));  // the auto mix lets go
       dial.setPointerCapture(e.pointerId);
       y0 = e.clientY; x0 = e.clientX; a0 = toAngle(Number(input.value)); moved = false;
       dial.classList.add("turning");
@@ -1370,18 +1385,30 @@
   });
 
   // --- Auto mix: plays the chosen set in its order, mixing each track into the next ---------
-  // Beatmatched when both tracks have a beat grid and their tempos are within 6%: the next track
-  // starts synced on its first bar, on a 4-bar line of the one playing, and comes in over 16 bars
-  // with the bass swapped halfway. Otherwise an 8-second crossfade near the end. Touch the
-  // crossfader, a fader, an EQ or a deck and it hands over to you (volume and headphones don't count).
+  // Mixes the way a DJ does:
+  //  - outro into intro: finds where the playing track strips back (its outro) and where the next one
+  //    gets going (the end of its intro), from their loudness bar by bar, and lines them up on 8-bar
+  //    phrases so the new track's first full section lands as the old one ends;
+  //  - on the channel faders: the new track comes up with its bass cut, both play, the bass swaps on
+  //    a phrase downbeat, then the old one goes down;
+  //  - the kind of mix to suit the tracks: a long blend (16-32 bars) when both have beat-only
+  //    intros/outros, 8 bars when only one does, a cut on the 1 when neither does, an echo-out when the
+  //    tempos are too far apart to beatmatch;
+  //  - keys that clash: a short blend with the new track's mids out until the swap;
+  //  - afterwards the new track eases back to its own tempo over 16 bars, so a set doesn't drift.
+  // Touch the crossfader, a fader, an EQ or a deck and it hands over to you (volume and headphones don't count).
   const autoBtn = document.getElementById("dj-auto"), autoNote = document.getElementById("dj-autonote");
   let auto = null;
   const sideOf = (d) => (decks.indexOf(d) === 0 ? -1 : 1);
   const chOf = (d) => mixer.querySelector(`[data-ch="${d.letter}"]`);
   function setXf(v) { xfInput.value = v; applyCrossfader(); }
-  function setLow(d, db) { chOf(d).querySelector('input[data-eq="LOW"]').value = db; if (d.applyMixer) d.applyMixer(); }
+  function setEq(d, k, v) { chOf(d).querySelector(`input[data-eq="${k}"]`).value = v; if (d.applyMixer) d.applyMixer(); }
+  function setLow(d, db) { setEq(d, "LOW", db); }
   function setFader(d, v) { chOf(d).querySelector(".fader").value = v; if (d.applyMixer) d.applyMixer(); }
+  function setEcho(d, v) { chOf(d).querySelector(".echo").value = v; if (d.applyMixer) d.applyMixer(); }
+  function clean(d) { ["LOW", "MID", "FILTER"].forEach((k) => setEq(d, k, 0)); setEcho(d, 0); }
   const nameOf = (id) => (crate[id] ? crate[id].title : "");
+  const clamp01 = (x) => Math.max(0, Math.min(1, x));
   function autoStop(message) {
     auto = null;
     autoBtn.setAttribute("aria-pressed", "false");
@@ -1393,16 +1420,19 @@
     if (ids.length < 2) { say("Auto mix needs at least two tracks in the chosen set."); return; }
     audio();
     let live = decks.find((d) => d.playing() && ids.includes(d.id));
-    const me = auto = { ids, live: null, i: 0, plan: null, loading: null };
+    const me = auto = { ids, live: null, i: 0, plan: null, loading: null, drift: null };
     autoBtn.setAttribute("aria-pressed", "true");
     autoBtn.textContent = "■ Stop auto mix";
-    decks.forEach((d) => { setLow(d, 0); setFader(d, 1); });
+    decks.forEach(clean);
+    setXf(0);  // the mix is done on the channel faders
     if (live) { // carry on from the track that's playing
-      decks.filter((d) => d !== live).forEach((d) => { d.unlock(); d.stop(); });
+      decks.filter((d) => d !== live).forEach((d) => { d.unlock(); d.stop(); setFader(d, 0); });
+      setFader(live, 1);
       me.i = ids.indexOf(live.id);
     } else {
       decks.forEach((d) => { d.unlock(); d.stop(); });
       live = decks[0];
+      setFader(live, 1); setFader(decks[1], 0);
       autoNote.textContent = "Auto mix: loading the first track…";
       if (live.id !== ids[0] || !live.duration()) await live.load(ids[0]);
       if (auto !== me) return;
@@ -1412,34 +1442,107 @@
       live.start();
     }
     me.live = live;
-    setXf(sideOf(live));
   }
+
+  // A track's shape from its loudness per bar: where its intro ends (the first 4 full bars, on an
+  // 8-bar phrase) and where its outro starts (after the last 4 full bars, on an 8-bar phrase).
+  function shape(bars) {
+    if (!bars) return null;
+    const sorted = bars.map((b) => b.e).sort((a, b) => a - b);
+    const body = sorted[Math.floor(sorted.length * 0.75)] || 0;
+    const full = bars.map((b) => b.e >= 0.8 * body);
+    const run = (i) => full[i] && full[i + 1] && full[i + 2] && full[i + 3];
+    let drop = 0;
+    while (drop < bars.length - 4 && !run(drop)) drop++;
+    let last = bars.length - 4;
+    while (last > 0 && !run(last)) last--;
+    const n = bars.length;
+    const intro = Math.min(32, Math.floor(drop / 8) * 8);
+    const outroStart = Math.min(n, Math.ceil((last + 4) / 8) * 8);
+    return { n, bars, intro, outroStart, outro: n - outroStart };
+  }
+  const floor8 = (x) => Math.floor(x / 8) * 8;
+
   // How the playing track (L) hands over to the next (N), in L's track seconds.
   function plan(L, N) {
     const lb = L.bpmNow(), nb = N.bpmNow() / (1 + N.tempoPct() / 100);
     let r = lb && nb ? lb / nb : 0;
     while (r && r > 1.5) r /= 2;
     while (r && r < 0.75) r *= 2;
-    const nIn = N.barLine(0, 1) || 0;
     const dur = L.duration(), now = L.pos();
-    if (L.hasGrid() && N.hasGrid() && r && Math.abs(r - 1) <= 0.06) {
-      const bl = L.beatLen();
-      let start = L.barLine(dur - 72 * bl, 4, true);          // 16 bars, ending 2 bars before the end
-      if (start === null || start < now + bl) start = L.barLine(now + 4 * bl, 1); // late: from the next bar
-      const end = Math.min(start + 64 * bl, dur - 0.5);
-      if (start !== null && end - start > 8 * bl) return { beat: true, start, end, nIn };
+    const Ls = shape(L.bars()), Ns = shape(N.bars());
+    const barL = 4 * (L.beatLen() || 0.5);
+    const nFirst = N.barLine(0, 1) || 0;
+    const clash = Boolean(L.key() && N.key() && L.key() !== N.key() && !keysMix(L.key(), N.key()));
+    const beatable = L.hasGrid() && N.hasGrid() && r && Math.abs(r - 1) <= 0.06;
+    if (beatable && Ls && Ns) {
+      const out = Ls.outro, inn = Ns.intro;
+      let B = out >= 16 && inn >= 16 ? Math.min(32, floor8(Math.min(out, inn))) : (out >= 8 || inn >= 8 ? 8 : 0);
+      if (clash && B > 8) B = 8;
+      // Where on L: the start of its outro if it's long enough, else so the mix ends with L's last bar.
+      let sBar = B && out >= B ? Ls.outroStart : (B ? Math.max(0, floor8(Ls.n - B)) : Math.min(Ls.outroStart, Ls.n - 1));
+      if (!B && sBar >= Ls.n - 1) sBar = Math.max(0, floor8(Ls.n - 1));  // cut: on the last phrase line
+      const nowBar = Ls.bars.findIndex((b) => b.t > now + 0.5);
+      if (nowBar < 0) return null;
+      if (sBar < nowBar) { // too late for the plan: from the next 4-bar line, as long as there's room
+        sBar = Math.ceil(nowBar / 4) * 4;
+        B = Math.max(0, Math.min(B, Math.floor((Ls.n - sBar) / 4) * 4));
+      }
+      if (sBar >= Ls.n) return null;
+      const nBar = B ? Math.max(0, inn - B) : inn;  // N's first full section lands at the end of the mix (a cut drops straight into it)
+      const nIn = (Ns.bars[Math.min(nBar, Ns.n - 1)] || { t: nFirst }).t;
+      const start = Ls.bars[sBar].t;
+      if (!B) return { kind: "cut", start, barLen: barL, nIn, clash };
+      const ramp = Math.max(2, B / 4);  // bars to bring N up, and to take L down
+      return { kind: "blend", start, bars: B, ramp, swap: B / 2, barLen: barL, nIn, clash };
     }
-    let start = Math.max(now + 1, dur - 10 * L.rate());       // an 8-second crossfade, 2 s before the end
-    const onBar = L.barLine(start, 1, true);
-    if (onBar !== null && onBar > now + 0.5 && start - onBar < 4) start = onBar;
-    return { beat: false, start, end: Math.min(dur - 0.2, start + 8 * L.rate()), nIn };
+    if (L.hasGrid() && Ls) {
+      // Too far apart to beatmatch: echo out of L on a phrase line, and drop N on the 1.
+      let dBar = Ls.outroStart < Ls.n - 1 ? Ls.outroStart : floor8(Ls.n - 1);
+      const nowBar = Ls.bars.findIndex((b) => b.t > now + barL + 0.5);
+      if (nowBar >= 0 && dBar < nowBar) dBar = nowBar;
+      if (dBar >= 1 && dBar < Ls.n) {
+        const drop = Ls.bars[dBar].t;
+        const nIn = Ns ? (Ns.bars[Math.min(Ns.intro, Ns.n - 1)] || { t: nFirst }).t : nFirst;
+        return { kind: "echo", start: drop - barL, drop, end: drop + 2 * barL, barLen: barL, nIn, clash };
+      }
+    }
+    // No beat grid: an 8-second fade on the faders, 2 s before the end.
+    const start = Math.max(now + 1, dur - 10 * L.rate());
+    return { kind: "fade", start, end: Math.min(dur - 0.2, start + 8 * L.rate()), nIn: nFirst, clash };
   }
+  const planWords = (p) => ({
+    blend: p.bars + "-bar blend" + (p.clash ? " (keys clash: mids out till the bass swap)" : ""),
+    cut: "cut on the 1",
+    echo: "echo out, then drop it in (tempos too far apart to beatmatch)",
+    fade: "8-second fade (no beat grid)",
+  })[p.kind];
+
+  function handOver(L, N, p) {
+    L.stop(); L.unlock(); clean(L); setFader(L, 0);
+    setFader(N, 1); clean(N);
+    // Ease N back to its own tempo over 16 bars, from wherever SYNC had it.
+    const pct = (N.speed() - 1) * 100;
+    N.unlock();
+    if ((p.kind === "blend" || p.kind === "cut") && Math.abs(pct) > 0.05) {
+      N.setTempo(Math.round(pct * 100) / 100);
+      auto.drift = { d: N, from: pct, t0: N.pos(), len: 16 * 4 * (N.beatLen() || 0.5) };
+    }
+    auto.live = N; auto.i += 1; auto.plan = null;
+    renderLib();
+  }
+
   function autoTick() {
     if (!auto || !auto.live) return;
     const L = auto.live, N = decks.find((d) => d !== L);
+    if (auto.drift) { // easing back to the track's own tempo
+      const dr = auto.drift, k = clamp01((dr.d.pos() - dr.t0) / dr.len);
+      dr.d.setTempo(Math.round(dr.from * (1 - k) * 100) / 100);
+      if (k >= 1 || dr.d !== L) auto.drift = null;
+    }
     const nextId = auto.ids[auto.i + 1];
     if (nextId && N.id !== nextId && !auto.loading) { // get the next track ready on the other deck
-      N.unlock(); N.stop(); setLow(N, 0);
+      N.unlock(); N.stop(); clean(N); setFader(N, 0);
       const me = auto;
       auto.plan = null;
       auto.loading = N.load(nextId).then(() => {
@@ -1459,30 +1562,47 @@
       return;
     }
     if (!p) { autoNote.textContent = "Auto mix: getting “" + nameOf(nextId) + "” ready" + count; return; }
+    const begin = p.kind === "echo" ? p.drop : p.start;  // when N starts playing
     if (!p.started) {
       const wait = Math.max(0, (p.start - t) / L.rate());
-      autoNote.textContent = "Auto mix" + count + ": next “" + nameOf(nextId) + "”, " +
-        (p.beat ? "beatmatched mix" : "crossfade (tempos too far apart to beatmatch)") + " in " + clock(wait);
-      if (t >= p.start - 0.02 || !L.playing()) {
+      autoNote.textContent = "Auto mix" + count + ": next “" + nameOf(nextId) + "”, " + planWords(p) + " in " + clock(wait);
+      if (p.kind === "echo" && t >= p.start - 0.02 && t < p.drop) { // the bar before the drop: echo and filter build on L
+        const k = clamp01((t - p.start) / (p.drop - p.start));
+        setEcho(L, 0.7 * k); setEq(L, "FILTER", 0.5 * k);
+      }
+      if (t >= begin - 0.02 || !L.playing()) {
         p.started = true;
-        setLow(N, p.beat ? -26 : 0);
+        auto.drift = null;
         N.setTempo(0);
         N.seek(p.nIn);
-        if (p.beat) N.lock();
+        if (p.kind === "blend" || p.kind === "cut") N.lock();
+        if (p.kind === "blend") { setLow(N, -26); if (p.clash) setEq(N, "MID", -26); setFader(N, 0); }
+        else setFader(N, p.kind === "fade" ? 0 : 1);
         N.start();
       }
       return;
     }
-    const k = Math.min(1, Math.max(0, (t - p.start) / (p.end - p.start)));
-    setXf(sideOf(L) + (sideOf(N) - sideOf(L)) * k);
-    if (p.beat && k >= 0.5 && !p.swapped) { p.swapped = true; setLow(N, 0); setLow(L, -26); } // bass swap
-    autoNote.textContent = "Auto mix" + count + ": mixing into “" + nameOf(nextId) + "”";
-    if (k >= 1 || !L.playing()) { // done: the new track is the one playing
-      L.stop(); L.unlock(); setLow(L, 0);
-      N.unlock();
-      setXf(sideOf(N));
-      auto.live = N; auto.i += 1; auto.plan = null;
-      renderLib();
+    autoNote.textContent = "Auto mix" + count + ": " + planWords(p) + " into “" + nameOf(nextId) + "”";
+    if (p.kind === "blend") {
+      const b = (t - p.start) / p.barLen;  // bars into the mix
+      setFader(N, clamp01(b / p.ramp));
+      const f = clamp01((b - p.swap) / 0.25);  // the swap, over one beat on the phrase downbeat
+      setLow(N, -26 * (1 - f)); setLow(L, -26 * f);
+      if (p.clash) { setEq(N, "MID", -26 * (1 - f)); setEq(L, "MID", -26 * f); }
+      setFader(L, 1 - clamp01((b - (p.bars - p.ramp)) / p.ramp));
+      if (b >= p.bars || !L.playing()) handOver(L, N, p);
+    } else if (p.kind === "cut") {
+      const b = (t - p.start) / p.barLen;
+      setFader(L, 1 - clamp01(b / 0.25));  // the old track out over one beat
+      if (b >= 0.25 || !L.playing()) handOver(L, N, p);
+    } else if (p.kind === "echo") {
+      const k = clamp01((t - p.drop) / (p.end - p.drop));
+      setFader(L, 1 - k);  // the echo rings on as it goes
+      if (k >= 1 || !L.playing()) handOver(L, N, p);
+    } else {
+      const k = clamp01((t - p.start) / (p.end - p.start));
+      setFader(N, Math.sin(k * Math.PI / 2)); setFader(L, Math.cos(k * Math.PI / 2));
+      if (k >= 1 || !L.playing()) handOver(L, N, p);
     }
   }
   setInterval(autoTick, 100);
@@ -1495,6 +1615,7 @@
     autoStop("Auto mix off: you took over.");
   };
   ["input", "click"].forEach((t) => root.querySelector(".dj-row").addEventListener(t, takeOver, true));
+  root.addEventListener("dj-hands", (e) => { if (auto && !e.detail.closest("#dj-master, .phones, .master")) autoStop("Auto mix off: you took over."); });
 
   // --- Record the mix -------------------------------------------------------------------
   const recBtn = document.getElementById("dj-rec"), recOut = document.getElementById("dj-recout");
