@@ -1074,6 +1074,7 @@ def rebuild(cfg):
     # Fetch the latest votes and saved labels, so the Liked page and suggestions are up to date.
     all_votes = votes.sync(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
     saved_labels = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
+    votes.backup(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
     # Look up any new likes on Spotify (a few each time, within the daily search allowance).
     run = Run(cfg)
     run.state = load_json("state.json", {})
