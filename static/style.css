@@ -598,3 +598,9 @@ body.dj-full .dj-out { position: fixed; top: 8px; left: 8px; right: 8px; z-index
 .set-menu-row[hidden] { display: none; }
 .set-menu-find { width: 100%; min-height: 40px; margin: 4px 0; padding: 0 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; box-sizing: border-box; }
 .set-menu-more { width: 100%; margin-top: 6px; justify-content: center; }
+
+/* Decks: first tap on a load button over a playing deck asks for a second */
+.dj-load.arm { background: var(--down); color: var(--bg); border-color: var(--down); min-width: 96px; }
+.dj-next-tile.arm { outline: 3px solid var(--down); position: relative; }
+.dj-next-tile.arm::after { content: attr(data-arm); position: absolute; left: 4px; right: 4px; bottom: 4px; padding: 4px; border-radius: 6px;
+  background: var(--down); color: var(--bg); font-size: 0.75rem; font-weight: 800; text-align: center; }
