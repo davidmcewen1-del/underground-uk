@@ -508,3 +508,6 @@ body.covers .mix-note { display: none; }
 .sp-mark { position: absolute; right: 6px; bottom: 6px; padding: 1px 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 700;
   background: rgba(0, 0, 0, 0.7); color: var(--sp); }
 body.list .sp-mark { display: none; }
+/* Radio page */
+.radio-h { font-size: 1rem; margin: 18px 0 8px; color: var(--muted); }
+.radio-bar { flex-wrap: wrap; }

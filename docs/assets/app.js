@@ -77,7 +77,7 @@
       const copy = card.cloneNode(true);
       copy.classList.remove("playing");
       copy.removeAttribute("hidden");
-      ["elsewhere", "track", "retried", "noStream", "single"].forEach((k) => delete copy.dataset[k]);
+      ["elsewhere", "track", "retried", "noStream", "single", "radio"].forEach((k) => delete copy.dataset[k]);
       copy.querySelectorAll("a[href]").forEach((a) => a.setAttribute("href", a.href)); // links work from any page
       const list = playedList().filter((p) => p.key !== card.dataset.key);
       list.unshift({ key: card.dataset.key, at: Date.now(), html: copy.outerHTML });
@@ -266,6 +266,19 @@
     });
   }
   applyFilters();
+  // The counts in the page intro leave out the records only on Spotify when Settings hide them.
+  if (bcOnly) {
+    const shown = cards.filter((c) => !spotifyOnly(c));
+    document.querySelectorAll(".n-live").forEach((n) => { n.textContent = shown.length; });
+    const line = document.querySelector(".count-line");
+    if (line) {
+      const n = {};
+      shown.forEach((c) => { n[c.dataset.kind] = (n[c.dataset.kind] || 0) + 1; });
+      const parts = [["new", "new releases"], ["radio", "played on the radio"], ["shop", "new in the shops"], ["crate", "reissues & label digs"]]
+        .filter(([k]) => n[k]).map(([k, w]) => n[k] + " " + w);
+      line.textContent = shown.length + " records" + (parts.length > 1 && !line.dataset.plain ? ": " + parts.join(" · ") : "") + (line.dataset.after || "");
+    }
+  }
 
   // Cards, a compact list (one line per release) or just covers, remembered on this device.
   const viewButtons = Array.from(document.querySelectorAll(".view button"));
@@ -427,7 +440,9 @@
   // page (otherwise the player keeps a copy of its card, and plays on through this page).
   function restorePlaying(s) {
     currentRef = s.ref; tracks = s.tracks; trackNo = s.trackNo;
-    let card = playable.find((c) => c.dataset.key === s.key && c.querySelector("button.play").dataset.player === s.ref);
+    // The radio's own card always (it knows what comes next); otherwise this page's copy of the record if it has one.
+    let card = /data-radio="1"/.test(s.card || "") ? null
+      : playable.find((c) => c.dataset.key === s.key && c.querySelector("button.play").dataset.player === s.ref);
     if (!card) {
       const holder = document.createElement("div");
       holder.innerHTML = s.card;
@@ -450,6 +465,7 @@
   }
 
   function nextTrack() {
+    if (current && current.dataset.radio) { step(1, true); return; }
     if (trackNo + 1 < tracks.length) loadTrack(trackNo + 1);
     else step(1, true);
   }
@@ -463,7 +479,8 @@
   function play(card) {
     if (!bar || !card) return;
     const ref = card.querySelector("button.play").dataset.player;
-    const startAt = Number(card.dataset.track || 0); // set crate entries start at their own track
+    const startAt = card.dataset.track === "random" ? -1 : Number(card.dataset.track || 0); // set crate entries start at their own track
+    if (!card.dataset.radio) radioOff(); // playing anything else ends the radio
     currentRef = ref;
     const load = ++loading;
     if (current) current.classList.remove("playing");
@@ -500,7 +517,7 @@
         if (load !== loading) return;
         if (!data.tracks || !data.tracks.length) { notStreamable(card); return; }
         tracks = data.tracks;
-        loadTrack(Math.max(0, Math.min(startAt, tracks.length - 1)));
+        loadTrack(startAt < 0 ? Math.floor(Math.random() * tracks.length) : Math.max(0, Math.min(startAt, tracks.length - 1)));
       })
       .catch((e) => { if (load === loading) showFrame(ref, "couldn't get the tracks (" + e.message + ")"); });
   }
@@ -521,7 +538,7 @@
 
   // Voting on the release that's playing moves on to the next one (not when clearing a vote).
   // A release playing on from another page isn't in this page's list: the vote just saves.
-  votedOn = (card, v) => { if (v && card === current && !card.dataset.elsewhere && localStorage.getItem("advance-vote") !== "off") step(1, true); };
+  votedOn = (card, v) => { if (v && card === current && (!card.dataset.elsewhere || card.dataset.radio) && localStorage.getItem("advance-vote") !== "off") step(1, true); };
 
   // Moves to the next (or previous) release that's showing. When the player moves on by
   // itself (a release ended, or you voted), Spotify releases are passed over: they'd stop and
@@ -531,6 +548,11 @@
 
   function step(direction, auto) {
     if (!current) return;
+    if (current.dataset.radio && radioState()) { // the radio picks what comes next
+      if (direction > 0) radioAdvance();
+      else { audio.currentTime = 0; audio.play().catch(() => {}); }
+      return;
+    }
     const list = scope ? playable.filter((c) => scope.contains(c)) : playable;
     let i = list.indexOf(current);
     for (let n = 0; n < list.length; n++) {
@@ -564,6 +586,171 @@
     for (let i = playable.length - 1; i >= 0; i--) if (!playable[i].isConnected) playable.splice(i, 1);
     list.forEach((c) => { playable.push(c); hookPlay(c); });
   };
+
+  // --- Radio: liked records, one track at a time, each next one close in tempo and key -------
+  // Its state lives with the player (in the frame around the pages), so it carries on across pages.
+  const radioHome = shell || window;
+  function radioState() { try { const s = JSON.parse(radioHome.__radio || "null"); return s && s.on ? s : null; } catch (e) { return null; } }
+  function radioSave(s) { radioHome.__radio = s ? JSON.stringify(s) : ""; if (radioPaint) radioPaint(); }
+  function radioOff() { const s = radioState(); if (s) { s.on = false; radioSave(s); } }
+  let radioPaint = null; // set on the Radio page
+  let radioData = null;
+  const siteRoot = (() => { const l = document.querySelector('link[rel="stylesheet"]'); return l ? l.href.replace(/assets\/[^/]*$/, "") : ""; })();
+  function loadRadioData() {
+    if (!radioData) radioData = fetch(siteRoot + "radio-data.json?v=" + Math.floor(Date.now() / 3.6e6))
+      .then((r) => (r.ok ? r.json() : { releases: [] })).then((d) => {
+        // One entry per track worth playing (at least a minute long); a release not read yet is one entry (a random track).
+        const items = [];
+        d.releases.forEach((r) => {
+          const base = { k: r.k, rt: r.t, a: r.a, l: r.l, art: r.art, p: r.p, tags: r.tags || [] };
+          const tr = (r.tr || []).filter((t) => !t[2] || t[2] >= 60);
+          if (!tr.length) items.push(Object.assign({ n: -1, title: "", bpm: null, cam: null }, base));
+          tr.forEach((t) => items.push(Object.assign({ n: t[0], title: t[1], bpm: t[3], cam: t[4] }, base)));
+        });
+        radioData.items = items;
+        radioData.releases = d.releases;
+        return items;
+      }).catch(() => []);
+    return radioData;
+  }
+  const camelotGap = (a, b) => {
+    if (!a || !b) return 2;
+    const na = parseInt(a, 10), nb = parseInt(b, 10), la = a.slice(-1), lb = b.slice(-1);
+    const steps = Math.min((na - nb + 12) % 12, (nb - na + 12) % 12);
+    if (la === lb) return steps === 0 ? 0 : steps === 1 ? 1 : 2 + steps;
+    return steps === 0 ? 1 : 3 + steps;
+  };
+  function radioPick(s, prev) {
+    const items = radioData && radioData.items || [];
+    const chain = s.past.concat(s.now ? [s.now] : [], s.q); // everything played, playing and queued, in order
+    const recentRel = new Set(chain.slice(-40).map((x) => x.k).concat(prev ? [prev.k] : [], s.bad));
+    const lastArtists = new Set(chain.slice(-4).map((x) => x.a.toLowerCase()));
+    const lastLabels = new Set(chain.slice(-2).map((x) => (x.l || "").toLowerCase()).filter(Boolean));
+    const ok = (x) => votes[x.k] !== -1 && (!s.style || x.tags.includes(s.style));
+    let pool = items.filter((x) => ok(x) && !recentRel.has(x.k) && !lastArtists.has(x.a.toLowerCase()) && !lastLabels.has((x.l || "").toLowerCase()));
+    if (!pool.length) pool = items.filter((x) => ok(x) && !s.bad.includes(x.k) && (!prev || x.k !== prev.k));
+    if (!pool.length) return null;
+    const scored = pool.map((x) => {
+      let pen = Math.random() * 6;
+      if (prev && prev.bpm && x.bpm) {
+        pen += Math.min(...[1, 0.5, 2].map((f) => (Math.abs(x.bpm * f - prev.bpm) / prev.bpm) * 100 + (f === 1 ? 0 : 3)));
+        pen += camelotGap(prev.cam, x.cam) * 3;
+      } else pen += 8;
+      if (prev) pen -= 2 * Math.min(2, x.tags.filter((t) => prev.tags.includes(t)).length);
+      return [pen, x];
+    }).sort((a, b) => a[0] - b[0]);
+    return scored[Math.floor(Math.random() * Math.min(4, scored.length))][1];
+  }
+  function radioCard(item, onPlay) {
+    const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+    const c = mk("article", "card radio-item");
+    Object.assign(c.dataset, { key: item.k, track: item.n >= 0 ? String(item.n) : "random", single: "1", radio: "1", release: item.rt });
+    const art = mk("div", "art");
+    if (item.art) { const img = mk("img"); img.src = item.art; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer"; art.appendChild(img); }
+    c.appendChild(art);
+    const body = mk("div", "body");
+    const h = mk("h3"); const a = mk("a", "more", item.title || item.rt);
+    a.href = siteRoot + "release.html?k=" + encodeURIComponent(item.k); h.appendChild(a); body.appendChild(h);
+    body.appendChild(mk("p", "artist", item.a));
+    body.appendChild(mk("p", "meta", (item.title ? "from " + item.rt + " · " : "") + (item.l || "Self-released") +
+      (item.bpm ? " · " + Math.round(item.bpm) + " BPM · " + item.cam : "")));
+    const links = mk("div", "links");
+    const pb = mk("button", "btn play", "▶ Play"); pb.type = "button"; pb.dataset.player = item.p;
+    if (onPlay) pb.addEventListener("click", onPlay);
+    links.appendChild(pb);
+    body.appendChild(links);
+    const vb = mk("div", "vote"); vb.setAttribute("role", "group");
+    [[1, "👍", "Thumbs up"], [-1, "👎", "Thumbs down"]].forEach(([v, face, label]) => {
+      const b = mk("button", "", face); b.type = "button"; b.dataset.vote = String(v); b.setAttribute("aria-label", label);
+      b.addEventListener("click", () => vote(c, v).then((r) => votedOn(c, r)));
+      vb.appendChild(b);
+    });
+    body.appendChild(vb);
+    c.appendChild(body);
+    paint(c);
+    return c;
+  }
+  // Play the next pick (or `item`): what was playing goes to the history, the queue is topped up to 3.
+  function radioAdvance(item) {
+    const s = radioState();
+    if (!s) return;
+    if (!radioData || !radioData.items) { loadRadioData().then(() => radioAdvance(item)); return; }
+    if (current && current.dataset.radio && current.dataset.noStream) s.bad.push(current.dataset.key);
+    if (s.now) s.past.push(s.now);
+    s.past = s.past.slice(-200);
+    if (item) s.q = s.q.filter((x) => !(x.k === item.k && x.n === item.n));
+    const next = item || s.q.shift() || radioPick(s, s.now);
+    if (!next) { radioOff(); say("The radio has nothing left to play" + (s.style ? " in “" + s.style + "”" : "") + "."); return; }
+    s.now = next;
+    radioFill(s);
+    radioSave(s);
+    const card = radioCard(next, () => play(card));
+    const spot = document.getElementById("radio-now");
+    if (spot) { spot.innerHTML = ""; spot.appendChild(card); cards.push(card); } else card.dataset.elsewhere = "1";
+    play(card);
+  }
+  function radioFill(s) {
+    while (s.q.length < 3) { const more = radioPick(s, s.q[s.q.length - 1] || s.now); if (!more) break; s.q.push(more); }
+  }
+  // Start the radio: from a record (its own tracks first) or from anything in the chosen style.
+  function radioStart(style, seed) {
+    radioSave({ on: true, style: style || "", past: [], q: [], now: null, bad: [] });
+    audio.src = silence; audio.play().catch(() => {}); // unlock the iPad's audio during the tap, before the data arrives
+    const go = () => {
+      let first = null;
+      if (seed) {
+        const own = radioData.items.filter((x) => x.k === seed.k);
+        first = own.length ? own[Math.floor(Math.random() * own.length)] : seed;
+      }
+      radioAdvance(first || undefined);
+    };
+    if (radioData && radioData.items) go(); else loadRadioData().then(go);
+  }
+
+  // The Radio page: start/stop, style, what's playing, up next and what's been played.
+  const radioNow = document.getElementById("radio-now");
+  if (radioNow) {
+    const styleSel = document.getElementById("radio-style");
+    const startBtn = document.getElementById("radio-start"), stopBtn = document.getElementById("radio-stop");
+    const section = (id, list, play) => {
+      const box = document.getElementById(id);
+      box.innerHTML = "";
+      list.forEach((item) => box.appendChild(radioCard(item, play ? () => play(item) : null)));
+      document.getElementById(id + "-h").hidden = !list.length;
+    };
+    radioPaint = () => {
+      const s = radioState();
+      stopBtn.hidden = !s;
+      startBtn.textContent = s ? "↻ Start again" : "▶ Start radio";
+      if (!s) { ["radio-now", "radio-next"].forEach((id) => section(id, [])); return; }
+      if (s.style) styleSel.value = s.style;
+      const playing = current && current.dataset.radio && current.dataset.key === (s.now || {}).k;
+      if (!playing || !radioNow.contains(current)) {
+        section("radio-now", s.now ? [s.now] : [], (item) => radioAdvance(item));
+        const c = radioNow.querySelector(".card");
+        if (c && playing) { current = c; c.classList.add("playing"); }
+      }
+      document.getElementById("radio-now-h").hidden = !s.now;
+      section("radio-next", s.q, (item) => radioAdvance(item));
+      section("radio-past", s.past.slice(-12).reverse(), (item) => radioAdvance(item));
+    };
+    startBtn.addEventListener("click", () => radioStart(styleSel.value));
+    stopBtn.addEventListener("click", () => { document.getElementById("pl-close").click(); radioSave(null); });
+    styleSel.addEventListener("change", () => { const s = radioState(); if (s) { s.style = styleSel.value; s.q = []; radioFill(s); radioSave(s); } });
+    loadRadioData().then(() => {
+      const counts = {};
+      radioData.items.forEach((x) => x.tags.forEach((t) => { counts[t] = (counts[t] || 0) + 1; }));
+      Object.entries(counts).filter(([, n]) => n >= 6).sort((a, b) => b[1] - a[1]).slice(0, 30)
+        .forEach(([t, n]) => styleSel.appendChild(new Option(t + " (" + n + ")", t)));
+      const s = radioState();
+      if (s && s.style) styleSel.value = s.style;
+      const total = radioData.items.length, known = radioData.items.filter((x) => x.bpm).length;
+      document.getElementById("radio-progress").textContent = radioData.releases.length + " liked records, " + total + " tracks. " +
+        (known < total ? "Tempo and key known for " + known + " so far: the rest are being worked out by the hourly update, " +
+          "and until then they're picked at random." : "Tempo and key known for all of them.");
+      radioPaint();
+    });
+  }
 
   // --- Search: every record from every week, found as you type --------------
   const searchBox = document.getElementById("search-q");
@@ -715,6 +902,7 @@
     document.getElementById("pl-up").addEventListener("click", () => voteNow(1));
     document.getElementById("pl-down").addEventListener("click", () => voteNow(-1));
     document.getElementById("pl-close").addEventListener("click", () => {
+      radioOff();
       loading++;
       audio.pause();
       if (shell) shell.state = null;
@@ -789,6 +977,8 @@
     }
     // Something playing from another page: pick it up here.
     if (shell && shell.state && audio.src && !audio.ended && (shell.state.tracks || []).length) restorePlaying(shell.state);
+    // The radio's track ended while this page was loading: carry on with the next one.
+    else if (shell && audio.ended && radioState()) radioAdvance();
   }
 
   // --- Set crate page ----------------------------------------------------
@@ -1118,6 +1308,14 @@
         p.type = "button";
         p.dataset.player = r.player;
         links.appendChild(p);
+      }
+      if (r.player && r.player.startsWith("bc:") && worker) {
+        const rb = el("button", "btn", "📻 Radio from this");
+        rb.type = "button";
+        rb.title = "Play this record, then your likes that sit close to it in tempo and key";
+        rb.addEventListener("click", () => radioStart("", { k: key, n: -1, title: "", rt: r.title, a: r.artist, l: r.label || "",
+          art: r.art || "", p: r.player, tags: r.tags || [], bpm: null, cam: null }));
+        links.appendChild(rb);
       }
       if (r.bandcamp) links.appendChild(link(r.bandcamp, "btn bc", "Bandcamp"));
       if (r.discogs) links.appendChild(link(r.discogs, "btn dg", "Discogs"));
