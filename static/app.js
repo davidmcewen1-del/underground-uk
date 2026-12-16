@@ -257,9 +257,10 @@
     document.querySelectorAll(".genre, .cat").forEach((section) => { // a group (.cat) holds genres
       const n = section.querySelectorAll(".card:not([hidden])").length;
       section.hidden = n === 0;
-      section.querySelector(".count").textContent = n; // its own count: the first in it
-      const chip = document.querySelector('.chip[data-target="' + section.id + '"]');
-      if (chip) { chip.hidden = n === 0; chip.querySelector(".n").textContent = n; }
+      const count = section.querySelector(".count"); // its own count: the first in it (label pages have none)
+      if (count) count.textContent = n;
+      const chip = section.id && document.querySelector('.chip[data-target="' + section.id + '"]');
+      if (chip) { chip.hidden = n === 0; const cn = chip.querySelector(".n"); if (cn) cn.textContent = n; }
     });
     if (empty) empty.hidden = visible > 0;
   }
