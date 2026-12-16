@@ -8763,6 +8763,7 @@
   "url": "https://bricolageglasgow.bandcamp.com"
  },
  "bc:brownswoodrecordings": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a3143972625_2.jpg",
@@ -11199,7 +11200,12 @@
      "text": "Twitter",
      "url": "http://www.twitter.com/brownswood"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "Brownswood Recordings is a London-based independent record label founded by Gilles Peterson in 2006. The label has released an eclectic range of music, reflecting Peterson's diverse musical taste.",
+    "title": "Brownswood Recordings",
+    "url": "https://en.wikipedia.org/wiki/Brownswood_Recordings"
+   }
   },
   "source": "bandcamp",
   "url": "https://brownswoodrecordings.bandcamp.com"
@@ -12659,6 +12665,7 @@
   "url": "https://club-fantasy.bandcamp.com"
  },
  "bc:clubblanco1": {
+  "about_checked": "2026-12-16",
   "city": "Bristol, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -12674,7 +12681,8 @@
    "bio": "Record label + party by @chezdemilo\n\nDistributed by One Eye Witness",
    "image": "https://f4.bcbits.com/img/0034435436_10.jpg",
    "location": "Bristol, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://clubblanco1.bandcamp.com"
@@ -12714,6 +12722,7 @@
   "url": "https://coclear.bandcamp.com"
  },
  "bc:collapsingdrums": {
+  "about_checked": "2026-12-16",
   "city": "Bristol, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -12745,7 +12754,8 @@
      "text": "Instagram",
      "url": "https://www.instagram.com/collapsingdrums"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://collapsingdrums.bandcamp.com"
@@ -17692,6 +17702,7 @@
   "url": "https://fromthevault.bandcamp.com"
  },
  "bc:futurebounce": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a2289605084_2.jpg",
@@ -18180,7 +18191,8 @@
      "text": "SoundCloud",
      "url": "https://soundcloud.com/futurebounce"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://futurebounce.bandcamp.com"
@@ -19011,6 +19023,7 @@
   "url": "https://hardcoreenergy.bandcamp.com"
  },
  "bc:hardlinesounds": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -19119,7 +19132,8 @@
      "text": "SoundCloud",
      "url": "https://soundcloud.com/hardlinesounds"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://hardlinesounds.bandcamp.com"
@@ -21722,6 +21736,7 @@
   "url": "https://jazzmanrecords.bandcamp.com"
  },
  "bc:jazzrefreshed": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a2925698023_2.jpg",
@@ -22206,7 +22221,12 @@
      "text": "jazzrefreshed.com",
      "url": "http://www.jazzrefreshed.com"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "Jazz Refreshed is a contemporary jazz record label in London whose roster includes Shabaka Hutchings, SEED Ensemble, Nubya Garcia, and Rosie Turton.",
+    "title": "Jazz Refreshed",
+    "url": "https://en.wikipedia.org/wiki/Jazz_Refreshed"
+   }
   },
   "source": "bandcamp",
   "url": "https://jazzrefreshed.bandcamp.com"
@@ -22341,6 +22361,7 @@
   "url": "https://kiamusic666.bandcamp.com"
  },
  "bc:klrrecords": {
+  "about_checked": "2026-12-16",
   "city": "Birmingham, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -22518,7 +22539,8 @@
    "bio": "We have decided to set this label up to showcase our work, we will be pushing as hard as we can to try to give you the best we can, hope you all enjoy!\njjcusack48@gmail.com",
    "image": "https://f4.bcbits.com/img/0046167534_10.jpg",
    "location": "Birmingham, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://klrrecords.bandcamp.com"
@@ -27621,6 +27643,7 @@
   "url": "https://neptunediscs.bandcamp.com"
  },
  "bc:networkrecords": {
+  "about_checked": "2026-12-16",
   "city": "Birmingham, UK",
   "first_seen": "2026-10-30",
   "known": [
@@ -27659,7 +27682,8 @@
    "bio": "",
    "image": "https://f4.bcbits.com/img/0018407910_10.jpg",
    "location": "Birmingham, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://networkrecords.bandcamp.com"
@@ -29305,6 +29329,7 @@
   "url": "https://onemoreriddim.bandcamp.com"
  },
  "bc:onthecornerrecords": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a2843291285_2.jpg",
@@ -29893,7 +29918,12 @@
      "text": "Facebook",
      "url": "https://www.facebook.com/onthecornerrecs"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "On the Corner is a studio album by the American jazz trumpeter, bandleader, and composer Miles Davis. It was recorded in June and July 1972 and released on October 11 of that year by Columbia Records. The album continued Davis' exploration of jazz fusion, and explicitly drew on the funk of Sly Stone and James Brown, the experimental music of Karlheinz Stockhausen, the free jazz of Ornette Coleman, and the work of collaborator Paul Buckmaster.",
+    "title": "On the Corner",
+    "url": "https://en.wikipedia.org/wiki/On_the_Corner"
+   }
   },
   "source": "bandcamp",
   "url": "https://onthecornerrecords.bandcamp.com"
@@ -38030,6 +38060,7 @@
   "url": "https://totality666.bandcamp.com"
  },
  "bc:touching-bass": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a2101982035_2.jpg",
@@ -38218,7 +38249,8 @@
      "text": "Twitter",
      "url": "https://twitter.com/touching_bass"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://touching-bass.bandcamp.com"
@@ -39000,6 +39032,7 @@
   "url": "https://unlawfulbeats.bandcamp.com"
  },
  "bc:utilitypole": {
+  "about_checked": "2026-12-16",
   "city": "Manchester, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -39017,7 +39050,8 @@
      "text": "Instagram",
      "url": "http://instagram.com/utilitypolenet"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://utilitypole.bandcamp.com"
@@ -39502,6 +39536,7 @@
   "url": "https://wav2cold.bandcamp.com"
  },
  "bc:wearerhythmsection": {
+  "about_checked": "2026-12-16",
   "catalogue": [
    {
     "art": "https://f4.bcbits.com/img/a3392550915_2.jpg",
@@ -40842,7 +40877,8 @@
      "text": "SoundCloud",
      "url": "http://soundcloud.com/bradleyzero"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://wearerhythmsection.bandcamp.com"
@@ -41141,6 +41177,7 @@
   "url": "https://withbellsrecords.bandcamp.com"
  },
  "bc:wonderfulsound": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -41251,7 +41288,8 @@
      "text": "wonderfulsound.com",
      "url": "http://www.wonderfulsound.com"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://wonderfulsound.bandcamp.com"
@@ -42090,6 +42128,7 @@
   "source": "discogs"
  },
  "dg:1031619": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1031619,
@@ -42137,6 +42176,31 @@
   "last_checked": "2026-12-12",
   "name": "1985 Music",
   "parents": [],
+  "profile": {
+   "bio": "Founded and run by Alix Depauw / Alix Perez in 2016.",
+   "image": "https://i.discogs.com/bjHXOL8S4alMSZ65x3oJueRblnJvnzo7w2hCTZgibKQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMzE2/MTktMTQ2ODc4MjUx/Mi00MjQ4LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "1985.co.uk",
+     "url": "http://www.1985.co.uk/"
+    },
+    {
+     "text": "1985-music.bandcamp.com",
+     "url": "https://1985-music.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/1985Music1985",
+     "url": "https://www.facebook.com/1985Music1985/"
+    },
+    {
+     "text": "soundcloud.com/1985music1985",
+     "url": "https://soundcloud.com/1985music1985"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1036048": {
@@ -43475,6 +43539,7 @@
   "source": "discogs"
  },
  "dg:109": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 109,
@@ -43538,6 +43603,43 @@
    "BMG Rights Management GmbH",
    "Bertelsmann AG"
   ],
+  "profile": {
+   "bio": "Label Code: LC 12885\nNinja Tune is a record label and global distributor based in London, England (with a satellite office in Los Angeles for US & Canada business), created in 1990 by the duo known as Coldcut. Coldcut were pioneers of the emerging hip-hop/electro scene in the eighties. Inspired by a visit to Japan, Matt Black & Jonathan More (Coldcut) primarily created Ninja Tune to act as a vehicle by which they could release music of a more underground nature, free from the restraints placed on artists by major labels (the same restraints that were put on them via their brief stints with Arista and Big Life).\n\nThe first four volumes of DJ Food - Jazz Brakes, produced by Coldcut, were comprised of instrumental hip-hop cuts.\n\nFormerly independent, it was acquired by Concord Music Group, Inc. on 12 March, 2026.",
+   "image": "https://i.discogs.com/6Ak_MtJpsdovwj3vv2S8TG6AL8JuDVxNBa13-k-TvlM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwOS0x/NTY1MDE5MDc0LTU2/NjcucG5n.jpeg",
+   "location": null,
+   "parent": "Concord Music Group, Inc.",
+   "websites": [
+    {
+     "text": "ninjatune.net",
+     "url": "https://www.ninjatune.net/"
+    },
+    {
+     "text": "ninjatune.bandcamp.com",
+     "url": "https://ninjatune.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/ninjatuneofficial",
+     "url": "https://www.facebook.com/ninjatuneofficial"
+    },
+    {
+     "text": "mixcloud.com/ninjatune",
+     "url": "https://www.mixcloud.com/ninjatune/"
+    },
+    {
+     "text": "myspace.com/ninjatune",
+     "url": "https://myspace.com/ninjatune"
+    },
+    {
+     "text": "soundcloud.com/ninja-tune",
+     "url": "https://soundcloud.com/ninja-tune"
+    }
+   ],
+   "wiki": {
+    "extract": "Ninja Tune is an independent record label based in London, with a satellite office in Los Angeles. It was founded in 1990 by musicians Matt Black and Jonathan More, known collectively as Coldcut. The label was established as an outlet for Coldcut to explore a style distinct from that of the mainstream music industry. In March 2026, the label and its publishing arm were acquired by Concord, which in turn would be acquired by BMG Rights Management in September of the same year.",
+    "title": "Ninja Tune",
+    "url": "https://en.wikipedia.org/wiki/Ninja_Tune"
+   }
+  },
   "source": "discogs"
  },
  "dg:1090499": {
@@ -44019,6 +44121,7 @@
   "source": "discogs"
  },
  "dg:1107417": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1107417,
@@ -44045,6 +44148,19 @@
   "last_checked": "2026-12-04",
   "name": "Psychic Data",
   "parents": [],
+  "profile": {
+   "bio": "English record label run by Joe Oxley aka TVAM. For ©, Ⓟ and other company credit roles please use Psychic Data (2).",
+   "image": "https://i.discogs.com/lV5kYNNbf10UXb0u6cZFeJpIAh5vjVl-7v1w0-Tw2Fw/rs:fit/g:sm/q:90/h:219/w:168/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMDc0/MTctMTU0MDQ4MzM0/My0yMTQ3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "youtube.com/channel/UCVtdayQAzrlKkpH5sVb060g",
+     "url": "https://www.youtube.com/channel/UCVtdayQAzrlKkpH5sVb060g"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:11135": {
@@ -44734,6 +44850,7 @@
   "source": "discogs"
  },
  "dg:114455": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 114455,
@@ -44784,6 +44901,39 @@
   "last_checked": "2026-12-12",
   "name": "Tartelet Records",
   "parents": [],
+  "profile": {
+   "bio": "Tartelet Records was founded in Copenhagen in 2007 and is run by Emil Margetli Nyholm & Frederik Bille Brahe. \nThe label is known for uncovering new talent and has over the years introduced acts such as Brandt Brauer Frick, Kenton Slash Demon, Max Graef & Wayne Snow.",
+   "image": "https://i.discogs.com/_sJSnLqIkwLfMJmN9VbEkdGGUdNwiTsMib8RnQvSL5A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNDQ1/NS0xNTAzOTE3MDk3/LTEwNTMuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "tartelet-records.com",
+     "url": "http://www.tartelet-records.com"
+    },
+    {
+     "text": "tarteletrecords.bandcamp.com/music",
+     "url": "https://tarteletrecords.bandcamp.com/music"
+    },
+    {
+     "text": "soundcloud.com/tartelet-records",
+     "url": "https://soundcloud.com/tartelet-records"
+    },
+    {
+     "text": "youtube.com/user/tarteletrecords",
+     "url": "https://www.youtube.com/user/tarteletrecords"
+    },
+    {
+     "text": "facebook.com/tarteletrecords",
+     "url": "https://www.facebook.com/tarteletrecords"
+    },
+    {
+     "text": "twitter.com/tarteletrecords",
+     "url": "https://twitter.com/tarteletrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1152649": {
@@ -46746,6 +46896,7 @@
   "source": "discogs"
  },
  "dg:1220974": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1220974,
@@ -46798,6 +46949,31 @@
   "last_checked": "2026-12-12",
   "name": "TimeSlave Recordings",
   "parents": [],
+  "profile": {
+   "bio": "TimeSlave Recordings is a Synthwave label based in the UK, founded by  & , featuring a collective of neo-1980's inspired producers, some synths and #SoMuch80s\n\nFeatured artists: , , , , , , , Enzo Van Baelen, Kid Neon, Cybertronix, Iversen (3), PsyKat, Lars Lennarth, Ethereal Delusions, Primorph, Night Raptor, Ksmtk, BVSMV.",
+   "image": "https://i.discogs.com/hxQfvQ_BMCfKavJCXpn1RvSzM8OPsizhRKpQhJI4Vz4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjA5/NzQtMTY2NTUwNTU0/MC02NDA2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "timeslaves.bandcamp.com",
+     "url": "https://timeslaves.bandcamp.com"
+    },
+    {
+     "text": "timeslaverecordings.com",
+     "url": "https://timeslaverecordings.com"
+    },
+    {
+     "text": "facebook.com/TimeSlaveRecordings",
+     "url": "https://www.facebook.com/TimeSlaveRecordings"
+    },
+    {
+     "text": "soundcloud.com/timeslaverecordings",
+     "url": "https://soundcloud.com/timeslaverecordings"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:122200": {
@@ -53821,6 +53997,7 @@
   "source": "discogs"
  },
  "dg:146761": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 146761,
@@ -53880,6 +54057,39 @@
   "last_checked": "2026-12-12",
   "name": "Colemine Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent American record label specializing in soul, funk, R&B and related styles, founded in late 2007 by  in Oxford, OH; subsequently joined by his brother Bob Cole, with joint ownership established by 2020. Based in Loveland, OH by 2015, with its headquarters relocated to larger premises in the same city in November 2018.",
+   "image": "https://i.discogs.com/U6-EinpFykU99NmdmZ59jL7s-yKOMgX8kmRjf7qb22c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0Njc2/MS0xNjYwMTg4MTM5/LTI2MTUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "coleminerecords.com",
+     "url": "http://www.coleminerecords.com/"
+    },
+    {
+     "text": "coleminerecords.bandcamp.com",
+     "url": "https://coleminerecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/Colemine45",
+     "url": "http://www.facebook.com/Colemine45"
+    },
+    {
+     "text": "instagram.com/coleminerecords",
+     "url": "http://instagram.com/coleminerecords"
+    },
+    {
+     "text": "myspace.com/coleminemusic",
+     "url": "http://myspace.com/coleminemusic"
+    },
+    {
+     "text": "soundcloud.com/coleminerecords",
+     "url": "http://soundcloud.com/coleminerecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:14678": {
@@ -54709,6 +54919,7 @@
   "source": "discogs"
  },
  "dg:150693": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 150693,
@@ -54771,6 +54982,35 @@
   "parents": [
    "Future Sound Of Egypt B.V."
   ],
+  "profile": {
+   "bio": "FSOE stands for Future Sound Of Egypt.\n\nBritish trance label initially launched in February 2009 by Egyptian DJ & producer duo Aly & Fila.\n\nInitially a division of Swiss music company Offshore Music, FSOE Recordings joined forces in February 2010 with Armada Music B.V. from the Netherlands who took over the admin side of the label.\nIn 2016 the label parted ways and became independent, it was incoporated in the Netherlands until end of 2017. The label is based in Wales, UK, the Director being Neil Stuart Roberts since January 2018.\n\nIn the country field, use Netherlands for releases between 2010 and December 2017. Use UK for releases since January 2018.",
+   "image": "https://i.discogs.com/008_vj7XU3Pbm8T_21qGEKWcEPbaU9qZkwxpl9ucmTs/rs:fit/g:sm/q:90/h:400/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MDY5/My0xNDQ4NjI5NTI0/LTQyNTQuanBlZw.jpeg",
+   "location": null,
+   "parent": "Future Sound Of Egypt B.V.",
+   "websites": [
+    {
+     "text": "futuresoundofegypt.com",
+     "url": "http://futuresoundofegypt.com/"
+    },
+    {
+     "text": "facebook.com/futuresoundofegypt",
+     "url": "http://www.facebook.com/futuresoundofegypt"
+    },
+    {
+     "text": "twitter.com/FsoeRecordings",
+     "url": "http://twitter.com/FsoeRecordings"
+    },
+    {
+     "text": "vk.com/fsoerecordings",
+     "url": "http://vk.com/fsoerecordings"
+    },
+    {
+     "text": "find-and-update.company-information.service.gov.uk/company/11145117",
+     "url": "https://find-and-update.company-information.service.gov.uk/company/11145117"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1508703": {
@@ -54924,6 +55164,7 @@
   "source": "discogs"
  },
  "dg:1517596": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1517596,
@@ -54979,6 +55220,35 @@
   "last_checked": "2026-11-27",
   "name": "Original Gravity",
   "parents": [],
+  "profile": {
+   "bio": "Label based in London, United Kingdom. Founded in 2017 and funded & run by . Mainly releases soul, funk, R&B, ska & reggae.",
+   "image": "https://i.discogs.com/wOKbB_Rt6nWzQuFljh_yg-rBnrLutIp240gIlG5w0yY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MTc1/OTYtMTU1NTMyMDA1/Ni00ODU4LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "originalgravity.co.uk",
+     "url": "https://www.originalgravity.co.uk/"
+    },
+    {
+     "text": "originalgravityrecords.bandcamp.com",
+     "url": "https://originalgravityrecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/originalgravityrecords",
+     "url": "https://www.facebook.com/originalgravityrecords/"
+    },
+    {
+     "text": "instagram.com/originalgravityrecords",
+     "url": "https://www.instagram.com/originalgravityrecords/"
+    },
+    {
+     "text": "youtube.com/@originalgravityrecords5086",
+     "url": "https://www.youtube.com/@originalgravityrecords5086"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1523211": {
@@ -60062,6 +60332,7 @@
   "source": "discogs"
  },
  "dg:1706797": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1706797,
@@ -60080,6 +60351,14 @@
   "last_checked": "2026-12-12",
   "name": "Drumstream",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/NKci8kdM7tlI_kXokMv5Qbz9K6Wp18fP7dkc38Tshoo/rs:fit/g:sm/q:90/h:385/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MDY3/OTctMTYwNzQxMTA5/NC04MzczLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1710577": {
@@ -66044,6 +66323,7 @@
   "source": "discogs"
  },
  "dg:1916245": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1916245,
@@ -66093,6 +66373,18 @@
    "One Little Independent Records",
    "One Little Independent Records Ltd"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/LOtyX7FXdDDjkzR1EpnpJ5Fc2qIKfpOJ0NXa5NrzGoo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MTYy/NDUtMTYyOTc3OTI1/OC0zODExLmpwZWc.jpeg",
+   "location": null,
+   "parent": "One Little Independent Records",
+   "websites": [],
+   "wiki": {
+    "extract": "One Little Independent Records is an English independent record label. It was founded in 1985 by former Flux of Pink Indians bassist Derek Birkett, his wife Sue Birkett and former Flux guitarist Tim Kelly.",
+    "title": "One Little Independent Records",
+    "url": "https://en.wikipedia.org/wiki/One_Little_Independent_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1917984": {
@@ -69042,6 +69334,7 @@
   "source": "discogs"
  },
  "dg:20950": {
+  "about_checked": "2026-12-16",
   "city": "France",
   "discogs_id": 20950,
   "excluded": null,
@@ -69050,6 +69343,19 @@
   "last_checked": null,
   "name": "Elias Productions",
   "parents": [],
+  "profile": {
+   "bio": "French label of House Music created by  and named after his father.",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "eliasmusic.fr",
+     "url": "http://www.eliasmusic.fr"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:210306": {
@@ -71858,6 +72164,7 @@
   "source": "discogs"
  },
  "dg:2289439": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2289439,
@@ -71918,6 +72225,23 @@
   "last_checked": "2026-10-15",
   "name": "Pirate Cutz Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/zmH6LI8Q1fCwU3HumPFbFM8FzLUQQfZ6foA_sp7eGS8/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyODk0/MzktMTYzMjc1OTQw/NC0zNjQ4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "piratecutzrecords.bandcamp.com/music",
+     "url": "https://piratecutzrecords.bandcamp.com/music"
+    },
+    {
+     "text": "soundcloud.com/piratecutzrecords",
+     "url": "https://soundcloud.com/piratecutzrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2294": {
@@ -73677,6 +74001,7 @@
   "source": "discogs"
  },
  "dg:245": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 245,
@@ -73720,6 +74045,39 @@
   "parents": [
    "R&S Records Limited"
   ],
+  "profile": {
+   "bio": "R & S Records represents the initials of Renaat Vandepapeliere & Sabine Maes, the couple that created this label.\nThe label was first named as Milos Music Belgium but just one record was released on this label.\nStill independent and currently managed from London by Renaat & Sabine, label manager Andy Whittaker.\n\nName variations as found on this profile:\n- R & S Records\n- R&S Records\n- R&S Records - Belgium\n- R&S Records, Belgium\n- R+S Records\n\n[A bug in the early iterations of the database prevented entering the label name as R&S Records. Although the bug has since been fixed, and although the name without spaces around the ampersand has always been preferred, it is currently not possible to rename a label once created. Therefore for the time being the spaces around the ampersand must remain.",
+   "image": "https://i.discogs.com/9Wuwmf1nhCr1sI9Hv1nWZLjl2geWZScohA3ezJyTUzY/rs:fit/g:sm/q:90/h:940/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0NS0x/NjEyNTM1NDYzLTI4/NjUuanBlZw.jpeg",
+   "location": null,
+   "parent": "R&S Records Limited",
+   "websites": [
+    {
+     "text": "randsrecords.com",
+     "url": "http://www.randsrecords.com"
+    },
+    {
+     "text": "rsrecords.com",
+     "url": "http://www.rsrecords.com"
+    },
+    {
+     "text": "randsrecords.bandcamp.com",
+     "url": "http://randsrecords.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/randsrecords",
+     "url": "http://www.facebook.com/randsrecords"
+    },
+    {
+     "text": "instagram.com/randsrecords",
+     "url": "http://instagram.com/randsrecords"
+    },
+    {
+     "text": "labelsbase.net/label/rs-records",
+     "url": "http://labelsbase.net/label/rs-records"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2450533": {
@@ -74846,6 +75204,7 @@
   "source": "discogs"
  },
  "dg:25542": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "discogs_id": 25542,
   "excluded": null,
@@ -74854,6 +75213,19 @@
   "last_checked": null,
   "name": "Scoops",
   "parents": [],
+  "profile": {
+   "bio": "UK Dub label running since 1995. Home of Vibronics.",
+   "image": "https://i.discogs.com/Wy5-1QchzQcBFK7U43UOuEWptOyk7XD6QBjSGzhxFYE/rs:fit/g:sm/q:90/h:48/w:263/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NTQy/LTEwODU5NTk1Mjcu/anBn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "dubscoops.co.uk",
+     "url": "http://www.dubscoops.co.uk"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2554798": {
@@ -80894,6 +81266,7 @@
   "source": "discogs"
  },
  "dg:316138": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 316138,
@@ -80948,6 +81321,43 @@
   "parents": [
    "Critical Recordings"
   ],
+  "profile": {
+   "bio": "Independent record label based in north London. The label is the owned and run by DJ and producer Kasra Mowlavi and releases mostly Drum and bass records. Since it was started back in 2002, Critical Music has grown significantly and become a widely recognized name on the underground music scene.",
+   "image": "https://i.discogs.com/45PTm9E_TUTEyVzbGwAwAltaaixcL2t2bKQrC2Wj6es/rs:fit/g:sm/q:90/h:387/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxNjEz/OC0xNDQ1MzQ0Njg1/LTE4ODQucG5n.jpeg",
+   "location": null,
+   "parent": "Critical Recordings",
+   "websites": [
+    {
+     "text": "criticalmusic.com",
+     "url": "http://www.criticalmusic.com/"
+    },
+    {
+     "text": "soundcloud.com/critical-music",
+     "url": "https://soundcloud.com/critical-music"
+    },
+    {
+     "text": "twitter.com/CriticalMusic",
+     "url": "http://twitter.com/CriticalMusic"
+    },
+    {
+     "text": "facebook.com/criticalmusicdnb",
+     "url": "http://www.facebook.com/criticalmusicdnb"
+    },
+    {
+     "text": "youtube.com/user/CriticalMusicDNB",
+     "url": "http://www.youtube.com/user/CriticalMusicDNB"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Critical_Music",
+     "url": "http://en.wikipedia.org/wiki/Critical_Music"
+    }
+   ],
+   "wiki": {
+    "extract": "Critical Music is a British independent record label based in north London, England. The label is the owned and run by DJ and producer Kasra Mowlavi and releases mostly drum and bass records. Since the label was founded in 2002, it has grown significantly and become a widely recognized name on the underground music scene. Critical Music has released tracks by artists including Enei, Rockwell, Spectrasoul, Calibre, and Break, and has a reputation for finding and developing new artists.",
+    "title": "Critical Music",
+    "url": "https://en.wikipedia.org/wiki/Critical_Music"
+   }
+  },
   "source": "discogs"
  },
  "dg:3163907": {
@@ -85169,6 +85579,7 @@
   "source": "discogs"
  },
  "dg:3493939": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3493939,
@@ -85201,6 +85612,19 @@
   "last_checked": "2026-11-27",
   "name": "MachineCode Recordings",
   "parents": [],
+  "profile": {
+   "bio": "UK based Drum & Bass label run by .",
+   "image": "https://i.discogs.com/1td6eJDEe5u7Osyu1z7BSKor3iUmAyyDYduS8YMiEsE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0OTM5/MzktMTcxOTAwNTA2/My02MzI1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "machinecode101.bandcamp.com/music",
+     "url": "https://machinecode101.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3495163": {
@@ -87001,6 +87425,7 @@
   "source": "discogs"
  },
  "dg:3690688": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3690688,
@@ -87013,6 +87438,14 @@
   "last_checked": "2026-11-20",
   "name": "Pull Up Recordings",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3691048": {
@@ -90468,6 +90901,7 @@
   "source": "discogs"
  },
  "dg:3907809": {
+  "about_checked": "2026-12-16",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 3907809,
@@ -90529,6 +90963,35 @@
   "parents": [
    "elasticStage Ltd."
   ],
+  "profile": {
+   "bio": "NOT A LABEL OR DISTRIBUTOR.\nElasticStage releases Lathe Cuts and CD-Rs only.\n\nUK based on-demand manufacturing company founded in 2016, with its manufacturing-on-demand service being officially launched on September 4th, 2024. The service offers production of CD-Rs and lathe-cut PETG records by a thus far proprietary technique that reputedly differs from traditional lathe-cut products.\n\n\nA co founder confirmed the use of lathe cut technology.\nThe web address \"ElasticStage.com\" is owned by ElasticStage Ltd.",
+   "image": "https://i.discogs.com/yoXOvm1NFNZWrKXDVF409FNcAOpOZUnA4tlGhl4jJiI/rs:fit/g:sm/q:90/h:212/w:238/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MDc4/MDktMTczOTE0MTM0/OS0zNzMyLnBuZw.jpeg",
+   "location": null,
+   "parent": "elasticStage Ltd.",
+   "websites": [
+    {
+     "text": "elasticstage.com",
+     "url": "https://elasticstage.com/"
+    },
+    {
+     "text": "instagram.com/elasticstage",
+     "url": "https://www.instagram.com/elasticstage/"
+    },
+    {
+     "text": "tiktok.com/@elasticstage",
+     "url": "https://www.tiktok.com/@elasticstage"
+    },
+    {
+     "text": "youtube.com/channel/UCwCyr7ac9d7xH-7Iu2nacAA",
+     "url": "https://www.youtube.com/channel/UCwCyr7ac9d7xH-7Iu2nacAA"
+    },
+    {
+     "text": "reddit.com/r/kunaki/comments/1hcp5g5/comment/m6bqc5v",
+     "url": "https://www.reddit.com/r/kunaki/comments/1hcp5g5/comment/m6bqc5v/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3909114": {
@@ -92799,6 +93262,7 @@
   "source": "discogs"
  },
  "dg:4103256": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4103256,
@@ -92811,6 +93275,14 @@
   "last_checked": "2026-12-04",
   "name": "Nearby Bear Recordings",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4105941": {
@@ -94669,6 +95141,7 @@
   "source": "discogs"
  },
  "dg:427458": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 427458,
@@ -94692,6 +95165,14 @@
   "last_checked": "2026-12-04",
   "name": "Moodswing",
   "parents": [],
+  "profile": {
+   "bio": "Label now run by DJ Perception, inherited from a relative.",
+   "image": "https://i.discogs.com/aU94c9Kla8GTN11oR3drPJlG9Fxz2NPCnbqH05pneJk/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyNzQ1/OC0xMzQ0MzkwNzE5/LTI4MzYuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4274902": {
@@ -97152,6 +97633,7 @@
   "source": "discogs"
  },
  "dg:446956": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 446956,
@@ -97191,6 +97673,23 @@
   "parents": [
    "Sugar Shack Records"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/WgUxCHktQtukKVSFbt-N4652KJMT3CqpseRyc48DkmE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Njk1/Ni0xNDk3NzgyNzAx/LTQxNTgucG5n.jpeg",
+   "location": null,
+   "parent": "Sugar Shack Records",
+   "websites": [
+    {
+     "text": "reggaearchiverecords.com",
+     "url": "http://www.reggaearchiverecords.com"
+    },
+    {
+     "text": "reggaearchiverecords.bandcamp.com",
+     "url": "https://reggaearchiverecords.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4473064": {
@@ -102718,6 +103217,7 @@
   "source": "discogs"
  },
  "dg:4809066": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4809066,
@@ -102729,6 +103229,18 @@
   "last_checked": "2026-12-04",
   "name": "Natural Progression",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "Natural Progression is the second studio album by Canadian hip-hop group Sweatshop Union. It was released on October 7, 2003 via Battle Axe Records. Production was handled by Mos Eisley, Rob The Viking, Mr. Marmalade, Bookworm, Dusty Melodica, Tawgs Salter, Kyprios, Conscience, and Metty The Dert Merchant, with co-producer Daniel Elmes. It features one guest appearance from Moka Only on the song “Better Days”, which peaked at #23 on the MuchMusic Top 30 Countdown in August of 2004.",
+    "title": "Natural Progression",
+    "url": "https://en.wikipedia.org/wiki/Natural_Progression"
+   }
+  },
   "source": "discogs"
  },
  "dg:4809150": {
@@ -104135,6 +104647,7 @@
   "source": "discogs"
  },
  "dg:509843": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 509843,
@@ -104197,6 +104710,19 @@
   "parents": [
    "Rephlex"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/czR1nV5QlczsBn7bQeDVviqaSS54kr6CDk6j2B4LF78/rs:fit/g:sm/q:90/h:690/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUwOTg0/My0xNDY0MTExMTQ4/LTc5NTQuanBlZw.jpeg",
+   "location": null,
+   "parent": "Rephlex",
+   "websites": [
+    {
+     "text": "edmsoundwave.bandcamp.com",
+     "url": "https://edmsoundwave.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:51167": {
@@ -104257,6 +104783,7 @@
   "source": "discogs"
  },
  "dg:513977": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 513977,
@@ -104316,6 +104843,23 @@
   "last_checked": "2026-10-16",
   "name": "Partial Records",
   "parents": [],
+  "profile": {
+   "bio": "Reggae & Dub label based in England.",
+   "image": "https://i.discogs.com/nHEqUJEkR5Cp35ZGtJVeWn4_BWWW3q-mC0m5s2aSTbM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUxMzk3/Ny0xNTY0NDI1NDcx/LTM1MjAucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "partialrecords.bandcamp.com",
+     "url": "https://partialrecords.bandcamp.com/"
+    },
+    {
+     "text": "youtube.com/c/PartialRecords",
+     "url": "https://www.youtube.com/c/PartialRecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:514": {
@@ -106901,6 +107445,7 @@
   "source": "discogs"
  },
  "dg:58073": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "discogs_id": 58073,
   "excluded": null,
@@ -106909,6 +107454,19 @@
   "last_checked": null,
   "name": "Peckings Records",
   "parents": [],
+  "profile": {
+   "bio": "UK-based Reggae label run by the Peckings Brothers. One of their early LPs, 170542, is credited with reigniting the career of Bitty McLean. Awarded both best label and producer at the British Reggae Industry Awards in 2013.",
+   "image": "https://i.discogs.com/ZtvWQXs6AkTK1YgPzWlACBoeTiRfuqz7YL_LmBv9LnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU4MDcz/LTE2MzY2NTMxMjMt/NTUwMi5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "peckingsrecords.bandcamp.com",
+     "url": "https://peckingsrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:5810": {
@@ -106976,6 +107534,7 @@
   "source": "discogs"
  },
  "dg:583996": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 583996,
@@ -107036,6 +107595,14 @@
   "last_checked": "2026-10-16",
   "name": "Opportunes",
   "parents": [],
+  "profile": {
+   "bio": "UK",
+   "image": "https://i.discogs.com/J4_6aDLIKUGvBTgf_DmvoebUC-7zkSvZmUz4NrCKD40/rs:fit/g:sm/q:90/h:157/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU4Mzk5/Ni0xNzUzOTIzMjc1/LTIzODIuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:58402": {
@@ -109205,6 +109772,7 @@
   "source": "discogs"
  },
  "dg:65012": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 65012,
@@ -109244,6 +109812,31 @@
   "last_checked": "2026-11-27",
   "name": "Transmute Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Launched in 2005 as an outlet for expressive drum n bass in a myriad of styles.\nRelaunched in 2016 after extended break with TMR008 - Enjoy - Cloud b/w Empty Structures",
+   "image": "https://i.discogs.com/zRrHksrZNdYZYWsU0mX5U8aWtxGa4weMWWEf7alcqJw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1MDEy/LTE0ODExOTIxMDEt/NzY2MS5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "transmuterecordings.com",
+     "url": "http://transmuterecordings.com"
+    },
+    {
+     "text": "transmuterecordings.bandcamp.com",
+     "url": "https://transmuterecordings.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/transmute-recordings",
+     "url": "https://soundcloud.com/transmute-recordings"
+    }
+   ],
+   "wiki": {
+    "extract": "Transmute is the third and final album by English alternative rock band Press to Meco. Released on 20 August 2021 through Marshall Records, the record is the band's only album with bassist/vocalist Jake Crawford.",
+    "title": "Transmute (album)",
+    "url": "https://en.wikipedia.org/wiki/Transmute_(album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:650573": {
@@ -110685,6 +111278,7 @@
   "source": "discogs"
  },
  "dg:688415": {
+  "about_checked": "2026-12-16",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 688415,
@@ -110723,6 +111317,19 @@
   "last_checked": "2026-12-04",
   "name": "Burselm Crypt Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Absurd electronics and nonsesical blurts form Stoke On Trent, UK. \n\nThe Wonderful And Frightening World Of The Burselm Crypt Sound Recordings",
+   "image": "https://i.discogs.com/sjouQLfDcoqH2Ro814mBkloR5HeDngi6DHvZKaGiXMI/rs:fit/g:sm/q:90/h:168/w:520/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4ODQx/NS0xNDMwODM0NDMy/LTcwMzEucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "burselmcryptrecordings.bandcamp.com",
+     "url": "https://burselmcryptrecordings.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:689598": {
