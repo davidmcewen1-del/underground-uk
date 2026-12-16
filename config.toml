@@ -127,6 +127,12 @@ shows = [
   { name = "Craig Charles",        brand = "b0072ky7" },   # 6 Music Funk and Soul Show
   { name = "Don Letts",            brand = "b0072pzt" },   # 6 Music Culture Clash Radio
   { name = "Benji B",              brand = "b00v4tv3" },   # Radio 1
+  { name = "David Rodigan",        brand = "b01q9qgc" },   # 1Xtra: new and classic reggae
+  { name = "DJ Spoony",            brand = "m00138w3" },   # Radio 2 The Good Groove: soulful house and garage
+  { name = "SHERELLE",             brand = "m001qng7" },   # 6 Music: jungle, footwork, breakbeat
+  { name = "Soweto Kinch",         brand = "m001xmqv" },   # Radio 3 'Round Midnight: jazz, new British artists
+  { name = "Chuckie",              brand = "b007z0m1" },   # 1Xtra R&B Show
+  { name = "Heartless Crew",       brand = "m0009c52" },   # 1Xtra: garage
   { name = "Bradley Zero",         nts = "rhythmsection", days = 35 },      # NTS, Rhythm Section's boss
   { name = "Touching Bass",        nts = "touching-bass", days = 35 },      # NTS monthly
   { name = "Carolina Soul",        nts = "carolinasoul", days = 35 },       # NTS, rare soul records
