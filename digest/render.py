@@ -778,7 +778,8 @@ def dj_page(cfg):
   and record the mix. 🎧 Outputs sets where the master and the cue go. Auto mix plays the set chosen below in its
   order and mixes each track into the next, for when you just want to listen.</p>
  </div>
- <nav class="tabs-in"><button type="button" class="btn" id="dj-outbtn" aria-expanded="false" aria-controls="dj-out">🎧 Outputs</button>
+ <nav class="tabs-in" id="dj-tools"><button type="button" class="btn" id="dj-fullbtn">⛶ Full screen</button>
+  <button type="button" class="btn" id="dj-outbtn" aria-expanded="false" aria-controls="dj-out">🎧 Outputs</button>
   <button type="button" class="btn" id="dj-auto" aria-pressed="false">▶ Auto mix</button>
   <button type="button" class="btn" id="dj-rec">● Record mix</button><span id="dj-recout"></span>
   <span id="dj-autonote" class="status" role="status"></span></nav>
@@ -791,6 +792,11 @@ def dj_page(cfg):
   <section class="deck" data-deck="b" aria-label="Deck B"></section>
  </div>
  <section class="dj-lib" aria-label="Tracks">
+  <div class="dj-bag-head">
+   <button type="button" class="btn" id="dj-bag" aria-expanded="false">🎒 Record bag</button>
+   <span class="dj-bag-slot"></span>
+   <button type="button" class="btn" id="dj-exitfull">✕ Exit full screen</button>
+  </div>
   <div class="dj-lib-bar">
    <label>Tracks from <select id="dj-source"><option value="">All saved tracks</option></select></label>
    <input type="search" id="dj-find" placeholder="Find a track…" aria-label="Find a track">

@@ -1482,3 +1482,59 @@
     })
     .catch(() => { libBox.innerHTML = '<p class="none">Couldn\'t load your crate — try again in a moment.</p>'; });
 })();
+
+// Full screen: the decks and mixer fill the screen; the record bag (the track list) slides up from the
+// bottom bar to pick the next tune, and slides away again once a track is loaded.
+(function () {
+  "use strict";
+  const body = document.body, lib = document.querySelector(".dj-lib");
+  const full = document.getElementById("dj-fullbtn"), exit = document.getElementById("dj-exitfull");
+  const bag = document.getElementById("dj-bag"), tools = document.getElementById("dj-tools");
+  if (!lib || !full) return;
+  const slot = lib.querySelector(".dj-bag-slot"), toolsHome = tools.parentNode;
+  const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const openBag = (on) => {
+    body.classList.toggle("bag-open", on);
+    bag.setAttribute("aria-expanded", on ? "true" : "false");
+    bag.textContent = on ? "🎒 Record bag ▾" : "🎒 Record bag ▴";
+    if (on) lib.scrollTop = 0;
+  };
+  const head = lib.querySelector(".dj-bag-head");
+  const fit = () => {  // the closed bag shows just its bar, however many lines that wraps to
+    if (body.classList.contains("dj-full")) document.documentElement.style.setProperty("--bag-peek", (head.offsetHeight + 4) + "px");
+  };
+  window.addEventListener("resize", fit);
+  const enter = () => {
+    body.classList.add("dj-full");
+    slot.appendChild(tools);  // Outputs, Auto mix and Record stay to hand in the bottom bar
+    openBag(false);
+    fit();
+    const de = document.documentElement, ask = de.requestFullscreen || de.webkitRequestFullscreen;
+    if (ask) { try { const p = ask.call(de); if (p && p.catch) p.catch(() => {}); } catch (e) { /* not offered here */ } }
+  };
+  const leave = () => {
+    body.classList.remove("dj-full", "bag-open");
+    toolsHome.appendChild(tools);
+    if (fsEl()) { const out = document.exitFullscreen || document.webkitExitFullscreen; try { const p = out.call(document); if (p && p.catch) p.catch(() => {}); } catch (e) { /* already out */ } }
+  };
+  full.addEventListener("click", enter);
+  exit.addEventListener("click", leave);
+  bag.addEventListener("click", () => openBag(!body.classList.contains("bag-open")));
+  const fsChange = () => { if (!fsEl() && body.classList.contains("dj-full")) leave(); };  // left with the browser's own exit
+  document.addEventListener("fullscreenchange", fsChange);
+  document.addEventListener("webkitfullscreenchange", fsChange);
+  // Loading a track (a deck button or a "mixes well" tile) puts the bag away.
+  lib.addEventListener("click", (e) => {
+    if (body.classList.contains("dj-full") && e.target.closest(".dj-load, .dj-next-tile")) setTimeout(() => openBag(false), 150);
+  });
+  // Swipe the bag up to open it; down (from its top) to close it.
+  let y0 = null;
+  lib.addEventListener("touchstart", (e) => { y0 = e.touches[0].clientY; }, { passive: true });
+  lib.addEventListener("touchend", (e) => {
+    if (y0 === null || !body.classList.contains("dj-full")) return;
+    const dy = e.changedTouches[0].clientY - y0; y0 = null;
+    const open = body.classList.contains("bag-open");
+    if (!open && dy < -30) openBag(true);
+    else if (open && dy > 60 && lib.scrollTop <= 0) openBag(false);
+  }, { passive: true });
+})();
