@@ -69,6 +69,18 @@
   ],
   "vote": -1
  },
+ "bc:105544958": {
+  "at": "2026-12-16T09:04:03.625Z",
+  "label": "The Dramatics",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "funk",
+   "r&b",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:1059165017": {
   "at": "2026-12-13T13:33:47.109Z",
   "label": "Aconito Records",
@@ -421,6 +433,21 @@
   ],
   "vote": -1
  },
+ "bc:1293843879": {
+  "at": "2026-12-16T09:00:00.823Z",
+  "label": "Saphileaum",
+  "section": "in the shops",
+  "tags": [
+   "ambient",
+   "downtempo",
+   "electronic",
+   "new age",
+   "relaxing",
+   "tribal",
+   "world"
+  ],
+  "vote": 1
+ },
  "bc:1295347200": {
   "at": "2026-12-13T14:21:02.335Z",
   "label": "Athens Of The North",
@@ -565,6 +592,20 @@
   ],
   "vote": -1
  },
+ "bc:1398448184": {
+  "at": "2026-12-16T08:57:06.608Z",
+  "label": "Groupe de Recherches des Concrètismes Inconnus",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "ambient",
+   "drone",
+   "obscure music",
+   "radioplay",
+   "unknown artist"
+  ],
+  "vote": -1
+ },
  "bc:1406193785": {
   "at": "2026-12-13T16:05:11.279Z",
   "label": "The Allergies",
@@ -614,6 +655,18 @@
    "avant-garde",
    "folk",
    "jazz"
+  ],
+  "vote": -1
+ },
+ "bc:1434074088": {
+  "at": "2026-12-16T08:59:08.851Z",
+  "label": "WAX",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "dub",
+   "house",
+   "techno"
   ],
   "vote": -1
  },
@@ -1403,6 +1456,17 @@
   ],
   "vote": -1
  },
+ "bc:2000894006": {
+  "at": "2026-12-16T09:03:40.011Z",
+  "label": "CMYKmusik",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "techno",
+   "techno and variations"
+  ],
+  "vote": -1
+ },
  "bc:2004120403": {
   "at": "2026-12-13T15:44:36.948Z",
   "label": "Laced Records",
@@ -2166,6 +2230,20 @@
   ],
   "vote": -1
  },
+ "bc:24645867": {
+  "at": "2026-12-16T08:59:20.493Z",
+  "label": "Biz",
+  "section": "in the shops",
+  "tags": [
+   "australian techno",
+   "detroit techno",
+   "electronic",
+   "acid house",
+   "electro",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:247268681": {
   "at": "2026-12-13T16:03:52.652Z",
   "label": "BLUMITSU",
@@ -2855,6 +2933,38 @@
   ],
   "vote": -1
  },
+ "bc:2914058792": {
+  "at": "2026-12-16T09:01:09.421Z",
+  "label": "Radman",
+  "section": "in the shops",
+  "tags": [
+   "acid",
+   "breakbeat hardcore",
+   "electronic",
+   "jungle techno",
+   "acid",
+   "breaks",
+   "jungle",
+   "jungle techno",
+   "techno",
+   "trance",
+   "united kingdom"
+  ],
+  "vote": 1
+ },
+ "bc:294154274": {
+  "at": "2026-12-16T08:59:50.217Z",
+  "label": "immortal replicator",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "idm",
+   "ambient",
+   "braindance",
+   "electro"
+  ],
+  "vote": 1
+ },
  "bc:2944068716": {
   "at": "2026-12-13T16:04:07.159Z",
   "label": "Capiuz",
@@ -3035,6 +3145,18 @@
   ],
   "vote": 1
  },
+ "bc:3140383455": {
+  "at": "2026-12-16T08:59:17.383Z",
+  "label": "Supersilent",
+  "section": "in the shops",
+  "tags": [
+   "experimental",
+   "avant-garde",
+   "improvisation",
+   "jazz"
+  ],
+  "vote": -1
+ },
  "bc:3148990195": {
   "at": "2026-12-15T17:33:41.532Z",
   "label": "Clone Royal Oak",
@@ -3065,6 +3187,20 @@
    "sound art"
   ],
   "vote": 1
+ },
+ "bc:3184211083": {
+  "at": "2026-12-16T08:59:40.717Z",
+  "label": "Dom & Roland",
+  "section": "in the shops",
+  "tags": [
+   "dnb",
+   "drum & bass",
+   "electronic",
+   "electronica",
+   "jungle",
+   "techstep"
+  ],
+  "vote": -1
  },
  "bc:3189137411": {
   "at": "2026-12-15T17:32:44.263Z",
@@ -3196,6 +3332,18 @@
   "tags": [
    "detroit techno",
    "techno"
+  ],
+  "vote": 1
+ },
+ "bc:3290309828": {
+  "at": "2026-12-16T08:57:56.260Z",
+  "label": "CAN",
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "rock",
+   "german rock",
+   "krautrock"
   ],
   "vote": 1
  },
@@ -3422,6 +3570,25 @@
   ],
   "vote": -1
  },
+ "bc:3435683174": {
+  "at": "2026-12-16T09:01:16.331Z",
+  "label": "DJ Stingray 313",
+  "section": "in the shops",
+  "tags": [
+   "313",
+   "dj stingray 313",
+   "detroit electro",
+   "drexciya",
+   "electronic",
+   "micron audio",
+   "techno bass",
+   "tresor records",
+   "detroit",
+   "electro",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:3436130884": {
   "at": "2026-12-15T17:30:20.667Z",
   "label": "Todd Rundgren",
@@ -3543,6 +3710,22 @@
   ],
   "vote": 1
  },
+ "bc:3515135923": {
+  "at": "2026-12-16T09:00:52.749Z",
+  "label": "RENEGADE METHODZ",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "dark techno",
+   "emotional techno",
+   "endlec",
+   "greek techno",
+   "renegade methodz",
+   "techno",
+   "underground techno"
+  ],
+  "vote": -1
+ },
  "bc:3526410947": {
   "at": "2026-12-13T15:27:20.508Z",
   "label": "Teletech",
@@ -3654,6 +3837,19 @@
   ],
   "vote": -1
  },
+ "bc:3599852190": {
+  "at": "2026-12-16T09:00:09.236Z",
+  "label": "james K",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "experimental electronic",
+   "noise",
+   "pop",
+   "shoegaze"
+  ],
+  "vote": -1
+ },
  "bc:3625609792": {
   "at": "2026-12-13T15:29:15.598Z",
   "label": "Freshly Squeezed Music",
@@ -3757,6 +3953,20 @@
    "seattle pop",
    "space-age-pop",
    "tecnopop"
+  ],
+  "vote": -1
+ },
+ "bc:3696515496": {
+  "at": "2026-12-16T09:00:24.569Z",
+  "label": "LJM.",
+  "section": "in the shops",
+  "tags": [
+   "alternative",
+   "electronic",
+   "bedroom pop",
+   "indie",
+   "postrock",
+   "shoegaze"
   ],
   "vote": -1
  },
@@ -4184,6 +4394,20 @@
   ],
   "vote": -1
  },
+ "bc:4018269943": {
+  "at": "2026-12-16T09:07:02.266Z",
+  "label": "Allysha Joy",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul",
+   "hip hop",
+   "jazz",
+   "neo-soul",
+   "r&b",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:4020559604": {
   "at": "2026-12-13T15:46:10.543Z",
   "label": "R&S Records",
@@ -4195,6 +4419,18 @@
    "breakbeat",
    "dnb",
    "liquid dnb"
+  ],
+  "vote": -1
+ },
+ "bc:4032765912": {
+  "at": "2026-12-16T08:59:12.367Z",
+  "label": "Primordial State",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "techno",
+   "techno.",
+   "techno"
   ],
   "vote": -1
  },
@@ -4215,6 +4451,19 @@
    "speed garage"
   ],
   "vote": -1
+ },
+ "bc:4057397870": {
+  "at": "2026-12-16T09:02:27.595Z",
+  "label": "Make A Dance",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "breaks",
+   "disco",
+   "house",
+   "re-edits"
+  ],
+  "vote": 1
  },
  "bc:4067284607": {
   "at": "2026-12-13T15:30:20.333Z",
@@ -4837,6 +5086,20 @@
   ],
   "vote": 1
  },
+ "bc:607519310": {
+  "at": "2026-12-16T08:57:46.261Z",
+  "label": "Joe Harvey-Whyte",
+  "section": "on the radio",
+  "tags": [
+   "ambient",
+   "cosmic",
+   "drone",
+   "pedal steel",
+   "soundscapes",
+   "space music"
+  ],
+  "vote": -1
+ },
  "bc:628890035": {
   "at": "2026-12-13T15:03:39.363Z",
   "label": null,
@@ -5292,6 +5555,33 @@
   ],
   "vote": 1
  },
+ "bc:884389543": {
+  "at": "2026-12-16T09:00:37.767Z",
+  "label": "Fokuz Recordings",
+  "section": "in the shops",
+  "tags": [
+   "chilled out",
+   "drum & bass",
+   "electronic",
+   "funky",
+   "liquid",
+   "soulfoul"
+  ],
+  "vote": -1
+ },
+ "bc:944430697": {
+  "at": "2026-12-16T08:57:19.988Z",
+  "label": "Frank Foster",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "big band",
+   "fusion",
+   "modal",
+   "soul jazz"
+  ],
+  "vote": -1
+ },
  "bc:954887190": {
   "at": "2026-12-13T16:03:18.032Z",
   "label": "Baalti",
@@ -5315,6 +5605,23 @@
   "tags": [
    "alternative",
    "indiepop"
+  ],
+  "vote": -1
+ },
+ "bc:97543970": {
+  "at": "2026-12-16T08:59:27.819Z",
+  "label": "Samson A.K",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "experimental",
+   "bass",
+   "dub",
+   "ebm",
+   "electro",
+   "experimental",
+   "industrial",
+   "techno"
   ],
   "vote": -1
  },
