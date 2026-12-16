@@ -131,6 +131,28 @@
   // The chosen set in its order, or every saved track by tempo.
   const setIds = () => (source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x])
     : Object.keys(crate).sort((x, y) => ((info[x] || {}).bpm || 999) - ((info[y] || {}).bpm || 999)));
+  // Loading over a playing deck: a second tap within 3 seconds, not the browser's confirm box (on the iPad
+  // that box pauses all web audio, so both decks stopped).
+  function sure(button, deck, go) {
+    if (!deck.playing() || button.classList.contains("arm")) {
+      clearTimeout(button._arm);
+      button.classList.remove("arm");
+      if (button._label !== undefined) { button.textContent = button._label; delete button._label; }
+      go();
+      return;
+    }
+    button._label = button.textContent;
+    button.classList.add("arm");
+    if (button.classList.contains("dj-load")) button.textContent = "Replace " + deck.letter + "?";
+    else button.setAttribute("data-arm", "Tap again: replace deck " + deck.letter);
+    button._arm = setTimeout(() => {
+      button.classList.remove("arm");
+      button.removeAttribute("data-arm");
+      if (button._label !== undefined && button.classList.contains("dj-load")) button.textContent = button._label;
+      delete button._label;
+    }, 3000);
+  }
+
   function renderLib() {
     const q = (find.value || "").toLowerCase();
     let ids = setIds();
@@ -159,10 +181,7 @@
         const b = el("button", "btn dj-load", d.letter);
         b.type = "button";
         b.setAttribute("aria-label", "Load on deck " + d.letter);
-        b.addEventListener("click", () => {
-          if (d.playing() && !confirm("Deck " + d.letter + " is playing. Load this track over it?")) return;
-          d.load(id);
-        });
+        b.addEventListener("click", () => sure(b, d, () => d.load(id)));
         row.appendChild(b);
       });
       libBox.appendChild(row);
@@ -213,10 +232,7 @@
       tile.appendChild(cover(a.art || t.art, "dj-next-art"));
       tile.appendChild(el("strong", "", t.title));
       tile.appendChild(el("span", "dj-meta", Math.round(a.bpm) + " · " + (keyName(a.camelot) || "?") + " → " + other.letter));
-      tile.addEventListener("click", () => {
-        if (other.playing() && !confirm("Deck " + other.letter + " is playing. Load this track over it?")) return;
-        other.load(p.id);
-      });
+      tile.addEventListener("click", () => sure(tile, other, () => other.load(p.id)));
       strip.appendChild(tile);
     });
     nextBox.appendChild(strip);
@@ -982,8 +998,7 @@
       const f = e.target.files && e.target.files[0];
       e.target.value = "";
       if (!f) return;
-      if (d.playing() && !confirm("Deck " + letter + " is playing. Load this file over it?")) return;
-      d.load("file:" + f.name + ":" + f.size, f);
+      d.load("file:" + f.name + ":" + f.size, f);  // chosen on this deck: no need to ask
     });
     $(".d-lock").addEventListener("click", (e) => {
       const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
@@ -1525,7 +1540,8 @@
   document.addEventListener("webkitfullscreenchange", fsChange);
   // Loading a track (a deck button or a "mixes well" tile) puts the bag away.
   lib.addEventListener("click", (e) => {
-    if (body.classList.contains("dj-full") && e.target.closest(".dj-load, .dj-next-tile")) setTimeout(() => openBag(false), 150);
+    const b = e.target.closest(".dj-load, .dj-next-tile");  // not on a first "Replace?" tap
+    if (body.classList.contains("dj-full") && b && !b.classList.contains("arm")) setTimeout(() => openBag(false), 150);
   });
   // Swipe the bag up to open it; down (from its top) to close it.
   let y0 = null;
