@@ -520,7 +520,8 @@
   }
 
   // Voting on the release that's playing moves on to the next one (not when clearing a vote).
-  votedOn = (card, v) => { if (v && card === current && localStorage.getItem("advance-vote") !== "off") step(1, true); };
+  // A release playing on from another page isn't in this page's list: the vote just saves.
+  votedOn = (card, v) => { if (v && card === current && !card.dataset.elsewhere && localStorage.getItem("advance-vote") !== "off") step(1, true); };
 
   // Moves to the next (or previous) release that's showing. When the player moves on by
   // itself (a release ended, or you voted), Spotify releases are passed over: they'd stop and
@@ -1278,6 +1279,63 @@
     });
   }
 
+  // --- Back where you were -------------------------------------------------
+  // Leaving a page notes which sections were open, the city filter and the record at the top
+  // of the screen; coming back with Back puts them back. Opening a page from the menu starts clean.
+  // (Show and the view are remembered on the device anyway.)
+  const placeKey = "place:" + location.pathname + location.search;
+  const detailsList = () => Array.from(document.querySelectorAll("details"));
+  let place = null;
+  function notePlace() {
+    const top = cards.find((c) => {
+      if (c.hidden || !c.isConnected || !c.offsetParent) return false;
+      return c.getBoundingClientRect().bottom > 0;
+    });
+    const sec = top && top.closest("details[id]");
+    const state = {
+      open: detailsList().map((d, i) => (d.open ? d.id || "#" + i : null)).filter(Boolean),
+      city: city ? city.value : "",
+      key: top ? top.dataset.key : "", section: sec ? sec.id : "",
+      offset: top ? Math.round(top.getBoundingClientRect().top) : 0,
+      y: Math.round(window.scrollY),
+    };
+    try { sessionStorage.setItem(placeKey, JSON.stringify(state)); } catch (e) { /* ignore */ }
+  }
+  window.addEventListener("pagehide", notePlace);
+  function goBackToPlace() { // the record that was at the top, or failing that the same distance down
+    if (!place) return;
+    let card = null;
+    if (place.key) {
+      const sel = '.card[data-key="' + (window.CSS && CSS.escape ? CSS.escape(place.key) : place.key) + '"]';
+      const box = place.section && document.getElementById(place.section);
+      card = Array.from((box || document).querySelectorAll(sel)).find((c) => !c.hidden && c.offsetParent);
+    }
+    if (card) window.scrollBy(0, card.getBoundingClientRect().top - place.offset);
+    else window.scrollTo(0, place.y);
+  }
+  (function () {
+    let back = false;
+    try { const nav = performance.getEntriesByType("navigation")[0]; back = Boolean(nav && nav.type === "back_forward"); } catch (e) { /* old browser */ }
+    try {
+      const saved = sessionStorage.getItem(placeKey);
+      sessionStorage.removeItem(placeKey);
+      if (back && saved) place = JSON.parse(saved);
+    } catch (e) { place = null; }
+    if (!place) return;
+    const open = new Set(place.open || []);
+    detailsList().forEach((d, i) => { d.open = open.has(d.id || "#" + i); });
+    if (city && place.city && Array.from(city.options).some((o) => o.value === place.city)) {
+      city.value = place.city;
+      applyFilters();
+    }
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    requestAnimationFrame(goBackToPlace);
+    // Votes arrive a moment later and can hide records above it: follow until you scroll yourself.
+    const stop = () => { place = null; };
+    ["touchstart", "wheel", "keydown"].forEach((t) => window.addEventListener(t, stop, { once: true, passive: true }));
+    setTimeout(stop, 8000);
+  })();
+
   // Load your votes and saved labels from the vote server (needs the PIN).
   function loadMine() {
     if (cards.length || document.getElementById("record") || current) {
@@ -1286,6 +1344,7 @@
         cards.forEach(paint);
         paintBar(); // a release still playing from another page: show its vote too
         applyFilters();
+        goBackToPlace();
       }).catch((e) => { if (e.message === "pin") pin = null; });
     }
     call("/saved").then((all) => {
