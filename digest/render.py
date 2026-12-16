@@ -530,11 +530,13 @@ def dj_page(cfg):
     body = f"""<header class="top compact">
  <div>
   <h1>Decks</h1>
-  <p class="sub">Practise mixes with your Set crate: tempo with keylock, sync, EQ, crossfader, and record the mix.
-  One output only (no headphone cue), so it's for practising on speakers.</p>
+  <p class="sub">Practise mixes with your Set crate: tempo with keylock, sync, EQ, crossfader, headphone cue,
+  and record the mix. 🎧 Outputs sets where the master and the cue go.</p>
  </div>
- <nav class="tabs-in"><button type="button" class="btn" id="dj-rec">● Record mix</button><span id="dj-recout"></span></nav>
+ <nav class="tabs-in"><button type="button" class="btn" id="dj-outbtn" aria-expanded="false" aria-controls="dj-out">🎧 Outputs</button>
+  <button type="button" class="btn" id="dj-rec">● Record mix</button><span id="dj-recout"></span></nav>
 </header>
+<section class="dj-out" id="dj-out" aria-label="Outputs" hidden></section>
 <main class="dj">
  <div class="dj-row">
   <section class="deck" data-deck="a" aria-label="Deck A"></section>
