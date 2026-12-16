@@ -821,13 +821,15 @@ class Run:
             if rel["key"] not in liked and (render._player_ref(rel) or "").startswith("bc:"):
                 continue  # plays from Bandcamp already: no need to spend a Spotify search (unless liked)
             hit = self.spotify_cache.get(rel["key"])
-            if hit and (hit.get("album") or hit.get("checked", "") >= retry_misses_before):
+            # A miss is tried again after 2 weeks; a liked one also once with the newer search (v2: tracks too).
+            fresh_miss = hit and hit.get("checked", "") >= retry_misses_before and (rel["key"] not in liked or hit.get("v", 1) >= 2)
+            if hit and (hit.get("album") or fresh_miss):
                 continue
             if searched >= budget:
                 left += 1
                 continue
             try:
-                url, tracks = sp.find(rel)
+                url, tracks = sp.find(rel, tracks_too=rel["key"] in liked)
             except SpotifyBlocked as exc:
                 hours = re.search(r"wait ([\d.]+) hours", str(exc))
                 until = now + timedelta(hours=float(hours.group(1)) if hours else 24)
@@ -846,7 +848,7 @@ class Run:
                     break
                 continue
             searched += 1
-            self.spotify_cache[rel["key"]] = {"album": url, "tracks": tracks, "checked": self.today}
+            self.spotify_cache[rel["key"]] = {"album": url, "tracks": tracks, "checked": self.today, "v": 2}
         if searched:
             recent.append({"at": now.isoformat(timespec="minutes"), "n": searched})
         self.state["spotify_searches"] = recent

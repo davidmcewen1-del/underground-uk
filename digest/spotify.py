@@ -4,6 +4,7 @@ Uses the endpoints from Spotify's February 2026 Web API changes
 (POST /me/playlists, POST /playlists/{id}/items, search limit <= 10).
 """
 import base64
+import re
 from difflib import SequenceMatcher
 
 import requests
@@ -12,6 +13,7 @@ from .util import PoliteSession, log, norm
 
 API = "https://api.spotify.com/v1"
 VARIOUS = {"various artists", "various", "va"}
+FEAT = re.compile(r"\s+(?:feat\.?|ft\.?|featuring)\s+", re.I)
 EDITION_WORDS = {"ep", "lp", "single", "remixes", "deluxe", "edition", "album"}
 
 
@@ -56,21 +58,34 @@ class Spotify:
                     continue
                 raise
 
-    def find(self, rel):
-        """(album URL, [all track URIs]) for a release, or (None, []) if no close match."""
+    def find(self, rel, tracks_too=False):
+        """(album URL, [all track URIs]) for a release, or (None, []) if no close match. With
+        `tracks_too` (your likes), a release not found as an album is looked for as a track too
+        (a single on Bandcamp is often one track of a bigger release on Spotify): then it's
+        (track URL, [that track's URI])."""
         artist, title = rel["artist"], rel["title"]
         various = norm(artist) in VARIOUS
-        queries = [f'album:"{title}"' if various else f'album:"{title}" artist:"{artist}"',
-                   f"{title} {'' if various else artist}".strip()]
+        main = FEAT.split(artist)[0].strip() or artist  # "Hot Toddy feat. Ron Basejam" -> "Hot Toddy"
+        queries = [f'album:"{title}"' if various else f'album:"{title}" artist:"{main}"',
+                   f"{title} {'' if various else main}".strip()]
         for q in queries:
             items = self.call("GET", f"{API}/search", params={"q": q, "type": "album", "limit": 10}).json()
             for album in items.get("albums", {}).get("items", []):
                 if self._matches(album, artist, title, various):
                     return album["external_urls"]["spotify"], self.album_tracks(album["id"])
+        if tracks_too:
+            q = f"{title} {'' if various else main}".strip()
+            items = self.call("GET", f"{API}/search", params={"q": q, "type": "track", "limit": 10}).json()
+            for track in items.get("tracks", {}).get("items", []):
+                if self._matches(track, artist, title, various):
+                    return track["external_urls"]["spotify"], [track["uri"]]
         return None, []
 
     def _matches(self, album, artist, title, various):
-        if similar(title_core(album["name"]), title_core(title)) < (0.9 if various else 0.85):
+        # Spotify writes a version after a dash ("I Need Love - Morgan Geist's Love Dub") where Bandcamp
+        # often uses brackets (left out by title_core): compare without it too.
+        names = {album["name"], album["name"].split(" - ")[0]}
+        if max(similar(title_core(n), title_core(title)) for n in names) < (0.9 if various else 0.85):
             return False
         if various:
             return True

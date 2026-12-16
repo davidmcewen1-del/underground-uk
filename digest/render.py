@@ -1,6 +1,7 @@
 """Static HTML for GitHub Pages: docs/index.html, docs/digests/<week>.html, docs/archive.html."""
 import hashlib
 import json
+from urllib.parse import quote
 import shutil
 from collections import Counter
 from html import escape
@@ -208,7 +209,7 @@ def _card(rel, prefix=""):
   <p class="artist">{escape(rel['artist'])}</p>
   <p class="meta">{label} · {escape(rel.get('city') or 'UK')} · {escape(rel.get('release_date') or '')}</p>
   <ul class="tags">{tags}</ul>
-  <div class="links">{play}{_link(rel.get('bandcamp_url') or (rel.get('bandcamp_match') or {}).get('url'), 'Bandcamp', 'bc')}{_link(rel.get('discogs_url'), 'Discogs', 'dg')}{_link(rel.get('spotify_url'), 'Spotify', 'sp')}</div>
+  <div class="links">{play}{_link(rel.get('bandcamp_url') or (rel.get('bandcamp_match') or {}).get('url'), 'Bandcamp', 'bc')}{_link(rel.get('discogs_url'), 'Discogs', 'dg')}{_link(rel.get('spotify_url') or rel.get('spotify_search'), 'Spotify' if rel.get('spotify_url') else 'Find on Spotify', 'sp')}</div>
   <div class="vote" role="group" aria-label="Rate this release">
    <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
    <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
@@ -599,10 +600,13 @@ def dj_page(cfg):
  <div>
   <h1>Decks</h1>
   <p class="sub">Practise mixes with your Set crate: tempo with keylock, sync, EQ, crossfader, headphone cue,
-  and record the mix. 🎧 Outputs sets where the master and the cue go.</p>
+  and record the mix. 🎧 Outputs sets where the master and the cue go. Auto mix plays the set chosen below in its
+  order and mixes each track into the next, for when you just want to listen.</p>
  </div>
  <nav class="tabs-in"><button type="button" class="btn" id="dj-outbtn" aria-expanded="false" aria-controls="dj-out">🎧 Outputs</button>
-  <button type="button" class="btn" id="dj-rec">● Record mix</button><span id="dj-recout"></span></nav>
+  <button type="button" class="btn" id="dj-auto" aria-pressed="false">▶ Auto mix</button>
+  <button type="button" class="btn" id="dj-rec">● Record mix</button><span id="dj-recout"></span>
+  <span id="dj-autonote" class="status" role="status"></span></nav>
 </header>
 <section class="dj-out" id="dj-out" aria-label="Outputs" hidden></section>
 <main class="dj">
@@ -676,6 +680,8 @@ def liked_page(cfg, digests, all_votes):
         album = (cache.get(k) or {}).get("album")
         if album and not rel.get("spotify_url"):
             rel["spotify_url"] = album
+        if not rel.get("spotify_url"):  # not found (yet): a Spotify search for it instead
+            rel["spotify_search"] = "https://open.spotify.com/search/" + quote(f"{rel.get('artist') or ''} {rel.get('title') or ''}".strip())
         releases.append(rel)
     playable = sum(1 for r in releases if _player_ref(r))
     groups = {"all likes": releases}
@@ -692,6 +698,8 @@ def liked_page(cfg, digests, all_votes):
     body = f"""<header class="top">
  <div>
   <h1>👍 Liked</h1>
+  <p class="sub">{sum(1 for r in releases if r.get("spotify_url"))} of {len(releases)} found on Spotify (the Spotify button opens
+  the album there, to add it); the rest have a Find on Spotify search. Each new like is looked up within the hour.</p>
   <p class="sub"><a href="radio.html">📻 Radio</a> plays them non-stop, one track at a time, matched by tempo and key.</p>
   <p class="sub">{len(releases)} releases you've liked ({playable} playable here), newest first: all of them, then a
   playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through.
