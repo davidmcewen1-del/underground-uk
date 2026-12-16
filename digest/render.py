@@ -141,6 +141,22 @@ def _style(rel):
     return _genre({k: v for k, v in rel.items() if k not in ("radio", "shop", "crate")})
 
 
+def _group(cid, name, groups, prefix="", play_all=False, open_=False):
+    """A folded group (a jump chip and a <details class="cat">) holding a folded section per entry of
+    `groups` ({name: releases}, in order). Returns (chip, html)."""
+    button = '<button type="button" class="btn play play-all">▶ Play all</button>' if play_all else ""
+    inner = "".join(
+        f'<details class="genre" id="g-{cid}-{_slug(g)}"><summary><h3>{escape(g)}</h3>'
+        f'<span class="count">{len(rs)}</span>{button}</summary>'
+        f'<div class="grid">{"".join(_card(r, prefix) for r in rs)}</div></details>'
+        for g, rs in groups.items() if rs)
+    total = sum(len(rs) for rs in groups.values())
+    chip = f'<a class="chip" href="#c-{cid}" data-target="c-{cid}">{escape(name)} <span class="n">{total}</span></a>'
+    html = (f'<details class="cat" id="c-{cid}"{" open" if open_ else ""}><summary><h2>{escape(name)}</h2>'
+            f'<span class="count">{total}</span></summary><div class="cat-body">{inner}</div></details>')
+    return chip, html
+
+
 def _category_sections(releases, prefix=""):
     """One folded group per category (new releases, reissues, radio, shops, self-released), each with
     a folded section per genre inside. Records keep their given order within a genre."""
@@ -151,17 +167,12 @@ def _category_sections(releases, prefix=""):
     for c, name, _ in CATEGORIES:
         if not groups[c]:
             continue
-        jump.append(f'<a class="chip" href="#c-{c}" data-target="c-{c}">{escape(name)} <span class="n">{len(groups[c])}</span></a>')
         styles = {}
         for rel in groups[c]:
             styles.setdefault(_style(rel), []).append(rel)
-        inner = "".join(
-            f'<details class="genre" id="g-{c}-{_slug(g)}"><summary><h3>{escape(g)}</h3>'
-            f'<span class="count">{len(styles[g])}</span></summary>'
-            f'<div class="grid">{"".join(_card(r, prefix) for r in styles[g])}</div></details>'
-            for g in sorted(styles, key=lambda g: (g == "other", g)))
-        html.append(f'<details class="cat" id="c-{c}"><summary><h2>{escape(name)}</h2>'
-                    f'<span class="count">{len(groups[c])}</span></summary><div class="cat-body">{inner}</div></details>')
+        chip, part = _group(c, name, {g: styles[g] for g in sorted(styles, key=lambda g: (g == "other", g))}, prefix)
+        jump.append(chip)
+        html.append(part)
     return "".join(jump), "".join(html)
 
 
@@ -234,7 +245,7 @@ def _asset_version():
 
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
-    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("mixes.html", "Mixes"),
+    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"),
                 ("radio.html", "📻 Radio"), ("recent.html", "Played")]),
     ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks"), ("taste.html", "My taste")]),
     ("Browse", [("search.html", "🔍 Search"), ("labels.html", "Labels"), ("archive.html", "Archive")]),
@@ -439,22 +450,63 @@ def search_index(digests):
     return out
 
 
+def best_for_you(cfg, digests, all_votes):
+    """{"more soul": [...], …, "best of the rest": [...]}: for each style you've liked on 3 or more
+    records, the records from recent weeks you haven't voted on that best match your taste."""
+    from .votes import preference_model, score
+    labels, tags = preference_model(all_votes)
+    weeks = sorted(digests, reverse=True)[:cfg["digest"].get("mix_weeks", 4)]
+    pool, keys = [], set()
+    for w in weeks:
+        for r in digests[w]:
+            if r["key"] not in all_votes and r["key"] not in keys and _player_ref(r):
+                keys.add(r["key"])
+                pool.append(r)
+    scored = sorted(((score(r, labels, tags), r) for r in pool), key=lambda sr: -sr[0])
+    meta = {r["key"]: r for w in digests.values() for r in w}
+    liked = [meta[k] for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta]
+    per_mix = cfg["digest"].get("mix_size", 25)
+    groups, used = {}, set()
+    for name in list(tag_playlists(liked, min_size=3, limit=cfg["digest"].get("mix_count", 10))):
+        picks = [r for s_, r in scored if s_ > 0 and name in playlist_tags(r) and r["key"] not in used][:per_mix]
+        used.update(r["key"] for r in picks)
+        groups[f"more {name}"] = picks
+    groups["best of the rest"] = [r for s_, r in scored if s_ > 0 and r["key"] not in used][:per_mix + 15]
+    return groups
+
+
 def backlog_page(cfg, week, digests, all_votes):
-    """Still to listen: playable releases from recent weeks before this one that haven't had a
-    vote. The page script also hides any voted on since the page was made."""
+    """Still to listen: records you haven't voted on. First "Best for you" (a playlist per style
+    you like, from the last few weeks, this one included), then everything else from the weeks
+    before this one, by genre. The page script also hides any voted on since the page was made."""
+    best = best_for_you(cfg, digests, all_votes)
+    used = {r["key"] for rs in best.values() for r in rs}
     weeks = sorted((w for w in digests if w < week), reverse=True)[:cfg["digest"].get("backlog_weeks", 3)]
-    releases = [r for w in weeks for r in digests[w] if r["key"] not in all_votes and _player_ref(r)]
-    jump, sections = _sections(releases)
+    rest, seen = [], set(used)
+    for w in weeks:
+        for r in digests[w]:
+            if r["key"] not in all_votes and r["key"] not in seen and _player_ref(r):
+                seen.add(r["key"])
+                rest.append(r)
+    by_genre = {}
+    for r in rest:
+        by_genre.setdefault(_genre(r), []).append(r)
+    first = {RADIO: 0, SHOPS: 1, CRATE: 2}
+    chip1, part1 = _group("best", "Best for you", best, play_all=True, open_=True)
+    chip2, part2 = _group("rest", "Everything else", {g: by_genre[g] for g in
+                          sorted(by_genre, key=lambda g: (first.get(g, 3), g == "other", g))})
+    total = len(used) + len(rest)
     body = f"""<header class="top">
  <div>
   <h1>Still to listen</h1>
-  <p class="sub"><span class="n-live">{len(releases)}</span> releases from the {len(weeks)} weeks before this one that you haven't voted on yet.
-  Vote and they drop off.</p>
+  <p class="sub"><span class="n-live">{total}</span> records you haven't voted on. <strong>Best for you</strong> first: a
+  playlist for each style you like (on 3 or more of your 👍), picked from the last few weeks to match your taste,
+  with ▶ Play all. Then everything else from the {len(weeks)} weeks before this one, by genre. Vote and they drop off.</p>
  </div>
 </header>
-<nav class="jump" aria-label="Genres">{jump}</nav>
+<nav class="jump" aria-label="Groups">{chip1}{chip2}</nav>
 <section class="filters" aria-label="Filters">
- <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
+ <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in rest)}</select></label>
  <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
   <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
  <div class="view" role="group" aria-label="View">
@@ -463,7 +515,7 @@ def backlog_page(cfg, week, digests, all_votes):
  <span id="vote-status" class="status" role="status"></span>
 </section>
 <main class="genres">
-{sections}
+{part1}{part2}
 </main>
 <p class="empty" hidden>Nothing left to listen to — all caught up.</p>
 {PLAYER}"""
@@ -722,54 +774,6 @@ def liked_page(cfg, digests, all_votes):
     return _page("Liked", body, "", cfg["votes"]["worker_url"])
 
 
-def mixes_page(cfg, week, digests, all_votes):
-    """Playlists made from your likes: for each style you've liked at least twice, the records
-    from recent weeks you haven't voted on that best match your taste, plus a mix of the best
-    of the rest. Remade at each run and rebuild."""
-    from .votes import preference_model, score
-    labels, tags = preference_model(all_votes)
-    weeks = sorted(digests, reverse=True)[:cfg["digest"].get("mix_weeks", 4)]
-    pool, keys = [], set()
-    for w in weeks:
-        for r in digests[w]:
-            if r["key"] not in all_votes and r["key"] not in keys and _player_ref(r):
-                keys.add(r["key"])
-                pool.append(r)
-    scored = sorted(((score(r, labels, tags), r) for r in pool), key=lambda sr: -sr[0])
-    meta = {r["key"]: r for w in digests.values() for r in w}
-    liked = [meta[k] for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta]
-    per_mix = cfg["digest"].get("mix_size", 25)
-    groups, used = {}, set()
-    for name in list(tag_playlists(liked, min_size=3, limit=cfg["digest"].get("mix_count", 10))):
-        picks = [r for s, r in scored if s > 0 and name in playlist_tags(r) and r["key"] not in used][:per_mix]
-        used.update(r["key"] for r in picks)
-        groups[f"more {name}"] = picks
-    groups["best of the rest"] = [r for s, r in scored if s > 0 and r["key"] not in used][:per_mix + 15]
-    jump, sections = _sections([], play_all=True, groups=groups)
-    count = sum(len(v) for v in groups.values())
-    body = f"""<header class="top">
- <div>
-  <h1>Mixes</h1>
-  <p class="sub">{count} records from the last {len(weeks)} weeks you haven't voted on, picked to match your likes:
-  a mix for each of your top styles (tags on 3 or more of your likes). ▶ Play all plays one mix through. Your votes shape the next ones.</p>
- </div>
-</header>
-<nav class="jump" aria-label="Mixes">{jump}</nav>
-<section class="filters" aria-label="Filters">
- <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option></select></label>
- <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
- </div>
- <span id="vote-status" class="status" role="status"></span>
-</section>
-<main class="genres mixes">
-{sections or '<p class="none">No mixes yet: they come from your 👍 votes. Like a few records and they appear at the next update.</p>'}
-</main>
-<p class="empty" hidden>All voted on — new mixes come with the next update.</p>
-{PLAYER}"""
-    return _page("Mixes", body, "", cfg["votes"]["worker_url"])
-
-
 def label_suggestions(cfg, saved, digests, all_votes, labels):
     """Labels worth following: ones whose releases you've liked at least twice (more likes than
     dislikes), or that the radio shows played at least twice. Not ones already followed or saved."""
@@ -914,7 +918,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     folder.mkdir(parents=True, exist_ok=True)
     for name, part in shards.items():
         (folder / f"{name}.json").write_text(json.dumps(part, separators=(",", ":")), encoding="utf-8")
-    (DOCS / "mixes.html").write_text(mixes_page(cfg, week, digests, all_votes or {}), encoding="utf-8")
+    (DOCS / "mixes.html").write_text(_moved("backlog.html#c-best"), encoding="utf-8")  # Mixes now live in Still to listen
     (DOCS / "recent.html").write_text(recent_page(cfg), encoding="utf-8")
     (DOCS / "search.html").write_text(search_page(cfg), encoding="utf-8")
     (DOCS / "data" / "search.json").write_text(json.dumps(search_index(digests), separators=(",", ":")), encoding="utf-8")
