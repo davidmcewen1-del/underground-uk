@@ -38,6 +38,18 @@ class Analyser:
         tracks = [t for t in data.get("tracks", []) if t.get("file") and t["file"].get("mp3-128")]
         return (tracks[n]["file"]["mp3-128"], tracks[n].get("duration") or 0) if n < len(tracks) else (None, 0)
 
+    def tracklist(self, ref):
+        """Every playable track of a Bandcamp release: [{n, title, seconds, url}] (the urls expire in hours)."""
+        _, kind, item_id = ref.split(":")
+        page = self.http.get(f"https://bandcamp.com/EmbeddedPlayer/{kind}={item_id}/").text
+        found = re.search(r'data-player-data="([^"]+)"', page)
+        if not found:
+            return []
+        data = json.loads(html.unescape(found.group(1)))
+        tracks = [t for t in data.get("tracks", []) if t.get("file") and t["file"].get("mp3-128")]
+        return [{"n": i, "title": t.get("title") or "", "seconds": round(t.get("duration") or 0), "url": t["file"]["mp3-128"]}
+                for i, t in enumerate(tracks)]
+
     def tempo_and_key(self, url):
         import librosa  # only needed here; heavy to load
         import numpy as np

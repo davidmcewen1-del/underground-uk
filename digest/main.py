@@ -955,6 +955,68 @@ def analyse_set(cfg):
     (render.DOCS / "set-data.json").write_text(json.dumps({i: done[i] for i in crate if i in done}), encoding="utf-8")
 
 
+def analyse_liked(cfg, all_votes, digests):
+    """Radio: the tracks of every liked Bandcamp release, with tempo and key, worked through a few
+    minutes per run (newest likes first). Kept in data/liked_tracks.json; the page reads
+    docs/radio-data.json (one entry per liked release, analysed or not)."""
+    import time
+    meta = {r["key"]: r for w in digests.values() for r in w}
+    liked = sorted((k for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta),
+                   key=lambda k: all_votes[k].get("at") or "", reverse=True)
+    liked = [k for k in liked if (render._player_ref(meta[k]) or "").startswith("bc:")]
+    store = load_json("liked_tracks.json", {})
+    minutes = cfg.get("liked_radio", {}).get("analyse_minutes", 10)
+    min_seconds = cfg.get("liked_radio", {}).get("min_track_seconds", 60)
+    todo = [k for k in liked if k not in store or any(t.get("bpm") is None and t.get("seconds", 0) >= min_seconds
+                                                      and t.get("failed", 0) < 3 for t in store[k]["tracks"])]
+    if todo and minutes > 0:
+        from .analyse import Analyser
+        analyser = Analyser(cfg["bandcamp"]["delay_seconds"])
+        until = time.monotonic() + minutes * 60
+        done_tracks = 0
+        for k in todo:
+            if time.monotonic() > until:
+                break
+            ref = render._player_ref(meta[k])
+            try:
+                fresh = analyser.tracklist(ref)
+            except Exception as exc:
+                log.warning("Radio: tracklist of %s failed: %s", ref, exc)
+                continue
+            old = {t["n"]: t for t in (store.get(k) or {}).get("tracks", [])}
+            tracks = []
+            for t in fresh:
+                keep = old.get(t["n"]) or {}
+                entry = {"n": t["n"], "title": t["title"], "seconds": t["seconds"]}
+                for f in ("bpm", "camelot", "key", "failed"):
+                    if f in keep:
+                        entry[f] = keep[f]
+                if entry.get("bpm") is None and entry.get("failed", 0) < 3 and t["seconds"] >= min_seconds \
+                        and time.monotonic() < until:
+                    try:
+                        found = analyser.tempo_and_key(t["url"])
+                        entry.update(bpm=found["bpm"], camelot=found["camelot"], key=found["key"])
+                        done_tracks += 1
+                    except Exception as exc:
+                        log.warning("Radio: analysis of %s track %s failed: %s", ref, t["n"], exc)
+                        entry["failed"] = entry.get("failed", 0) + 1  # tried again next time, up to 3 times
+                tracks.append(entry)
+            store[k] = {"ref": ref, "tracks": tracks}
+        save_json("liked_tracks.json", store)
+        left = sum(1 for k in liked if k not in store) + sum(
+            1 for k in liked if k in store for t in store[k]["tracks"]
+            if t.get("bpm") is None and t.get("seconds", 0) >= min_seconds and t.get("failed", 0) < 3)
+        log.info("Radio: analysed %d tracks; about %d tracks or releases still to do", done_tracks, left)
+    out = []
+    for k in liked:
+        r = meta[k]
+        out.append({"k": k, "t": r.get("title") or "", "a": r.get("artist") or "", "l": r.get("label") or "",
+                    "art": r.get("artwork") or "", "p": render._player_ref(r), "tags": (r.get("tags") or [])[:8],
+                    "tr": [[t["n"], t["title"], t.get("seconds", 0), t.get("bpm"), t.get("camelot")]
+                           for t in (store.get(k) or {}).get("tracks", [])]})
+    (render.DOCS / "radio-data.json").write_text(json.dumps({"releases": out}, ensure_ascii=False), encoding="utf-8")
+
+
 def rebuild(cfg):
     """Re-render the latest saved digest with the current page design (no fetching)."""
     digests = load_digests()
@@ -999,6 +1061,10 @@ def rebuild(cfg):
         analyse_set(cfg)
     except Exception as exc:
         log.warning("Set crate analysis failed: %s", exc)
+    try:
+        analyse_liked(cfg, all_votes or {}, digests)
+    except Exception as exc:
+        log.warning("Radio analysis failed: %s", exc)
     log.info("Rebuilt page for %s", week)
 
 

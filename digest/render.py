@@ -119,6 +119,25 @@ def _player_ref(rel):
     return None
 
 
+def _kind(rel):
+    """Where a record came from: the radio, a shop, crate digging (reissues and label digs) or the new-release feeds."""
+    return "radio" if rel.get("radio") else "shop" if rel.get("shop") else "crate" if rel.get("crate") else "new"
+
+
+KIND_WORDS = [("new", "new releases"), ("radio", "played on the radio"), ("shop", "new in the shops"),
+              ("crate", "reissues & label digs")]
+
+
+def count_line(releases):
+    """For example 963 records: 542 new releases · 235 played on the radio · … (the page script
+    redoes it when Settings hide the records only on Spotify)."""
+    n = {k: 0 for k, _ in KIND_WORDS}
+    for r in releases:
+        n[_kind(r)] += 1
+    parts = [f"{n[k]} {w}" for k, w in KIND_WORDS if n[k]]
+    return f"{len(releases)} records" + (": " + " · ".join(parts) if len(parts) > 1 else "")
+
+
 def _card(rel, prefix=""):
     label = label_link(rel, prefix)
     tags = "".join(f"<li>{escape(t)}</li>" for t in rel.get("tags") or [])
@@ -145,7 +164,7 @@ def _card(rel, prefix=""):
         save = (f'<button type="button" class="save" data-save-key="{escape(key)}" data-save-name="{escape(name)}"'
                 f' data-save-url="{escape(url)}" data-save-kind="{kind}" aria-pressed="false">'
                 f'<span class="star" aria-hidden="true">☆</span> Save {kind}</button>')
-    return f"""<article class="card" data-key="{escape(rel['key'])}"
+    return f"""<article class="card" data-key="{escape(rel['key'])}" data-kind="{_kind(rel)}"
  data-city="{escape(rel.get('city') or '')}" data-pick="{escape(rel.get('pick') or '')}">
  <div class="art">{art}{pick}</div>
  <div class="body">
@@ -179,7 +198,7 @@ def _asset_version():
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("mixes.html", "Mixes"),
-                ("recent.html", "Played")]),
+                ("radio.html", "📻 Radio"), ("recent.html", "Played")]),
     ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks"), ("taste.html", "My taste")]),
     ("Browse", [("search.html", "🔍 Search"), ("labels.html", "Labels"), ("archive.html", "Archive")]),
 ]
@@ -274,13 +293,17 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
         f'<a class="tab" href="{escape(href)}"{current if k == kind else ""}>'
         f'{KINDS[k]} <span class="n">{n}</span></a>'
         for k, (href, n) in (pages or {}).items())
-    what = "on small UK labels" if kind == "labels" else "self-released by UK artists"
+    what = "" if kind == "labels" else " self-released by UK artists"
     jump, sections = _sections(releases, prefix)
+    if kind == "labels":
+        line = f'<span class="count-line">{escape(count_line(releases))}</span>'
+    else:
+        line = f'<span class="count-line" data-plain="1" data-after="{escape(what)}">{len(releases)} records{escape(what)}</span>'
     heading = "This week" if prefix == "" else f"Week {week[-2:].lstrip('0')}, {week[:4]}"
     body = f"""<header class="top compact">
  <div>
   <h1>{heading}</h1>
-  <p class="sub">{escape(label)} · {len(releases)} new releases {what}</p>
+  <p class="sub">{escape(label)} · {line}</p>
  </div>
  <nav class="tabs-in" aria-label="Digest pages">{tabs}{playlist}</nav>
 </header>
@@ -357,6 +380,32 @@ def search_page(cfg):
     return _page("Search", body, "", cfg["votes"]["worker_url"])
 
 
+def radio_page(cfg):
+    """Radio: your liked records played on and on, each next track chosen to sit near the last in
+    tempo and key (the page script reads radio-data.json, made by the hourly update)."""
+    body = f"""<header class="top">
+ <div>
+  <h1>📻 Radio</h1>
+  <p class="sub">Your liked records, one track at a time, non-stop. Each next track is picked to sit close in tempo and
+  key to the one before, with no artist or label twice in a row. It keeps playing while you look at other pages.</p>
+  <p class="sub" id="radio-progress"></p>
+ </div>
+</header>
+<section class="filters radio-bar" aria-label="Radio">
+ <button type="button" class="btn" id="radio-start">▶ Start radio</button>
+ <label>Style <select id="radio-style"><option value="">All my likes</option></select></label>
+ <button type="button" class="btn" id="radio-stop" hidden>■ Stop</button>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres radio">
+ <h2 class="radio-h" id="radio-now-h" hidden>Now playing</h2><div class="grid" id="radio-now"></div>
+ <h2 class="radio-h" id="radio-next-h" hidden>Up next</h2><div class="grid" id="radio-next"></div>
+ <h2 class="radio-h" id="radio-past-h" hidden>Played on the radio</h2><div class="grid" id="radio-past"></div>
+</main>
+{PLAYER}"""
+    return _page("Radio", body, "", cfg["votes"]["worker_url"])
+
+
 def search_index(digests):
     """[key, title, artist, label, art, player, week] for every playable record, newest week first."""
     out, seen = [], set()
@@ -379,7 +428,7 @@ def backlog_page(cfg, week, digests, all_votes):
     body = f"""<header class="top">
  <div>
   <h1>Still to listen</h1>
-  <p class="sub">{len(releases)} releases from the {len(weeks)} weeks before this one that you haven't voted on yet.
+  <p class="sub"><span class="n-live">{len(releases)}</span> releases from the {len(weeks)} weeks before this one that you haven't voted on yet.
   Vote and they drop off.</p>
  </div>
 </header>
@@ -610,8 +659,6 @@ def liked_page(cfg, digests, all_votes):
             rel["spotify_url"] = album
         releases.append(rel)
     playable = sum(1 for r in releases if _player_ref(r))
-    on_spotify = sum(1 for r in releases if r.get("spotify_url"))
-    unchecked = sum(1 for r in releases if not r.get("spotify_url") and r["key"] not in cache)
     groups = {"all likes": releases}
     groups.update(tag_playlists(releases))
     # Every liked record goes in at least one style playlist: ones whose styles are one-offs
@@ -626,8 +673,7 @@ def liked_page(cfg, digests, all_votes):
     body = f"""<header class="top">
  <div>
   <h1>👍 Liked</h1>
-  <p class="sub"><strong>{on_spotify} of {len(releases)} are on Spotify</strong> (tap Spotify on a record to hear it in
-  better quality in the app){f"; {unchecked} still to look up" if unchecked else ""}.</p>
+  <p class="sub"><a href="radio.html">📻 Radio</a> plays them non-stop, one track at a time, matched by tempo and key.</p>
   <p class="sub">{len(releases)} releases you've liked ({playable} playable here), newest first: all of them, then a
   playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through.
   Updated every hour from 8am to midnight.</p>
@@ -784,7 +830,7 @@ def taste_page(cfg, all_votes, saved, digests):
 
     body = f"""<header class="top"><div><h1>My taste</h1>
 <p class="sub">From {len(ups) + len(downs)} votes: 👍 {len(ups)} · 👎 {len(downs)} · {len(saved)} saved labels and artists.
-Updated every Friday.</p></div></header>
+Updated every hour from 8am to midnight.</p></div></header>
 <main class="archive taste-page">
 {table("Genres", lambda r: None if _genre(r) == "other" else _genre(r))}
 {styles_table(all_votes)}
@@ -837,6 +883,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "set.html").write_text(set_page(cfg), encoding="utf-8")
     (DOCS / "dj.html").write_text(dj_page(cfg), encoding="utf-8")
+    (DOCS / "radio.html").write_text(radio_page(cfg), encoding="utf-8")
     (DOCS / "settings.html").write_text(settings_page(cfg), encoding="utf-8")
     (DOCS / "release.html").write_text(release_page(cfg), encoding="utf-8")
     # Record data in 100 small files by the key's last two characters, so a record page
