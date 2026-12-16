@@ -1679,4 +1679,8 @@
   } else if (document.getElementById("saved-label")) {
     say("Enter your PIN on This week (tap any thumb) to see changes made since Friday.");
   }
+  document.addEventListener("click", (e) => {  // a shop review: tap to read it all, tap again to fold
+    const r = e.target.closest(".review");
+    if (r) r.classList.toggle("open");
+  });
 })();

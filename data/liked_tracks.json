@@ -563,6 +563,59 @@
    }
   ]
  },
+ "bc:1411787499": {
+  "ref": "bc:album:1411787499",
+  "tracks": [
+   {
+    "bpm": 122.44,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 336,
+    "title": "Wonma Yenko Po"
+   },
+   {
+    "bpm": 127.28,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 1,
+    "seconds": 200,
+    "title": "Mumumde"
+   },
+   {
+    "bpm": 126.81,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 2,
+    "seconds": 296,
+    "title": "Yaa Yaa Nkoba"
+   },
+   {
+    "bpm": 103.02,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 3,
+    "seconds": 284,
+    "title": "Dofo Bi Afre"
+   },
+   {
+    "bpm": 96.29,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 4,
+    "seconds": 439,
+    "title": "Odo Ye Wu"
+   },
+   {
+    "bpm": 92.87,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 5,
+    "seconds": 376,
+    "title": "Me Bo Me Zanku Daa"
+   }
+  ]
+ },
  "bc:1467632535": {
   "ref": "bc:album:1467632535",
   "tracks": [
@@ -1550,6 +1603,43 @@
    }
   ]
  },
+ "bc:2379588110": {
+  "ref": "bc:album:2379588110",
+  "tracks": [
+   {
+    "bpm": 127.94,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 0,
+    "seconds": 274,
+    "title": "Sending All My Love Out"
+   },
+   {
+    "bpm": 126.91,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 1,
+    "seconds": 337,
+    "title": "Sending All My Love Out (Egyptian Lover Remix)"
+   },
+   {
+    "bpm": 126.9,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 2,
+    "seconds": 340,
+    "title": "Sending All My Love Out (Detroit In Effect Remix)"
+   },
+   {
+    "bpm": 128.35,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 3,
+    "seconds": 274,
+    "title": "Sending All My Love Out (Demo Version)"
+   }
+  ]
+ },
  "bc:2379588995": {
   "ref": "bc:album:2379588995",
   "tracks": [
@@ -1873,6 +1963,91 @@
     "n": 3,
     "seconds": 450,
     "title": "Feel The Sun (Close Counters Remix)"
+   }
+  ]
+ },
+ "bc:2666662307": {
+  "ref": "bc:album:2666662307",
+  "tracks": [
+   {
+    "bpm": 105.44,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 247,
+    "title": "Yesu Do"
+   },
+   {
+    "bpm": 113.76,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 209,
+    "title": "Winner-Rapp"
+   },
+   {
+    "bpm": 111.67,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 438,
+    "title": "Ye Wɔ Ayiemu"
+   },
+   {
+    "bpm": 123.41,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 3,
+    "seconds": 291,
+    "title": "Bue Me"
+   },
+   {
+    "bpm": 117.9,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 4,
+    "seconds": 475,
+    "title": "Su Nkwa"
+   },
+   {
+    "bpm": 124.29,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 5,
+    "seconds": 336,
+    "title": "Alleluiah"
+   },
+   {
+    "bpm": 133.09,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 6,
+    "seconds": 452,
+    "title": "Onyame Asem"
+   },
+   {
+    "bpm": 133.08,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 7,
+    "seconds": 375,
+    "title": "Gyae Ma No Nka"
+   },
+   {
+    "bpm": 111.47,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 8,
+    "seconds": 296,
+    "title": "Understand It"
+   },
+   {
+    "bpm": 92.83,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 9,
+    "seconds": 942,
+    "title": "Saworoma / Asase Afanoo"
    }
   ]
  },
@@ -3829,6 +4004,107 @@
     "n": 2,
     "seconds": 281,
     "title": "Nude Photo"
+   }
+  ]
+ },
+ "bc:862566770": {
+  "ref": "bc:album:862566770",
+  "tracks": [
+   {
+    "bpm": 124.04,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 469,
+    "title": "Aburokyiri Abrabo"
+   },
+   {
+    "bpm": 110.35,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 1,
+    "seconds": 275,
+    "title": "Mampong Dwa"
+   },
+   {
+    "bpm": 127.05,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 2,
+    "seconds": 239,
+    "title": "Dzen Ye Kokloo"
+   },
+   {
+    "bpm": 112.6,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 3,
+    "seconds": 326,
+    "title": "Ateaa"
+   },
+   {
+    "bpm": 121.99,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 567,
+    "title": "Medo Menuanom (LP Version)"
+   },
+   {
+    "bpm": 134.69,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 5,
+    "seconds": 373,
+    "title": "Woanwaremea"
+   },
+   {
+    "bpm": 130.31,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 6,
+    "seconds": 567,
+    "title": "Mansa (Special)"
+   },
+   {
+    "bpm": 125.7,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 7,
+    "seconds": 291,
+    "title": "Dzoohee"
+   },
+   {
+    "bpm": 94.09,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 8,
+    "seconds": 303,
+    "title": "Sankofa"
+   },
+   {
+    "bpm": 115.97,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 9,
+    "seconds": 378,
+    "title": "Odo Nye Me Sa"
+   },
+   {
+    "bpm": 120.14,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 10,
+    "seconds": 394,
+    "title": "Ohia Sei Abrantie"
+   },
+   {
+    "bpm": 130.72,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 11,
+    "seconds": 284,
+    "title": "Menkowu"
    }
   ]
  },
@@ -6301,6 +6577,72 @@
     "n": 10,
     "seconds": 250,
     "title": "Friday Pt.1"
+   }
+  ]
+ },
+ "dg:39419425": {
+  "ref": "bc:album:2348808040",
+  "tracks": [
+   {
+    "bpm": 127.51,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 974,
+    "title": "Love in C Minor"
+   },
+   {
+    "bpm": 134.05,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 1,
+    "seconds": 352,
+    "title": "Black is Black"
+   },
+   {
+    "bpm": 132.11,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 444,
+    "title": "Midnite Lady"
+   }
+  ]
+ },
+ "dg:39436739": {
+  "ref": "bc:album:798301647",
+  "tracks": [
+   {
+    "bpm": 109.12,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 0,
+    "seconds": 478,
+    "title": "Ke Kopa Madulo"
+   },
+   {
+    "bpm": 109.83,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 1,
+    "seconds": 437,
+    "title": "Disco Funk"
+   },
+   {
+    "bpm": 110.51,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 2,
+    "seconds": 423,
+    "title": "Sputla"
+   },
+   {
+    "bpm": 177.35,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 3,
+    "seconds": 351,
+    "title": "Ungishiyeleni"
    }
   ]
  },

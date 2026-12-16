@@ -819,6 +819,28 @@
   ],
   "vote": -1
  },
+ "bc:1411787499": {
+  "artist": "Papa Yankson",
+  "at": "2026-12-16T17:43:58.333Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "ghana",
+   "ghana music",
+   "r&b/soul",
+   "soul",
+   "afrobeat",
+   "boogie",
+   "disco",
+   "funk",
+   "highlife",
+   "world music"
+  ],
+  "vote": 1
+ },
  "bc:1415001777": {
   "artist": "Asteris",
   "at": "2026-12-13T15:24:46.666Z",
@@ -2720,6 +2742,28 @@
   ],
   "vote": -1
  },
+ "bc:2379588110": {
+  "artist": "Emerson",
+  "at": "2026-12-16T17:47:07.203Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "detroit",
+   "detroit in effect",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "detroit electro",
+   "disco",
+   "egyptian lover",
+   "electro",
+   "world music"
+  ],
+  "vote": 1
+ },
  "bc:2379588995": {
   "artist": "FM Attack",
   "at": "2026-12-15T20:43:13.735Z",
@@ -3422,6 +3466,29 @@
   "section": "on the radio",
   "tags": [],
   "vote": -1
+ },
+ "bc:2666662307": {
+  "artist": "Various Artists",
+  "at": "2026-12-16T17:47:28.513Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "burger highlife",
+   "crossover",
+   "disco",
+   "funk",
+   "ghana",
+   "highlife",
+   "synth",
+   "world music"
+  ],
+  "vote": 1
  },
  "bc:2668042794": {
   "artist": "Rob Peters",
@@ -7461,6 +7528,25 @@
   ],
   "vote": -1
  },
+ "bc:838845790": {
+  "artist": "Al-Dos Band",
+  "at": "2026-12-16T17:44:27.126Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "disco",
+   "funk",
+   "gospel",
+   "world music"
+  ],
+  "vote": -1
+ },
  "bc:839674268": {
   "artist": "MTNLLY",
   "at": "2026-12-13T15:38:07.699Z",
@@ -7511,6 +7597,29 @@
    "singer-songwriter"
   ],
   "vote": -1
+ },
+ "bc:862566770": {
+  "artist": "Various Artists",
+  "at": "2026-12-16T17:47:33.901Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "burger highlife",
+   "crossover",
+   "disco",
+   "funk",
+   "ghana",
+   "highlife",
+   "synth",
+   "world music"
+  ],
+  "vote": 1
  },
  "bc:863518853": {
   "artist": "The Jazz Speculators",
@@ -10937,6 +11046,33 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "dg:39419425": {
+  "artist": "Cerrone",
+  "at": "2026-12-16T17:40:59.400Z",
+  "kind": "crate",
+  "label": "Malligator Préférence",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "disco",
+   "funk / soul"
+  ],
+  "vote": 1
+ },
+ "dg:39436739": {
+  "artist": "Teaspoon Ndelu",
+  "at": "2026-12-16T17:43:57.245Z",
+  "kind": "crate",
+  "label": "Voom Voom Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "funk / soul",
+   "folk, world, & country"
+  ],
+  "vote": 1
  },
  "dg:39440483": {
   "artist": "The Joubert Singers",
