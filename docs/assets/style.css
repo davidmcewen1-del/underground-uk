@@ -47,6 +47,19 @@ nav:empty { display: none; }
 }
 .nav-group a:hover { background: var(--chip); }
 .nav-group a[aria-current="page"] { background: var(--text); color: var(--bg); }
+/* iPad widths: no group headings and tighter spacing; portrait goes onto two rows (links below) */
+@media (max-width: 1200px) {
+  .nav-head { display: none; }
+  .site-nav { gap: 12px; padding: 6px 14px; }
+  .site-nav .nav-links { gap: 10px; }
+  .nav-group + .nav-group { padding-left: 10px; }
+  .nav-group a { padding: 0 8px; }
+}
+@media (max-width: 960px) {
+  .site-nav { flex-wrap: wrap; row-gap: 0; }
+  .site-nav .brand { margin-right: auto; }
+  .site-nav .nav-links { order: 3; flex-basis: 100%; }
+}
 @media (max-width: 640px) {
   .site-nav { padding: 6px 12px; gap: 12px; }
   .nav-head { display: none; }
