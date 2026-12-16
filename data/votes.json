@@ -2230,6 +2230,17 @@
   ],
   "vote": -1
  },
+ "bc:2463902463": {
+  "at": "2026-12-16T09:20:33.914Z",
+  "label": "Future Bounce",
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "r&b",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:24645867": {
   "at": "2026-12-16T08:59:20.493Z",
   "label": "Biz",
@@ -2514,6 +2525,20 @@
    "dance",
    "downtempo",
    "electronica"
+  ],
+  "vote": 1
+ },
+ "bc:2622405906": {
+  "at": "2026-12-16T09:16:07.630Z",
+  "label": "MR BONGO",
+  "section": "reissues & label digs",
+  "tags": [
+   "broken beat",
+   "jazz",
+   "jazz fusion",
+   "cinematic",
+   "jazz",
+   "spiritual jazz"
   ],
   "vote": 1
  },
@@ -3372,6 +3397,17 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "bc:3295384264": {
+  "at": "2026-12-16T09:20:57.425Z",
+  "label": "Athens Of The North",
+  "section": "reissues & label digs",
+  "tags": [
+   "disco",
+   "r&b",
+   "soul"
+  ],
+  "vote": 1
  },
  "bc:3317660410": {
   "at": "2026-12-13T16:07:43.637Z",
@@ -4911,6 +4947,22 @@
   ],
   "vote": -1
  },
+ "bc:523246600": {
+  "at": "2026-12-16T09:20:13.381Z",
+  "label": "MR BONGO",
+  "section": "reissues & label digs",
+  "tags": [
+   "r&b",
+   "r&b/soul",
+   "soul",
+   "cinematic",
+   "cinematic soul",
+   "college of knowledge",
+   "ella thompson",
+   "mr bongo"
+  ],
+  "vote": 1
+ },
  "bc:525997311": {
   "at": "2026-12-16T08:47:27.658Z",
   "label": "James Ruskin",
@@ -5238,6 +5290,17 @@
    "metal",
    "raw black metal",
    "dungeon synth"
+  ],
+  "vote": -1
+ },
+ "bc:713421913": {
+  "at": "2026-12-16T09:20:27.348Z",
+  "label": "Athens Of The North",
+  "section": "reissues & label digs",
+  "tags": [
+   "funk",
+   "r&b",
+   "soul"
   ],
   "vote": -1
  },
@@ -6470,6 +6533,17 @@
   ],
   "vote": -1
  },
+ "dg:39173340": {
+  "at": "2026-12-16T09:20:47.260Z",
+  "label": "Strut",
+  "section": "jazz",
+  "tags": [
+   "soul-jazz",
+   "jazz",
+   "funk / soul"
+  ],
+  "vote": -1
+ },
  "dg:39173535": {
   "at": "2026-12-15T19:57:13.588Z",
   "label": "Psychic Data",
@@ -6818,6 +6892,18 @@
   "tags": [
    "folk",
    "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39204048": {
+  "at": "2026-12-16T09:20:39.661Z",
+  "label": "Big Love",
+  "section": "house & disco",
+  "tags": [
+   "house",
+   "gospel",
+   "electronic",
+   "funk / soul"
   ],
   "vote": -1
  },
