@@ -540,8 +540,12 @@ def dj_page(cfg):
   <div class="dj-lib-bar">
    <label>Tracks from <select id="dj-source"><option value="">All saved tracks</option></select></label>
    <input type="search" id="dj-find" placeholder="Find a track…" aria-label="Find a track">
+   <button type="button" class="btn" id="dj-offline">⬇ Save for offline</button>
+   <button type="button" class="btn" id="dj-offline-clear" hidden>✕ Clear offline</button>
+   <span id="dj-offline-note" class="status"></span>
    <span id="vote-status" class="status" role="status"></span>
   </div>
+  <div id="dj-next" class="dj-next" hidden></div>
   <div id="dj-tracks" class="dj-tracks"><p class="none">Loading your crate…</p></div>
  </section>
 </main>
@@ -797,6 +801,7 @@ def write_week_pages(cfg, week, label, releases, playlists):
 def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_votes=None, labels=None):
     (DOCS / "digests").mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "static", DOCS / "assets", dirs_exist_ok=True)
+    shutil.copy(ROOT / "static" / "sw.js", DOCS / "sw.js")  # gig mode: must sit at the top to cover dj.html
     if cfg["digest"].get("only_playable", True):
         # Leave off releases with nothing to play. They stay in the digest's data, so one found on
         # Bandcamp or Spotify later (the Friday/Saturday lookups) appears when the page is next made.

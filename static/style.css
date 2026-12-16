@@ -464,3 +464,13 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .search-bar #search-q { flex: 1 1 260px; font: inherit; font-size: 1.05rem; padding: 10px 12px; border-radius: 10px;
   border: 1px solid var(--line); background: var(--surface); color: var(--text); }
 .d-file { cursor: pointer; }
+
+/* Decks: mixes well with, and offline saving */
+.dj-next { margin: 4px 0 12px; }
+.dj-next-head { margin: 0 0 6px; font-size: 0.9rem; color: var(--muted); }
+.dj-next-row { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.dj-next-tile { display: flex; flex-direction: column; gap: 4px; padding: 6px; text-align: left; font: inherit; color: var(--text);
+  background: var(--surface); border: 1px solid var(--up); border-radius: 10px; cursor: pointer; }
+.dj-next-tile strong { font-size: 0.85rem; line-height: 1.2; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.dj-next-art { width: 100%; aspect-ratio: 1; height: auto; border-radius: 6px; object-fit: cover; background: var(--line); }
+.dj-next-art.noart { display: grid; place-items: center; color: var(--muted); font-size: 2rem; }
