@@ -97,6 +97,27 @@
    }
   ]
  },
+ "bc:1326345073": {
+  "ref": "bc:album:1326345073",
+  "tracks": [
+   {
+    "bpm": 91.45,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 208,
+    "title": "Lavender Buds"
+   },
+   {
+    "bpm": 100.32,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 1,
+    "seconds": 147,
+    "title": "Nettle Leaves"
+   }
+  ]
+ },
  "bc:1467632535": {
   "ref": "bc:album:1467632535",
   "tracks": [
@@ -219,6 +240,19 @@
    }
   ]
  },
+ "bc:1665918322": {
+  "ref": "bc:track:1665918322",
+  "tracks": [
+   {
+    "bpm": 120.06,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 327,
+    "title": "\"Nights Over Egypt\" (Spivey's 4am ReWork)"
+   }
+  ]
+ },
  "bc:1731718094": {
   "ref": "bc:album:1731718094",
   "tracks": [
@@ -256,6 +290,32 @@
    }
   ]
  },
+ "bc:1870249745": {
+  "ref": "bc:track:1870249745",
+  "tracks": [
+   {
+    "bpm": 132.0,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 342,
+    "title": "Go Berry"
+   }
+  ]
+ },
+ "bc:1927477033": {
+  "ref": "bc:track:1927477033",
+  "tracks": [
+   {
+    "bpm": 170.75,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 402,
+    "title": "Peace Piece"
+   }
+  ]
+ },
  "bc:2063426599": {
   "ref": "bc:track:2063426599",
   "tracks": [
@@ -281,49 +341,89 @@
     "title": "Dark Blue Sky"
    },
    {
+    "bpm": 120.0,
+    "camelot": "5A",
+    "key": "C minor",
     "n": 1,
     "seconds": 343,
     "title": "Let You Go"
    },
    {
+    "bpm": 115.0,
+    "camelot": "1B",
+    "key": "B major",
     "n": 2,
     "seconds": 340,
     "title": "Stranger (ft. Mecha Maiko)"
    },
    {
+    "bpm": 115.0,
+    "camelot": "4B",
+    "key": "Ab major",
     "n": 3,
     "seconds": 390,
     "title": "My Life"
    },
    {
+    "bpm": 119.98,
+    "camelot": "8B",
+    "key": "C major",
     "n": 4,
     "seconds": 406,
     "title": "Ultraviolet"
    },
    {
+    "bpm": 123.17,
+    "camelot": "9A",
+    "key": "E minor",
     "n": 5,
     "seconds": 215,
     "title": "Cosmic Dance"
    },
    {
+    "bpm": 119.99,
+    "camelot": "9B",
+    "key": "G major",
     "n": 6,
     "seconds": 282,
     "title": "Shadows"
    },
    {
+    "bpm": 98.66,
+    "camelot": "3B",
+    "key": "Db major",
     "n": 7,
     "seconds": 238,
     "title": "New World (ft. Vandal Moon)"
    },
    {
+    "bpm": 118.0,
+    "camelot": "5A",
+    "key": "C minor",
     "n": 8,
     "seconds": 201,
     "title": "Believe (ft. Vandal Moon)"
    },
    {
+    "bpm": 141.0,
+    "camelot": "2A",
+    "key": "Eb minor",
     "n": 9,
     "seconds": 197,
     "title": "Mixed Emotions (ft. Vandal Moon)"
+   }
+  ]
+ },
+ "bc:2516464049": {
+  "ref": "bc:track:2516464049",
+  "tracks": [
+   {
+    "bpm": 130.45,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 460,
+    "title": "Thinkin' About It"
    }
   ]
  },
@@ -361,6 +461,19 @@
     "n": 3,
     "seconds": 450,
     "title": "Feel The Sun (Close Counters Remix)"
+   }
+  ]
+ },
+ "bc:2747313119": {
+  "ref": "bc:track:2747313119",
+  "tracks": [
+   {
+    "bpm": 91.29,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 228,
+    "title": "Just My Imagination (Running Away With Me)"
    }
   ]
  },
@@ -669,6 +782,32 @@
    }
   ]
  },
+ "bc:3189137411": {
+  "ref": "bc:track:3189137411",
+  "tracks": [
+   {
+    "bpm": 155.03,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 0,
+    "seconds": 395,
+    "title": "What If (Original Mix)"
+   }
+  ]
+ },
+ "bc:3199065818": {
+  "ref": "bc:track:3199065818",
+  "tracks": [
+   {
+    "bpm": 123.48,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 377,
+    "title": "Sand Waves (D.J. Deckwitz Remix)"
+   }
+  ]
+ },
  "bc:3290309828": {
   "ref": "bc:track:3290309828",
   "tracks": [
@@ -781,6 +920,19 @@
     "n": 0,
     "seconds": 310,
     "title": "Motion"
+   }
+  ]
+ },
+ "bc:3712864105": {
+  "ref": "bc:track:3712864105",
+  "tracks": [
+   {
+    "bpm": 102.49,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 188,
+    "title": "In Search Of Balance"
    }
   ]
  },
@@ -1030,6 +1182,778 @@
    }
   ]
  },
+ "dg:39034157": {
+  "ref": "bc:track:3940278004",
+  "tracks": [
+   {
+    "bpm": 107.43,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 308,
+    "title": "Turn Up the Sound (Garrett Jr. Amen Mix)"
+   }
+  ]
+ },
+ "dg:39036593": {
+  "ref": "bc:track:3030578816",
+  "tracks": [
+   {
+    "bpm": 174.99,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 0,
+    "seconds": 239,
+    "title": "Decked Out"
+   }
+  ]
+ },
+ "dg:39037451": {
+  "ref": "bc:album:3696242114",
+  "tracks": [
+   {
+    "bpm": 124.65,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 0,
+    "seconds": 232,
+    "title": "Wavelost"
+   },
+   {
+    "bpm": 122.44,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 1,
+    "seconds": 324,
+    "title": "Chasing Dawn"
+   },
+   {
+    "bpm": 122.98,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 2,
+    "seconds": 402,
+    "title": "Chasing Dawn (Extended Mix)"
+   }
+  ]
+ },
+ "dg:39049739": {
+  "ref": "bc:album:218625679",
+  "tracks": [
+   {
+    "bpm": 91.43,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 0,
+    "seconds": 207,
+    "title": "NO MORE PAIN"
+   },
+   {
+    "bpm": 118.18,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 1,
+    "seconds": 200,
+    "title": "SOLD MY SOUL"
+   },
+   {
+    "bpm": 98.08,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 2,
+    "seconds": 282,
+    "title": "011 DREAMLINE"
+   },
+   {
+    "bpm": 117.55,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 3,
+    "seconds": 247,
+    "title": "RIDE OR DIE"
+   },
+   {
+    "bpm": 134.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 4,
+    "seconds": 181,
+    "title": "SLEEP"
+   },
+   {
+    "bpm": 172.15,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 5,
+    "seconds": 127,
+    "title": "SKIT"
+   },
+   {
+    "bpm": 95.17,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 6,
+    "seconds": 267,
+    "title": "GO"
+   },
+   {
+    "bpm": 95.65,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 7,
+    "seconds": 209,
+    "title": "GO 140"
+   },
+   {
+    "bpm": 92.94,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 8,
+    "seconds": 278,
+    "title": "BELIEVE ME"
+   },
+   {
+    "bpm": 126.4,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 9,
+    "seconds": 219,
+    "title": "DECISION"
+   },
+   {
+    "bpm": 116.93,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 10,
+    "seconds": 192,
+    "title": "SIESTA"
+   },
+   {
+    "bpm": 116.06,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 11,
+    "seconds": 222,
+    "title": "NOT ALONE"
+   },
+   {
+    "bpm": 92.09,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 12,
+    "seconds": 250,
+    "title": "MAPLE"
+   },
+   {
+    "bpm": 139.67,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 13,
+    "seconds": 254,
+    "title": "HARMONY"
+   },
+   {
+    "bpm": 95.04,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 14,
+    "seconds": 163,
+    "title": "FOLLOW THE SOUND"
+   },
+   {
+    "bpm": 99.98,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 15,
+    "seconds": 320,
+    "title": "LATE NIGHTS (NEON GLOW)"
+   },
+   {
+    "bpm": 140.62,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 16,
+    "seconds": 307,
+    "title": "LOOK AT ME"
+   },
+   {
+    "bpm": 93.72,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 17,
+    "seconds": 277,
+    "title": "BELIEVE ME - Instrumental"
+   },
+   {
+    "bpm": 91.97,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 18,
+    "seconds": 281,
+    "title": "SIESTA 140"
+   }
+  ]
+ },
+ "dg:39062111": {
+  "ref": "bc:album:3634421182",
+  "tracks": [
+   {
+    "bpm": 109.79,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 368,
+    "title": "Subjects - You Take me Higher"
+   },
+   {
+    "bpm": 105.97,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 1,
+    "seconds": 336,
+    "title": "Subjects - Step Up"
+   },
+   {
+    "bpm": 107.2,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 2,
+    "seconds": 351,
+    "title": "Subjects - Secrets Of The Light"
+   }
+  ]
+ },
+ "dg:39063341": {
+  "ref": "bc:track:1695805483",
+  "tracks": [
+   {
+    "bpm": 128.45,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 410,
+    "title": "Tantalum"
+   }
+  ]
+ },
+ "dg:39063416": {
+  "ref": "bc:album:4155459363",
+  "tracks": [
+   {
+    "bpm": 107.18,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 345,
+    "title": "Vice"
+   },
+   {
+    "bpm": 135.99,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 1,
+    "seconds": 390,
+    "title": "LateNite"
+   },
+   {
+    "bpm": 128.45,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 410,
+    "title": "Tantalum"
+   },
+   {
+    "bpm": 88.58,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 3,
+    "seconds": 314,
+    "title": "On This Earth"
+   },
+   {
+    "bpm": 135.03,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 278,
+    "title": "LateNite (SCB Edit)"
+   }
+  ]
+ },
+ "dg:39063620": {
+  "ref": "bc:album:3558321653",
+  "tracks": [
+   {
+    "bpm": 136.04,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 0,
+    "seconds": 228,
+    "title": "Heatwave"
+   },
+   {
+    "bpm": 136.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 284,
+    "title": "Quiet Time"
+   }
+  ]
+ },
+ "dg:39079289": {
+  "ref": "bc:track:2152858991",
+  "tracks": [
+   {
+    "bpm": 82.69,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 435,
+    "title": "Circles Revisited"
+   }
+  ]
+ },
+ "dg:39113871": {
+  "ref": "bc:album:2495108586",
+  "tracks": [
+   {
+    "bpm": 110.82,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 450,
+    "title": "Just Today"
+   },
+   {
+    "bpm": 80.17,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 1,
+    "seconds": 315,
+    "title": "Stasis"
+   },
+   {
+    "bpm": 85.19,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 390,
+    "title": "Kendal"
+   },
+   {
+    "bpm": 119.56,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 3,
+    "seconds": 379,
+    "title": "Runs Deep"
+   }
+  ]
+ },
+ "dg:39118917": {
+  "ref": "bc:album:2195839651",
+  "tracks": [
+   {
+    "bpm": 174.99,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 396,
+    "title": "Trust"
+   },
+   {
+    "bpm": 116.81,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 1,
+    "seconds": 280,
+    "title": "The Balloon Makers"
+   },
+   {
+    "bpm": 174.02,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 332,
+    "title": "Drumlin Swarm"
+   },
+   {
+    "bpm": 175.11,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 3,
+    "seconds": 329,
+    "title": "Airlock26"
+   }
+  ]
+ },
+ "dg:39119010": {
+  "ref": "bc:album:2919738813",
+  "tracks": [
+   {
+    "bpm": 88.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 199,
+    "title": "Warning"
+   }
+  ]
+ },
+ "dg:39128976": {
+  "ref": "bc:track:1362848637",
+  "tracks": [
+   {
+    "bpm": 130.02,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 330,
+    "title": "Hidden Tides (Original Mix)"
+   }
+  ]
+ },
+ "dg:39136545": {
+  "ref": "bc:album:2919575244",
+  "tracks": [
+   {
+    "bpm": 84.0,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 0,
+    "seconds": 348,
+    "title": "Untitled 31"
+   },
+   {
+    "bpm": 82.01,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 1,
+    "seconds": 308,
+    "title": "Lights"
+   },
+   {
+    "bpm": 88.48,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 2,
+    "seconds": 300,
+    "title": "Rise"
+   },
+   {
+    "bpm": 147.99,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 3,
+    "seconds": 395,
+    "title": "We Are (Rain) feat. RomyHarmony"
+   },
+   {
+    "bpm": 89.27,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 4,
+    "seconds": 327,
+    "title": "Rise (Preview)"
+   }
+  ]
+ },
+ "dg:39139464": {
+  "ref": "bc:album:4251445588",
+  "tracks": [
+   {
+    "bpm": 139.98,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 242,
+    "title": "Pinch - Hold On!"
+   },
+   {
+    "bpm": 142.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 355,
+    "title": "J:Kenzo - Glas:Tec"
+   },
+   {
+    "bpm": 140.49,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 303,
+    "title": "Jay Carder - Temporary"
+   },
+   {
+    "bpm": 164.79,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 3,
+    "seconds": 275,
+    "title": "Roska - Treadstone"
+   },
+   {
+    "bpm": 112.29,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 4,
+    "seconds": 334,
+    "title": "Manami - Turning Point"
+   },
+   {
+    "bpm": 77.84,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 5,
+    "seconds": 353,
+    "title": "SHXCXCHCXSH - NexxxD"
+   },
+   {
+    "bpm": 110.23,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 6,
+    "seconds": 281,
+    "title": "Sir Hiss - 2TUFF"
+   },
+   {
+    "bpm": 133.99,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 7,
+    "seconds": 289,
+    "title": "Beatrice M. & Cimm - Pad City"
+   },
+   {
+    "bpm": 129.65,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 8,
+    "seconds": 283,
+    "title": "Henry Greenleaf - Whist"
+   },
+   {
+    "bpm": 137.92,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 9,
+    "seconds": 341,
+    "title": "Denham Audio - Immaculate"
+   },
+   {
+    "bpm": 80.06,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 10,
+    "seconds": 278,
+    "title": "Ehua - New Mess"
+   },
+   {
+    "bpm": 140.04,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 11,
+    "seconds": 305,
+    "title": "Lorem - Console Corners"
+   }
+  ]
+ },
+ "dg:39146529": {
+  "ref": "bc:album:1123636018",
+  "tracks": [
+   {
+    "bpm": 88.83,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 0,
+    "seconds": 65,
+    "title": "A1. GIVE ME TIME"
+   },
+   {
+    "n": 1,
+    "seconds": 58,
+    "title": "A2. SPIRAL DREAMS"
+   },
+   {
+    "bpm": 134.97,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 89,
+    "title": "B1. GET UP"
+   },
+   {
+    "bpm": 90.16,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 3,
+    "seconds": 72,
+    "title": "B2. CALLIN' U"
+   }
+  ]
+ },
+ "dg:39153168": {
+  "ref": "bc:track:4194533454",
+  "tracks": [
+   {
+    "bpm": 111.78,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 0,
+    "seconds": 330,
+    "title": "Conscious"
+   }
+  ]
+ },
+ "dg:39155727": {
+  "ref": "bc:album:4202454137",
+  "tracks": [
+   {
+    "bpm": 85.02,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 396,
+    "title": "Matriarch"
+   },
+   {
+    "bpm": 135.01,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 326,
+    "title": "Arms of None"
+   },
+   {
+    "bpm": 170.0,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 2,
+    "seconds": 371,
+    "title": "The Man Laid Low"
+   },
+   {
+    "bpm": 112.71,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 3,
+    "seconds": 422,
+    "title": "War of Habit"
+   },
+   {
+    "bpm": 99.99,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 4,
+    "seconds": 572,
+    "title": "Under Distant Sun"
+   }
+  ]
+ },
+ "dg:39158370": {
+  "ref": "bc:album:1682459495",
+  "tracks": [
+   {
+    "bpm": 92.0,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 230,
+    "title": "Crusty Jugglers"
+   },
+   {
+    "bpm": 90.0,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 1,
+    "seconds": 197,
+    "title": "Incognito Mode"
+   },
+   {
+    "bpm": 90.0,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 2,
+    "seconds": 178,
+    "title": "Out of Season"
+   },
+   {
+    "bpm": 90.0,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 3,
+    "seconds": 171,
+    "title": "No Worries if Not"
+   },
+   {
+    "bpm": 89.94,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 117,
+    "title": "Hang in There"
+   },
+   {
+    "bpm": 89.6,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 5,
+    "seconds": 118,
+    "title": "Tombola"
+   },
+   {
+    "bpm": 92.01,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 6,
+    "seconds": 180,
+    "title": "Edamame"
+   },
+   {
+    "bpm": 89.96,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 7,
+    "seconds": 176,
+    "title": "Time Flies"
+   },
+   {
+    "bpm": 90.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 8,
+    "seconds": 133,
+    "title": "Cartoons"
+   },
+   {
+    "bpm": 115.46,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 9,
+    "seconds": 122,
+    "title": "Moon Under Water"
+   },
+   {
+    "bpm": 180.0,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 10,
+    "seconds": 97,
+    "title": "Never Had it so Good"
+   },
+   {
+    "bpm": 179.99,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 11,
+    "seconds": 107,
+    "title": "Jam Doughnut"
+   }
+  ]
+ },
  "dg:39159342": {
   "ref": "bc:album:1942981757",
   "tracks": [
@@ -1064,6 +1988,443 @@
     "n": 3,
     "seconds": 383,
     "title": "Looky Here"
+   }
+  ]
+ },
+ "dg:39168696": {
+  "ref": "bc:album:2248775893",
+  "tracks": [
+   {
+    "bpm": 104.0,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 0,
+    "seconds": 350,
+    "title": "The Dip"
+   },
+   {
+    "bpm": 127.99,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 1,
+    "seconds": 360,
+    "title": "Surrender"
+   },
+   {
+    "bpm": 128.0,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 371,
+    "title": "Activate Your Love"
+   },
+   {
+    "bpm": 127.01,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 3,
+    "seconds": 363,
+    "title": "Tenimde Tan"
+   }
+  ]
+ },
+ "dg:39173535": {
+  "ref": "bc:track:2879157664",
+  "tracks": [
+   {
+    "bpm": 125.99,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 0,
+    "seconds": 232,
+    "title": "Every Building Casts a Shadow"
+   }
+  ]
+ },
+ "dg:39183093": {
+  "ref": "bc:album:3077066209",
+  "tracks": [
+   {
+    "bpm": 117.31,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 587,
+    "title": "Throat Tambangan"
+   }
+  ]
+ },
+ "dg:39183234": {
+  "ref": "bc:album:1066369940",
+  "tracks": [
+   {
+    "bpm": 78.5,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 599,
+    "title": "DIMENSION 5"
+   },
+   {
+    "bpm": 135.06,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 229,
+    "title": "VIBRATING LIGHTS"
+   },
+   {
+    "bpm": 134.01,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 2,
+    "seconds": 204,
+    "title": "MEXICAN CRYPTIDS"
+   },
+   {
+    "bpm": 123.99,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 3,
+    "seconds": 232,
+    "title": "SO SICK OF SUMMER"
+   },
+   {
+    "bpm": 83.06,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 4,
+    "seconds": 159,
+    "title": "CRACK & SPIN"
+   },
+   {
+    "bpm": 147.01,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 5,
+    "seconds": 470,
+    "title": "PANTHER DIVISION"
+   },
+   {
+    "bpm": 87.0,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 6,
+    "seconds": 290,
+    "title": "L>F>O>V"
+   }
+  ]
+ },
+ "dg:39205545": {
+  "ref": "bc:album:2926553983",
+  "tracks": [
+   {
+    "bpm": 91.1,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 115,
+    "title": "Show Me Forgiveness (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 94.05,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 1,
+    "seconds": 235,
+    "title": "Pleasure Is All Mine (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 140.51,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 2,
+    "seconds": 273,
+    "title": "Hidden Place (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 145.02,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 3,
+    "seconds": 292,
+    "title": "Cosmogony (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 106.84,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 4,
+    "seconds": 147,
+    "title": "Sonnets Unrealities XI (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 111.59,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 5,
+    "seconds": 269,
+    "title": "Unravel (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 113.26,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 6,
+    "seconds": 287,
+    "title": "Vertebræ by Vertebræ (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 124.64,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 7,
+    "seconds": 218,
+    "title": "Who Is It (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 157.25,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 8,
+    "seconds": 206,
+    "title": "Mouth's Cradle (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 160.01,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 9,
+    "seconds": 328,
+    "title": "Where Is the Line (Live at Harpa Hall)"
+   },
+   {
+    "bpm": 152.04,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 10,
+    "seconds": 292,
+    "title": "New World (Live at Harpa Hall)"
+   }
+  ]
+ },
+ "dg:39214500": {
+  "ref": "bc:album:652847830",
+  "tracks": [
+   {
+    "n": 0,
+    "seconds": 38,
+    "title": "Intro"
+   },
+   {
+    "bpm": 124.58,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 216,
+    "title": "So High (Extended Mix)"
+   },
+   {
+    "bpm": 127.35,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 244,
+    "title": "Ay Sí (Extended Mix)"
+   },
+   {
+    "bpm": 123.95,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 3,
+    "seconds": 330,
+    "title": "Brazilika (Extended Mix)"
+   },
+   {
+    "bpm": 126.63,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 4,
+    "seconds": 237,
+    "title": "Wait A Minute"
+   },
+   {
+    "bpm": 130.99,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 5,
+    "seconds": 242,
+    "title": "Body Move (Extended Mix)"
+   },
+   {
+    "bpm": 96.1,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 6,
+    "seconds": 156,
+    "title": "Protect Your Peace Interlude"
+   },
+   {
+    "bpm": 123.14,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 7,
+    "seconds": 227,
+    "title": "Soul Flower (Move Like Me)"
+   },
+   {
+    "bpm": 125.99,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 8,
+    "seconds": 282,
+    "title": "Get A Little Down"
+   },
+   {
+    "bpm": 128.01,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 9,
+    "seconds": 315,
+    "title": "Soul Makossa (Extended Mix)"
+   },
+   {
+    "bpm": 125.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 10,
+    "seconds": 266,
+    "title": "The Light"
+   },
+   {
+    "bpm": 118.19,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 11,
+    "seconds": 182,
+    "title": "This Thing Of Ours Interlude"
+   },
+   {
+    "bpm": 122.94,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 12,
+    "seconds": 353,
+    "title": "Adesa (Extended Mix)"
+   },
+   {
+    "bpm": 129.82,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 13,
+    "seconds": 334,
+    "title": "Another Tomorrow (Extended Mix)"
+   }
+  ]
+ },
+ "dg:39214635": {
+  "ref": "bc:album:1549015664",
+  "tracks": [
+   {
+    "bpm": 122.0,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 0,
+    "seconds": 256,
+    "title": "Back Home"
+   },
+   {
+    "bpm": 123.0,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 1,
+    "seconds": 270,
+    "title": "Never Let You Go"
+   },
+   {
+    "bpm": 122.01,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 2,
+    "seconds": 240,
+    "title": "First To Walk By"
+   },
+   {
+    "bpm": 122.99,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 3,
+    "seconds": 252,
+    "title": "Searching For"
+   },
+   {
+    "bpm": 122.29,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 4,
+    "seconds": 226,
+    "title": "Fade"
+   },
+   {
+    "bpm": 125.96,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 5,
+    "seconds": 216,
+    "title": "Like Something Else"
+   },
+   {
+    "bpm": 125.57,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 6,
+    "seconds": 248,
+    "title": "From The Start"
+   },
+   {
+    "bpm": 121.22,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 7,
+    "seconds": 154,
+    "title": "Braindead"
+   },
+   {
+    "bpm": 121.59,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 8,
+    "seconds": 206,
+    "title": "Another Day Goes By"
+   },
+   {
+    "bpm": 125.0,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 9,
+    "seconds": 208,
+    "title": "Soulseeker"
+   },
+   {
+    "bpm": 158.44,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 10,
+    "seconds": 276,
+    "title": "Born To Be Heard"
+   }
+  ]
+ },
+ "dg:39220905": {
+  "ref": "bc:track:734125702",
+  "tracks": [
+   {
+    "bpm": 132.0,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 313,
+    "title": "The Dream"
    }
   ]
  },

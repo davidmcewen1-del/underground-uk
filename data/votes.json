@@ -892,6 +892,26 @@
   ],
   "vote": -1
  },
+ "bc:1613647205": {
+  "at": "2026-12-16T09:48:53.597Z",
+  "label": "Mutual Rytm",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "ambient",
+   "breakbeat",
+   "electronica",
+   "groove",
+   "groove techno",
+   "hardgroove",
+   "hypnotic techno",
+   "oldschool",
+   "raw techno",
+   "techno",
+   "tribal"
+  ],
+  "vote": -1
+ },
  "bc:162369385": {
   "at": "2026-12-15T23:43:05.949Z",
   "label": "DELODIO",
@@ -1260,6 +1280,20 @@
    "new wave",
    "synth",
    "synthpop"
+  ],
+  "vote": -1
+ },
+ "bc:1855049355": {
+  "at": "2026-12-16T09:47:58.013Z",
+  "label": "TOCA",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "us techno",
+   "deep techno",
+   "minimal techno",
+   "techno",
+   "united states"
   ],
   "vote": -1
  },
@@ -1930,6 +1964,13 @@
    "raw black metal",
    "dungeon synth"
   ],
+  "vote": -1
+ },
+ "bc:2310918995": {
+  "at": "2026-12-16T09:50:36.094Z",
+  "label": "Dark Entries Records",
+  "section": "in the shops",
+  "tags": [],
   "vote": -1
  },
  "bc:2326117384": {
@@ -2825,6 +2866,13 @@
    "jungle techno",
    "united kingdom"
   ],
+  "vote": -1
+ },
+ "bc:2836768213": {
+  "at": "2026-12-16T09:50:50.925Z",
+  "label": "Definitive Recordings",
+  "section": "in the shops",
+  "tags": [],
   "vote": -1
  },
  "bc:2851612638": {
@@ -4745,6 +4793,15 @@
   ],
   "vote": -1
  },
+ "bc:4215687989": {
+  "at": "2026-12-16T09:52:45.374Z",
+  "label": "Harmony Index",
+  "section": "in the shops",
+  "tags": [
+   "pop"
+  ],
+  "vote": -1
+ },
  "bc:4219592761": {
   "at": "2026-12-13T16:09:21.285Z",
   "label": "Yufu",
@@ -5054,6 +5111,21 @@
   ],
   "vote": -1
  },
+ "bc:550858333": {
+  "at": "2026-12-16T09:50:45.692Z",
+  "label": "Vault Records",
+  "section": "in the shops",
+  "tags": [
+   "fenim0re",
+   "fenimore",
+   "deep techno",
+   "driving techno",
+   "hypnotic techno",
+   "vault records",
+   "vault sessions"
+  ],
+  "vote": -1
+ },
  "bc:55181583": {
   "at": "2026-12-15T17:29:08.071Z",
   "label": "BEAK>",
@@ -5131,6 +5203,26 @@
    "taiwan",
    "free improvisation"
   ],
+  "vote": -1
+ },
+ "bc:572745880": {
+  "at": "2026-12-16T09:50:40.690Z",
+  "label": "Ursula VI",
+  "section": "in the shops",
+  "tags": [
+   "alternative",
+   "art pop",
+   "baroque pop",
+   "dreamy",
+   "storytelling"
+  ],
+  "vote": -1
+ },
+ "bc:573602751": {
+  "at": "2026-12-16T09:50:57.156Z",
+  "label": "Toolroom",
+  "section": "in the shops",
+  "tags": [],
   "vote": -1
  },
  "bc:576638266": {
@@ -5683,6 +5775,23 @@
    "funky",
    "liquid",
    "soulfoul"
+  ],
+  "vote": -1
+ },
+ "bc:936040423": {
+  "at": "2026-12-16T09:48:57.344Z",
+  "label": "Fuse Imprint",
+  "section": "in the shops",
+  "tags": [
+   "cure",
+   "fuse",
+   "hold on",
+   "imprint",
+   "markus",
+   "suckut",
+   "techno",
+   "tow",
+   "vault"
   ],
   "vote": -1
  },
