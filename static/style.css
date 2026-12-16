@@ -577,3 +577,11 @@ body.dj-full .dj-bag-head { display: flex; flex-wrap: wrap; align-items: center;
 .dj-bag-slot .tabs-in { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0; }
 #dj-bag { font-weight: 800; }
 body.dj-full .dj-out { position: fixed; top: 8px; left: 8px; right: 8px; z-index: 60; max-height: 70dvh; overflow: auto; }
+
+/* Liked: a record you've just voted down fades, with Undo for a few seconds */
+.card.leaving { opacity: 0.35; transition: opacity 0.4s; }
+.toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); z-index: 70; display: flex; gap: 10px; align-items: center;
+  max-width: calc(100vw - 24px); padding: 8px 10px 8px 14px; border-radius: 12px; background: var(--text); color: var(--bg); font-size: 0.9rem;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.3); }
+.toast[hidden] { display: none; }
+.toast .btn { min-height: 36px; }
