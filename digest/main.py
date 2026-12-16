@@ -707,9 +707,9 @@ class Run:
             self.note(f"Shops: {shop['name']} has {len(records)} new records this week")
         # Your vibe first: records on labels and in styles you've liked, ones two shops have
         # picked and picks of the week, so those are looked up before time runs out.
-        labels_pref, tags_pref = votes.preference_model(getattr(self, "all_votes", None) or {})
+        taste_model = votes.Taste(getattr(self, "all_votes", None) or {})
         def priority(rec):
-            taste = votes.score({"label": rec["label"], "tags": rec["styles"]}, labels_pref, tags_pref)
+            taste = taste_model.score({"label": rec["label"], "tags": rec["styles"], "kind": "shop"})
             return taste + 1.5 * (len(rec["shops"]) - 1) + (0.5 if rec["pick"] else 0)
         order = sorted(stocked.items(), key=lambda kv: -priority(kv[1]))
         # The shops take turns, each putting forward its best match for you next, so a shop

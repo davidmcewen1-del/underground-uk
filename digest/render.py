@@ -457,8 +457,8 @@ def search_index(digests):
 def best_for_you(cfg, digests, all_votes):
     """{"more soul": [...], …, "best of the rest": [...]}: for each style you've liked on 3 or more
     records, the records from recent weeks you haven't voted on that best match your taste."""
-    from .votes import preference_model, score
-    labels, tags = preference_model(all_votes)
+    from .votes import Taste
+    taste = Taste(all_votes)
     weeks = sorted(digests, reverse=True)[:cfg["digest"].get("mix_weeks", 4)]
     pool, keys = [], set()
     for w in weeks:
@@ -466,13 +466,15 @@ def best_for_you(cfg, digests, all_votes):
             if r["key"] not in all_votes and r["key"] not in keys and _player_ref(r):
                 keys.add(r["key"])
                 pool.append(r)
-    scored = sorted(((score(r, labels, tags), r) for r in pool), key=lambda sr: -sr[0])
+    scored = sorted(((taste.score(r), r) for r in pool), key=lambda sr: -sr[0])
     meta = {r["key"]: r for w in digests.values() for r in w}
     liked = [meta[k] for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta]
     per_mix = cfg["digest"].get("mix_size", 25)
     groups, used = {}, set()
     for name in list(tag_playlists(liked, min_size=3, limit=cfg["digest"].get("mix_count", 10))):
         picks = [r for s_, r in scored if s_ > 0 and name in playlist_tags(r) and r["key"] not in used][:per_mix]
+        if len(picks) < 5:  # too few likely likes for a playlist: they go in the best of the rest
+            continue
         used.update(r["key"] for r in picks)
         groups[f"more {name}"] = picks
     groups["best of the rest"] = [r for s_, r in scored if s_ > 0 and r["key"] not in used][:per_mix + 15]
@@ -836,45 +838,43 @@ def saved_page(cfg, saved, suggestions=()):
 """
 
 
-def styles_table(all_votes):
-    """Every style tag on the records you've voted on, with how often you liked and disliked it."""
-    up, down = Counter(), Counter()
-    for v in all_votes.values():
-        for t in set(t.lower() for t in v.get("tags") or []):
-            (up if v.get("vote", 0) > 0 else down)[t] += 1
-    names = sorted(set(up) | set(down), key=lambda n: (-(up[n] - down[n]), -up[n], n))[:40]
-    rows = "".join(f"<tr><td>{escape(n)}</td><td>👍 {up[n]}</td><td>👎 {down[n]}</td></tr>" for n in names) \
-        or '<tr><td colspan="3" class="none">No votes yet.</td></tr>'
-    return (f'<section><h2>Styles</h2><p class="sub">Every style on the records you\'ve voted on. '
-            f'A 👎 only counts against a style after 5 with no 👍.</p><table class="taste">{rows}</table></section>')
+SOURCE_NAMES = {c: n for c, n, _ in CATEGORIES}
 
 
 def taste_page(cfg, all_votes, saved, digests):
-    """What your votes say: most liked genres, labels and cities, and totals."""
-    meta = {r["key"]: r for week in digests.values() for r in week}
-    ups = [meta[k] for k, v in all_votes.items() if v["vote"] > 0 and k in meta]
-    downs = [meta[k] for k, v in all_votes.items() if v["vote"] < 0 and k in meta]
+    """What your votes say: for sources, radio DJs, styles, labels and artists, how often you like
+    what they bring compared with your usual rate, as the picks use it."""
+    from .votes import Taste
+    taste = Taste(all_votes)
+    ups = sum(1 for v in all_votes.values() if v.get("vote", 0) > 0)
 
-    def table(title, value):
-        up, down = Counter(), Counter()
-        for r in ups:
-            if value(r):
-                up[value(r)] += 1
-        for r in downs:
-            if value(r):
-                down[value(r)] += 1
-        names = sorted(set(up) | set(down), key=lambda n: (-(up[n] - down[n]), -up[n], n.lower()))[:15]
-        rows = "".join(f"<tr><td>{escape(n)}</td><td>👍 {up[n]}</td><td>👎 {down[n]}</td></tr>" for n in names)             or '<tr><td colspan="3" class="none">No votes yet.</td></tr>'
-        return f'<section><h2>{title}</h2><table class="taste">{rows}</table></section>'
+    def word(lift):
+        return ("far more than usual" if lift > 0.5 else "more than usual" if lift > 0.15 else
+                "about usual" if lift > -0.15 else "less than usual" if lift > -0.5 else "far less than usual")
 
+    def table(title, family, note="", top=15, bottom=8, min_votes=2, name=lambda n: n):
+        rows = [r for r in taste.table(family) if r[2] >= min_votes]
+        if len(rows) > top + bottom:
+            rows = rows[:top] + [None] + rows[-bottom:]
+        body = "".join('<tr class="gap"><td colspan="4">…</td></tr>' if r is None else
+                       f'<tr><td>{escape(name(r[0]))}</td><td>👍 {r[1]} of {r[2]}</td><td>{round(100 * r[1] / r[2])}%</td>'
+                       f'<td class="lift {"up" if r[3] > 0.15 else "down" if r[3] < -0.15 else ""}">{word(r[3])}</td></tr>'
+                       for r in rows) or '<tr><td colspan="4" class="none">Not enough votes yet.</td></tr>'
+        return (f'<section><h2>{title}</h2>{f"<p class=sub>{note}</p>" if note else ""}'
+                f'<table class="taste">{body}</table></section>')
+
+    usual = round(100 * ups / len(all_votes)) if all_votes else 0
     body = f"""<header class="top"><div><h1>My taste</h1>
-<p class="sub">From {len(ups) + len(downs)} votes: 👍 {len(ups)} · 👎 {len(downs)} · {len(saved)} saved labels and artists.
-Updated every hour from 8am to midnight.</p></div></header>
+<p class="sub">From {len(all_votes)} votes: you liked {ups}, about {usual}% (your usual rate). Each list shows how often you like
+what something brings against that usual rate. Names with only a few votes are pulled towards usual until there's more to go on,
+so 3 likes out of 3 counts for less than 120 out of 200. The picks on This week and Best for you use exactly this.
+{len(saved)} saved labels and artists. Updated every hour from 8am to midnight.</p></div></header>
 <main class="archive taste-page">
-{table("Genres", lambda r: None if _genre(r) == "other" else _genre(r))}
-{styles_table(all_votes)}
-{table("Labels", lambda r: clean_name(r.get("label")) or None)}
-{table("Cities", lambda r: (r.get("city") or "").split(",")[0] if r.get("city") not in (None, "", "UK") else None)}
+{table("Where it came from", "source", min_votes=1, name=lambda n: SOURCE_NAMES.get(n, n))}
+{table("Radio DJs", "radio", "Who played it, for records found on the radio.", min_votes=1)}
+{table("Styles", "tag", "The style tags on the records. Most for you first, least at the bottom.", top=20, bottom=12, min_votes=4)}
+{table("Labels", "label", min_votes=2)}
+{table("Artists", "artist", "Artists you've voted on at least twice.", min_votes=2)}
 </main>"""
     return _page("My taste", body, "", cfg["votes"]["worker_url"])
 
@@ -898,9 +898,9 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     if all_votes:
         # Crate digging, the radio and the shops: best match for your taste first (by the labels and styles
         # you've liked). Other sections keep their order.
-        from .votes import preference_model, score
-        labels_pref, tags_pref = preference_model(all_votes)
-        ranked = {r["key"]: score(r, labels_pref, tags_pref) for r in releases if _genre(r) in (CRATE, RADIO, SHOPS)}
+        from .votes import Taste
+        taste = Taste(all_votes)
+        ranked = {r["key"]: taste.score(r) for r in releases if _genre(r) in (CRATE, RADIO, SHOPS)}
         releases = sorted(releases, key=lambda r: -ranked.get(r["key"], 0))
     (DOCS / "index.html").write_text(digest_page(cfg, week, label, releases, playlists, ""), encoding="utf-8")
     (DOCS / "self-released.html").write_text(_moved("index.html#c-self"), encoding="utf-8")

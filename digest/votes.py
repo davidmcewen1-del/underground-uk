@@ -17,7 +17,7 @@ def sync(worker_url, vote_key, digests):
     except Exception as exc:
         log.warning("Votes: could not reach the Worker (%s), using saved votes", exc)
         return votes
-    from .render import _genre  # the page section, e.g. "garage & bass"
+    from .render import _category, _genre  # the page section, e.g. "garage & bass"
     meta = {r["key"]: r for releases in digests.values() for r in releases}
     for key, v in remote.items():
         rel = meta.get(key, {})
@@ -25,7 +25,10 @@ def sync(worker_url, vote_key, digests):
         votes[key] = {"vote": v["vote"], "at": v.get("at"),
                       "label": rel.get("label") or old.get("label"),
                       "tags": rel.get("tags") or old.get("tags", []),
-                      "section": _genre(rel) if rel else old.get("section")}
+                      "section": _genre(rel) if rel else old.get("section"),
+                      "artist": rel.get("artist") or old.get("artist"),
+                      "radio": rel.get("radio") or old.get("radio") or [],
+                      "kind": _category(rel) if rel else old.get("kind")}
     for key in [k for k in votes if k not in remote]:
         del votes[key]  # vote was cleared on the page
     save_json("votes.json", votes)
@@ -67,45 +70,96 @@ def sync_saved(worker_url, vote_key):
     return saved
 
 
-# A thumbs down means "not this one", not "no more of this style": it counts a quarter as much
-# as a thumbs up, and a style (or label) only counts against you once you've disliked it several
-# times without liking it at all.
-DOWN_WEIGHT = 0.25
-STYLE_DISLIKES_TO_COUNT = 5
-LABEL_DISLIKES_TO_COUNT = 3
+# Taste: for each label, artist, radio DJ, source and style, how much more (or less) often than
+# usual you like what it brings. A like rate on little evidence is pulled towards your usual rate,
+# so 3 likes out of 3 counts for less than 120 out of 200; a dislike only weighs against a style
+# in proportion to how many of its records you've heard.
+PRIOR_VOTES = 6         # how many "usual" votes each name starts with
+NOT_STYLES = {"radio", "shop", "crate", "uk", "united kingdom", "england"}
+WEIGHTS = {"label": 1.0, "artist": 1.0, "radio": 1.0, "source": 0.5, "tag": 1.0}
 
 
-def _weigh(up, down, dislikes_to_count):
-    value = {}
-    for name in set(up) | set(down):
-        v = up[name] - DOWN_WEIGHT * down[name]
-        if v < 0 and not (up[name] == 0 and down[name] >= dislikes_to_count):
-            v = 0
-        value[name] = v
-    return value
+def features(v, names=None):
+    """The (family, name) pairs a vote or a release is known by. `names` collects display names."""
+    out = []
+
+    def add(family, raw, key=None):
+        f = (family, key if key is not None else norm(raw))
+        if f[1] and f not in out:
+            out.append(f)
+            if names is not None:
+                names.setdefault(f, raw)
+    if v.get("label"):
+        add("label", v["label"])
+    if v.get("artist"):
+        add("artist", v["artist"])
+    for show in v.get("radio") or []:
+        add("radio", show)
+    if v.get("kind"):
+        add("source", v["kind"], v["kind"])
+    for t in v.get("tags") or []:
+        if norm(t) not in NOT_STYLES:
+            add("tag", t)
+    return out
+
+
+class Taste:
+    def __init__(self, votes):
+        self.up, self.down, self.names = Counter(), Counter(), {}
+        for v in votes.values():
+            side = self.up if v.get("vote", 0) > 0 else self.down
+            for f in features(v, self.names):
+                side[f] += 1
+        ups = sum(1 for v in votes.values() if v.get("vote", 0) > 0)
+        self.usual = (ups + 1) / (len(votes) + 4)  # your overall like rate (a quarter before any votes)
+        self.lifts = {f: self._lift(f) for f in set(self.up) | set(self.down)}
+
+    def _lift(self, f):
+        """log of (smoothed like rate / usual rate): 0 = as usual, +0.7 = twice as often, -0.7 = half."""
+        import math
+        up, n = self.up[f], self.up[f] + self.down[f]
+        return math.log((up + PRIOR_VOTES * self.usual) / (n + PRIOR_VOTES) / self.usual)
+
+    def lift(self, family, name):
+        return self.lifts.get((family, norm(name) if family != "source" else name), 0.0)
+
+    def score(self, rel):
+        """How much more likely than usual you are to like this release (0 = no idea)."""
+        if "kind" not in rel:
+            from .render import _category
+            rel = dict(rel, kind=_category(rel))
+        fam = {}
+        for f in features(rel):
+            if f in self.lifts:
+                fam.setdefault(f[0], []).append(self.lifts[f])
+        total = 0.0
+        for family, values in fam.items():
+            if family == "tag":  # the styles' average, damped when only one or two are known
+                total += WEIGHTS[family] * sum(values) / len(values) * len(values) / (len(values) + 1)
+            elif family == "radio":
+                total += WEIGHTS[family] * max(values)
+            else:
+                total += WEIGHTS[family] * values[0]
+        return total
+
+    def table(self, family):
+        """[(name, likes, votes, lift)] for one family, most liked first."""
+        rows = [(self.names.get((fam, name), name), self.up[(fam, name)], self.up[(fam, name)] + self.down[(fam, name)], lift)
+                for (fam, name), lift in self.lifts.items() if fam == family]
+        return sorted(rows, key=lambda r: -r[3])
 
 
 def preference_model(votes):
-    up_labels, down_labels, up_tags, down_tags = Counter(), Counter(), Counter(), Counter()
-    for v in votes.values():
-        labels, tags = (up_labels, up_tags) if v["vote"] > 0 else (down_labels, down_tags)
-        if v.get("label"):
-            labels[norm(v["label"])] += 1
-        for t in set(norm(t) for t in (v.get("tags") or []) + [v.get("section") or ""] if t):
-            tags[t] += 1
-    return (_weigh(up_labels, down_labels, LABEL_DISLIKES_TO_COUNT),
-            _weigh(up_tags, down_tags, STYLE_DISLIKES_TO_COUNT))
+    return Taste(votes)
 
 
-def score(rel, labels, tags):
-    label_score = labels.get(norm(rel.get("label") or ""), 0)
-    tag_scores = [tags.get(norm(t), 0) for t in rel.get("tags") or []]
-    return 2 * label_score + (sum(tag_scores) / len(tag_scores) if tag_scores else 0)
+def score(rel, taste):
+    return taste.score(rel)
 
 
 def choose(candidates, votes, size, random_share, max_per_label, rng=random):
     """Pick `size` releases: most by preference score, `random_share` purely at random."""
-    labels, tags = preference_model(votes)
+    taste = Taste(votes)
     pool = list(candidates)
     rng.shuffle(pool)  # random order breaks ties (and is the whole order before any votes)
     per_label = Counter()
@@ -120,12 +174,12 @@ def choose(candidates, votes, size, random_share, max_per_label, rng=random):
 
     chosen = []
     n_random = round(size * random_share)
-    for rel in sorted(pool, key=lambda r: score(r, labels, tags), reverse=True):
+    for rel in sorted(pool, key=taste.score, reverse=True):
         if len(chosen) >= size - n_random:
             break
-        s = score(rel, labels, tags)
+        s = taste.score(rel)
         if allowed(rel) and s >= 0:
-            take(rel, "for-you" if s > 0 else "random")
+            take(rel, "for-you" if s > 0.05 else "random")
     taken = {r["key"] for r in chosen}
     rest = [r for r in pool if r["key"] not in taken]
     for rel in rest:
