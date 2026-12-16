@@ -26,6 +26,7 @@ def save_target(rel):
 
 # Which labels get a page: set at the start of each build (None = every label, before it's known).
 PAGE_KEYS = None
+DJ_TASTE = None  # a radio DJ's like-rate lift from your votes (set by write_site), to order the radio group
 RECENT_WEEKS = 8
 
 
@@ -197,6 +198,18 @@ def _category_sections(releases, prefix=""):
     jump, html = [], []
     for c, name, _ in CATEGORIES:
         if not groups[c]:
+            continue
+        if c == "radio":
+            # By who played it: the DJs you like most first. A record two DJs played goes under the one
+            # you like more (its badge still names both).
+            lift = (lambda dj: DJ_TASTE.lift("radio", dj)) if DJ_TASTE else (lambda dj: 0.0)
+            shows = {}
+            for rel in groups[c]:
+                best = max(rel.get("radio") or ["Radio"], key=lift)
+                shows.setdefault(best, []).append(rel)
+            chip, part = _group(c, name, {d: shows[d] for d in sorted(shows, key=lambda d: (-lift(d), -len(shows[d]), d))}, prefix)
+            jump.append(chip)
+            html.append(part)
             continue
         styles = {}
         for rel in groups[c]:
@@ -941,7 +954,10 @@ def write_week_pages(cfg, week, label, releases, playlists):
 
 
 def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_votes=None, labels=None):
-    global PAGE_KEYS
+    global PAGE_KEYS, DJ_TASTE
+    if all_votes:
+        from .votes import Taste
+        DJ_TASTE = Taste(all_votes)
     PAGE_KEYS = label_page_keys(load_json("labels.json", {}) if labels is None else labels, digests, saved, all_votes)
     (DOCS / "digests").mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "static", DOCS / "assets", dirs_exist_ok=True)
