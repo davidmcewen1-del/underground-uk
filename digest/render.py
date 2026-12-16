@@ -246,7 +246,7 @@ def _asset_version():
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen")]),
-    ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "📻 Radio"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
+    ("Mine", [("liked.html", "Liked"), ("radio.html", "Radio"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
     ("Browse", [("labels.html", "Labels")]),
 ]
 # Pages used now and then: listed on the Settings page (⚙) instead of the bar.
@@ -263,8 +263,8 @@ def site_nav(prefix):
         for g, links in SITE_NAV)
     return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Crate Digging</a>'
             f'<div class="nav-links">{groups}</div>'
-            f'<a class="nav-settings nav-search" href="{prefix}search.html" data-page="search.html" aria-label="Search">🔍</a>'
-            f'<a class="nav-settings nav-gear" href="{prefix}settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>')
+            f'<a class="nav-settings nav-search" href="{prefix}search.html" data-page="search.html">Search</a>'
+            f'<a class="nav-settings nav-gear" href="{prefix}settings.html" data-page="settings.html">Settings</a></nav>')
 
 
 def _page(title, body, prefix, worker_url):
