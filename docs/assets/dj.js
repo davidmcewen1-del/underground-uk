@@ -1074,6 +1074,68 @@
         <input type="range" id="dj-hpmix" min="0" max="1" step="0.01" value="0" aria-label="Headphones: cue or master"></label>
       <label class="master">LEVEL <input type="range" id="dj-hplevel" min="0" max="1.2" step="0.01" value="0.8" aria-label="Headphone level"></label>
     </div>`;
+  // Rotary mixer: each slider becomes a knob. The slider stays (hidden) and holds the value, so everything
+  // that reads or sets it still works; dragging the knob up or down (or right/left) turns it, a double-tap
+  // puts it back to 12 o'clock. A knob with a range either side of zero has zero at 12 o'clock.
+  const knobs = [];
+  function rotary(input, size) {
+    const min = Number(input.min), max = Number(input.max), step = Number(input.step) || 0.01;
+    const bipolar = min < 0 && max > 0;
+    const toAngle = (v) => bipolar ? (v < 0 ? -135 * (v / min) : 135 * (v / max)) : -135 + 270 * (v - min) / (max - min);
+    const toValue = (a) => bipolar ? (a < 0 ? min * (-a / 135) : max * (a / 135)) : min + (max - min) * (a + 135) / 270;
+    const dial = document.createElement("div");
+    dial.className = "rk rk-" + size;
+    dial.innerHTML = '<span class="rk-cap"></span><b><i></i></b>';
+    input.classList.add("rk-input");
+    input.after(dial);
+    const turn = dial.querySelector("b");
+    let last = null;
+    const paint = () => {
+      if (input.value === last) return;
+      last = input.value;
+      const a = toAngle(Number(input.value));
+      turn.style.transform = "rotate(" + a + "deg)";
+      // The ring: grey track round 270°, lit from 12 o'clock (or the start) to the pointer.
+      const s1 = (bipolar ? Math.min(a, 0) : -135) + 135, s2 = (bipolar ? Math.max(a, 0) : a) + 135;
+      dial.style.background = `conic-gradient(from 225deg, var(--line) 0deg ${s1}deg, var(--accent) ${s1}deg ${s2}deg, var(--line) ${s2}deg 270deg, transparent 270deg)`;
+    };
+    const travel = size === "big" ? 220 : 170;  // pixels of drag from one end to the other
+    let y0 = 0, x0 = 0, a0 = 0, tapAt = 0, moved = false;
+    dial.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      dial.setPointerCapture(e.pointerId);
+      y0 = e.clientY; x0 = e.clientX; a0 = toAngle(Number(input.value)); moved = false;
+      dial.classList.add("turning");
+    });
+    dial.addEventListener("pointermove", (e) => {
+      if (!dial.classList.contains("turning")) return;
+      const px = (y0 - e.clientY) + (e.clientX - x0);
+      if (Math.abs(px) > 3) moved = true;
+      const a = Math.max(-135, Math.min(135, a0 + px * 270 / travel));
+      const v = Math.round(toValue(a) / step) * step;
+      if (String(v) !== input.value) { input.value = v; input.dispatchEvent(new Event("input", { bubbles: true })); }
+      paint();
+    });
+    const end = () => {
+      dial.classList.remove("turning");
+      if (moved) return;
+      const now = Date.now();
+      if (now - tapAt < 350) input.dispatchEvent(new MouseEvent("dblclick", { bubbles: true }));  // the slider's own reset
+      tapAt = now;
+    };
+    dial.addEventListener("pointerup", end);
+    dial.addEventListener("click", (e) => e.preventDefault());  // in a <label>: don't pass the tap on to its name button (that resets it)
+    dial.addEventListener("pointercancel", () => dial.classList.remove("turning"));
+    knobs.push(paint);
+    paint();
+  }
+  mixer.querySelectorAll("input[data-eq]").forEach((r) => rotary(r, "small"));
+  mixer.querySelectorAll(".echo").forEach((r) => rotary(r, "small"));
+  mixer.querySelectorAll(".fader").forEach((r) => rotary(r, "big"));
+  ["dj-master", "dj-hpmix", "dj-hplevel"].forEach((id) => rotary(document.getElementById(id), id === "dj-master" ? "mid" : "small"));
+  mixer.querySelector("#dj-master").addEventListener("dblclick", (e) => { e.target.value = 0.9; e.target.dispatchEvent(new Event("input", { bubbles: true })); });
+  (function follow() { knobs.forEach((p) => p()); requestAnimationFrame(follow); })();  // Auto mix, RESET and the like move them too
+
   const dbToGain = (db) => Math.pow(10, db / 20);
   decks.forEach((d) => {
     const ch = mixer.querySelector(`[data-ch="${d.letter}"]`);
