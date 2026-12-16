@@ -401,6 +401,21 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .xf { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 800; }
 .xf input { flex: 1; }
 .master { display: flex; flex-direction: column; font-size: 0.75rem; font-weight: 700; color: var(--muted); margin-top: 10px; }
+.ch-cue { font-size: 0.7rem; font-weight: 800; padding: 6px 4px; }
+.ch-cue[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.phones { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+.phones-head { font-size: 0.7rem; font-weight: 800; color: var(--muted); }
+.phones-ends { display: flex; justify-content: space-between; }
+.mixer.no-cue .ch-cue, .mixer.no-cue .phones { display: none; }
+.dj-out { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 12px; display: grid; gap: 10px; }
+.out-modes { display: grid; gap: 6px; }
+.out-mode { display: flex; gap: 8px; align-items: baseline; }
+.out-mode:has(input:disabled) { color: var(--muted); }
+.out-two { display: grid; gap: 8px; }
+.out-two select { max-width: 100%; }
+.out-delay { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.out-delay input { flex: 1; min-width: 160px; }
+.out-help { font-size: 0.85rem; color: var(--muted); margin: 0; }
 .rec-on { background: var(--down) !important; color: var(--bg) !important; border-color: var(--down) !important; }
 .d-phase { position: relative; height: 6px; margin-top: 4px; border-radius: 3px; background: var(--chip); }
 .d-phase::after { content: ""; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--muted); }

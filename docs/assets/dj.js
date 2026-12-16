@@ -34,21 +34,28 @@
   });
 
   // --- Audio graph (made on the first tap: browsers only allow sound after one) ---------
-  let ctx = null, master = null, recDest = null;
+  // master -> [speaker delay] -> main output -> (Settings EQ) -> speakers; the cue bus (each deck's
+  // CUE, before its fader) and the master make the headphone feed (see Outputs, further down).
+  let ctx = null, master = null, recDest = null, cueBus = null;
   function audio() {
     if (ctx) { if (ctx.state === "suspended") ctx.resume(); return ctx; }
     ctx = new (window.AudioContext || window.webkitAudioContext)();
     master = ctx.createGain();
+    cueBus = ctx.createGain();
+    let mainDest = ctx.destination;
     const room = window.SoundEQ && window.SoundEQ.load();
-    if (room && room.on && room.decks) { // the Settings EQ on the Decks' output too (the recording stays without it)
+    if (room && room.on && room.decks) { // the Settings EQ on the Decks' speakers too (not the headphones or the recording)
       const eq = window.SoundEQ.chain(ctx);
-      master.connect(eq.input); eq.output.connect(ctx.destination);
+      eq.output.connect(ctx.destination);
+      mainDest = eq.input;
       window.addEventListener("storage", (e) => { if (e.key === "sound-eq") eq.update(window.SoundEQ.load()); });
-    } else master.connect(ctx.destination);
+    }
     if (ctx.createMediaStreamDestination) { recDest = ctx.createMediaStreamDestination(); master.connect(recDest); }
+    makeOutputs(mainDest);
     decks.forEach((d) => d.wire());
     applyCrossfader();
     applyMaster();
+    route();
     return ctx;
   }
 
@@ -546,14 +553,17 @@
         nodes.high = ctx.createBiquadFilter(); nodes.high.type = "highshelf"; nodes.high.frequency.value = 4000;
         nodes.filter = ctx.createBiquadFilter(); nodes.filter.type = "lowpass"; nodes.filter.frequency.value = 22000; nodes.filter.Q.value = 1;
         nodes.delay = ctx.createDelay(4); nodes.feedback = ctx.createGain(); nodes.wet = ctx.createGain(); nodes.wet.gain.value = 0;
+        nodes.pre = ctx.createGain();                                        // after EQ/filter/echo, before the fader
+        nodes.pfl = ctx.createGain(); nodes.pfl.gain.value = 0;              // CUE: to the headphones
         nodes.fader = ctx.createGain();
         nodes.xf = ctx.createGain();
         nodes.meter = ctx.createAnalyser(); nodes.meter.fftSize = 1024;
         meterBuf = new Float32Array(1024);
         media.connect(nodes.trim); nodes.trim.connect(nodes.low); nodes.low.connect(nodes.mid); nodes.mid.connect(nodes.high);
         nodes.high.connect(nodes.filter);
-        nodes.filter.connect(nodes.fader);                                   // dry
-        nodes.filter.connect(nodes.delay); nodes.delay.connect(nodes.wet); nodes.wet.connect(nodes.fader);  // echo
+        nodes.filter.connect(nodes.pre);                                     // dry
+        nodes.filter.connect(nodes.delay); nodes.delay.connect(nodes.wet); nodes.wet.connect(nodes.pre);  // echo
+        nodes.pre.connect(nodes.fader); nodes.pre.connect(nodes.pfl); nodes.pfl.connect(cueBus);
         nodes.delay.connect(nodes.feedback); nodes.feedback.connect(nodes.delay);
         nodes.fader.connect(nodes.meter); nodes.fader.connect(nodes.xf); nodes.xf.connect(master);
       },
@@ -1013,12 +1023,19 @@
       <label class="knob"><span>ECHO <select class="echo-beats" aria-label="${d.letter} echo length">
         <option value="0.5">½</option><option value="0.75" selected>¾</option><option value="1">1</option></select></span>
         <input type="range" class="echo" min="0" max="1" step="0.01" value="0" aria-label="${d.letter} echo"></label>
+      <button type="button" class="btn ch-cue" aria-pressed="false" aria-label="Deck ${d.letter} to the headphones">🎧 CUE</button>
       <div class="ch-bottom"><div class="meter"><i></i></div>
       <input type="range" class="fader" min="0" max="1" step="0.01" value="1" aria-label="${d.letter} fader"></div>
     </div>`;
   mixer.innerHTML = `<div class="mix-chs">${decks.map(strip).join("")}</div>
     <label class="xf"><span>A</span><input type="range" id="dj-xf" min="-1" max="1" step="0.01" value="0" aria-label="Crossfader"><span>B</span></label>
-    <label class="master">MASTER <input type="range" id="dj-master" min="0" max="1.2" step="0.01" value="0.9" aria-label="Master volume"></label>`;
+    <label class="master">MASTER <input type="range" id="dj-master" min="0" max="1.2" step="0.01" value="0.9" aria-label="Master volume"></label>
+    <div class="phones">
+      <span class="phones-head">🎧 HEADPHONES</span>
+      <label class="master"><span class="phones-ends"><span>CUE</span><span>MASTER</span></span>
+        <input type="range" id="dj-hpmix" min="0" max="1" step="0.01" value="0" aria-label="Headphones: cue or master"></label>
+      <label class="master">LEVEL <input type="range" id="dj-hplevel" min="0" max="1.2" step="0.01" value="0.8" aria-label="Headphone level"></label>
+    </div>`;
   const dbToGain = (db) => Math.pow(10, db / 20);
   decks.forEach((d) => {
     const ch = mixer.querySelector(`[data-ch="${d.letter}"]`);
@@ -1072,6 +1089,14 @@
       b.setAttribute("aria-pressed", String(kills[b.dataset.kill]));
       apply();
     }));
+    // CUE: this deck (before its fader) to the headphones; any number of decks at once.
+    const cueBtn = ch.querySelector(".ch-cue");
+    cueBtn.addEventListener("click", () => {
+      audio();
+      const on = cueBtn.getAttribute("aria-pressed") !== "true";
+      cueBtn.setAttribute("aria-pressed", String(on));
+      if (d.nodes.pfl) d.nodes.pfl.gain.value = on ? 1 : 0;
+    });
     d.applyMixer = apply;
     d.onTempo = apply;  // echo follows the tempo
     d.onLoad = apply;
@@ -1088,6 +1113,132 @@
   xfInput.addEventListener("input", () => { audio(); applyCrossfader(); });
   xfInput.addEventListener("dblclick", () => { xfInput.value = 0; applyCrossfader(); });
   masterInput.addEventListener("input", () => { audio(); applyMaster(); });
+
+  // --- Outputs: where the master and the headphone cue go -------------------------------
+  // one:   the master to this device's output; no cue.
+  // split: one output into headphones: the cue mix in the left ear, the master in the right (both mono).
+  // two:   the master to one output (say a Bluetooth speaker), the cue mix to another (the
+  //        headphone jack). Only where the browser can choose outputs (Chrome on a computer; not iPad).
+  //        The delay holds the headphones back to line up with Bluetooth's lag (negative: the speakers).
+  const canPick = typeof HTMLMediaElement !== "undefined" && typeof HTMLMediaElement.prototype.setSinkId === "function"
+    && typeof (window.AudioContext || function () {}).prototype.setSinkId === "function";
+  const outs = Object.assign({ mode: "one", main: "", cue: "", delay: 0 },
+    (() => { try { return JSON.parse(localStorage.getItem("dj-out") || "{}"); } catch (e) { return {}; } })());
+  if (outs.mode === "two" && !canPick) outs.mode = "split";
+  const saveOuts = () => { try { localStorage.setItem("dj-out", JSON.stringify(outs)); } catch (e) { /* ignore */ } };
+  let io = null; // the output nodes, made with the audio graph
+  function makeOutputs(mainDest) {
+    const g = (v) => { const n = ctx.createGain(); if (v !== undefined) n.gain.value = v; return n; };
+    const mono = () => { const n = g(); n.channelCount = 1; n.channelCountMode = "explicit"; n.channelInterpretation = "speakers"; return n; };
+    io = { mainDest, mainDelay: ctx.createDelay(1), mainOut: g(), cueAmt: g(), mstAmt: g(), hpLevel: g(),
+      hpDelay: ctx.createDelay(1), hpOut: g(), cueMono: mono(), mstMono: mono(), merger: ctx.createChannelMerger(2) };
+    master.connect(io.mainDelay); io.mainDelay.connect(io.mainOut);
+    cueBus.connect(io.cueAmt); master.connect(io.mstAmt);
+    io.cueAmt.connect(io.hpLevel); io.mstAmt.connect(io.hpLevel);
+    io.hpLevel.connect(io.hpDelay); io.hpDelay.connect(io.hpOut);
+    io.hpLevel.connect(io.cueMono); io.cueMono.connect(io.merger, 0, 0);   // split: left = cue mix
+    master.connect(io.mstMono); io.mstMono.connect(io.merger, 0, 1);       //        right = master
+    if (canPick && ctx.createMediaStreamDestination) {
+      io.stream = ctx.createMediaStreamDestination();
+      io.cueEl = new Audio();
+      io.cueEl.srcObject = io.stream.stream;
+    }
+    applyPhones();
+  }
+  const hpMix = document.getElementById("dj-hpmix"), hpLevel = document.getElementById("dj-hplevel");
+  function applyPhones() {
+    if (!io) return;
+    const m = Number(hpMix.value);
+    io.cueAmt.gain.value = Math.cos(m * Math.PI / 2);
+    io.mstAmt.gain.value = Math.sin(m * Math.PI / 2);
+    io.hpLevel.gain.value = Number(hpLevel.value);
+    const two = outs.mode === "two";
+    io.hpDelay.delayTime.value = two ? Math.max(0, outs.delay) / 1000 : 0;
+    io.mainDelay.delayTime.value = two ? Math.max(0, -outs.delay) / 1000 : 0;
+  }
+  [hpMix, hpLevel].forEach((r) => r.addEventListener("input", () => { audio(); applyPhones(); }));
+  hpMix.addEventListener("dblclick", () => { hpMix.value = 0; applyPhones(); });
+  async function route() {
+    mixer.classList.toggle("no-cue", outs.mode === "one");
+    if (!io) return;
+    [io.mainOut, io.merger, io.hpOut].forEach((n) => { try { n.disconnect(); } catch (e) { /* not connected */ } });
+    if (io.cueEl) io.cueEl.pause();
+    if (outs.mode === "split") io.merger.connect(ctx.destination); // headphones: no Settings EQ
+    else io.mainOut.connect(io.mainDest);
+    applyPhones();
+    if (outs.mode !== "two" || !canPick) {
+      if (canPick && ctx.sinkId) ctx.setSinkId("").catch(() => {});
+      return;
+    }
+    io.hpOut.connect(io.stream);
+    try {
+      await ctx.setSinkId(outs.main || "");
+      await io.cueEl.setSinkId(outs.cue || "");
+      await io.cueEl.play();
+      outNote("");
+    } catch (e) {
+      outNote("Couldn't use that output (" + (e.name || e) + "). Tap “Find outputs” again, or choose another.");
+    }
+  }
+
+  // The panel (🎧 Outputs in the header).
+  const outBtn = document.getElementById("dj-outbtn"), outBox = document.getElementById("dj-out");
+  const outNote = (t) => { const n = outBox.querySelector(".out-note"); if (n) n.textContent = t; };
+  function renderOuts(devices) {
+    const opt = (v, t, on) => `<label class="out-mode"><input type="radio" name="dj-mode" value="${v}"${outs.mode === v ? " checked" : ""}${on ? "" : " disabled"}> ${t}</label>`;
+    const pick = (which, label) => `<label>${label} <select data-dev="${which}"><option value="">This computer's normal output</option>${
+      (devices || []).map((dv) => `<option value="${dv.deviceId}"${outs[which] === dv.deviceId ? " selected" : ""}>${(dv.label || "Output").replace(/</g, "&lt;")}</option>`).join("")}</select></label>`;
+    outBox.innerHTML = `
+      <div class="out-modes">
+        ${opt("one", "<b>One output</b>: speakers only, no cue", true)}
+        ${opt("split", "<b>Split cue</b>: headphones only. Cue in the left ear, master in the right", true)}
+        ${opt("two", "<b>Two outputs</b>: master to one output (a Bluetooth speaker), cue to another (the headphone jack)" +
+          (canPick ? "" : " <small>(not on iPad: Chrome or Edge on a computer only)</small>"), canPick)}
+      </div>
+      <div class="out-two"${outs.mode === "two" ? "" : " hidden"}>
+        <p class="out-help">To list the outputs by name, the browser needs microphone permission once (nothing is recorded).
+          <button type="button" class="btn" id="dj-find-outs">Find outputs</button></p>
+        ${pick("main", "Master to")}
+        ${pick("cue", "Headphones to")}
+        <label class="out-delay">Headphone delay <input type="range" id="dj-delay" min="-250" max="500" step="5" value="${outs.delay}">
+          <output id="dj-delay-n">${outs.delay} ms</output></label>
+        <p class="out-help">Bluetooth arrives late, about 150–250 ms. To line it up: CUE the deck that's playing, turn the
+          headphone knob to CUE, and raise the delay until the headphones and the speaker sound as one. Negative values delay the speaker instead.</p>
+      </div>
+      <p class="out-note status" role="status"></p>`;
+    outBox.querySelectorAll('input[name="dj-mode"]').forEach((r) => r.addEventListener("change", () => {
+      outs.mode = r.value; saveOuts(); outNote(""); audio(); route();
+      outBox.querySelector(".out-two").hidden = outs.mode !== "two";
+      if (outs.mode === "two" && !(devices || []).length) listOuts(false);
+    }));
+    outBox.querySelectorAll("select[data-dev]").forEach((s) => s.addEventListener("change", () => {
+      outs[s.dataset.dev] = s.value; saveOuts(); audio(); route();
+    }));
+    const delay = outBox.querySelector("#dj-delay");
+    delay.addEventListener("input", () => {
+      outs.delay = Number(delay.value); saveOuts();
+      outBox.querySelector("#dj-delay-n").textContent = outs.delay + " ms";
+      applyPhones();
+    });
+    delay.addEventListener("dblclick", () => { delay.value = 0; delay.dispatchEvent(new Event("input")); });
+    outBox.querySelector("#dj-find-outs").addEventListener("click", () => listOuts(true));
+  }
+  async function listOuts(ask) {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) { renderOuts([]); return; }
+    try {
+      if (ask) (await navigator.mediaDevices.getUserMedia({ audio: true })).getTracks().forEach((t) => t.stop());
+    } catch (e) { renderOuts([]); outNote("No permission, so the outputs can't be listed by name."); return; }
+    const all = await navigator.mediaDevices.enumerateDevices();
+    const devs = all.filter((dv) => dv.kind === "audiooutput" && dv.deviceId && dv.deviceId !== "default");
+    renderOuts(devs);
+    if (!devs.length) outNote(ask ? "No other outputs found: is the speaker connected?" : "Tap “Find outputs” to list them.");
+  }
+  outBtn.addEventListener("click", () => {
+    outBox.hidden = !outBox.hidden;
+    outBtn.setAttribute("aria-expanded", String(!outBox.hidden));
+    if (!outBox.hidden) { if (outs.mode === "two") listOuts(false); else renderOuts([]); }
+  });
+  route();
 
   // --- Keyboard (laptop) ------------------------------------------------------------------
   // A: Q cue, W play, 1-4 hot cues (Shift clears), A/S nudge.  B: O cue, P play, 7-0 hot cues,

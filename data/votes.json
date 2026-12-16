@@ -1068,6 +1068,25 @@
   "tags": [],
   "vote": -1
  },
+ "bc:1731718094": {
+  "at": "2026-12-16T09:26:57.454Z",
+  "label": "Z Records",
+  "section": "on the radio",
+  "tags": [
+   "deep house",
+   "disco",
+   "electronic",
+   "house",
+   "soul",
+   "soulful house",
+   "disco",
+   "funk",
+   "modern soul",
+   "rnb",
+   "soul"
+  ],
+  "vote": 1
+ },
  "bc:174579212": {
   "at": "2026-12-13T15:30:40.124Z",
   "label": "Young Echo Records",
@@ -1324,6 +1343,18 @@
    "electronic"
   ],
   "vote": 1
+ },
+ "bc:1906675461": {
+  "at": "2026-12-16T09:24:13.985Z",
+  "label": "Future Bounce",
+  "section": "acoustic",
+  "tags": [
+   "acoustic",
+   "electronic",
+   "r&b",
+   "soul"
+  ],
+  "vote": -1
  },
  "bc:1924696559": {
   "at": "2026-12-16T08:51:52.138Z",
@@ -3537,6 +3568,18 @@
   ],
   "vote": -1
  },
+ "bc:3411856066": {
+  "at": "2026-12-16T09:26:23.673Z",
+  "label": "Strut",
+  "section": "reissues & label digs",
+  "tags": [
+   "jazz",
+   "rnb",
+   "soul",
+   "uk jazz"
+  ],
+  "vote": 1
+ },
  "bc:3417544225": {
   "at": "2026-12-16T08:45:51.990Z",
   "label": "V35 Records",
@@ -4427,6 +4470,17 @@
    "acid",
    "electro",
    "noise techno"
+  ],
+  "vote": -1
+ },
+ "bc:4016210013": {
+  "at": "2026-12-16T09:23:57.571Z",
+  "label": "Athens Of The North",
+  "section": "reissues & label digs",
+  "tags": [
+   "disco",
+   "r&b",
+   "soul"
   ],
   "vote": -1
  },
@@ -6111,6 +6165,20 @@
   ],
   "vote": 1
  },
+ "dg:39079763": {
+  "at": "2026-12-16T09:24:53.986Z",
+  "label": "BBE Music",
+  "section": "ambient & downtempo",
+  "tags": [
+   "rhythm & blues",
+   "downtempo",
+   "hip hop",
+   "electronic",
+   "hip hop",
+   "funk / soul"
+  ],
+  "vote": -1
+ },
  "dg:39079823": {
   "at": "2026-12-15T20:01:02.165Z",
   "label": "Bubblewrap Records",
@@ -6742,6 +6810,20 @@
   ],
   "vote": -1
  },
+ "dg:39186849": {
+  "at": "2026-12-16T09:24:20.612Z",
+  "label": "Life Is Music Entertainment",
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "glitch",
+   "trip hop",
+   "electronic",
+   "jazz",
+   "funk / soul"
+  ],
+  "vote": -1
+ },
  "dg:39188685": {
   "at": "2026-12-15T19:54:41.519Z",
   "label": "Tidy Two",
@@ -6861,6 +6943,16 @@
    "leftfield",
    "techno",
    "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39201663": {
+  "at": "2026-12-16T09:28:56.808Z",
+  "label": "LRK Records",
+  "section": "r&b/soul",
+  "tags": [
+   "soul",
+   "funk / soul"
   ],
   "vote": -1
  },
@@ -7140,6 +7232,21 @@
   ],
   "vote": -1
  },
+ "dg:39230235": {
+  "at": "2026-12-16T09:29:11.605Z",
+  "label": "Electric Dance Music",
+  "section": "ambient & downtempo",
+  "tags": [
+   "idm",
+   "breaks",
+   "electro",
+   "funk",
+   "jungle",
+   "electronic",
+   "funk / soul"
+  ],
+  "vote": 1
+ },
  "dg:39230916": {
   "at": "2026-12-15T19:47:03.336Z",
   "label": "Critical Music",
@@ -7329,6 +7436,16 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "dg:39244044": {
+  "at": "2026-12-16T09:27:49.457Z",
+  "label": "Colemine Records",
+  "section": "r&b/soul",
+  "tags": [
+   "soul",
+   "funk / soul"
+  ],
+  "vote": 1
  },
  "dg:39244683": {
   "at": "2026-12-13T13:59:09.584Z",
@@ -8193,5 +8310,18 @@
    "electronic"
   ],
   "vote": -1
+ },
+ "dg:39440483": {
+  "at": "2026-12-16T09:24:09.666Z",
+  "label": "Elias Productions",
+  "section": "reissues & label digs",
+  "tags": [
+   "gospel",
+   "disco",
+   "house",
+   "electronic",
+   "funk / soul"
+  ],
+  "vote": 1
  }
 }
