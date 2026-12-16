@@ -135,6 +135,8 @@ def _card(rel, prefix=""):
     player = _player_ref(rel)
     play = (f'<button type="button" class="btn play" data-player="{escape(player)}" '
             f'aria-label="Play {escape(rel["title"])}">▶ Play</button>') if player else ""
+    if (player or "").startswith("sp:"):  # not on Bandcamp: plays in Spotify's own player
+        pick += '<span class="sp-mark" title="Not on Bandcamp: plays in Spotify’s player">Spotify</span>'
     target = save_target(rel)
     save = ""
     if target:
@@ -509,11 +511,13 @@ def settings_page(cfg):
   <div class="gen-row"><span>Vote PIN</span><span id="pin-state" class="sub"></span>
    <input type="password" id="set-pin" inputmode="numeric" placeholder="PIN" aria-label="PIN">
    <button type="button" class="btn" id="pin-save">Save PIN</button><button type="button" class="btn" id="pin-forget">Forget</button></div>
-  <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option></select></label>
+  <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option><option value="covers">Covers</option></select></label>
   <label class="gen-row"><span>Digest shows at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
    <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>
   <label class="gen-row"><span>After a vote in the player</span><select id="set-advance"><option value="on">Move on to the next record</option>
    <option value="off">Keep playing this one</option></select></label>
+  <label class="gen-row"><span>Records only on Spotify</span><select id="set-bconly"><option value="off">Show them (marked Spotify)</option>
+   <option value="on">Hide them (Bandcamp only)</option></select></label>
  </section>
  <span id="vote-status" class="status" role="status"></span>
 </main>"""

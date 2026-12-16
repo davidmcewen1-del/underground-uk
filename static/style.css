@@ -490,3 +490,6 @@ body.covers .set-list, body.covers .set-list.ordered { grid-template-columns: re
 body.covers .set-item { flex-direction: column; }
 body.covers .set-item .art { width: 100%; }
 body.covers .mix-note { display: none; }
+.sp-mark { position: absolute; right: 6px; bottom: 6px; padding: 1px 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 700;
+  background: rgba(0, 0, 0, 0.7); color: var(--sp); }
+body.list .sp-mark { display: none; }
