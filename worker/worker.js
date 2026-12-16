@@ -95,7 +95,7 @@ export default {
 
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
-      const out = { version: 3, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 4, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -117,8 +117,27 @@ export default {
       return out;
     };
 
-    if (path === "/votes" && request.method === "GET") return reply(await listAll("v:"));
-    if (path === "/saved" && request.method === "GET") return reply(await listAll("s:"));
+    // Votes and saved labels are read on every page, so a ready copy of each is kept under one key
+    // ("x:copy:v:", "x:copy:s:"): one read instead of listing every key (the free plan allows 100,000
+    // reads a day but only 1,000 lists). Each change updates the copy; it is rebuilt from the keys
+    // themselves every 6 hours, and whenever it is missing, so it can never drift for long.
+    const COPY_HOURS = 6;
+    const readAll = async (prefix) => {
+      const copy = await env.VOTES.get("x:copy:" + prefix, "json");
+      if (copy && Date.now() - Date.parse(copy.built) < COPY_HOURS * 3600e3) return copy.items;
+      const items = await listAll(prefix);
+      await env.VOTES.put("x:copy:" + prefix, JSON.stringify({ built: new Date().toISOString(), items }));
+      return items;
+    };
+    const changeCopy = async (prefix, id, meta) => { // meta null = removed
+      const copy = await env.VOTES.get("x:copy:" + prefix, "json");
+      if (!copy) return; // the next read builds it
+      if (meta) copy.items[id] = meta; else delete copy.items[id];
+      await env.VOTES.put("x:copy:" + prefix, JSON.stringify(copy));
+    };
+
+    if (path === "/votes" && request.method === "GET") return reply(await readAll("v:"));
+    if (path === "/saved" && request.method === "GET") return reply(await readAll("s:"));
 
     if (path === "/save" && request.method === "POST") {
       let body;
@@ -129,6 +148,7 @@ export default {
       }
       if (!save) {
         await env.VOTES.delete("s:" + key);
+        await changeCopy("s:", key, null);
         return reply({ ok: true });
       }
       if (typeof url !== "string" || !/^https:\/\/[^\s"<>]{1,300}$/.test(url) || !["label", "artist"].includes(kind)) {
@@ -136,6 +156,7 @@ export default {
       }
       const meta = { name: String(name || key).slice(0, 200), url, kind, at: new Date().toISOString() };
       await env.VOTES.put("s:" + key, "", { metadata: meta });
+      await changeCopy("s:", key, meta);
       return reply({ ok: true });
     }
 
@@ -213,10 +234,13 @@ export default {
       if (typeof key !== "string" || !/^(bc|dg):\d{1,20}$/.test(key) || ![1, -1, 0].includes(vote)) {
         return reply({ error: "bad vote" }, 400);
       }
-      if (vote === 0) await env.VOTES.delete("v:" + key);
-      else {
+      if (vote === 0) {
+        await env.VOTES.delete("v:" + key);
+        await changeCopy("v:", key, null);
+      } else {
         const meta = { vote, at: new Date().toISOString() };
         await env.VOTES.put("v:" + key, "", { metadata: meta });
+        await changeCopy("v:", key, meta);
       }
       return reply({ ok: true });
     }
