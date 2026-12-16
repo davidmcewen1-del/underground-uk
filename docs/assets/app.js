@@ -841,6 +841,8 @@
     const bcOut = document.getElementById("search-bc"), bcHead = document.getElementById("search-bc-h"), bcNote = document.getElementById("search-bc-note");
     let bcTimer = null, bcAsked = "";
     function bcCard(r) {
+      // Bandcamp's search gives cover links without the "a" album covers need, and at thumbnail size.
+      r = Object.assign({}, r, { art: (r.art || "").replace(/\/img\/a?(\d+)_\d+\.jpg$/, "/img/a$1_2.jpg") });
       return `<article class="card" data-key="bc:${esc(r.id)}" data-found="${esc(r.url)}"><div class="art">${r.art ? `<img src="${esc(r.art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<div class="noart" aria-hidden="true">♪</div>'}</div>
         <div class="body"><h3><a class="more" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3><p class="artist">${esc(r.artist)}</p>
         <p class="meta">${r.kind === "track" ? "Track" + (r.album ? " from " + esc(r.album) : "") : "Album"} · on Bandcamp</p>

@@ -257,7 +257,7 @@
  },
  "bc:111829762": {
   "artist": "DJ Goce",
-  "at": "2026-12-13T15:36:07.835Z",
+  "at": "2026-12-16T19:17:36.051Z",
   "kind": "new",
   "label": "G.A.M.M. Enterprises",
   "radio": [],
@@ -269,7 +269,7 @@
    "rare groove"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:1124108665": {
   "artist": "Hot Toddy feat. Ron Basejam",
@@ -709,7 +709,7 @@
  },
  "bc:1326345073": {
   "artist": "El Michels Affair",
-  "at": "2026-12-15T20:40:26.800Z",
+  "at": "2026-12-16T19:14:08.305Z",
   "kind": "shop",
   "label": "El Michels Affair",
   "radio": [],
@@ -721,7 +721,7 @@
    "soul"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:1349540844": {
   "artist": "Critical Music",
@@ -1007,7 +1007,7 @@
  },
  "bc:1467632535": {
   "artist": "Purple Penguin",
-  "at": "2026-12-15T20:43:24.953Z",
+  "at": "2026-12-16T19:37:04.834Z",
   "kind": "shop",
   "label": "Purple Penguin",
   "radio": [],
@@ -1019,7 +1019,7 @@
    "trip hop"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:147170243": {
   "artist": "Mondo Love & Betrayal",
@@ -1461,7 +1461,7 @@
  },
  "bc:1665918322": {
   "artist": "DJ Spivey",
-  "at": "2026-12-15T17:32:36.997Z",
+  "at": "2026-12-16T19:48:09.337Z",
   "kind": "radio",
   "label": "DJ Spivey",
   "radio": [
@@ -1476,7 +1476,7 @@
    "soulful house"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:1684709973": {
   "artist": "Livio Tragtenberg",
@@ -1584,7 +1584,7 @@
  },
  "bc:1731718094": {
   "artist": "The Sunburst Band feat. Tiffany T'Zelle",
-  "at": "2026-12-16T09:26:57.454Z",
+  "at": "2026-12-16T19:17:26.521Z",
   "kind": "radio",
   "label": "Z Records",
   "radio": [
@@ -1605,7 +1605,7 @@
    "soul"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:1741015830": {
   "artist": "Halogenix",
@@ -2971,7 +2971,7 @@
  },
  "bc:2379588995": {
   "artist": "FM Attack",
-  "at": "2026-12-15T20:43:13.735Z",
+  "at": "2026-12-16T19:37:24.434Z",
   "kind": "shop",
   "label": "FM Attack",
   "radio": [],
@@ -2988,7 +2988,7 @@
    "vaporwave"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:2382778663": {
   "artist": "James Alexander Bright & Faye Meana",
@@ -3449,7 +3449,7 @@
  },
  "bc:2516464049": {
   "artist": "Phonica Records",
-  "at": "2026-12-15T17:31:06.020Z",
+  "at": "2026-12-16T19:48:21.925Z",
   "kind": "radio",
   "label": "Phonica Records",
   "radio": [
@@ -3458,7 +3458,7 @@
   "section": "on the radio",
   "tags": [],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:251913297": {
   "artist": "Dog on Acid",
@@ -3923,7 +3923,7 @@
  },
  "bc:2776338472": {
   "artist": "Julion De'Angelo",
-  "at": "2026-12-13T15:52:27.396Z",
+  "at": "2026-12-16T19:15:46.204Z",
   "kind": "radio",
   "label": "Julion De'Angelo",
   "radio": [
@@ -3935,7 +3935,7 @@
    "future funk"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:2776460539": {
   "artist": "JALA",
@@ -4412,7 +4412,7 @@
  },
  "bc:2982174459": {
   "artist": "Fila Brazillia",
-  "at": "2026-12-15T20:44:16.912Z",
+  "at": "2026-12-16T19:36:33.008Z",
   "kind": "shop",
   "label": "Fila Brazillia",
   "radio": [],
@@ -4429,7 +4429,7 @@
    "twentythree records"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:2993514497": {
   "artist": "blduk",
@@ -4687,7 +4687,7 @@
  },
  "bc:3189137411": {
   "artist": "Jay Sound",
-  "at": "2026-12-15T17:32:44.263Z",
+  "at": "2026-12-16T19:47:49.305Z",
   "kind": "radio",
   "label": "Jay Sound",
   "radio": [
@@ -4698,7 +4698,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:3191318193": {
   "artist": "Toru Katsuta",
@@ -4786,7 +4786,7 @@
  },
  "bc:3228220727": {
   "artist": "Tenderlonious",
-  "at": "2026-12-13T16:44:00.601Z",
+  "at": "2026-12-16T19:14:32.969Z",
   "kind": "new",
   "label": "22a",
   "radio": [],
@@ -4802,7 +4802,7 @@
    "jazz"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:3231160420": {
   "artist": "Vampisoul",
@@ -4967,23 +4967,6 @@
   "url": null,
   "vote": -1
  },
- "bc:3317660410": {
-  "artist": "Lance Ferguson",
-  "at": "2026-12-13T16:07:43.637Z",
-  "kind": "radio",
-  "label": "Lance Ferguson",
-  "radio": [
-   "Craig Charles"
-  ],
-  "section": "on the radio",
-  "tags": [
-   "australia",
-   "funk",
-   "soul"
-  ],
-  "url": null,
-  "vote": 1
- },
  "bc:3345495568": {
   "artist": "Dan Speed",
   "at": "2026-12-13T13:45:52.332Z",
@@ -5036,7 +5019,7 @@
  },
  "bc:3367325522": {
   "artist": "Facta & K-LONE",
-  "at": "2026-12-15T22:58:11.384Z",
+  "at": "2026-12-16T19:35:20.488Z",
   "kind": "radio",
   "label": "Aus Music",
   "radio": [
@@ -5047,7 +5030,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:339697196": {
   "artist": "Deetron",
@@ -5112,7 +5095,7 @@
  },
  "bc:3400945629": {
   "artist": "Scarlett O'Malley",
-  "at": "2026-12-15T22:58:20.370Z",
+  "at": "2026-12-16T19:35:08.656Z",
   "kind": "radio",
   "label": "Moxie",
   "radio": [
@@ -5123,7 +5106,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:3401948659": {
   "artist": "My Bad Sister x CLSTRFCK",
@@ -5836,7 +5819,7 @@
  },
  "bc:3712864105": {
   "artist": "Reginald Omas Mamode IV",
-  "at": "2026-12-15T17:30:07.689Z",
+  "at": "2026-12-16T19:49:00.000Z",
   "kind": "radio",
   "label": "Reginald Omas Mamode IV",
   "radio": [
@@ -5850,7 +5833,7 @@
    "r&b"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:3713662478": {
   "artist": "Neptune Discs",
@@ -6613,7 +6596,7 @@
  },
  "bc:410327192": {
   "artist": "Don Glori",
-  "at": "2026-12-13T16:41:51.997Z",
+  "at": "2026-12-16T19:17:55.283Z",
   "kind": "crate",
   "label": "MR BONGO",
   "radio": [],
@@ -6627,7 +6610,7 @@
    "soul-jazz"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:4103292459": {
   "artist": "CHESTERPERRY",
@@ -7733,7 +7716,7 @@
  },
  "bc:678047812": {
   "artist": "Nao",
-  "at": "2026-12-13T16:09:30.585Z",
+  "at": "2026-12-16T19:17:17.477Z",
   "kind": "radio",
   "label": "Nao",
   "radio": [
@@ -7749,7 +7732,7 @@
    "indie"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:699609804": {
   "artist": "Oxxultus/Blutasche",
@@ -8390,7 +8373,7 @@
  },
  "bc:995388221": {
   "artist": "US + THEM",
-  "at": "2026-12-16T00:18:58.204Z",
+  "at": "2026-12-16T19:29:06.781Z",
   "kind": "new",
   "label": "Hospital Records",
   "radio": [],
@@ -8406,11 +8389,11 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:38697546": {
   "artist": "Eddie Cheeba",
-  "at": "2026-12-13T13:50:32.478Z",
+  "at": "2026-12-16T19:22:14.395Z",
   "kind": "new",
   "label": "Z Records",
   "radio": [],
@@ -8423,7 +8406,7 @@
    "funk / soul"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:38717643": {
   "artist": "Duck Sauce",
@@ -8517,7 +8500,7 @@
  },
  "dg:39004601": {
   "artist": "Boogsie",
-  "at": "2026-12-13T14:51:33.815Z",
+  "at": "2026-12-16T19:15:55.715Z",
   "kind": "crate",
   "label": "Mr Bongo",
   "radio": [],
@@ -8531,7 +8514,7 @@
    "funk / soul"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39008837": {
   "artist": "Various",
@@ -8564,7 +8547,7 @@
  },
  "dg:39021716": {
   "artist": "Raye Cole",
-  "at": "2026-12-13T14:50:28.275Z",
+  "at": "2026-12-16T19:21:08.528Z",
   "kind": "crate",
   "label": "Original Gravity",
   "radio": [],
@@ -8576,7 +8559,7 @@
    "funk / soul"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39024869": {
   "artist": "Skloss",
@@ -8653,7 +8636,7 @@
  },
  "dg:39037451": {
   "artist": "Klangsberg",
-  "at": "2026-12-15T20:01:35.691Z",
+  "at": "2026-12-16T19:41:05.878Z",
   "kind": "new",
   "label": "Anjunadeep Explorations",
   "radio": [],
@@ -8663,7 +8646,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39038567": {
   "artist": "Glaciers Of Ice",
@@ -8700,7 +8683,7 @@
  },
  "dg:39049739": {
   "artist": "BSEARL",
-  "at": "2026-12-15T20:07:05.984Z",
+  "at": "2026-12-16T19:38:18.369Z",
   "kind": "new",
   "label": "Pull Up Recordings",
   "radio": [],
@@ -8712,7 +8695,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39050966": {
   "artist": "Nathaniel Best",
@@ -8781,7 +8764,7 @@
  },
  "dg:39062111": {
   "artist": "Subjects",
-  "at": "2026-12-15T19:52:17.146Z",
+  "at": "2026-12-16T19:44:49.766Z",
   "kind": "new",
   "label": "Deep Jungle",
   "radio": [],
@@ -8792,7 +8775,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39063416": {
   "artist": "Scuba",
@@ -8908,7 +8891,7 @@
  },
  "dg:39079289": {
   "artist": "Adam F",
-  "at": "2026-12-15T19:51:23.294Z",
+  "at": "2026-12-16T19:44:59.385Z",
   "kind": "new",
   "label": "181 Recordings",
   "radio": [],
@@ -8918,7 +8901,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39079763": {
   "artist": "Various",
@@ -9077,7 +9060,7 @@
  },
  "dg:39113871": {
   "artist": "Peeb",
-  "at": "2026-12-15T19:51:07.495Z",
+  "at": "2026-12-16T19:45:33.335Z",
   "kind": "new",
   "label": "Transmute Recordings",
   "radio": [],
@@ -9088,11 +9071,11 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39118917": {
   "artist": "MachineCode",
-  "at": "2026-12-15T19:50:17.187Z",
+  "at": "2026-12-16T19:45:42.561Z",
   "kind": "new",
   "label": "MachineCode Recordings",
   "radio": [],
@@ -9102,7 +9085,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39118998": {
   "artist": "Nectax",
@@ -9190,7 +9173,7 @@
  },
  "dg:39128976": {
   "artist": "Stereo Mind",
-  "at": "2026-12-15T19:59:50.744Z",
+  "at": "2026-12-16T19:41:12.794Z",
   "kind": "new",
   "label": "Centrik Records",
   "radio": [],
@@ -9200,7 +9183,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39135114": {
   "artist": "dBridge",
@@ -9220,7 +9203,7 @@
  },
  "dg:39136545": {
   "artist": "Epoch",
-  "at": "2026-12-15T20:05:22.983Z",
+  "at": "2026-12-16T19:39:43.759Z",
   "kind": "new",
   "label": "Pond Life Party",
   "radio": [],
@@ -9230,7 +9213,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39138126": {
   "artist": "The Owl Service",
@@ -9388,7 +9371,7 @@
  },
  "dg:39158370": {
   "artist": "mtbrd",
-  "at": "2026-12-15T19:58:49.298Z",
+  "at": "2026-12-16T19:42:07.052Z",
   "kind": "self",
   "label": null,
   "radio": [],
@@ -9398,7 +9381,7 @@
    "electronic"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39159342": {
   "artist": "DJ Carlito",
@@ -9637,7 +9620,7 @@
  },
  "dg:39183093": {
   "artist": "Phil Minton, Theo Nugraha",
-  "at": "2026-12-15T19:55:47.900Z",
+  "at": "2026-12-16T19:43:11.707Z",
   "kind": "self",
   "label": null,
   "radio": [],
@@ -9651,7 +9634,7 @@
    "non-music"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39183234": {
   "artist": "Xtro Ghost",
@@ -10133,6 +10116,21 @@
   "url": null,
   "vote": -1
  },
+ "dg:39214635": {
+  "artist": "Flevans",
+  "at": "2026-12-16T19:16:36.281Z",
+  "kind": "new",
+  "label": "Nearby Bear Recordings",
+  "radio": [],
+  "section": "electronic",
+  "tags": [
+   "funk",
+   "electronic",
+   "funk / soul"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "dg:39214650": {
   "artist": "Thereza Bazar's Dollar",
   "at": "2026-12-13T15:40:50.752Z",
@@ -10361,7 +10359,7 @@
  },
  "dg:39230235": {
   "artist": "LOTD",
-  "at": "2026-12-16T09:29:11.605Z",
+  "at": "2026-12-16T19:15:12.821Z",
   "kind": "new",
   "label": "Electric Dance Music",
   "radio": [],
@@ -10376,7 +10374,7 @@
    "funk / soul"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39230916": {
   "artist": "QZB",
@@ -11786,7 +11784,7 @@
  },
  "dg:39398221": {
   "artist": "Goat",
-  "at": "2026-12-13T14:29:02.507Z",
+  "at": "2026-12-16T19:19:58.197Z",
   "kind": "crate",
   "label": "Rocket Recordings",
   "radio": [],
@@ -11799,7 +11797,7 @@
    "folk, world, & country"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39398539": {
   "artist": "Ian Boddy, Field Lines Cartographer, Sulk Rooms",
@@ -11891,7 +11889,7 @@
  },
  "dg:39436739": {
   "artist": "Teaspoon Ndelu",
-  "at": "2026-12-16T17:43:57.245Z",
+  "at": "2026-12-16T19:20:42.781Z",
   "kind": "crate",
   "label": "Voom Voom Records",
   "radio": [],
@@ -11902,11 +11900,11 @@
    "folk, world, & country"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "dg:39440483": {
   "artist": "The Joubert Singers",
-  "at": "2026-12-16T09:24:09.666Z",
+  "at": "2026-12-16T19:19:41.311Z",
   "kind": "crate",
   "label": "Elias Productions",
   "radio": [],
@@ -11919,6 +11917,6 @@
    "funk / soul"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  }
 }
