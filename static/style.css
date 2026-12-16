@@ -113,6 +113,16 @@ select {
 }
 .genre[open] summary::before { transform: rotate(90deg); }
 .genre summary h2 { margin: 0; font-size: 1.25rem; text-transform: capitalize; }
+.genre summary h3 { margin: 0; font-size: 1.1rem; text-transform: capitalize; }
+/* A week's groups (new releases, reissues, radio, shops, self-released), each holding genres */
+.cat[hidden] { display: none; }
+.cat { border-top: 2px solid var(--line); }
+.cat > summary { display: flex; align-items: center; gap: 10px; min-height: 64px; cursor: pointer; list-style: none; }
+.cat > summary::-webkit-details-marker { display: none; }
+.cat > summary::before { content: "▸"; color: var(--accent); font-size: 1.3rem; transition: transform 0.15s; }
+.cat[open] > summary::before { transform: rotate(90deg); }
+.cat > summary h2 { margin: 0; font-size: 1.45rem; }
+.cat-body { padding: 0 0 12px 18px; }
 .grid {
   display: grid; gap: 16px; padding: 4px 0 24px;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));

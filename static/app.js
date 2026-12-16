@@ -228,6 +228,15 @@
     });
   });
 
+  // A link to a group or genre (page.html#c-self): open it and everything around it.
+  if (location.hash.length > 1) {
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target && target.tagName === "DETAILS") {
+      for (let d = target; d; d = d.parentElement.closest("details")) d.open = true;
+      requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
+    }
+  }
+
   const city = document.getElementById("f-city");
   const show = document.getElementById("f-show");
   const empty = document.querySelector(".empty");
@@ -245,10 +254,10 @@
       if (ok) visible++;
     });
     // Update each section's count and hide sections (and their buttons) left empty.
-    document.querySelectorAll(".genre").forEach((section) => {
+    document.querySelectorAll(".genre, .cat").forEach((section) => { // a group (.cat) holds genres
       const n = section.querySelectorAll(".card:not([hidden])").length;
       section.hidden = n === 0;
-      section.querySelector(".count").textContent = n;
+      section.querySelector(".count").textContent = n; // its own count: the first in it
       const chip = document.querySelector('.chip[data-target="' + section.id + '"]');
       if (chip) { chip.hidden = n === 0; chip.querySelector(".n").textContent = n; }
     });
@@ -274,7 +283,8 @@
     if (line) {
       const n = {};
       shown.forEach((c) => { n[c.dataset.kind] = (n[c.dataset.kind] || 0) + 1; });
-      const parts = [["new", "new releases"], ["radio", "played on the radio"], ["shop", "new in the shops"], ["crate", "reissues & label digs"]]
+      const parts = [["new", "new releases"], ["crate", "reissues & label digs"], ["radio", "played on the radio"],
+        ["shop", "new in the shops"], ["self", "self-released"]]
         .filter(([k]) => n[k]).map(([k, w]) => n[k] + " " + w);
       line.textContent = shown.length + " records" + (parts.length > 1 && !line.dataset.plain ? ": " + parts.join(" · ") : "") + (line.dataset.after || "");
     }
@@ -494,8 +504,7 @@
     document.getElementById("pl-down").hidden = !canVote;
     bar.hidden = false;
     document.body.classList.add("player-open");
-    const section = card.closest("details");
-    if (section) section.open = true;
+    for (let d = card.closest("details"); d; d = d.parentElement.closest("details")) d.open = true; // its genre and group
     card.scrollIntoView({ behavior: "smooth", block: "nearest" });
     paintBar();
 

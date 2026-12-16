@@ -124,17 +124,53 @@ def _kind(rel):
     return "radio" if rel.get("radio") else "shop" if rel.get("shop") else "crate" if rel.get("crate") else "new"
 
 
-KIND_WORDS = [("new", "new releases"), ("radio", "played on the radio"), ("shop", "new in the shops"),
-              ("crate", "reissues & label digs")]
+# The groups on a week's page, in order; each opens into its genres.
+CATEGORIES = [("new", "New releases", "new releases"), ("crate", "Reissues & label digs", "reissues & label digs"),
+              ("radio", "Played on the radio", "played on the radio"), ("shop", "New in the shops", "new in the shops"),
+              ("self", "Self-released", "self-released")]
+
+
+def _category(rel):
+    k = _kind(rel)
+    return "self" if k == "new" and not rel.get("label") else k
+
+
+def _style(rel):
+    """A record's genre section, whatever group it's in."""
+    return _genre({k: v for k, v in rel.items() if k not in ("radio", "shop", "crate")})
+
+
+def _category_sections(releases, prefix=""):
+    """One folded group per category (new releases, reissues, radio, shops, self-released), each with
+    a folded section per genre inside. Records keep their given order within a genre."""
+    groups = {c: [] for c, _, _ in CATEGORIES}
+    for rel in releases:
+        groups[_category(rel)].append(rel)
+    jump, html = [], []
+    for c, name, _ in CATEGORIES:
+        if not groups[c]:
+            continue
+        jump.append(f'<a class="chip" href="#c-{c}" data-target="c-{c}">{escape(name)} <span class="n">{len(groups[c])}</span></a>')
+        styles = {}
+        for rel in groups[c]:
+            styles.setdefault(_style(rel), []).append(rel)
+        inner = "".join(
+            f'<details class="genre" id="g-{c}-{_slug(g)}"><summary><h3>{escape(g)}</h3>'
+            f'<span class="count">{len(styles[g])}</span></summary>'
+            f'<div class="grid">{"".join(_card(r, prefix) for r in styles[g])}</div></details>'
+            for g in sorted(styles, key=lambda g: (g == "other", g)))
+        html.append(f'<details class="cat" id="c-{c}"><summary><h2>{escape(name)}</h2>'
+                    f'<span class="count">{len(groups[c])}</span></summary><div class="cat-body">{inner}</div></details>')
+    return "".join(jump), "".join(html)
 
 
 def count_line(releases):
     """For example 963 records: 542 new releases · 235 played on the radio · … (the page script
     redoes it when Settings hide the records only on Spotify)."""
-    n = {k: 0 for k, _ in KIND_WORDS}
+    n = {k: 0 for k, _, _ in CATEGORIES}
     for r in releases:
-        n[_kind(r)] += 1
-    parts = [f"{n[k]} {w}" for k, w in KIND_WORDS if n[k]]
+        n[_category(r)] += 1
+    parts = [f"{n[k]} {w}" for k, _, w in CATEGORIES if n[k]]
     return f"{len(releases)} records" + (": " + " · ".join(parts) if len(parts) > 1 else "")
 
 
@@ -164,7 +200,7 @@ def _card(rel, prefix=""):
         save = (f'<button type="button" class="save" data-save-key="{escape(key)}" data-save-name="{escape(name)}"'
                 f' data-save-url="{escape(url)}" data-save-kind="{kind}" aria-pressed="false">'
                 f'<span class="star" aria-hidden="true">☆</span> Save {kind}</button>')
-    return f"""<article class="card" data-key="{escape(rel['key'])}" data-kind="{_kind(rel)}"
+    return f"""<article class="card" data-key="{escape(rel['key'])}" data-kind="{_category(rel)}"
  data-city="{escape(rel.get('city') or '')}" data-pick="{escape(rel.get('pick') or '')}">
  <div class="art">{art}{pick}</div>
  <div class="body">
@@ -268,44 +304,20 @@ PLAYER = """<div id="player" class="player" hidden>
 </div>"""
 
 
-KINDS = {"labels": "Labels", "self-released": "Self-released"}
-
-
-def is_label_release(rel):
-    return bool(rel.get("label")) or bool(rel.get("radio")) or bool(rel.get("shop"))  # all go on the main page
-
-
-def split_releases(releases):
-    return {"labels": [r for r in releases if is_label_release(r)],
-            "self-released": [r for r in releases if not is_label_release(r)]}
-
-
-def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pages=None):
-    """One of the two digest pages: releases on labels, or self-released ones."""
-    names = {"labels": "Labels playlist", "self-released": "Self-released playlist", "liked": "Liked playlist",
-             "all": "Spotify playlist"}
-    wanted = {kind, "liked", "all"}
+def digest_page(cfg, week, label, releases, playlists, prefix):
+    """A week's page: every record, in groups (new releases, reissues, radio, shops, self-released) that open into genres."""
+    names = {"liked": "Liked playlist", "all": "Spotify playlist"}
     playlist = "".join(f'<a class="btn sp big" href="{escape(url)}" target="_blank" rel="noopener">'
                        f'▶ {names.get(group, "Spotify playlist")}</a>'
-                       for group, url in (playlists or {}).items() if url and group in wanted)
-    current = ' aria-current="page"'
-    tabs = "".join(
-        f'<a class="tab" href="{escape(href)}"{current if k == kind else ""}>'
-        f'{KINDS[k]} <span class="n">{n}</span></a>'
-        for k, (href, n) in (pages or {}).items())
-    what = "" if kind == "labels" else " self-released by UK artists"
-    jump, sections = _sections(releases, prefix)
-    if kind == "labels":
-        line = f'<span class="count-line">{escape(count_line(releases))}</span>'
-    else:
-        line = f'<span class="count-line" data-plain="1" data-after="{escape(what)}">{len(releases)} records{escape(what)}</span>'
+                       for group, url in (playlists or {}).items() if url)
+    jump, sections = _category_sections(releases, prefix)
     heading = "This week" if prefix == "" else f"Week {week[-2:].lstrip('0')}, {week[:4]}"
     body = f"""<header class="top compact">
  <div>
   <h1>{heading}</h1>
-  <p class="sub">{escape(label)} · {line}</p>
+  <p class="sub">{escape(label)} · <span class="count-line">{escape(count_line(releases))}</span></p>
  </div>
- <nav class="tabs-in" aria-label="Digest pages">{tabs}{playlist}</nav>
+ {f'<nav class="tabs-in" aria-label="Playlists">{playlist}</nav>' if playlist else ""}
 </header>
 <section class="filters" aria-label="Filters">
  <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
@@ -316,20 +328,27 @@ def digest_page(cfg, week, label, releases, playlists, prefix, kind="labels", pa
  </div>
  <span id="vote-status" class="status" role="status"></span>
 </section>
-<nav class="jump" aria-label="Genres">{jump}</nav>
+<nav class="jump" aria-label="Groups">{jump}</nav>
 <main class="genres">
 {sections}
 </main>
 <p class="empty" hidden>No releases match these filters.</p>
 {PLAYER}"""
-    return _page(f"{cfg['digest']['title']} {KINDS[kind]} {week}", body, prefix, cfg["votes"]["worker_url"])
+    return _page(f"{cfg['digest']['title']} {week}", body, prefix, cfg["votes"]["worker_url"])
+
+
+def _moved(target):
+    """A page that has moved (the old Self-released pages): straight on to its new place."""
+    return (f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved</title>'
+            f'<meta http-equiv="refresh" content="0; url={escape(target)}"></head>'
+            f'<body><p><a href="{escape(target)}">This page has moved.</a></p>'
+            f'<script>location.replace({json.dumps(target)})</script></body></html>')
 
 
 def archive_page(cfg, digests):
     def row(w, releases):
-        parts = split_releases(releases)
-        return (f'<li><strong>{escape(w)}</strong> · <a href="digests/{escape(w)}.html">Labels ({len(parts["labels"])})</a>'
-                f' · <a href="digests/{escape(w)}-self-released.html">Self-released ({len(parts["self-released"])})</a></li>')
+        n = sum(1 for r in releases if _player_ref(r))
+        return f'<li><strong>{escape(w)}</strong> · <a href="digests/{escape(w)}.html">{n} records</a></li>'
     rows = "".join(row(w, r) for w, r in sorted(digests.items(), reverse=True))
     body = f"""<header class="top"><div><h1>{escape(cfg['digest']['title'])}</h1>
 <p class="sub">Every weekly digest</p></div></header>
@@ -844,12 +863,8 @@ def write_week_pages(cfg, week, label, releases, playlists):
     """An older week's pages in the archive, remade (so records found on Bandcamp since play there)."""
     if cfg["digest"].get("only_playable", True):
         releases = [r for r in releases if _player_ref(r)]
-    parts = split_releases(releases)
-    names = {"labels": f"{week}.html", "self-released": f"{week}-self-released.html"}
-    pages = {k: (names[k], len(parts[k])) for k in KINDS}
-    for kind in KINDS:
-        (DOCS / "digests" / names[kind]).write_text(
-            digest_page(cfg, week, label, parts[kind], playlists, "../", kind, pages), encoding="utf-8")
+    (DOCS / "digests" / f"{week}.html").write_text(digest_page(cfg, week, label, releases, playlists, "../"), encoding="utf-8")
+    (DOCS / "digests" / f"{week}-self-released.html").write_text(_moved(f"{week}.html#c-self"), encoding="utf-8")
 
 
 def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_votes=None, labels=None):
@@ -867,14 +882,10 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
         labels_pref, tags_pref = preference_model(all_votes)
         ranked = {r["key"]: score(r, labels_pref, tags_pref) for r in releases if _genre(r) in (CRATE, RADIO, SHOPS)}
         releases = sorted(releases, key=lambda r: -ranked.get(r["key"], 0))
-    parts = split_releases(releases)
-    for prefix, folder, names in (("", DOCS, {"labels": "index.html", "self-released": "self-released.html"}),
-                                  ("../", DOCS / "digests", {"labels": f"{week}.html",
-                                                             "self-released": f"{week}-self-released.html"})):
-        pages = {k: (names[k], len(parts[k])) for k in KINDS}
-        for kind in KINDS:
-            (folder / names[kind]).write_text(
-                digest_page(cfg, week, label, parts[kind], playlists, prefix, kind, pages), encoding="utf-8")
+    (DOCS / "index.html").write_text(digest_page(cfg, week, label, releases, playlists, ""), encoding="utf-8")
+    (DOCS / "self-released.html").write_text(_moved("index.html#c-self"), encoding="utf-8")
+    (DOCS / "digests" / f"{week}.html").write_text(digest_page(cfg, week, label, releases, playlists, "../"), encoding="utf-8")
+    (DOCS / "digests" / f"{week}-self-released.html").write_text(_moved(f"{week}.html#c-self"), encoding="utf-8")
     (DOCS / "archive.html").write_text(archive_page(cfg, digests), encoding="utf-8")
     labels_now = load_json("labels.json", {}) if labels is None else labels
     suggestions = label_suggestions(cfg, saved or {}, digests, all_votes or {}, labels_now)
