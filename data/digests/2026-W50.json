@@ -24228,6 +24228,36 @@
    "title": "UFO Incision"
   },
   {
+   "artist": "Dark Entries Records",
+   "artwork": "https://f4.bcbits.com/img/a2073337965_2.jpg",
+   "bandcamp_url": "https://darkentriesrecords.bandcamp.com/album/v-a-deep-entries-volume-2-gay-electronic-excursions-1981-1993",
+   "city": "San Francisco, California",
+   "discogs_url": null,
+   "genre": null,
+   "key": "bc:2310918995",
+   "label": "Dark Entries Records",
+   "label_url": "https://darkentriesrecords.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Rush Hour"
+    ],
+    "pick": false,
+    "review": "",
+    "style": "house",
+    "url": "https://www.rushhour.nl/record/vinyl/va-deep-entries-volume-2-gay-electronic-excursions-1981-1993",
+    "urls": {
+     "Rush Hour": "https://www.rushhour.nl/record/vinyl/va-deep-entries-volume-2-gay-electronic-excursions-1981-1993"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [],
+   "title": "V/A - Deep Entries Volume 2 : Gay Electronic Excursions 1981-1993"
+  },
+  {
    "artist": "FENIM0RE",
    "artwork": "https://f4.bcbits.com/img/a1632591963_2.jpg",
    "bandcamp_url": "https://vaultrecords.bandcamp.com/album/no-temperance-ep",
@@ -24264,36 +24294,6 @@
     "vault sessions"
    ],
    "title": "No Temperance EP"
-  },
-  {
-   "artist": "Dark Entries Records",
-   "artwork": "https://f4.bcbits.com/img/a2073337965_2.jpg",
-   "bandcamp_url": "https://darkentriesrecords.bandcamp.com/album/v-a-deep-entries-volume-2-gay-electronic-excursions-1981-1993",
-   "city": "San Francisco, California",
-   "discogs_url": null,
-   "genre": null,
-   "key": "bc:2310918995",
-   "label": "Dark Entries Records",
-   "label_url": "https://darkentriesrecords.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-04",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Rush Hour"
-    ],
-    "pick": false,
-    "review": "",
-    "style": "house",
-    "url": "https://www.rushhour.nl/record/vinyl/va-deep-entries-volume-2-gay-electronic-excursions-1981-1993",
-    "urls": {
-     "Rush Hour": "https://www.rushhour.nl/record/vinyl/va-deep-entries-volume-2-gay-electronic-excursions-1981-1993"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [],
-   "title": "V/A - Deep Entries Volume 2 : Gay Electronic Excursions 1981-1993"
   },
   {
    "artist": "Ursula VI",
@@ -24817,6 +24817,40 @@
    "title": "Ominous Motifs"
   },
   {
+   "artist": "Scheermann",
+   "artwork": "https://f4.bcbits.com/img/a0987770942_2.jpg",
+   "bandcamp_url": "https://sammler.bandcamp.com/album/sammler-06",
+   "city": "Berlin, Germany",
+   "discogs_url": null,
+   "genre": "electronic",
+   "key": "bc:2581919825",
+   "label": "SAMMLER",
+   "label_url": "https://sammler.bandcamp.com",
+   "pick": "shop",
+   "release_date": "2026-12-04",
+   "self_released": false,
+   "shop": {
+    "names": [
+     "Hard Wax"
+    ],
+    "pick": false,
+    "review": "Warm groovy Techno tunes",
+    "style": "techno",
+    "url": "https://hardwax.com/89981/scheermann/sammler-06/",
+    "urls": {
+     "Hard Wax": "https://hardwax.com/89981/scheermann/sammler-06/"
+    }
+   },
+   "source": "bandcamp",
+   "spotify_url": null,
+   "tags": [
+    "electronic",
+    "dub techno",
+    "techno"
+   ],
+   "title": "SAMMLER 06"
+  },
+  {
    "artist": "DJ Stingray 313",
    "artwork": "https://f4.bcbits.com/img/a4100917162_2.jpg",
    "bandcamp_url": "https://djstingray313.bandcamp.com/album/industry-40-ep",
@@ -24857,40 +24891,6 @@
     "techno"
    ],
    "title": "INDUSTRY 4.0 EP"
-  },
-  {
-   "artist": "Scheermann",
-   "artwork": "https://f4.bcbits.com/img/a0987770942_2.jpg",
-   "bandcamp_url": "https://sammler.bandcamp.com/album/sammler-06",
-   "city": "Berlin, Germany",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:2581919825",
-   "label": "SAMMLER",
-   "label_url": "https://sammler.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-04",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Hard Wax"
-    ],
-    "pick": false,
-    "review": "Warm groovy Techno tunes",
-    "style": "techno",
-    "url": "https://hardwax.com/89981/scheermann/sammler-06/",
-    "urls": {
-     "Hard Wax": "https://hardwax.com/89981/scheermann/sammler-06/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic",
-    "dub techno",
-    "techno"
-   ],
-   "title": "SAMMLER 06"
   },
   {
    "artist": "FaltyDL",
@@ -25773,179 +25773,6 @@
     "united kingdom"
    ],
    "title": "Farlands EP"
-  },
-  {
-   "artist": "Johnny Kick",
-   "artwork": "https://f4.bcbits.com/img/a1248676086_2.jpg",
-   "bandcamp_url": "https://not4humanconsumption.bandcamp.com/album/technobreakerz-assault-ep",
-   "city": "London, UK",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:3015746763",
-   "label": "N4HC",
-   "label_url": "https://not4humanconsumption.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-10-21",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "style": "drum & bass",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203926-n4hc-ep001-johnny-kick-technobreakerz-assault-ep/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203926-n4hc-ep001-johnny-kick-technobreakerz-assault-ep/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic",
-    "bleep",
-    "breakbeat hardcore",
-    "jungle",
-    "oldskool"
-   ],
-   "title": "Technobreakerz' Assault EP"
-  },
-  {
-   "artist": "KWAKE",
-   "artwork": "https://f4.bcbits.com/img/a2320001777_2.jpg",
-   "bandcamp_url": "https://not4humanconsumption.bandcamp.com/album/reality-ep",
-   "city": "London, UK",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:2858493882",
-   "label": "N4HC",
-   "label_url": "https://not4humanconsumption.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-30",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "style": "drum & bass",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203927-n4hc-ep002-kwake-reality-ep/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203927-n4hc-ep002-kwake-reality-ep/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "electronic"
-   ],
-   "title": "Reality EP"
-  },
-  {
-   "artist": "ILIAN TAPE",
-   "artwork": "https://f4.bcbits.com/img/a3017274949_2.jpg",
-   "bandcamp_url": "https://iliantape.bandcamp.com/track/dvla",
-   "city": "Munich, Germany",
-   "discogs_url": null,
-   "genre": "ambient",
-   "key": "bc:2541769820",
-   "label": "ILIAN TAPE",
-   "label_url": "https://iliantape.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2025-11-27",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "style": "drum & bass",
-    "url": "https://www.redeyerecords.co.uk/vinyl/189178-itx041-pessimist-dvla/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/189178-itx041-pessimist-dvla/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "ambient",
-    "breakbeat",
-    "drum & bass",
-    "electronic",
-    "hip hop",
-    "techno"
-   ],
-   "title": "DVLA"
-  },
-  {
-   "artist": "Various Artists",
-   "artwork": "https://f4.bcbits.com/img/a3066913011_2.jpg",
-   "bandcamp_url": "https://ruptureldn.bandcamp.com/album/we-are-rupture",
-   "city": "London, UK",
-   "discogs_url": null,
-   "genre": "electronic",
-   "key": "bc:3679046572",
-   "label": "RuptureLDN",
-   "label_url": "https://ruptureldn.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2027-01-15",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "style": "drum & bass",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203908-rupldn003lp-various-artists-we-are-rupturen-5x-12/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203908-rupldn003lp-various-artists-we-are-rupturen-5x-12/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "drum & bass",
-    "electronic",
-    "jungle"
-   ],
-   "title": "We Are Rupture"
-  },
-  {
-   "artist": "12bit Jungle Out There / DJ Sofa / Submerse / FFF",
-   "artwork": "https://f4.bcbits.com/img/a1726300385_2.jpg",
-   "bandcamp_url": "https://straightupbreakbeat.bandcamp.com/album/subb-selections-vol-3-subb9614",
-   "city": "Helsinki, Finland",
-   "discogs_url": null,
-   "genre": null,
-   "key": "bc:1645611707",
-   "label": "Straight Up Breakbeat",
-   "label_url": "https://straightupbreakbeat.bandcamp.com",
-   "pick": "shop",
-   "release_date": "2026-12-04",
-   "self_released": false,
-   "shop": {
-    "names": [
-     "Redeye Records"
-    ],
-    "pick": false,
-    "review": "",
-    "style": "drum & bass",
-    "url": "https://www.redeyerecords.co.uk/vinyl/203343-subb9614-12bit-jungle-out-there-dj-sofa-submerse-fff-subb-selections-vol-3/",
-    "urls": {
-     "Redeye Records": "https://www.redeyerecords.co.uk/vinyl/203343-subb9614-12bit-jungle-out-there-dj-sofa-submerse-fff-subb-selections-vol-3/"
-    }
-   },
-   "source": "bandcamp",
-   "spotify_url": null,
-   "tags": [
-    "drum & bass",
-    "drum and bass",
-    "jungle"
-   ],
-   "title": "SUBB Selections Vol.3 [SUBB9614]"
   }
  ]
 }

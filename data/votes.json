@@ -405,6 +405,13 @@
   ],
   "vote": 1
  },
+ "bc:1301738718": {
+  "at": "2026-12-15T23:49:46.744Z",
+  "label": null,
+  "section": null,
+  "tags": [],
+  "vote": 1
+ },
  "bc:1304892175": {
   "at": "2026-12-15T17:28:29.216Z",
   "label": "Shabazz Palaces",
@@ -781,6 +788,15 @@
    "nu-jazz"
   ],
   "vote": -1
+ },
+ "bc:162369385": {
+  "at": "2026-12-15T23:43:05.949Z",
+  "label": "DELODIO",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
+  "vote": 1
  },
  "bc:1625842161": {
   "at": "2026-12-15T17:35:01.065Z",
@@ -6962,6 +6978,20 @@
    "funk / soul"
   ],
   "vote": -1
+ },
+ "dg:39287225": {
+  "at": "2026-12-15T23:51:21.490Z",
+  "label": "Drumstream",
+  "section": "breaks",
+  "tags": [
+   "breaks",
+   "dj battle tool",
+   "cut-up/dj",
+   "breakbeat",
+   "electronic",
+   "hip hop"
+  ],
+  "vote": 1
  },
  "dg:39287531": {
   "at": "2026-12-13T13:47:27.294Z",
