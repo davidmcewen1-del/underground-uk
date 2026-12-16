@@ -504,10 +504,12 @@ def search_page(cfg):
   <h1>Search</h1>
   <p class="sub">Every record from every week: type part of a title, artist or label. Bandcamp's own search
   shows below, for records that never came up here.</p>
+  <p class="sub search-tip"><strong>Got it on Spotify?</strong> In Spotify tap <strong>Share → Copy link</strong> on a track,
+  album or playlist and paste it here: it finds the records on Bandcamp, and a playlist can be copied into a set.</p>
  </div>
 </header>
 <section class="filters search-bar" aria-label="Search">
- <input type="search" id="search-q" placeholder="Search records, artists, labels" autocomplete="off" aria-label="Search">
+ <input type="search" id="search-q" placeholder="Search, or paste a Spotify link" autocomplete="off" aria-label="Search">
  {VIEW_BUTTONS}
  <span id="search-note" class="status" role="status"></span>
  <span id="vote-status" class="status" role="status"></span>

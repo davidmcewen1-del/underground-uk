@@ -93,6 +93,13 @@ export default {
       catch (e) { return reply({ error: String(e.message || e) }, 502); }
     }
 
+    // A Spotify link pasted in Search: what it is (track, album or playlist and its tracks), from Spotify's
+    // public embed page. No PIN, no Spotify login.
+    if (url.pathname === "/spotify" && request.method === "GET") {
+      try { return reply(await spotifyLink(url.searchParams.get("u"))); }
+      catch (e) { return reply({ error: String(e.message || e) }, 502); }
+    }
+
     // Search: Bandcamp's own search box, for records that never came up on a weekly page.
     if (url.pathname === "/find" && request.method === "GET") {
       try { return reply(await bandcampFind(url.searchParams.get("q"))); }
@@ -172,7 +179,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 7, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 8, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -280,7 +287,8 @@ export default {
       }
       const found = await env.VOTES.getWithMetadata(P + "t:" + b.id);
       const old = found.metadata || {};
-      if (!found.metadata) ctx.waitUntil(startRun(env, { set_only: "true" })); // new track: get its tempo and key now
+      // A new track: get its tempo and key now (a playlist copied from Spotify sends "quiet" and asks once at the end).
+      if (!found.metadata && !b.quiet) ctx.waitUntil(startRun(env, { set_only: "true" }));
       const text = (v, n, fallback) => (typeof v === "string" ? v.slice(0, n) : fallback);
       const meta = {
         title: text(b.title, 120, old.title || ""), artist: text(b.artist, 80, old.artist || ""),
@@ -319,6 +327,7 @@ export default {
         at: old.at || new Date().toISOString(),
       };
       await env.VOTES.put(P + "l:" + b.id, JSON.stringify(list));
+      if (b.run) ctx.waitUntil(startRun(env, { set_only: "true" })); // a whole playlist added: one update for all of it
       await changeCopy(P + "l:", b.id, list);
       return reply({ ok: true, list });
     }
@@ -346,6 +355,31 @@ export default {
     return reply({ error: "not found" }, 404);
   },
 };
+
+// Spotify: the public embed page for a track, album or playlist holds its name, artists and (for an album or
+// playlist) up to 100 tracks.
+async function spotifyLink(link) {
+  const m = /(?:open\.spotify\.com\/(?:intl-[a-z-]+\/)?|spotify:)(track|album|playlist)[\/:]([A-Za-z0-9]{22})/.exec(String(link || ""));
+  if (!m) throw new Error("not a Spotify track, album or playlist link");
+  const res = await fetch(`https://open.spotify.com/embed/${m[1]}/${m[2]}`, {
+    headers: { "User-Agent": "Mozilla/5.0 (compatible; underground-uk search)", "Accept-Language": "en" },
+    cf: { cacheTtl: 3600, cacheEverything: true },
+  });
+  if (!res.ok) throw new Error("spotify " + res.status);
+  const found = /<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/.exec(await res.text());
+  if (!found) throw new Error("Spotify's page has changed");
+  const e = ((((JSON.parse(found[1]).props || {}).pageProps || {}).state || {}).data || {}).entity;
+  if (!e) throw new Error("Spotify didn't say what this is (a private playlist?)");
+  const names = (t) => String(t || "").split(/,\s*/).map((x) => x.trim()).filter(Boolean);
+  const pics = ((e.visualIdentity || {}).image || []).slice().sort((x, y) => (y.maxWidth || 0) - (x.maxWidth || 0));
+  const art = (pics[0] || {}).url || ((((e.coverArt || {}).sources) || [])[0] || {}).url || "";
+  const by = e.artists ? e.artists.map((a) => a.name) : names(e.subtitle);
+  const idOf = (uri) => String(uri || "").split(":").pop();
+  const tracks = m[1] === "track"
+    ? [{ title: e.name || e.title || "", artists: by, id: m[2] }]
+    : (e.trackList || []).map((t) => ({ title: t.title || "", artists: names(t.subtitle), id: idOf(t.uri) }));
+  return { kind: m[1], id: m[2], name: e.name || e.title || "", by, art, link: `https://open.spotify.com/${m[1]}/${m[2]}`, tracks };
+}
 
 // A PIN is never stored: only this hash of it, to find whose it is.
 async function pinHash(pin) {
