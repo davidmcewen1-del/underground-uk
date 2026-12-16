@@ -37,7 +37,7 @@
   // --- Audio graph (made on the first tap: browsers only allow sound after one) ---------
   // master -> [speaker delay] -> main output -> (Settings EQ) -> speakers; the cue bus (each deck's
   // CUE, before its fader) and the master make the headphone feed (see Outputs, further down).
-  let ctx = null, master = null, recDest = null, cueBus = null;
+  let ctx = null, master = null, recDest = null, cueBus = null, masterMeters = null;
   function audio() {
     if (ctx) { if (ctx.state === "suspended") ctx.resume(); return ctx; }
     ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -52,6 +52,13 @@
       window.addEventListener("storage", (e) => { if (e.key === "sound-eq") eq.update(window.SoundEQ.load()); });
     }
     if (ctx.createMediaStreamDestination) { recDest = ctx.createMediaStreamDestination(); master.connect(recDest); }
+    // The master meter: left and right after the master knob (a mono track shows on both).
+    const tap = ctx.createGain();
+    tap.channelCount = 2; tap.channelCountMode = "explicit"; tap.channelInterpretation = "speakers";
+    const split = ctx.createChannelSplitter(2);
+    masterMeters = [ctx.createAnalyser(), ctx.createAnalyser()];
+    masterMeters.forEach((an, i) => { an.fftSize = 1024; split.connect(an, i); });
+    master.connect(tap); tap.connect(split);
     makeOutputs(mainDest);
     decks.forEach((d) => d.wire());
     applyCrossfader();
@@ -1132,25 +1139,34 @@
 
   // --- Mixer ----------------------------------------------------------------------------
   const mixer = root.querySelector(".mixer");
+  const vuPos = (db) => Math.max(0, Math.min(100, ((db + 36) / 39) * 100)); // -36 dB .. +3 dB
   const knob = (d, k, min, max, kill) => `
     <label class="knob"><button type="button" class="knob-name" data-zero="${k}" aria-label="${d.letter} ${k}: tap to reset">${k}</button><input type="range" data-eq="${k}" min="${min}" max="${max}" step="${max <= 1 ? 0.01 : 0.5}" value="0" aria-label="${d.letter} ${k}">
     ${kill ? `<button type="button" class="kill" data-kill="${k}" aria-pressed="false">KILL</button>` : ""}</label>`;
   const strip = (d) => `
     <div class="mix-ch" data-ch="${d.letter}">
-      <span class="ch-name">${d.letter}</span>
-      <button type="button" class="btn ch-reset" aria-label="Reset deck ${d.letter}'s EQ, filter and echo">RESET</button>
+      <div class="ch-top"><span class="ch-name">${d.letter}</span>
+      <button type="button" class="btn ch-reset" aria-label="Reset deck ${d.letter}'s EQ, filter and echo">RESET</button></div>
       ${knob(d, "GAIN", -12, 12)}${knob(d, "HI", -26, 6, true)}${knob(d, "MID", -26, 6, true)}${knob(d, "LOW", -26, 6, true)}
       ${knob(d, "FILTER", -1, 1)}
       <label class="knob"><span>ECHO <select class="echo-beats" aria-label="${d.letter} echo length">
         <option value="0.5">½</option><option value="0.75" selected>¾</option><option value="1">1</option></select></span>
         <input type="range" class="echo" min="0" max="1" step="0.01" value="0" aria-label="${d.letter} echo"></label>
       <button type="button" class="btn ch-cue" aria-pressed="false" aria-label="Deck ${d.letter} to the headphones">🎧 CUE</button>
-      <div class="ch-bottom"><div class="meter"><i></i></div>
+      <div class="ch-bottom"><div class="vu vu-v" aria-hidden="true"><i></i><b></b></div>
       <input type="range" class="fader" min="0" max="1" step="0.01" value="1" aria-label="${d.letter} fader"></div>
     </div>`;
-  mixer.innerHTML = `<div class="mix-chs">${decks.map(strip).join("")}</div>
+  mixer.innerHTML = `<div class="mix-master">
+      <div class="vu-block" aria-hidden="true">
+        <div class="vu-row"><span>L</span><div class="vu vu-h"><i></i><b></b></div></div>
+        <div class="vu-row"><span>R</span><div class="vu vu-h"><i></i><b></b></div></div>
+        <div class="vu-scale"><span style="left:${vuPos(-24)}%">-24</span><span style="left:${vuPos(-12)}%">-12</span><span style="left:${vuPos(-6)}%">-6</span><span style="left:${vuPos(0)}%">0</span></div>
+      </div>
+      <span class="clip" title="Lights when the output reaches full scale">CLIP</span>
+      <label class="master">MASTER <input type="range" id="dj-master" min="0" max="1.2" step="0.01" value="0.9" aria-label="Master volume"></label>
+    </div>
+    <div class="mix-chs">${decks.map(strip).join("")}</div>
     <label class="xf"><span>A</span><input type="range" id="dj-xf" min="-1" max="1" step="0.01" value="0" aria-label="Crossfader"><span>B</span></label>
-    <label class="master">MASTER <input type="range" id="dj-master" min="0" max="1.2" step="0.01" value="0.9" aria-label="Master volume"></label>
     <div class="phones">
       <span class="phones-head">🎧 HEADPHONES</span>
       <label class="master"><span class="phones-ends"><span>CUE</span><span>MASTER</span></span>
@@ -1714,15 +1730,39 @@
   });
 
   // --- Animation: waveforms, meters, loops, record time -------------------------------------
+  // Meters: segmented, in dB (-36 to +3), quick to rise and falling 24 dB a second, with a peak
+  // line that holds for a second. Master: left and right across the top, and CLIP lights for 2
+  // seconds after the output reaches full scale.
+  const vuState = new Map();
+  let vuLast = performance.now(), clipUntil = 0;
+  const peakOf = (an, buf) => { an.getFloatTimeDomainData(buf); let p = 0; for (let i = 0; i < buf.length; i++) p = Math.max(p, Math.abs(buf[i])); return p; };
+  const masterBuf = new Float32Array(1024);
+  function showVu(el, peak, now, dt, horizontal) {
+    const db = peak > 0 ? 20 * Math.log10(peak) : -99;
+    let st = vuState.get(el);
+    if (!st) { st = { shown: -99, hold: -99, holdAt: 0, lit: el.querySelector("i"), mark: el.querySelector("b") }; vuState.set(el, st); }
+    st.shown = Math.max(db, st.shown - 24 * dt);
+    if (db >= st.hold) { st.hold = db; st.holdAt = now; } else if (now - st.holdAt > 1000) st.hold = Math.max(st.shown, st.hold - 12 * dt);
+    const p = vuPos(st.shown), h = vuPos(st.hold);
+    st.lit.style.clipPath = horizontal ? `inset(0 ${100 - p}% 0 0)` : `inset(${100 - p}% 0 0 0)`;
+    st.mark.style[horizontal ? "left" : "bottom"] = h + "%";
+    st.mark.style.opacity = st.hold > -36 ? 1 : 0;
+  }
   function frame() {
+    const now = performance.now(), dt = Math.min(0.1, (now - vuLast) / 1000);
+    vuLast = now;
     decks.forEach((d) => {
       d.tick();
       d.draw();
-      const bar = mixer.querySelector(`[data-ch="${d.letter}"] .meter i`);
-      const lv = d.meterLevel();
-      bar.style.height = Math.min(100, lv * 100) + "%";
-      bar.classList.toggle("hot", lv > 0.98);
+      showVu(mixer.querySelector(`[data-ch="${d.letter}"] .vu`), d.meterLevel(), now, dt, false);
     });
+    const mv = mixer.querySelectorAll(".vu-h");
+    [0, 1].forEach((i) => {
+      const pk = masterMeters ? peakOf(masterMeters[i], masterBuf) : 0;
+      if (pk >= 0.999) clipUntil = now + 2000;
+      showVu(mv[i], pk, now, dt, true);
+    });
+    mixer.querySelector(".mix-master .clip").classList.toggle("on", now < clipUntil);
     if (recorder) recBtn.textContent = "■ Stop recording " + clock((Date.now() - recStart) / 1000);
     requestAnimationFrame(frame);
   }

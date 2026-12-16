@@ -652,3 +652,36 @@ button.set-pos { background: none; border: 0; padding: 0; font-family: inherit; 
 .set-item.dragging { outline: 2px solid var(--accent); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55); position: relative; z-index: 2; }
 .dj-track.dragging { outline: 2px solid var(--accent); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55); position: relative; z-index: 2; }
 .dj-track .set-grip { margin: -6px -2px -6px -4px; }
+
+/* Mixer, meter bridge: stereo master across the top; channel meters side by side between the big knobs.
+   Segmented, in dB: green to -9, amber to 0, red above; a peak line holds for a second. */
+.mix-master { display: flex; align-items: center; gap: 10px; padding-bottom: 8px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.vu-block { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.vu-row { display: flex; align-items: center; gap: 5px; font-size: 0.6rem; font-weight: 800; color: var(--muted); }
+.vu-row .vu { flex: 1; }
+.vu-scale { position: relative; height: 12px; margin-left: 12px; margin-right: 0; font-size: 0.55rem; font-weight: 700; color: var(--muted); }
+.vu-scale span { position: absolute; transform: translateX(-50%); }
+.mix-master .clip { flex: none; align-self: flex-start; margin-top: 2px; padding: 2px 4px; border: 1px solid var(--line); border-radius: 4px; font-size: 0.55rem; font-weight: 800; color: var(--muted); }
+.mix-master .clip.on { background: #ef4444; border-color: #ef4444; color: #fff; }
+.vu { --vu-on: linear-gradient(var(--vu-dir), #3ecf6e 0 69%, #f2b134 69% 92%, #ef4444 92%); position: relative; border-radius: 3px; overflow: hidden;
+  background: var(--vu-on); }
+.vu::before { content: ""; position: absolute; inset: 0; background: rgb(18 18 18 / 0.82); }
+.vu i { position: absolute; inset: 0; background: var(--vu-on); clip-path: inset(100% 0 0 0); z-index: 1; }
+.vu::after { content: ""; position: absolute; inset: 0; z-index: 2; background: repeating-linear-gradient(var(--vu-dir), transparent 0 5px, var(--surface) 5px 7px); }
+.vu b { position: absolute; z-index: 3; background: var(--text); opacity: 0; }
+.vu-h { --vu-dir: to right; height: 9px; }
+.vu-h i { clip-path: inset(0 100% 0 0); }
+.vu-h b { top: 0; bottom: 0; width: 2px; margin-left: -2px; }
+.vu-v { --vu-dir: to top; width: 12px; height: 96px; flex: none; }
+.vu-v b { left: 0; right: 0; height: 2px; margin-bottom: -1px; }
+.mix-master label.master { margin-top: 0; flex-direction: column; gap: 2px; font-size: 0.6rem; }
+.ch-top { display: flex; align-items: center; gap: 6px; }
+.ch-top .ch-reset { flex: 1; margin: 0; padding: 3px 6px; min-height: 28px; }
+.mix-chs { gap: 8px; }
+.mixer .mix-ch .rk:not(.rk-big):not(.rk-mid) { width: 48px; height: 48px; }
+.mixer .mix-ch .rk:not(.rk-big):not(.rk-mid) i { top: 8px; }
+.mixer .rk-big { width: 96px; height: 96px; }
+/* The two channel meters meet in the middle: A's meter on its right, B's on its left. */
+.mix-ch .ch-bottom { justify-content: flex-start; gap: 6px; }
+.mix-ch:first-child .ch-bottom { flex-direction: row-reverse; }
+.mixer > .mix-master, .mixer > .mix-chs, .mixer > .xf, .mixer > .phones { max-width: 480px; margin-inline: auto; }
