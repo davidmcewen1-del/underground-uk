@@ -25,6 +25,27 @@
    }
   ]
  },
+ "bc:111829762": {
+  "ref": "bc:album:111829762",
+  "tracks": [
+   {
+    "bpm": 95.01,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 0,
+    "seconds": 196,
+    "title": "Escapin' This Fugue"
+   },
+   {
+    "bpm": 97.51,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 1,
+    "seconds": 220,
+    "title": "Stay Trippin In Harlem"
+   }
+  ]
+ },
  "bc:1124108665": {
   "ref": "bc:track:1124108665",
   "tracks": [
@@ -35,6 +56,99 @@
     "n": 0,
     "seconds": 389,
     "title": "I Need Love (Morgan Geist’s Love Dub)"
+   }
+  ]
+ },
+ "bc:1214607233": {
+  "ref": "bc:album:1214607233",
+  "tracks": [
+   {
+    "bpm": 121.19,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 0,
+    "seconds": 120,
+    "title": "Skyline"
+   },
+   {
+    "bpm": 117.75,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 1,
+    "seconds": 252,
+    "title": "Air Cùlaibh Na Cuibhle"
+   },
+   {
+    "bpm": 153.04,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 2,
+    "seconds": 203,
+    "title": "No Good Anyway"
+   },
+   {
+    "bpm": 148.0,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 3,
+    "seconds": 195,
+    "title": "Might Stay"
+   },
+   {
+    "bpm": 127.44,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 4,
+    "seconds": 212,
+    "title": "Nuair Thigeas an Oidhch'"
+   },
+   {
+    "bpm": 115.99,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 5,
+    "seconds": 320,
+    "title": "Fianais Dhìot"
+   },
+   {
+    "bpm": 116.17,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 6,
+    "seconds": 195,
+    "title": "Seinnidh Mi Òran (is sgrìobhaidh mi ceud)"
+   },
+   {
+    "bpm": 129.38,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 7,
+    "seconds": 224,
+    "title": "Otter Song"
+   },
+   {
+    "bpm": 92.94,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 8,
+    "seconds": 211,
+    "title": "Cùm Ur n-Aire"
+   },
+   {
+    "bpm": 89.78,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 9,
+    "seconds": 305,
+    "title": "The Ivy"
+   },
+   {
+    "bpm": 85.8,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 10,
+    "seconds": 313,
+    "title": "Sleepwalker"
    }
   ]
  },
@@ -303,6 +417,51 @@
    }
   ]
  },
+ "bc:147170243": {
+  "ref": "bc:album:147170243",
+  "tracks": [
+   {
+    "bpm": 105.0,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 343,
+    "title": "Beyond The Rainy City (Dub)"
+   },
+   {
+    "bpm": 117.98,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 1,
+    "seconds": 445,
+    "title": "Correspondence (Extended Mix)"
+   },
+   {
+    "bpm": 96.99,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 2,
+    "seconds": 353,
+    "title": "Seppuku (Extended Instrumental)"
+   },
+   {
+    "bpm": 119.7,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 3,
+    "seconds": 424,
+    "title": "Whatever Happened To Me (Almost Instrumental Mix)"
+   },
+   {
+    "bpm": 114.99,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 4,
+    "seconds": 442,
+    "title": "Your Latest (Dub)"
+   }
+  ]
+ },
  "bc:1487916231": {
   "ref": "bc:album:1487916231",
   "tracks": [
@@ -460,6 +619,19 @@
    }
   ]
  },
+ "bc:1690414633": {
+  "ref": "bc:track:1690414633",
+  "tracks": [
+   {
+    "bpm": 86.56,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 298,
+    "title": "Booty Bizniz"
+   }
+  ]
+ },
  "bc:1731718094": {
   "ref": "bc:album:1731718094",
   "tracks": [
@@ -497,6 +669,91 @@
    }
   ]
  },
+ "bc:1827391191": {
+  "ref": "bc:album:1827391191",
+  "tracks": [
+   {
+    "bpm": 143.42,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 252,
+    "title": "Wedge"
+   },
+   {
+    "bpm": 97.91,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 200,
+    "title": "Intaglio"
+   },
+   {
+    "bpm": 125.58,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 2,
+    "seconds": 270,
+    "title": "Coil"
+   },
+   {
+    "bpm": 176.53,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 3,
+    "seconds": 200,
+    "title": "Press Mould"
+   },
+   {
+    "bpm": 134.29,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 4,
+    "seconds": 183,
+    "title": "Etch"
+   },
+   {
+    "bpm": 176.07,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 5,
+    "seconds": 309,
+    "title": "Press Mould (Sarahsson Remix)"
+   },
+   {
+    "bpm": 119.86,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 6,
+    "seconds": 270,
+    "title": "Wedge (DJ Marcelle's Singalong Version)"
+   },
+   {
+    "bpm": 132.99,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 7,
+    "seconds": 309,
+    "title": "Etch (Mariam Rezaei's Slip Mix)"
+   },
+   {
+    "bpm": 105.21,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 8,
+    "seconds": 287,
+    "title": "Intaglio (The Gate's Vox Version)"
+   },
+   {
+    "bpm": 164.51,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 9,
+    "seconds": 318,
+    "title": "Coil (Milkweed Edit)"
+   }
+  ]
+ },
  "bc:1870249745": {
   "ref": "bc:track:1870249745",
   "tracks": [
@@ -510,6 +767,43 @@
    }
   ]
  },
+ "bc:1883453905": {
+  "ref": "bc:album:1883453905",
+  "tracks": [
+   {
+    "bpm": 118.67,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 248,
+    "title": "Rendition"
+   },
+   {
+    "bpm": 87.0,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 1,
+    "seconds": 245,
+    "title": "The Dialect"
+   },
+   {
+    "bpm": 87.0,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 245,
+    "title": "If I"
+   },
+   {
+    "bpm": 87.0,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 3,
+    "seconds": 247,
+    "title": "When My Love"
+   }
+  ]
+ },
  "bc:1927477033": {
   "ref": "bc:track:1927477033",
   "tracks": [
@@ -520,6 +814,104 @@
     "n": 0,
     "seconds": 402,
     "title": "Peace Piece"
+   }
+  ]
+ },
+ "bc:1970268976": {
+  "ref": "bc:album:1970268976",
+  "tracks": [
+   {
+    "bpm": 94.25,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 272,
+    "title": "Ras Al Tool"
+   },
+   {
+    "bpm": 150.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 1,
+    "seconds": 284,
+    "title": "Quiet Fee"
+   },
+   {
+    "bpm": 95.36,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 2,
+    "seconds": 289,
+    "title": "Dirty Little Secret"
+   },
+   {
+    "bpm": 111.92,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 3,
+    "seconds": 283,
+    "title": "Icy Happen"
+   },
+   {
+    "bpm": 115.98,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 4,
+    "seconds": 277,
+    "title": "Rare Appearance"
+   }
+  ]
+ },
+ "bc:203386439": {
+  "ref": "bc:album:203386439",
+  "tracks": [
+   {
+    "bpm": 136.32,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 552,
+    "title": "I"
+   },
+   {
+    "bpm": 122.7,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 1,
+    "seconds": 267,
+    "title": "II (Early Version)"
+   },
+   {
+    "bpm": 139.9,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 2,
+    "seconds": 331,
+    "title": "II"
+   },
+   {
+    "bpm": 160.48,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 3,
+    "seconds": 407,
+    "title": "III"
+   },
+   {
+    "bpm": 139.98,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 4,
+    "seconds": 406,
+    "title": "IV"
+   },
+   {
+    "bpm": 161.48,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 5,
+    "seconds": 285,
+    "title": "V"
    }
   ]
  },
@@ -615,6 +1007,19 @@
     "n": 7,
     "seconds": 482,
     "title": "Waterglades"
+   }
+  ]
+ },
+ "bc:2351703539": {
+  "ref": "bc:track:2351703539",
+  "tracks": [
+   {
+    "bpm": 132.96,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 279,
+    "title": "Mind On Da Beat"
    }
   ]
  },
@@ -1076,6 +1481,51 @@
    }
   ]
  },
+ "bc:2871919501": {
+  "ref": "bc:album:2871919501",
+  "tracks": [
+   {
+    "bpm": 130.0,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 327,
+    "title": "Network Operator"
+   },
+   {
+    "bpm": 129.87,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 1,
+    "seconds": 329,
+    "title": "Entropic"
+   },
+   {
+    "bpm": 129.99,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 387,
+    "title": "Thoughts Rewired"
+   },
+   {
+    "bpm": 130.01,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 3,
+    "seconds": 286,
+    "title": "L.L.L"
+   },
+   {
+    "bpm": 131.0,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 4,
+    "seconds": 371,
+    "title": "Back To The Source [Digtal Bonus]"
+   }
+  ]
+ },
  "bc:2914058792": {
   "ref": "bc:album:2914058792",
   "tracks": [
@@ -1288,6 +1738,43 @@
    }
   ]
  },
+ "bc:3036734425": {
+  "ref": "bc:album:3036734425",
+  "tracks": [
+   {
+    "bpm": 129.16,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 0,
+    "seconds": 281,
+    "title": "Organ Torrie"
+   },
+   {
+    "bpm": 127.55,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 1,
+    "seconds": 437,
+    "title": "Sex, Love, Bodyheat"
+   },
+   {
+    "bpm": 128.21,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 2,
+    "seconds": 393,
+    "title": "Untitled 001"
+   },
+   {
+    "bpm": 128.0,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 3,
+    "seconds": 300,
+    "title": "Untitled 002"
+   }
+  ]
+ },
  "bc:3127674194": {
   "ref": "bc:track:3127674194",
   "tracks": [
@@ -1298,6 +1785,43 @@
     "n": 0,
     "seconds": 245,
     "title": "Mincura"
+   }
+  ]
+ },
+ "bc:3184209517": {
+  "ref": "bc:album:3184209517",
+  "tracks": [
+   {
+    "bpm": 117.13,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 364,
+    "title": "The Kraken"
+   },
+   {
+    "bpm": 105.99,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 1,
+    "seconds": 190,
+    "title": "The Sailor Deceived"
+   },
+   {
+    "bpm": 117.14,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 2,
+    "seconds": 270,
+    "title": "Danger in the Reeds"
+   },
+   {
+    "bpm": 131.29,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 3,
+    "seconds": 315,
+    "title": "Green Daughters"
    }
   ]
  },
@@ -1546,6 +2070,131 @@
    }
   ]
  },
+ "bc:3292029044": {
+  "ref": "bc:album:3292029044",
+  "tracks": [
+   {
+    "bpm": 151.94,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 186,
+    "title": "Dimensions apart"
+   },
+   {
+    "bpm": 158.59,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 201,
+    "title": "A vacant mind wonders"
+   },
+   {
+    "bpm": 151.99,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 2,
+    "seconds": 245,
+    "title": "Stay calm"
+   },
+   {
+    "bpm": 130.95,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 3,
+    "seconds": 160,
+    "title": "I deleted feelings to make room for healing"
+   },
+   {
+    "bpm": 96.64,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 4,
+    "seconds": 169,
+    "title": "A safe place in the static"
+   },
+   {
+    "bpm": 144.12,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 5,
+    "seconds": 204,
+    "title": "Other ephemeral things..."
+   },
+   {
+    "bpm": 81.0,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 6,
+    "seconds": 162,
+    "title": "Letting the quiet suffocate what is left"
+   },
+   {
+    "bpm": 153.47,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 7,
+    "seconds": 210,
+    "title": "The nostalgia of childhood memories"
+   },
+   {
+    "bpm": 108.86,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 8,
+    "seconds": 142,
+    "title": "I only sleep to dream of you"
+   },
+   {
+    "bpm": 93.99,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 9,
+    "seconds": 191,
+    "title": "Solace finds us in times of need"
+   },
+   {
+    "bpm": 170.05,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 10,
+    "seconds": 158,
+    "title": "Wait for me"
+   },
+   {
+    "bpm": 81.0,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 11,
+    "seconds": 320,
+    "title": "Looking for guidance in wistful memories"
+   },
+   {
+    "bpm": 169.96,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 12,
+    "seconds": 136,
+    "title": "Swallowed by the comfort in apathy"
+   },
+   {
+    "bpm": 174.79,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 13,
+    "seconds": 167,
+    "title": "Will this distance be my own atonement?"
+   },
+   {
+    "bpm": 129.57,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 14,
+    "seconds": 305,
+    "title": "Slown by the desire to exist"
+   }
+  ]
+ },
  "bc:3295384264": {
   "ref": "bc:album:3295384264",
   "tracks": [
@@ -1645,6 +2294,19 @@
     "n": 0,
     "seconds": 321,
     "title": "Untitled"
+   }
+  ]
+ },
+ "bc:3426487549": {
+  "ref": "bc:track:3426487549",
+  "tracks": [
+   {
+    "bpm": 136.99,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 316,
+    "title": "Eject"
    }
   ]
  },
@@ -1759,11 +2421,17 @@
     "title": "Benedikt Frey - Disobedience (Civil)"
    },
    {
+    "bpm": 107.47,
+    "camelot": "1A",
+    "key": "Ab minor",
     "n": 2,
     "seconds": 300,
     "title": "Benedikt Frey - Trace"
    },
    {
+    "bpm": 128.0,
+    "camelot": "1A",
+    "key": "Ab minor",
     "n": 3,
     "seconds": 457,
     "title": "Benedikt Frey - Trace (Edward remix)"
@@ -1780,6 +2448,43 @@
     "n": 0,
     "seconds": 185,
     "title": "I Second That Emotion"
+   }
+  ]
+ },
+ "bc:4009322754": {
+  "ref": "bc:album:4009322754",
+  "tracks": [
+   {
+    "bpm": 127.51,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 334,
+    "title": "Da Devil"
+   },
+   {
+    "bpm": 84.42,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 275,
+    "title": "Make Luv"
+   },
+   {
+    "bpm": 127.38,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 2,
+    "seconds": 271,
+    "title": "The Place 2 B"
+   },
+   {
+    "bpm": 128.43,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 3,
+    "seconds": 301,
+    "title": "Spread Luv"
    }
   ]
  },
@@ -1819,6 +2524,229 @@
     "n": 0,
     "seconds": 213,
     "title": "A Scorpio Affair"
+   }
+  ]
+ },
+ "bc:4268480750": {
+  "ref": "bc:album:4268480750",
+  "tracks": [
+   {
+    "bpm": 112.19,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 0,
+    "seconds": 192,
+    "title": "Awaken"
+   },
+   {
+    "bpm": 86.99,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 1,
+    "seconds": 179,
+    "title": "Show Me"
+   },
+   {
+    "bpm": 135.99,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 2,
+    "seconds": 259,
+    "title": "Serendipity"
+   },
+   {
+    "bpm": 82.5,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 3,
+    "seconds": 272,
+    "title": "Separation"
+   },
+   {
+    "bpm": 87.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 4,
+    "seconds": 263,
+    "title": "Adrift"
+   },
+   {
+    "bpm": 113.2,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 5,
+    "seconds": 205,
+    "title": "Fragments"
+   },
+   {
+    "bpm": 85.99,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 6,
+    "seconds": 192,
+    "title": "For A Reason"
+   },
+   {
+    "bpm": 87.0,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 7,
+    "seconds": 137,
+    "title": "You Are The Reason"
+   },
+   {
+    "bpm": 144.98,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 8,
+    "seconds": 334,
+    "title": "Playa Del Sol"
+   },
+   {
+    "bpm": 74.0,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 9,
+    "seconds": 277,
+    "title": "Sundriver"
+   },
+   {
+    "bpm": 161.31,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 10,
+    "seconds": 212,
+    "title": "I Need You (By My Side)"
+   }
+  ]
+ },
+ "bc:4270240351": {
+  "ref": "bc:album:4270240351",
+  "tracks": [
+   {
+    "bpm": 89.97,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 136,
+    "title": "Fifty-Two Moons"
+   },
+   {
+    "bpm": 102.82,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 142,
+    "title": "With Child, Without"
+   },
+   {
+    "bpm": 107.08,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 2,
+    "seconds": 292,
+    "title": "Time Passes"
+   },
+   {
+    "bpm": 117.08,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 3,
+    "seconds": 208,
+    "title": "Adrift"
+   },
+   {
+    "bpm": 144.22,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 4,
+    "seconds": 158,
+    "title": "Hollow"
+   },
+   {
+    "bpm": 129.07,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 5,
+    "seconds": 242,
+    "title": "Rupture"
+   },
+   {
+    "bpm": 89.96,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 6,
+    "seconds": 147,
+    "title": "Needles"
+   },
+   {
+    "bpm": 102.71,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 7,
+    "seconds": 124,
+    "title": "Eye Of Newt"
+   },
+   {
+    "bpm": 100.03,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 8,
+    "seconds": 112,
+    "title": "Fragile Hope"
+   },
+   {
+    "bpm": 160.01,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 9,
+    "seconds": 303,
+    "title": "Envy"
+   },
+   {
+    "bpm": 100.0,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 10,
+    "seconds": 166,
+    "title": "Things I Would Have Done With You"
+   }
+  ]
+ },
+ "bc:43003238": {
+  "ref": "bc:album:43003238",
+  "tracks": [
+   {
+    "bpm": 86.39,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 456,
+    "title": "Red Box"
+   },
+   {
+    "bpm": 123.97,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 1,
+    "seconds": 372,
+    "title": "Eko"
+   },
+   {
+    "bpm": 127.99,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 2,
+    "seconds": 499,
+    "title": "Redbox (Random Factor Remix)"
+   },
+   {
+    "bpm": 97.17,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 3,
+    "seconds": 258,
+    "title": "FTS"
    }
   ]
  },
@@ -2018,6 +2946,54 @@
    }
   ]
  },
+ "bc:794463062": {
+  "ref": "bc:album:794463062",
+  "tracks": [
+   {
+    "bpm": 135.17,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 367,
+    "title": "FT"
+   },
+   {
+    "n": 1,
+    "seconds": 450,
+    "title": "Kiokya"
+   },
+   {
+    "n": 2,
+    "seconds": 530,
+    "title": "Horizon"
+   },
+   {
+    "n": 3,
+    "seconds": 391,
+    "title": "Imposition"
+   },
+   {
+    "n": 4,
+    "seconds": 333,
+    "title": "Currere"
+   },
+   {
+    "n": 5,
+    "seconds": 344,
+    "title": "Finders Keepers"
+   },
+   {
+    "n": 6,
+    "seconds": 380,
+    "title": "Come As You Are"
+   },
+   {
+    "n": 7,
+    "seconds": 598,
+    "title": "Note Salad"
+   }
+  ]
+ },
  "bc:810413714": {
   "ref": "bc:album:810413714",
   "tracks": [
@@ -2028,6 +3004,88 @@
     "n": 0,
     "seconds": 312,
     "title": "In On It (ft. Harmony)"
+   }
+  ]
+ },
+ "bc:818230182": {
+  "ref": "bc:album:818230182",
+  "tracks": [
+   {
+    "bpm": 162.65,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 0,
+    "seconds": 454,
+    "title": "Strings Of Life"
+   },
+   {
+    "bpm": 128.99,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 1,
+    "seconds": 433,
+    "title": "The Dance"
+   },
+   {
+    "bpm": 123.3,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 2,
+    "seconds": 281,
+    "title": "Nude Photo"
+   }
+  ]
+ },
+ "bc:864868674": {
+  "ref": "bc:album:864868674",
+  "tracks": [
+   {
+    "bpm": 101.84,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 339,
+    "title": "EYEZ"
+   },
+   {
+    "bpm": 160.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 300,
+    "title": "Rezzin"
+   },
+   {
+    "bpm": 91.99,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 310,
+    "title": "Comfy (ft. Glimmerman)"
+   },
+   {
+    "bpm": 131.02,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 3,
+    "seconds": 237,
+    "title": "Affi's"
+   },
+   {
+    "bpm": 98.09,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 4,
+    "seconds": 213,
+    "title": "Type Beat Type Beat"
+   },
+   {
+    "bpm": 92.4,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 5,
+    "seconds": 284,
+    "title": "EYEZ (Sir Hiss Remix)"
    }
   ]
  },
