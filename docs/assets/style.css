@@ -47,9 +47,9 @@ nav:empty { display: none; }
 }
 .nav-group a:hover { background: var(--chip); }
 .nav-group a[aria-current="page"] { background: var(--text); color: var(--bg); }
-/* iPad widths: no group headings and tighter spacing; portrait goes onto two rows (links below) */
+/* iPad widths: tighter spacing; portrait goes onto two rows (links below) */
 @media (max-width: 1200px) {
-  .nav-head { display: none; }
+  .nav-head { margin-right: 2px; }
   .site-nav { gap: 12px; padding: 6px 14px; }
   .site-nav .nav-links { gap: 10px; }
   .nav-group + .nav-group { padding-left: 10px; }
