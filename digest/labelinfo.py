@@ -84,3 +84,26 @@ def fill(cfg, labels, digests, all_votes, dg, minutes=4, recheck_days=90):
             log.warning("Label info for %s failed: %s", entry.get("name"), exc)
     log.info("Label info: filled in %d label pages; %d still to do", done, max(0, len(todo) - done))
     return done
+
+
+def check_catalogue(labels, bc, minutes=3):
+    """Back-catalogue records with no audio on Bandcamp (merch bundles, vinyl-only, streaming off):
+    each Bandcamp item's page is read once and its playable track count kept as "streams"."""
+    end, done, silent = time.monotonic() + minutes * 60, 0, 0
+    for entry in labels.values():
+        for item in entry.get("catalogue") or []:
+            if "streams" in item or "bandcamp.com" not in (item.get("url") or ""):
+                continue
+            if time.monotonic() > end:
+                log.info("Catalogue audio check: %d checked (%d with no audio); more next time", done, silent)
+                return done
+            try:
+                d = bc.album_details(item["url"])
+            except Exception as exc:
+                log.warning("Catalogue item %s failed: %s", item["url"], exc)
+                continue
+            item["streams"] = (d or {}).get("streams", 0)
+            done += 1
+            silent += item["streams"] == 0
+    log.info("Catalogue audio check: %d checked (%d with no audio); all done", done, silent)
+    return done

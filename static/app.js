@@ -120,6 +120,34 @@
       });
     }
   }
+  // The groups on a week's page in the order chosen in Settings; groups switched off are taken
+  // out before anything else looks at the page (so they don't play, count or show).
+  let groupsHidden = false;
+  (() => {
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem("groups") || "null"); } catch (e) { saved = null; }
+    const groups = Array.from(document.querySelectorAll("main details.cat"));
+    if (!saved || !groups.length) return;
+    const id = (g) => g.id.replace(/^c-/, "");
+    const order = saved.order || [];
+    const rank = (g) => (order.indexOf(id(g)) + 1) || 99;
+    const parent = groups[0].parentNode;
+    groups.slice().sort((a, b) => rank(a) - rank(b) || groups.indexOf(a) - groups.indexOf(b)).forEach((g) => parent.appendChild(g));
+    const jump = document.querySelector("nav.jump");
+    if (jump) {
+      const chips = Array.from(jump.querySelectorAll(".chip"));
+      const crank = (c) => (order.indexOf((c.dataset.target || "").replace(/^c-/, "")) + 1) || 99;
+      chips.slice().sort((a, b) => crank(a) - crank(b) || chips.indexOf(a) - chips.indexOf(b)).forEach((c) => jump.appendChild(c));
+    }
+    groups.forEach((g) => {
+      if ((saved.hidden || []).includes(id(g))) {
+        g.remove();
+        groupsHidden = true;
+        const chip = document.querySelector('.chip[data-target="' + g.id + '"]');
+        if (chip) chip.remove();
+      }
+    });
+  })();
   const cards = Array.from(document.querySelectorAll(".card"));
   const votes = {};
 
@@ -244,7 +272,7 @@
   const bcOnly = (() => { try { return localStorage.getItem("bc-only") === "on"; } catch (e) { return false; } })();
   const spotifyOnly = (c) => { const b = c.querySelector("button.play"); return !!b && /^sp:/.test(b.dataset.player || ""); };
   function applyFilters() {
-    if (!city && !show && !bcOnly) return;
+    if (!city && !show && !bcOnly && !groupsHidden) return;
     let visible = 0;
     cards.forEach((c) => {
       const ok = !(bcOnly && spotifyOnly(c)) && (!city || !city.value || c.dataset.city === city.value) &&
@@ -277,8 +305,8 @@
   }
   applyFilters();
   // The counts in the page intro leave out the records only on Spotify when Settings hide them.
-  if (bcOnly) {
-    const shown = cards.filter((c) => !spotifyOnly(c));
+  if (bcOnly || groupsHidden) {
+    const shown = cards.filter((c) => !(bcOnly && spotifyOnly(c)));
     document.querySelectorAll(".n-live").forEach((n) => { n.textContent = shown.length; });
     const line = document.querySelector(".count-line");
     if (line) {
@@ -346,6 +374,10 @@
   let trackNo = 0;
   let loading = 0;   // counts loads, so a slow answer for an old release is ignored
   let dragging = false;
+  try { // back-catalogue tiles already found silent on this device
+    const silent = JSON.parse(localStorage.getItem("silent-items") || "[]");
+    document.querySelectorAll(".cat-item").forEach((c) => { if (silent.includes(c.dataset.key)) markSilent(c); });
+  } catch (e) { /* ignore */ }
   const playable = cards.filter((c) => c.querySelector("button.play"));
 
   // A tenth of a second of silence. Playing it during the tap unlocks this audio element
@@ -535,6 +567,17 @@
 
   // The artist has turned streaming off on Bandcamp: play it from Spotify if it's there,
   // otherwise say so and move on (Bandcamp's own player couldn't play it either).
+  function markSilent(card) {
+    const b = card.querySelector("button.play");
+    if (b) b.remove();
+    if (!card.querySelector(".silent")) {
+      const note = document.createElement("span");
+      note.className = "silent";
+      note.textContent = "No preview: vinyl/merch only";
+      (card.querySelector(".links") || card).prepend(note);
+    }
+  }
+
   function notStreamable(card) {
     const sp = card.querySelector("a.btn.sp");
     const id = sp && /\/album\/([A-Za-z0-9]+)/.exec(sp.href);
@@ -542,6 +585,17 @@
     card.dataset.noStream = "1";
     box.hidden = true;
     audio.pause();
+    if (card.classList.contains("cat-item")) {
+      // A back-catalogue tile: mark it (and remember on this device) instead of moving on.
+      markSilent(card);
+      try {
+        const k = "silent-items", list = JSON.parse(localStorage.getItem(k) || "[]");
+        const ref = card.dataset.key;
+        if (ref && !list.includes(ref)) { list.push(ref); localStorage.setItem(k, JSON.stringify(list.slice(-500))); }
+      } catch (e) { /* private browsing */ }
+      say("“" + card.querySelector("h3").textContent + "” has no audio on Bandcamp (vinyl or merch only)");
+      return;
+    }
     say("“" + card.querySelector("h3").textContent + "” has nothing to play on Bandcamp yet (a pre-order, or streaming turned off) — moving on");
     const here = card;
     setTimeout(() => { if (current === here) step(1, true); }, 1500);
@@ -641,8 +695,11 @@
     let pool = items.filter((x) => ok(x) && !recentRel.has(x.k) && !lastArtists.has(x.a.toLowerCase()) && !lastLabels.has((x.l || "").toLowerCase()));
     if (!pool.length) pool = items.filter((x) => ok(x) && !s.bad.includes(x.k) && (!prev || x.k !== prev.k));
     if (!pool.length) return null;
+    let flow = "relaxed";
+    try { flow = localStorage.getItem("radio-flow") || "relaxed"; } catch (e) { /* default */ }
+    if (flow === "shuffle") return pool[Math.floor(Math.random() * pool.length)];
     const scored = pool.map((x) => {
-      let pen = Math.random() * 6;
+      let pen = Math.random() * (flow === "tight" ? 1.5 : 6);
       if (prev && prev.bpm && x.bpm) {
         pen += Math.min(...[1, 0.5, 2].map((f) => (Math.abs(x.bpm * f - prev.bpm) / prev.bpm) * 100 + (f === 1 ? 0 : 3)));
         pen += camelotGap(prev.cam, x.cam) * 3;
@@ -650,7 +707,7 @@
       if (prev) pen -= 2 * Math.min(2, x.tags.filter((t) => prev.tags.includes(t)).length);
       return [pen, x];
     }).sort((a, b) => a[0] - b[0]);
-    return scored[Math.floor(Math.random() * Math.min(4, scored.length))][1];
+    return scored[Math.floor(Math.random() * Math.min(flow === "tight" ? 2 : 4, scored.length))][1];
   }
   function radioCard(item, onPlay) {
     const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
@@ -664,7 +721,7 @@
     a.href = siteRoot + "release.html?k=" + encodeURIComponent(item.k); h.appendChild(a); body.appendChild(h);
     body.appendChild(mk("p", "artist", item.a));
     body.appendChild(mk("p", "meta", (item.title ? "from " + item.rt + " · " : "") + (item.l || "Self-released") +
-      (item.bpm ? " · " + Math.round(item.bpm) + " BPM · " + item.cam : "")));
+      (item.bpm ? " · " + Math.round(item.bpm) + " BPM · " + keyName(item.cam) : "")));
     const links = mk("div", "links");
     const pb = mk("button", "btn play", "▶ Play"); pb.type = "button"; pb.dataset.player = item.p;
     if (onPlay) pb.addEventListener("click", onPlay);
@@ -1052,7 +1109,7 @@
           const names = el("div", "mini-names");
           names.appendChild(el("h3", "", item.title));
           names.appendChild(el("p", "artist", item.artist));
-          const dj = el("span", "mini-dj", Math.round(info.bpm) + " BPM (" + (d >= 0 ? "+" : "") + Math.round(d * 100) + "%) · " + info.camelot);
+          const dj = el("span", "mini-dj", Math.round(info.bpm) + " BPM (" + (d >= 0 ? "+" : "") + Math.round(d * 100) + "%) · " + keyName(info.camelot));
           row.append(play, names, dj);
           if (listId) {
             row.appendChild(button("next", "Put next", () => {
@@ -1076,7 +1133,7 @@
       const d = Math.round(q.bpm - p.bpm);
       const parts = [(d > 0 ? "+" : "") + d + " BPM" + (Math.abs(q.bpm - p.bpm) / p.bpm > 0.06 ? " (big jump)" : "")];
       const fits = keysMix(p.camelot, q.camelot);
-      parts.push(p.camelot + " → " + q.camelot + (fits ? " ✓ keys mix" : " ✗ key clash"));
+      parts.push(keyName(p.camelot) + " → " + keyName(q.camelot) + (fits ? " ✓ keys mix" : " ✗ key clash"));
       return parts.join(" · ");
     }
 
@@ -1122,7 +1179,7 @@
       head.appendChild(names);
       body.appendChild(head);
       body.appendChild(el("p", "meta", "from " + (item.release || "")));
-      body.appendChild(el("p", "dj", info.bpm ? Math.round(info.bpm) + " BPM · " + info.camelot + " (" + info.key + ")"
+      body.appendChild(el("p", "dj", info.bpm ? Math.round(info.bpm) + " BPM · " + keyName(info.camelot)
         : "Tempo and key: at the next hourly update"));
       const formats = [info.digital ? "Digital " + info.digital : ""].concat(info.formats || []).filter(Boolean);
       if (formats.length) body.appendChild(el("p", "buy", formats.join(" · ")));
@@ -1281,7 +1338,7 @@
     fetch("data/r/" + encodeURIComponent(key.slice(-2)) + ".json").then((res) => res.json()).then((all) => {
       const r = all[key];
       record.innerHTML = "";
-      if (!r) { record.appendChild(el("p", "none", "That record isn't in the digests any more.")); return; }
+      if (!r) { record.appendChild(el("p", "none", "That record isn't on the weekly pages any more.")); return; }
       document.title = r.title + " — " + r.artist;
       const card = el("article", "card record-card");
       card.dataset.key = key;
@@ -1301,7 +1358,7 @@
       if (r.radio && r.radio.length) notes.push("Played on the radio by " + r.radio.join(" & "));
       if (r.shop) notes.push((r.shop.pick ? "Pick of the week at " : "New in at ") + r.shop.names.join(" & "));
       if (r.crate) notes.push("Reissues & label digs");
-      notes.push("In the " + r.week + " digest, section: " + r.section);
+      notes.push("On the " + r.week + " weekly page, under " + r.section);
       body.appendChild(el("p", "record-notes", notes.join(" · ")));
       if (r.shop && r.shop.review) {
         const review = el("blockquote", "shop-review", r.shop.review + (r.shop.review.length >= 400 ? "…" : ""));
@@ -1457,6 +1514,46 @@
   }
   saveButtons.forEach((b) => b.addEventListener("click", () => toggleSave(b)));
 
+  // The Labels page's "Following" list: a Remove button on each label, and Follow again on ones stopped.
+  const unfollowed = {};
+  function paintFollowing() {
+    document.querySelectorAll("li[data-follow-key]").forEach((li) => {
+      const k = li.dataset.followKey;
+      const stopped = li.dataset.origin === "saved" ? !saved[k] : Boolean(unfollowed[k]);
+      li.classList.toggle("stopped", stopped);
+      const b = li.querySelector("button.remove");
+      b.textContent = stopped ? "Follow again" : "Remove";
+      li.querySelector(".state").textContent = stopped ? "stopped: from the next update" : "";
+    });
+  }
+  document.querySelectorAll("li[data-follow-key] button.remove").forEach((b) => b.addEventListener("click", async () => {
+    if (!worker) { say("Saving isn't set up yet."); return; }
+    if (!pin && !(await askPin())) return;
+    const li = b.closest("li");
+    const k = li.dataset.followKey, name = li.dataset.name, url = li.dataset.url;
+    const mine = li.dataset.origin === "saved";
+    const stopping = mine ? Boolean(saved[k]) : !unfollowed[k];
+    b.disabled = true;
+    try {
+      if (mine) {
+        await call("/save", { method: "POST", body: JSON.stringify(stopping ? { key: k, save: false }
+          : { key: k, name: name, url: url, kind: "label", save: true }) });
+        if (stopping) delete saved[k]; else saved[k] = { name: name, url: url, kind: "label" };
+      } else {
+        await call("/save", { method: "POST", body: JSON.stringify(stopping
+          ? { key: k, name: name, url: url.replace(/#.*$/, "") + "#unfollow", kind: "label", save: true }
+          : { key: k, save: false }) });
+        if (stopping) unfollowed[k] = { name: name }; else delete unfollowed[k];
+      }
+      paintFollowing();
+      paintSaves();
+      say(stopping ? "Stopped following " + name + " (from the next update)" : "Following " + name + " again");
+    } catch (e) {
+      if (e.message === "pin") { pin = null; say("PIN needed again — tap again to enter it."); }
+      else say("Couldn't change that — try again.");
+    } finally { b.disabled = false; }
+  }));
+
   // The "My labels" page: show the live list, with a remove button on each.
   function renderSavedList() {
     ["label", "artist"].forEach((kind) => {
@@ -1557,9 +1654,15 @@
       }).catch((e) => { if (e.message === "pin") pin = null; });
     }
     call("/saved").then((all) => {
-      Object.assign(saved, all);
+      // An entry whose address ends "#unfollow" isn't a save: it stops following a label that the
+      // site's settings follow (a reissue label or one set up for you).
+      Object.keys(all).forEach((k) => {
+        if (/#unfollow$/.test(all[k].url || "")) unfollowed[k] = all[k];
+        else saved[k] = all[k];
+      });
       paintSaves();
       renderSavedList();
+      paintFollowing();
     }).catch(() => {});
     Promise.all([call("/set"), call("/lists").catch(() => ({}))]).then(([all, lists]) => {
       Object.assign(setItems, all);
@@ -1574,6 +1677,6 @@
   else if (worker && cards.some((c) => c.querySelector(".vote"))) {
     say("This device doesn't know your PIN yet, so releases you've voted on still show. Tap any 👍 or 👎 to enter it.");
   } else if (document.getElementById("saved-label")) {
-    say("Enter your PIN on the digest page (tap any thumb) to see changes made since Friday.");
+    say("Enter your PIN on This week (tap any thumb) to see changes made since Friday.");
   }
 })();

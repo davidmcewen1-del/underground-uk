@@ -92,8 +92,12 @@ class Run:
     def load_follows(self):
         """Register followed labels/artists: [labels] follow in config.toml plus those saved on the page."""
         keys = set()
-        wanted = [(raw, "label") for raw in self.cfg["labels"].get("follow", []) + self.crate_labels()]
-        wanted += [(v["url"], v.get("kind", "label")) for v in self.saved.values() if v.get("url")]
+        # A saved entry whose address ends "#unfollow" stops following a label the settings follow.
+        stopped = {k for k, v in self.saved.items() if (v.get("url") or "").endswith("#unfollow")}
+        wanted = [(raw, "label") for raw in self.cfg["labels"].get("follow", []) + self.crate_labels()
+                  if label_key(site_root(raw)) not in stopped]
+        wanted += [(v["url"], v.get("kind", "label")) for k, v in self.saved.items()
+                   if v.get("url") and k not in stopped]
         for raw, kind in wanted:
             raw = raw.strip()
             m = re.search(r"discogs\.com/(?:[a-z]{2}/)?label/(\d+)(?:-([^/?#]+))?", raw)
@@ -124,7 +128,9 @@ class Run:
         self.follow_count = len(keys)
 
     def crate_labels(self):
-        return list(self.cfg.get("crate", {}).get("labels", []))
+        """The reissue labels in config.toml, less any you've stopped following on the Labels page."""
+        stopped = {k for k, v in (getattr(self, "saved", None) or {}).items() if (v.get("url") or "").endswith("#unfollow")}
+        return [u for u in self.cfg.get("crate", {}).get("labels", []) if label_key(site_root(u)) not in stopped]
 
     def mark_crate(self, releases):
         """Releases from the crate-digging labels go in that section too."""
@@ -1060,7 +1066,9 @@ def rebuild(cfg):
         from . import labelinfo
         token = os.environ.get("DISCOGS_TOKEN")
         dg = Discogs(run.discogs_cfg(), token) if token else None
-        if labelinfo.fill(cfg, run.labels, digests, all_votes, dg, cfg["labels"].get("about_minutes", 4)):
+        filled = labelinfo.fill(cfg, run.labels, digests, all_votes, dg, cfg["labels"].get("about_minutes", 4))
+        checked = labelinfo.check_catalogue(run.labels, Bandcamp(cfg["bandcamp"]), cfg["labels"].get("catalogue_check_minutes", 3))
+        if filled or checked:
             save_json("labels.json", run.labels)
     except Exception as exc:
         log.warning("Label info failed: %s", exc)

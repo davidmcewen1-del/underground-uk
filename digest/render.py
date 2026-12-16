@@ -24,6 +24,29 @@ def save_target(rel):
     return None
 
 
+# Which labels get a page: set at the start of each build (None = every label, before it's known).
+PAGE_KEYS = None
+RECENT_WEEKS = 8
+
+
+def label_page_keys(labels, digests, saved, all_votes):
+    """Labels worth a page: followed or saved ones, ones with a record you liked, and any with a
+    record in the last RECENT_WEEKS weeks. Older labels you never liked lose their page (Search still
+    finds their records); liking one later brings it back."""
+    keys = {k for k, v in labels.items() if v.get("followed")} | set(saved or {})
+    recent = set(sorted(digests, reverse=True)[:RECENT_WEEKS])
+    for week, rels in digests.items():
+        for rel in rels:
+            liked = ((all_votes or {}).get(rel["key"]) or {}).get("vote", 0) > 0
+            if week in recent or liked:
+                if rel.get("label_key"):
+                    keys.add(rel["label_key"])
+                target = save_target(rel)
+                if target:
+                    keys.add(target[0])
+    return keys
+
+
 def label_slug(key):
     return "".join(c if c.isalnum() or c in ".-" else "-" for c in key.lower())
 
@@ -31,8 +54,9 @@ def label_slug(key):
 def label_link(rel, prefix):
     """The label name on a card, linking to that label's page when it has one."""
     name = escape(clean_name(rel.get("label")) or "Self-released")
-    if rel.get("label") and rel.get("label_key"):
-        return f'<a class="label-link" href="{prefix}labels/{label_slug(rel["label_key"])}.html">{name}</a>'
+    key = rel.get("label_key") or ((save_target(rel) or [None])[0] if rel.get("label") else None)
+    if rel.get("label") and key and (PAGE_KEYS is None or key in PAGE_KEYS):
+        return f'<a class="label-link" href="{prefix}labels/{label_slug(key)}.html">{name}</a>'
     return name
 
 
@@ -260,7 +284,7 @@ def _asset_version():
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen")]),
-    ("Mine", [("liked.html", "Liked"), ("radio.html", "Radio"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "📻 Radio"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
     ("Browse", [("labels.html", "Labels")]),
 ]
 # Pages used now and then: listed on the Settings page (⚙) instead of the bar.
@@ -277,8 +301,8 @@ def site_nav(prefix):
         for g, links in SITE_NAV)
     return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Crate Digging</a>'
             f'<div class="nav-links">{groups}</div>'
-            f'<a class="nav-settings nav-search" href="{prefix}search.html" data-page="search.html">Search</a>'
-            f'<a class="nav-settings nav-gear" href="{prefix}settings.html" data-page="settings.html">Settings</a></nav>')
+            f'<a class="nav-settings nav-search" href="{prefix}search.html" data-page="search.html" aria-label="Search">🔍</a>'
+            f'<a class="nav-settings nav-gear" href="{prefix}settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>')
 
 
 def _page(title, body, prefix, worker_url):
@@ -381,7 +405,7 @@ def archive_page(cfg, digests):
         return f'<li><strong>{escape(w)}</strong> · <a href="digests/{escape(w)}.html">{n} records</a></li>'
     rows = "".join(row(w, r) for w, r in sorted(digests.items(), reverse=True))
     body = f"""<header class="top"><div><h1>{escape(cfg['digest']['title'])}</h1>
-<p class="sub">Every weekly digest</p></div></header>
+<p class="sub">Every weekly page</p></div></header>
 <main class="archive"><ul>{rows}</ul></main>"""
     return _page(f"{cfg['digest']['title']} archive", body, "", cfg["votes"]["worker_url"])
 
@@ -658,12 +682,27 @@ def settings_page(cfg):
    <input type="password" id="set-pin" inputmode="numeric" placeholder="PIN" aria-label="PIN">
    <button type="button" class="btn" id="pin-save">Save PIN</button><button type="button" class="btn" id="pin-forget">Forget</button></div>
   <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option><option value="covers">Covers</option></select></label>
-  <label class="gen-row"><span>Digest shows at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
+  <label class="gen-row"><span>Weekly pages show at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
    <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>
   <label class="gen-row"><span>After a vote in the player</span><select id="set-advance"><option value="on">Move on to the next record</option>
    <option value="off">Keep playing this one</option></select></label>
   <label class="gen-row"><span>Records only on Spotify</span><select id="set-bconly"><option value="off">Show them (marked Spotify)</option>
    <option value="on">Hide them (Bandcamp only)</option></select></label>
+  <label class="gen-row"><span>Radio flow</span><select id="set-flow"><option value="tight">Tight: closest tempo and key</option>
+   <option value="relaxed">Relaxed: close, with some surprises</option><option value="shuffle">Shuffle: any order</option></select></label>
+  <label class="gen-row"><span>Keys shown as</span><select id="set-keys"><option value="camelot">Camelot (8A)</option>
+   <option value="musical">Musical (A minor)</option><option value="both">Both (8A (A minor))</option></select></label>
+ </section>
+ <section class="set-card">
+  <h2>This week's groups</h2>
+  <p class="sub">The order of the groups on the week's pages, and which to show. A group switched off is left out
+  (it doesn't play or count either). The records still arrive, so switching it back on brings them back.</p>
+  <ol class="group-order" id="set-groups">""" + "".join(
+      f'<li data-id="{c}"><label><input type="checkbox" checked> {escape(n)}</label>'
+      f'<span><button type="button" class="btn" data-move="up" aria-label="Move {escape(n)} up">↑</button>'
+      f'<button type="button" class="btn" data-move="down" aria-label="Move {escape(n)} down">↓</button></span></li>'
+      for c, n, _ in CATEGORIES) + """</ol>
+  <button type="button" class="btn" id="set-groups-reset">Back to the usual order</button>
  </section>
  <span id="vote-status" class="status" role="status"></span>
 </main>"""
@@ -799,8 +838,8 @@ def liked_page(cfg, digests, all_votes):
 
 
 def label_suggestions(cfg, saved, digests, all_votes, labels):
-    """Labels worth following: ones whose releases you've liked at least twice (more likes than
-    dislikes), or that the radio shows played at least twice. Not ones already followed or saved."""
+    """Labels worth following: ones whose releases you've liked at least twice, with more likes than
+    dislikes. From your votes only (not radio plays). Not ones already followed, saved or stopped."""
     followed = {k for k, v in (labels or {}).items() if v.get("followed")} | set(saved)
     score = {}
     for week in digests.values():
@@ -813,12 +852,12 @@ def label_suggestions(cfg, saved, digests, all_votes, labels):
             s["up"] += vote > 0
             s["down"] += vote < 0
             s["radio"] += len(rel.get("radio") or [])
-    picks = [s for s in score.values() if (s["up"] >= 2 and s["up"] > s["down"]) or s["radio"] >= 2]
-    picks.sort(key=lambda s: (-(s["up"] - s["down"] + s["radio"]), s["target"][1].lower()))
+    picks = [s for s in score.values() if s["up"] >= 2 and s["up"] > s["down"]]
+    picks.sort(key=lambda s: (-(s["up"] - s["down"]), -s["up"], s["target"][1].lower()))
     return picks[:20]
 
 
-def _saved_parts(saved, suggestions):
+def _saved_parts(saved, suggestions, pages=()):
     """(suggestions list items, rows(kind)) for the saved labels and artists, refreshed live by the page script."""
     def rows(kind):
         items = sorted(((k, v) for k, v in saved.items() if v.get("kind") == kind), key=lambda kv: kv[1]["name"].lower())
@@ -828,19 +867,19 @@ def _saved_parts(saved, suggestions):
     def why(s):
         parts = []
         if s["up"]:
-            parts.append(f"you liked {s['up']}")
-        if s["radio"]:
-            parts.append(f"played on the radio {s['radio']} time{'s' if s['radio'] > 1 else ''}")
+            parts.append(f"you liked {s['up']} of {s['up'] + s['down']}")
         return ", ".join(parts)
 
     def suggestion(s):
         key, name, url, kind = s["target"]
-        return (f'<li><a href="{escape(url)}" target="_blank" rel="noopener">{escape(name)}</a> '
+        link = (f'<a href="labels/{label_slug(key)}.html">{escape(name)}</a>' if key in pages  # the label's page here
+                else f'<a href="{escape(url)}" target="_blank" rel="noopener">{escape(name)}</a>')
+        return (f'<li>{link} '
                 f'<span class="when">{escape(why(s))}</span> '
                 f'<button type="button" class="save" data-save-key="{escape(key)}" data-save-name="{escape(name)}"'
                 f' data-save-url="{escape(url)}" data-save-kind="{kind}" aria-pressed="false">'
                 f'<span class="star" aria-hidden="true">☆</span> Save label</button></li>')
-    suggest = "".join(suggestion(s) for s in suggestions) or '<li class="none">None yet: they come from your 👍 votes and the radio shows.</li>'
+    suggest = "".join(suggestion(s) for s in suggestions) or '<li class="none">None yet: a label appears here once you\'ve liked 2 of its records.</li>'
     return suggest, rows
 
 
@@ -902,6 +941,8 @@ def write_week_pages(cfg, week, label, releases, playlists):
 
 
 def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_votes=None, labels=None):
+    global PAGE_KEYS
+    PAGE_KEYS = label_page_keys(load_json("labels.json", {}) if labels is None else labels, digests, saved, all_votes)
     (DOCS / "digests").mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "static", DOCS / "assets", dirs_exist_ok=True)
     shutil.copy(ROOT / "static" / "sw.js", DOCS / "sw.js")  # gig mode: must sit at the top to cover dj.html
@@ -955,6 +996,8 @@ def _catalogue_tile(item):
            if item.get("art") else '<div class="noart" aria-hidden="true">♪</div>')
     play = (f'<button type="button" class="btn play" data-player="{escape(item["player"])}" '
             f'aria-label="Play {escape(item["title"])}">▶ Play</button>') if item.get("player") else ""
+    if item.get("streams") == 0:  # checked: nothing to play on Bandcamp
+        play = '<span class="silent">No preview: vinyl/merch only</span>'
     where = "Discogs" if "discogs.com" in item["url"] else "Bandcamp"
     meta = " · ".join(str(x) for x in (item.get("year"), item.get("catno")) if x)
     meta = f'<p class="meta">{escape(meta)}</p>' if meta else ""
@@ -1043,7 +1086,7 @@ def label_page(cfg, key, entry, releases, featured, all_votes=None, related=()):
     digest_part = ""
     if releases:
         cards = "".join(_card(r, "../") for r in releases)
-        digest_part = f'<h2>In your digests <span class="count">{len(releases)}</span></h2><div class="grid">{cards}</div>'
+        digest_part = f'<h2>On your weekly pages <span class="count">{len(releases)}</span></h2><div class="grid">{cards}</div>'
     catalogue = entry.get("catalogue") if key in featured else None
     if catalogue:
         tiles = "".join(_catalogue_tile(c) for c in catalogue)
@@ -1055,7 +1098,9 @@ def label_page(cfg, key, entry, releases, featured, all_votes=None, related=()):
         cat_part = ('<p class="hint">Tap ☆ Save (or give one of their releases a 👍) and this page will show their '
                     'whole back catalogue after the next Friday update.</p>')
     n = len(releases)
-    sub = f"{escape(city)} · {n} release{'' if n == 1 else 's'} in your digests"
+    likes = sum(1 for r in releases if ((all_votes or {}).get(r["key"]) or {}).get("vote", 0) > 0)
+    sub = (f"{escape(city)} · you liked {likes} of their {n} here" if likes else
+           f"{escape(city)} · {n} record{'' if n == 1 else 's'} on your weekly pages")
     body = f"""<header class="top"><div><p class="crumb"><a href="../labels.html">← All labels</a></p>
 <h1>{escape(name)}</h1><p class="sub">{sub}</p></div></header>
 <main class="label-page">
@@ -1068,29 +1113,50 @@ def label_page(cfg, key, entry, releases, featured, all_votes=None, related=()):
     return _page(name, body, "../", cfg["votes"]["worker_url"])
 
 
-def labels_index(cfg, rows, featured, saved_items=None, suggestions=()):
-    def li(key, entry, n):
+def labels_index(cfg, rows, featured, saved_items=None, suggestions=(), pages=()):
+    saved_items = saved_items or {}
+    mine = {k for k, v in saved_items.items() if not (v.get("url") or "").endswith("#unfollow")}
+    stopped = {k for k, v in saved_items.items() if (v.get("url") or "").endswith("#unfollow")}
+    crate_urls = {site_root(u) for u in cfg.get("crate", {}).get("labels", [])}
+    def li(key, entry, likes):
         name = escape(clean_name(entry.get("name")) or key)
         city = escape((entry.get("profile") or {}).get("location") or entry.get("city") or "UK")
-        count = f" · {n} in digests" if n else ""
+        count = f" · 👍 {likes} liked" if likes else ""
         return (f'<li data-name="{name.lower()}"><a href="labels/{label_slug(key)}.html">{name}</a>'
                 f' <span class="when">{city}{count}</span></li>')
 
-    saved = [r for r in rows if r[1].get("followed")]
+    saved = [r for r in rows if r[1].get("followed") or r[0] in stopped]
     liked = [r for r in rows if r[0] in featured and not r[1].get("followed")]
     others = [r for r in rows if r[0] not in featured and r[1].get("kind", "label") == "label"]
+
+    def follow_li(key, entry, likes):
+        name = clean_name(entry.get("name")) or key
+        url = _label_url(entry) or ""
+        origin = ("saved" if key in mine else "crate" if site_root(url) in crate_urls else "settings")
+        why = {"saved": "saved by you", "crate": "reissue label", "settings": "set up for you"}[origin]
+        city = escape((entry.get("profile") or {}).get("location") or entry.get("city") or "UK")
+        count = f" · 👍 {likes} liked" if likes else ""
+        return (f'<li data-name="{escape(name.lower())}" data-follow-key="{escape(key)}" data-origin="{origin}" data-url="{escape(url)}">'
+                f'<a href="labels/{label_slug(key)}.html">{escape(name)}</a> <span class="when">{city}{count}</span> '
+                f'<span class="origin {origin}">{why}</span> <span class="state when"></span>'
+                f'<button type="button" class="btn remove">Remove</button></li>')
 
     def block(title, items, note=""):
         inner = "".join(li(*r) for r in items) or f'<li class="none">{note}</li>'
         return f'<section><h2>{title} <span class="count">{len(items)}</span></h2><ul class="label-list">{inner}</ul></section>'
 
-    suggest, saved_rows = _saved_parts(saved_items or {}, suggestions)
+    suggest, saved_rows = _saved_parts({k: v for k, v in (saved_items or {}).items()
+                                        if not (v.get("url") or "").endswith("#unfollow")}, suggestions, pages)
+    following = "".join(follow_li(*r) for r in saved) or '<li class="none">Nothing followed yet. Tap ☆ Save label on any release.</li>'
+    following = (f'<section><h2>★ Following <span class="count">{len(saved)}</span></h2>'
+                 f'<p class="sub">Checked every week: their new releases always make your page. Remove stops that from the next update.</p>'
+                 f'<ul class="label-list following">{following}</ul></section>')
     body = f"""<header class="top"><div><h1>Labels</h1>
-<p class="sub">Labels you've saved are checked every week and their new releases always make the digest.
+<p class="sub">Labels you've saved are checked every week and their new releases always make your weekly page.
 Saved and liked labels get their whole back catalogue on their page.</p></div></header>
 <main class="archive saved-list labels-index">
  <input type="search" id="label-search" placeholder="Find a label…" aria-label="Find a label">
- {block("★ Saved", saved, "Nothing saved yet. Tap ☆ Save label on any release.")}
+ {following}
  <section><h2>Labels you might follow</h2><ul class="suggest">{suggest}</ul></section>
  {block("👍 Liked", liked, "Give a release a 👍 and its label appears here.")}
  <section><h2>★ Saved artists</h2><ul id="saved-artist">{saved_rows("artist")}</ul></section>
@@ -1137,10 +1203,13 @@ def write_labels(cfg, labels, digests, saved, all_votes):
         groups.setdefault(norm(clean_name(entry.get("name"))) or key, []).append(key)
     folder = DOCS / "labels"
     folder.mkdir(parents=True, exist_ok=True)
-    rows, index_featured = [], set()
+    rows, index_featured, written = [], set(), set()
     # Which labels share artists: artist -> {group's main key}, from the records on the site.
     built, by_artist = [], {}
+    keep = PAGE_KEYS if PAGE_KEYS is not None else label_page_keys(labels, digests, saved, all_votes)
     for keys in groups.values():
+        if not keep & set(keys):
+            continue  # an older label you never liked: no page (Search still finds its records)
         main_key, merged = _merged(keys, labels, featured)
         releases = sorted((r for k in keys for r in by_label.get(k, [])),
                           key=lambda r: r.get("release_date") or "", reverse=True)
@@ -1158,9 +1227,39 @@ def write_labels(cfg, labels, digests, saved, all_votes):
             entry = dict(merged, followed=labels[key].get("followed") or merged.get("followed"))
             page = label_page(cfg, key, entry, releases, {key} if is_featured else set(), all_votes, related)
             (folder / f"{label_slug(key)}.html").write_text(page, encoding="utf-8")
-        rows.append((main_key, merged, len(releases)))
+            written.add(key)
+        likes = sum(1 for r in releases if (all_votes.get(r["key"]) or {}).get("vote", 0) > 0)
+        rows.append((main_key, merged, likes))
         if is_featured:
             index_featured.add(main_key)
+    # Labels (or artists' own accounts) behind records found on the radio, in the shops and the like,
+    # which aren't in the label list: a page each too, so every label name on the site opens a page here.
+    extra = {}
+    for week in digests.values():
+        for rel in week:
+            target = save_target(rel)
+            if target and target[0] not in written and target[0] in keep:
+                extra.setdefault(target[0], [target, []])[1].append(rel)
+    for key, (target, releases) in extra.items():
+        _, name, url, kind = target
+        entry = dict(labels.get(key) or {"name": name or key, "kind": kind,
+                                         "source": "discogs" if key.startswith("dg:") else "bandcamp"})
+        if key.startswith("dg:"):
+            entry.setdefault("discogs_id", int(key[3:]))
+        else:
+            entry.setdefault("url", url)
+        seen_keys, unique = set(), []
+        for r in sorted(releases, key=lambda r: r.get("release_date") or "", reverse=True):
+            if r["key"] not in seen_keys:
+                seen_keys.add(r["key"])
+                unique.append(r)
+        (folder / f"{label_slug(key)}.html").write_text(
+            label_page(cfg, key, entry, unique, set(), all_votes, []), encoding="utf-8")
+        written.add(key)
+    # Pages of labels that no longer qualify are removed.
+    for old in folder.glob("*.html"):
+        if old.stem not in {label_slug(k) for k in written}:
+            old.unlink()
     rows.sort(key=lambda r: (clean_name(r[1].get("name")) or r[0]).lower())
     suggestions = label_suggestions(cfg, saved or {}, digests, all_votes or {}, labels)
-    (DOCS / "labels.html").write_text(labels_index(cfg, rows, index_featured, saved, suggestions), encoding="utf-8")
+    (DOCS / "labels.html").write_text(labels_index(cfg, rows, index_featured, saved, suggestions, written), encoding="utf-8")

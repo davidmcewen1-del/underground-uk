@@ -57,6 +57,8 @@ class PoliteSession:
             self.last = time.monotonic()
             try:
                 resp = self.session.request(method, url, **kw)
+            except requests.TooManyRedirects:
+                raise  # a page that redirects in a loop won't mend itself: don't retry
             except requests.RequestException as exc:
                 log.warning("%s %s failed (%s), retrying", method, url, exc)
                 time.sleep(5 * 2 ** attempt)
