@@ -153,7 +153,69 @@
     }, 3000);
   }
 
+  // Dragging a track in the record bag by its ☰ grip (only when a set is chosen and the find box is
+  // empty): it moves as you go, the bag scrolls near its edges, and the new order is saved to the set.
+  let libDrag = false, libPending = false;
+  function dragRow(e, grip, row, listId) {
+    e.preventDefault();
+    const who = e.pointerId;
+    const hold = () => { try { grip.setPointerCapture(who); } catch (err) { /* finger already up */ } };
+    hold();
+    libDrag = true;
+    row.classList.add("dragging");
+    let sc = libBox;
+    while (sc && sc !== document.body && !(sc.scrollHeight > sc.clientHeight && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement;
+    if (!sc || sc === document.body) sc = null; // the page itself scrolls
+    const start = Array.from(libBox.querySelectorAll(".dj-track")).map((r) => r.dataset.id).join();
+    let x = e.clientX, y = e.clientY, raf = 0;
+    const place = () => {
+      const box = sc ? sc.getBoundingClientRect() : { top: 0, bottom: window.innerHeight };
+      row.style.pointerEvents = "none";
+      const under = document.elementFromPoint(x, Math.max(box.top + 4, Math.min(box.bottom - 4, y)));
+      row.style.pointerEvents = "";
+      const t = under && under.closest(".dj-track");
+      if (!t || t === row || t.parentNode !== libBox) return;
+      const rows = Array.from(libBox.querySelectorAll(".dj-track"));
+      libBox.insertBefore(row, rows.indexOf(t) < rows.indexOf(row) ? t : t.nextSibling);
+      hold();
+    };
+    const tick = () => {
+      const box = sc ? sc.getBoundingClientRect() : { top: 0, bottom: window.innerHeight };
+      const edge = 50;
+      const v = y < box.top + edge ? -Math.min(30, (box.top + edge - y) / 2) : y > box.bottom - edge ? Math.min(30, (y - (box.bottom - edge)) / 2) : 0;
+      if (v) { if (sc) sc.scrollTop += v; else window.scrollBy(0, v); place(); }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    const move = (ev) => { if (ev.pointerId !== who) return; ev.preventDefault(); x = ev.clientX; y = ev.clientY; place(); };
+    const end = (ev) => {
+      if (ev.pointerId !== who) return;
+      cancelAnimationFrame(raf);
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", end);
+      window.removeEventListener("pointercancel", end);
+      row.classList.remove("dragging");
+      libDrag = false;
+      const order = Array.from(libBox.querySelectorAll(".dj-track")).map((r) => r.dataset.id);
+      if (order.join() !== start && lists[listId]) {
+        const shown = new Set(order), next = order.slice();
+        const tracks = lists[listId].tracks.map((t) => (shown.has(t) ? next.shift() : t));
+        lists[listId].tracks = tracks;
+        fetch(worker + "/lists", { method: "POST", headers: { Authorization: "Bearer " + pin, "Content-Type": "application/json" },
+          body: JSON.stringify({ id: listId, tracks }) })
+          .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http " + r.status))))
+          .then((r) => { if (r.list) lists[listId] = r.list; })
+          .catch(() => say("Couldn't save the new order"));
+      }
+      if (libPending || order.join() !== start) { libPending = false; renderLib(); }
+    };
+    window.addEventListener("pointermove", move, { passive: false });
+    window.addEventListener("pointerup", end);
+    window.addEventListener("pointercancel", end);
+  }
+
   function renderLib() {
+    if (libDrag) { libPending = true; return; } // redraw once the dragged track is let go
     const q = (find.value || "").toLowerCase();
     let ids = setIds();
     if (q) ids = ids.filter((x) => (crate[x].title + " " + crate[x].artist).toLowerCase().includes(q));
@@ -168,6 +230,13 @@
     ids.forEach((id) => {
       const t = crate[id], a = info[id] || {};
       const row = el("div", "dj-track");
+      row.dataset.id = id;
+      if (source.value && lists[source.value] && !q) {
+        const grip = el("button", "set-grip", "☰");
+        grip.type = "button"; grip.setAttribute("aria-label", "Drag to move");
+        grip.addEventListener("pointerdown", (e) => dragRow(e, grip, row, source.value));
+        row.appendChild(grip);
+      }
       if (decks.some((d) => d.id === id)) row.classList.add("loaded");
       if (live && live.id !== id && a.bpm && live.bpmNow() && keysMix(live.key(), a.camelot) &&
           Math.abs(a.bpm - live.bpmNow()) / live.bpmNow() <= 0.06) row.classList.add("fits");

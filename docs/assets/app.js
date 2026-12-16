@@ -1393,6 +1393,67 @@
         .catch(() => say("Couldn't save the set — has the vote server been updated?"));
     }
 
+    // A new order for the tracks showing; tracks hidden by the filter keep their places.
+    function reorder(listId, shownOrder) {
+      const all = setLists[listId].tracks.filter((x) => setItems[x]);
+      const shown = new Set(shownOrder), next = shownOrder.slice();
+      const tracks = all.map((x) => (shown.has(x) ? next.shift() : x));
+      if (tracks.join() === all.join()) return;
+      saveList(listId, { tracks: tracks });
+    }
+
+    // Dragging a track by its ☰ grip: the card moves through the list as you go (the mix notes
+    // between tracks hide meanwhile), and the page scrolls by itself near the top or bottom.
+    function dragTrack(e, grip, c, listId) {
+      e.preventDefault();
+      const who = e.pointerId; // follow this finger, even over the player bar below the page
+      const hold = () => { try { grip.setPointerCapture(who); } catch (err) { /* finger already up */ } };
+      hold();
+      const before = c.getBoundingClientRect().top;
+      setList.classList.add("sorting");
+      c.classList.add("dragging");
+      window.scrollBy(0, c.getBoundingClientRect().top - before); // keep it under the finger
+      const start = Array.from(setList.querySelectorAll(".set-item")).map((x) => x.dataset.id).join();
+      let x = e.clientX, y = e.clientY, raf = 0;
+      const renumber = () => setList.querySelectorAll(".set-item").forEach((k, i) => {
+        const n = k.querySelector(".set-pos"); if (n) n.textContent = String(i + 1);
+      });
+      const place = () => {
+        c.style.pointerEvents = "none";
+        const under = document.elementFromPoint(x, Math.max(10, Math.min(window.innerHeight - 10, y)));
+        c.style.pointerEvents = "";
+        const t = under && under.closest(".set-item");
+        if (!t || t === c || t.parentNode !== setList) return;
+        const cards = Array.from(setList.querySelectorAll(".set-item"));
+        setList.insertBefore(c, cards.indexOf(t) < cards.indexOf(c) ? t : t.nextSibling);
+        hold(); // moving the card drops the browser's hold on the finger
+        renumber();
+      };
+      const tick = () => {
+        const edge = 80, h = window.innerHeight;
+        const v = y < edge ? -(edge - y) / 3 : y > h - edge ? Math.min(40, (y - (h - edge)) / 3) : 0;
+        if (v) { window.scrollBy(0, v); place(); }
+        raf = requestAnimationFrame(tick);
+      };
+      raf = requestAnimationFrame(tick);
+      const move = (ev) => { if (ev.pointerId !== who) return; ev.preventDefault(); x = ev.clientX; y = ev.clientY; place(); };
+      const end = (ev) => {
+        if (ev.pointerId !== who) return;
+        cancelAnimationFrame(raf);
+        window.removeEventListener("pointermove", move);
+        window.removeEventListener("pointerup", end);
+        window.removeEventListener("pointercancel", end);
+        c.classList.remove("dragging");
+        setList.classList.remove("sorting");
+        const order = Array.from(setList.querySelectorAll(".set-item")).map((k) => k.dataset.id);
+        if (order.join() !== start) reorder(listId, order);
+        else renderSet();
+      };
+      window.addEventListener("pointermove", move, { passive: false });
+      window.addEventListener("pointerup", end);
+      window.addEventListener("pointercancel", end);
+    }
+
     function card(id, listId, pos, count) {
       const item = setItems[id], info = a(id);
       const c = el("article", "card set-item");
@@ -1410,7 +1471,26 @@
       c.appendChild(art);
       const body = el("div", "body");
       const head = el("div", "set-head");
-      if (listId) head.appendChild(el("span", "set-pos", String(pos + 1)));
+      c.dataset.id = id;
+      if (listId) {
+        // ☰ grip: hold and drag to move the track (only the grip drags, so the card still scrolls the page).
+        const grip = el("button", "set-grip", "☰");
+        grip.type = "button"; grip.setAttribute("aria-label", "Drag to move");
+        grip.addEventListener("pointerdown", (e) => dragTrack(e, grip, c, listId));
+        head.appendChild(grip);
+        // The number: tap it to send the track to another place.
+        const num = el("button", "set-pos", String(pos + 1));
+        num.type = "button"; num.title = "Tap to move this track to another place";
+        num.addEventListener("click", () => {
+          const shown = Array.from(setList.querySelectorAll(".set-item")).map((x) => x.dataset.id);
+          const to = parseInt(prompt("Move “" + item.title + "” to place (1 to " + shown.length + "):", String(pos + 1)), 10);
+          if (!to || to === pos + 1) return;
+          const order = shown.filter((x) => x !== id);
+          order.splice(Math.max(0, Math.min(order.length, to - 1)), 0, id);
+          reorder(listId, order);
+        });
+        head.appendChild(num);
+      }
       const names = el("div", "set-names");
       names.appendChild(el("h3", "", item.title));
       names.appendChild(el("p", "artist", item.artist));
