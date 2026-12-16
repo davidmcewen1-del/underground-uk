@@ -2441,6 +2441,19 @@
   ],
   "vote": -1
  },
+ "bc:2778513009": {
+  "at": "2026-12-16T00:09:41.620Z",
+  "label": "Fcukers",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "house",
+   "club music",
+   "indie dance",
+   "indie house"
+  ],
+  "vote": 1
+ },
  "bc:2782758781": {
   "at": "2026-12-13T15:38:23.584Z",
   "label": null,
@@ -3503,6 +3516,15 @@
   ],
   "vote": -1
  },
+ "bc:369316738": {
+  "at": "2026-12-16T00:04:30.778Z",
+  "label": "Space Ghost",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
+  "vote": 1
+ },
  "bc:3696215056": {
   "at": "2026-12-15T17:27:22.672Z",
   "label": "This Is... 1960 - 1979",
@@ -3710,6 +3732,15 @@
    "stepper"
   ],
   "vote": -1
+ },
+ "bc:3823400160": {
+  "at": "2026-12-16T00:04:06.383Z",
+  "label": "Space Ghost",
+  "section": "on the radio",
+  "tags": [
+   "electronic"
+  ],
+  "vote": 1
  },
  "bc:3832538639": {
   "at": "2026-12-15T17:34:35.796Z",
@@ -5678,6 +5709,16 @@
   "section": "electronic",
   "tags": [
    "hip hop",
+   "electronic"
+  ],
+  "vote": 1
+ },
+ "dg:39159342": {
+  "at": "2026-12-16T00:07:05.101Z",
+  "label": "House Fire Records",
+  "section": "house & disco",
+  "tags": [
+   "house",
    "electronic"
   ],
   "vote": 1

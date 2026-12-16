@@ -509,7 +509,7 @@
     card.dataset.noStream = "1";
     box.hidden = true;
     audio.pause();
-    say("“" + card.querySelector("h3").textContent + "” can't be streamed (the artist has turned that off) — moving on");
+    say("“" + card.querySelector("h3").textContent + "” has nothing to play on Bandcamp yet (a pre-order, or streaming turned off) — moving on");
     const here = card;
     setTimeout(() => { if (current === here) step(1, true); }, 1500);
   }

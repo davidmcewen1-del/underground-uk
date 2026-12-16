@@ -144,7 +144,7 @@
       names.appendChild(el("strong", "", t.title));
       names.appendChild(el("span", "", t.artist));
       row.appendChild(names);
-      row.appendChild(el("span", "dj-meta", a.bpm ? Math.round(a.bpm) + " · " + a.camelot : "…"));
+      row.appendChild(el("span", "dj-meta", (offline.has(id) ? "⬇ " : "") + (a.bpm ? Math.round(a.bpm) + " · " + a.camelot : "…")));
       decks.forEach((d) => {
         const b = el("button", "btn dj-load", d.letter);
         b.type = "button";
@@ -159,6 +159,151 @@
     });
   }
 
+
+  // --- Mixes well with: the best next tracks for the deck that's playing ----------------------
+  // Keys that blend (the same, one step round the Camelot wheel, or the relative major/minor)
+  // and a tempo within 8% (half or double time counts), best first. Tracks already played on a
+  // deck this session are left out.
+  const nextBox = document.getElementById("dj-next");
+  const playedNow = new Set();
+  let nextSig = "";
+  function renderNext() {
+    if (!nextBox) return;
+    decks.forEach((d) => { if (d.id && d.playing()) playedNow.add(d.id); });
+    const live = decks.filter((d) => d.playing()).sort((d1, d2) => d2.level() - d1.level())[0]
+      || decks.filter((d) => d.id && d.bpmNow())[0];
+    const refBpm = live ? live.bpmNow() : 0;
+    let picks = [];
+    if (live && refBpm) {
+      const pool = source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x]) : Object.keys(crate);
+      picks = pool.filter((x) => !playedNow.has(x) && !decks.some((d) => d.id === x) && (info[x] || {}).bpm)
+        .map((x) => {
+          const a = info[x];
+          const off = Math.min(...[1, 2, 0.5].map((m) => Math.abs(a.bpm * m - refBpm) / refBpm));
+          const k = !live.key() || !a.camelot ? 1.5 : live.key() === a.camelot ? 0 : keysMix(live.key(), a.camelot) ? 1 : 9;
+          return { id: x, off, score: k + off * 25 };
+        })
+        .filter((p) => p.off <= 0.08 && p.score < 9)
+        .sort((p, q) => p.score - q.score).slice(0, 6);
+    }
+    const sig = (live ? live.letter + live.id + Math.round(refBpm) : "") + picks.map((p) => p.id).join();
+    if (sig === nextSig) return;
+    nextSig = sig;
+    nextBox.innerHTML = "";
+    nextBox.hidden = !picks.length;
+    if (!picks.length) return;
+    const other = decks.find((d) => d !== live);
+    nextBox.appendChild(el("p", "dj-next-head", "Mixes well with deck " + live.letter + " (" + Math.round(refBpm) + " BPM" + (live.key() ? ", " + live.key() : "") + "):"));
+    const strip = el("div", "dj-next-row");
+    picks.forEach((p) => {
+      const t = crate[p.id], a = info[p.id];
+      const tile = el("button", "dj-next-tile");
+      tile.type = "button";
+      tile.setAttribute("aria-label", "Load " + t.title + " on deck " + other.letter);
+      tile.appendChild(cover(a.art || t.art, "dj-next-art"));
+      tile.appendChild(el("strong", "", t.title));
+      tile.appendChild(el("span", "dj-meta", Math.round(a.bpm) + " · " + (a.camelot || "?") + " → " + other.letter));
+      tile.addEventListener("click", () => {
+        if (other.playing() && !confirm("Deck " + other.letter + " is playing. Load this track over it?")) return;
+        other.load(p.id);
+      });
+      strip.appendChild(tile);
+    });
+    nextBox.appendChild(strip);
+  }
+  setInterval(renderNext, 1500);
+
+  // --- Gig mode: save the tracks for playing without internet -------------------------------
+  // Each track's audio, your crate, the covers and this page are kept on the iPad (the browser's
+  // own storage). The Decks use the saved audio first; sw.js hands over the rest when offline.
+  const GIG = "gig";
+  const audioKey = (x) => new URL("gig-audio/" + encodeURIComponent(x), location.href).href;
+  const offline = new Set();
+  const offBtn = document.getElementById("dj-offline"), offClear = document.getElementById("dj-offline-clear");
+  const offNote = document.getElementById("dj-offline-note");
+  const canSave = "caches" in window && "serviceWorker" in navigator;
+  async function savedAudio(x) {
+    if (!("caches" in window)) return null;
+    try { const r = await (await caches.open(GIG)).match(audioKey(x)); return r ? r.arrayBuffer() : null; } catch (e) { return null; }
+  }
+  async function countSaved() {
+    if (!canSave) return;
+    const keys = await (await caches.open(GIG)).keys();
+    offline.clear();
+    keys.forEach((r) => { const m = r.url.match(/gig-audio\/([^?#]+)$/); if (m) offline.add(decodeURIComponent(m[1])); });
+    offClear.hidden = !offline.size;
+    let note = offline.size ? offline.size + " track" + (offline.size === 1 ? "" : "s") + " saved for offline" : "";
+    try {
+      const est = await navigator.storage.estimate();
+      if (offline.size && est.usage) note += " (" + Math.round(est.usage / 1048576) + " MB)";
+    } catch (e) { /* no estimate */ }
+    offNote.textContent = note;
+  }
+  async function saveOffline() {
+    const ids = (source.value && lists[source.value] ? lists[source.value].tracks : Object.keys(crate)).filter((x) => crate[x]);
+    if (!ids.length) return;
+    offBtn.disabled = true;
+    try {
+      await navigator.serviceWorker.register("sw.js");
+      try { await navigator.storage.persist(); } catch (e) { /* the iPad may decide itself */ }
+      const cache = await caches.open(GIG);
+      // The page and its scripts, the crate and the track data
+      const files = [location.href.split("#")[0], ...Array.from(document.querySelectorAll("script[src]"), (s) => s.src),
+        ...Array.from(document.querySelectorAll('link[rel="stylesheet"]'), (l) => l.href), workletUrl, "set-data.json"];
+      for (const f of files) { try { const r = await fetch(f, { cache: "reload" }); if (r.ok) await cache.put(f, r); } catch (e) { /* next */ } }
+      for (const path of ["/set", "/lists"]) {
+        try {
+          const r = await fetch(worker + path, { headers: { "Content-Type": "application/json", "Authorization": "Bearer " + pin } });
+          if (r.ok) await cache.put(worker + path, r);
+        } catch (e) { /* next */ }
+      }
+      const refs = {};
+      let done = 0, failed = 0;
+      for (const x of ids) {
+        offNote.textContent = "Saving " + (done + failed + 1) + " of " + ids.length + "…";
+        try {
+          const a = info[x] || {}, t = crate[x];
+          if (a.art || t.art) { try { await cache.put(a.art || t.art, await fetch(a.art || t.art, { mode: "no-cors" })); } catch (e) { /* no cover */ } }
+          if (offline.has(x)) { done++; continue; }
+          const ref = x.split(":").slice(0, 3).join(":"), n = Number(x.split(":")[3]);
+          if (!refs[ref]) {
+            const u = worker + "/tracks?ref=" + encodeURIComponent(ref);
+            const r = await fetch(u);
+            await cache.put(u, r.clone());
+            refs[ref] = await r.json();
+            if (refs[ref].art) { try { await cache.put(refs[ref].art, await fetch(refs[ref].art, { mode: "no-cors" })); } catch (e) { /* no cover */ } }
+          }
+          const track = (refs[ref].tracks || [])[n];
+          if (!track) throw new Error("not streamable");
+          const res = await fetch(worker + "/audio?u=" + encodeURIComponent(track.url));
+          if (!res.ok) throw new Error("audio " + res.status);
+          await cache.put(audioKey(x), new Response(await res.arrayBuffer(), { headers: { "Content-Type": "audio/mpeg" } }));
+          offline.add(x);
+          done++;
+        } catch (e) { failed++; }
+      }
+      await countSaved();
+      offNote.textContent = (failed ? "Saved " + done + " of " + ids.length + " (" + failed + " couldn't be saved: tap again to retry). " : "All " + done + " saved: the Decks will play them without internet. ")
+        + offNote.textContent;
+      renderLib();
+    } catch (e) {
+      offNote.textContent = "Couldn't save for offline: " + e.message;
+    } finally {
+      offBtn.disabled = false;
+    }
+  }
+  if (canSave) {
+    offBtn.addEventListener("click", saveOffline);
+    offClear.addEventListener("click", async () => {
+      if (!confirm("Remove the saved offline copies from this iPad?")) return;
+      await caches.delete(GIG);
+      await countSaved();
+      renderLib();
+    });
+    countSaved().then(renderLib).catch(() => {});
+  } else {
+    offBtn.hidden = true;
+  }
 
   // --- A deck's player: the decoded track played by Web Audio ---------------------------
   // Not the browser's <audio> player: on the iPad that stutters whenever its speed changes.
@@ -447,6 +592,8 @@
             }));
             const art = embeddedCover(bytes);
             if (art && id === newId) $(".d-art").replaceWith(cover(URL.createObjectURL(art), "d-art"));
+          } else if ((bytes = await savedAudio(newId))) {
+            // saved for offline: no internet needed
           } else {
             const ref = newId.split(":").slice(0, 3).join(":"), n = Number(newId.split(":")[3]);
             const data = await fetch(worker + "/tracks?ref=" + encodeURIComponent(ref)).then((r) => r.json());
@@ -1022,6 +1169,7 @@
     fetch("set-data.json?v=" + Date.now()).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))])
     .then(([c, l, a]) => {
       crate = c; lists = l; info = a;
+      nextSig = "";
       Object.entries(lists).sort((x, y) => x[1].name.localeCompare(y[1].name))
         .forEach(([lid, li]) => source.appendChild(new Option(li.name, lid)));
       const chosen = localStorage.getItem("set-list");
