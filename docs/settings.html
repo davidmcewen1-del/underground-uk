@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#141412">
 <title>Settings</title>
-<link rel="stylesheet" href="assets/style.css?v=c9674d3e">
+<link rel="stylesheet" href="assets/style.css?v=db1fce16">
 </head>
 <body data-worker="https://underground-votes.davidmcewen1.workers.dev">
 <nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">This week</a><a href="backlog.html" data-page="backlog.html">Still to listen</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="radio.html" data-page="radio.html">📻 Radio</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a></div></div><a class="nav-settings nav-search" href="search.html" data-page="search.html" aria-label="Search">🔍</a><a class="nav-settings nav-gear" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
@@ -37,9 +37,9 @@
  </section>
  <section class="set-card">
   <h2>General</h2>
-  <div class="gen-row"><span>Vote PIN</span><span id="pin-state" class="sub"></span>
-   <input type="password" id="set-pin" inputmode="numeric" placeholder="PIN" aria-label="PIN">
-   <button type="button" class="btn" id="pin-save">Save PIN</button><button type="button" class="btn" id="pin-forget">Forget</button></div>
+  <div class="gen-row"><span>Your PIN</span><span id="pin-state" class="sub"></span>
+   <input type="password" id="set-pin" placeholder="PIN" aria-label="PIN" autocomplete="off">
+   <button type="button" class="btn" id="pin-save">Sign in</button><button type="button" class="btn" id="pin-forget">Sign out</button></div>
   <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option><option value="covers">Covers</option></select></label>
   <label class="gen-row"><span>Weekly pages show at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
    <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>
@@ -51,6 +51,16 @@
    <option value="relaxed">Relaxed: close, with some surprises</option><option value="shuffle">Shuffle: any order</option></select></label>
   <label class="gen-row"><span>Keys shown as</span><select id="set-keys"><option value="camelot">Camelot (8A)</option>
    <option value="musical">Musical (A minor)</option><option value="both">Both (8A (A minor))</option></select></label>
+ </section>
+ <section class="set-card" id="people-card" hidden>
+  <h2>People</h2>
+  <p class="sub">Everyone you add gets their own PIN, likes, saved labels, set crate and sets. Tell them their PIN:
+  they type it in Settings (or when they first tap 👍) on their own device. Removing someone locks them out; their
+  likes and sets are kept, so adding them again with a PIN brings it all back.</p>
+  <ul class="people" id="people-list"></ul>
+  <div class="gen-row"><input type="text" id="person-name" placeholder="Name" aria-label="Name" maxlength="20" autocomplete="off">
+   <input type="text" id="person-pin" placeholder="Their PIN (4+ letters or numbers)" aria-label="Their PIN" maxlength="20" autocomplete="off">
+   <button type="button" class="btn" id="person-add">Add</button></div>
  </section>
  <section class="set-card">
   <h2>This week's groups</h2>
@@ -89,7 +99,7 @@
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="assets/eq.js?v=c9674d3e"></script>
-<script src="assets/app.js?v=c9674d3e"></script>
+<script src="assets/eq.js?v=db1fce16"></script>
+<script src="assets/app.js?v=db1fce16"></script>
 </body>
 </html>

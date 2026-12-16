@@ -323,27 +323,81 @@ window.keyName = (cam) => {
       say("EQ set flat");
     });
 
-    // General settings: PIN on this device, default view and filter, moving on after a vote.
+    // General settings: who is signed in on this device (by their PIN), and the owner's People card.
     const pinBox = document.getElementById("set-pin"), pinState = document.getElementById("pin-state");
-    const paintPin = () => { pinState.textContent = localStorage.getItem("vote-pin") ? "This device has your PIN." : "No PIN on this device yet."; };
+    const peopleCard = document.getElementById("people-card"), peopleList = document.getElementById("people-list");
+    const ask = (path, body) => fetch(worker + path, {
+      method: body ? "POST" : "GET",
+      headers: Object.assign({ Authorization: "Bearer " + localStorage.getItem("vote-pin") }, body ? { "Content-Type": "application/json" } : {}),
+      body: body ? JSON.stringify(body) : undefined,
+    }).then(async (r) => { const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "http " + r.status); return d; });
+    const paintPeople = () => {
+      const owner = localStorage.getItem("vote-pin") && (localStorage.getItem("vote-user") || "owner") === "owner";
+      peopleCard.hidden = !owner;
+      if (!owner) return;
+      ask("/people").then((people) => {
+        peopleList.innerHTML = "";
+        const names = Object.keys(people).sort();
+        if (!names.length) peopleList.innerHTML = '<li class="sub">No one yet.</li>';
+        names.forEach((name) => {
+          const li = document.createElement("li");
+          li.appendChild(document.createTextNode(name + " "));
+          const pinBtn = document.createElement("button");
+          pinBtn.type = "button"; pinBtn.className = "btn"; pinBtn.textContent = "New PIN";
+          pinBtn.addEventListener("click", () => {
+            const p = (prompt("New PIN for " + name + " (4+ letters or numbers):") || "").trim();
+            if (p) ask("/people", { name, pin: p }).then(() => say(name + "'s PIN changed")).catch((e) => say(e.message));
+          });
+          const rm = document.createElement("button");
+          rm.type = "button"; rm.className = "btn"; rm.textContent = "Remove";
+          rm.addEventListener("click", () => {
+            if (!confirm("Remove " + name + "? Their likes and sets are kept, but their PIN stops working.")) return;
+            ask("/people", { name, remove: true }).then(() => { say(name + " removed"); paintPeople(); }).catch((e) => say(e.message));
+          });
+          li.appendChild(pinBtn); li.appendChild(rm);
+          peopleList.appendChild(li);
+        });
+      }).catch(() => { peopleList.innerHTML = '<li class="sub">People need the vote server updated (version 6).</li>'; });
+    };
+    const paintPin = () => {
+      const p = localStorage.getItem("vote-pin"), who = localStorage.getItem("vote-user");
+      pinState.textContent = !p ? "Not signed in on this device." : who && who !== "owner" ? "Signed in as " + who + "." : "Signed in (the owner).";
+      paintPeople();
+    };
     paintPin();
+    // Learn the name for a PIN saved before people existed.
+    if (localStorage.getItem("vote-pin") && !localStorage.getItem("vote-user")) {
+      ask("/check").then((d) => { localStorage.setItem("vote-user", d.user || "owner"); paintPin(); }).catch(() => {});
+    }
     document.getElementById("pin-save").addEventListener("click", async () => {
       const value = pinBox.value.trim();
       if (!value) return;
       try {
         const r = await fetch(worker + "/check", { headers: { Authorization: "Bearer " + value } });
         if (!r.ok) { say("That PIN wasn't accepted."); return; }
+        const d = await r.json().catch(() => ({}));
         localStorage.setItem("vote-pin", value);
+        localStorage.setItem("vote-user", d.user || "owner");
         pinBox.value = "";
         paintPin();
-        say("PIN saved on this device.");
+        say(d.user && d.user !== "owner" ? "Signed in as " + d.user + "." : "Signed in.");
       } catch (e) { say("Couldn't reach the vote server — try again."); }
     });
     document.getElementById("pin-forget").addEventListener("click", () => {
-      if (!confirm("Forget the PIN on this device? Votes and your crate stay on the server.")) return;
+      if (!confirm("Sign out on this device? Likes and sets stay on the server.")) return;
       localStorage.removeItem("vote-pin");
+      localStorage.removeItem("vote-user");
       paintPin();
-      say("PIN forgotten on this device.");
+      say("Signed out on this device.");
+    });
+    document.getElementById("person-add").addEventListener("click", () => {
+      const name = document.getElementById("person-name").value.trim(), p = document.getElementById("person-pin").value.trim();
+      if (!name || !p) { say("Give a name and a PIN."); return; }
+      ask("/people", { name, pin: p }).then(() => {
+        document.getElementById("person-name").value = ""; document.getElementById("person-pin").value = "";
+        say("Added " + name + ". Their PIN is " + p + ": tell them, then it's only on their device.");
+        paintPeople();
+      }).catch((e) => say(e.message));
     });
     const pref = (id, key, fallback) => {
       const box = document.getElementById(id);

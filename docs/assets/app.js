@@ -199,12 +199,13 @@
   }
 
   async function askPin() {
-    const entered = window.prompt("Enter your voting PIN (you only need to do this once on this device):");
+    const entered = window.prompt("Enter your PIN (you only need to do this once on this device):");
     if (!entered) return false;
     pin = entered.trim();
     try {
-      await call("/check");
+      const who = await call("/check");
       store(false, pin);
+      try { localStorage.setItem("vote-user", (who && who.user) || "owner"); } catch (e) { /* private mode */ }
       say("PIN saved on this device.");
       onPin(); // fetch your votes now, so ones you've already voted on drop out
       return true;
@@ -214,6 +215,20 @@
       return false;
     }
   }
+
+  // Signed in as someone other than the owner: Liked, My taste and Radio are still the owner's (made by
+  // the hourly update), so say so at the top.
+  (function () {
+    let who = null;
+    try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
+    const main = document.querySelector("main.liked, main.taste-page, main.radio");
+    if (!who || who === "owner" || !main) return;
+    const note = document.createElement("p");
+    note.className = "guest-note";
+    note.textContent = "Hi " + who + ": this page still shows the site owner's likes. Your own version is coming; " +
+      "your 👍 and 👎, saved labels and sets are already yours.";
+    main.parentNode.insertBefore(note, main);
+  })();
 
   // On the Liked page a 👎 (or clearing the 👍) fades the record out, with a few seconds to undo it.
   const likedPage = document.querySelector("main.liked");
