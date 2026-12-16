@@ -537,3 +537,6 @@ details.bio.fold > p { margin: 0; white-space: pre-line; }
 .label-facts dt { color: var(--muted); }
 .label-facts dd { margin: 0; }
 @media (max-width: 600px) { .label-facts { grid-template-columns: 1fr; gap: 0; } .label-facts dd { margin-bottom: 8px; } }
+.taste td.lift { color: var(--muted); }
+.taste td.lift.up { color: var(--accent); }
+.taste tr.gap td { color: var(--muted); text-align: center; padding: 4px; }

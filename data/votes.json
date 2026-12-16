@@ -1,7 +1,12 @@
 {
  "bc:1009597854": {
+  "artist": "Lee Ritenour",
   "at": "2026-12-13T15:54:04.989Z",
+  "kind": "radio",
   "label": "Lee Ritenour",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -13,8 +18,11 @@
   "vote": 1
  },
  "bc:1014421141": {
+  "artist": "Moldevik",
   "at": "2026-12-13T15:44:16.621Z",
+  "kind": "new",
   "label": "Shaolin Records",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "dancehall",
@@ -29,8 +37,13 @@
   "vote": -1
  },
  "bc:1018617714": {
+  "artist": "De Grandi & RONI",
   "at": "2026-12-13T16:03:48.973Z",
+  "kind": "radio",
   "label": "RONI",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -41,8 +54,13 @@
   "vote": -1
  },
  "bc:105082205": {
+  "artist": "Fracture",
   "at": "2026-12-13T16:04:01.710Z",
+  "kind": "radio",
   "label": "Fracture",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -54,8 +72,13 @@
   "vote": -1
  },
  "bc:1051303041": {
+  "artist": "Charlotte Adigéry & Bolis Pupul",
   "at": "2026-12-15T17:28:54.763Z",
+  "kind": "radio",
   "label": "Charlotte Adigéry & Bolis Pupul",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "charlotte adigéry",
@@ -70,8 +93,13 @@
   "vote": -1
  },
  "bc:105544958": {
+  "artist": "The Dramatics",
   "at": "2026-12-16T09:04:03.625Z",
+  "kind": "radio",
   "label": "The Dramatics",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -82,8 +110,11 @@
   "vote": -1
  },
  "bc:1059165017": {
+  "artist": "Ben-Ur, Oxar Zero, nAX_Acid",
   "at": "2026-12-13T13:33:47.109Z",
+  "kind": "new",
   "label": "Aconito Records",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -98,8 +129,13 @@
   "vote": -1
  },
  "bc:1068553623": {
+  "artist": "Maryos Syawish",
   "at": "2026-12-15T11:12:30.979Z",
+  "kind": "radio",
   "label": "Maryos Syawish",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -112,8 +148,13 @@
   "vote": -1
  },
  "bc:1072519319": {
+  "artist": "The Flying Hats",
   "at": "2026-12-13T16:04:49.534Z",
+  "kind": "radio",
   "label": "The Flying Hats",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "funky reggae",
@@ -123,8 +164,11 @@
   "vote": 1
  },
  "bc:1080439932": {
+  "artist": "B.N O'Sorraigh",
   "at": "2026-12-13T15:47:43.098Z",
+  "kind": "new",
   "label": "CrannBethadh/Triskelion",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -136,8 +180,11 @@
   "vote": -1
  },
  "bc:1085301429": {
+  "artist": "Various Artists",
   "at": "2026-12-13T14:26:55.394Z",
+  "kind": "crate",
   "label": "MR BONGO",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "electronic",
@@ -152,8 +199,11 @@
   "vote": 1
  },
  "bc:1087354857": {
+  "artist": "echochamber",
   "at": "2026-12-13T15:44:25.137Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "rock",
   "tags": [
    "rock",
@@ -166,15 +216,25 @@
   "vote": -1
  },
  "bc:1093513018": {
+  "artist": "Voyage",
   "at": "2026-12-13T16:08:59.250Z",
+  "kind": "radio",
   "label": "Strut",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": -1
  },
  "bc:111260296": {
+  "artist": "Fantastic Man",
   "at": "2026-12-15T11:12:25.626Z",
+  "kind": "radio",
   "label": "Fantastic Man",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -182,8 +242,11 @@
   "vote": -1
  },
  "bc:111829762": {
+  "artist": "DJ Goce",
   "at": "2026-12-13T15:36:07.835Z",
+  "kind": "new",
   "label": "G.A.M.M. Enterprises",
+  "radio": [],
   "section": "funk",
   "tags": [
    "funk",
@@ -194,8 +257,13 @@
   "vote": 1
  },
  "bc:1124108665": {
+  "artist": "Hot Toddy feat. Ron Basejam",
   "at": "2026-12-16T08:55:05.345Z",
+  "kind": "radio",
   "label": "NTEIBINT",
+  "radio": [
+   "Alexander Nut"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -208,8 +276,13 @@
   "vote": 1
  },
  "bc:1127067477": {
+  "artist": "Barry Adamson",
   "at": "2026-12-15T17:29:23.047Z",
+  "kind": "radio",
   "label": "Barry Adamson",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "devotional",
@@ -220,8 +293,11 @@
   "vote": -1
  },
  "bc:1140581392": {
+  "artist": "The Fantastics!",
   "at": "2026-12-13T14:25:42.272Z",
+  "kind": "crate",
   "label": "BBE",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "funk",
@@ -236,8 +312,11 @@
   "vote": -1
  },
  "bc:1154987934": {
+  "artist": "An Ocean Of Embers",
   "at": "2026-12-13T13:22:02.179Z",
+  "kind": "new",
   "label": "Shore Dive Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -250,8 +329,13 @@
   "vote": -1
  },
  "bc:1161250530": {
+  "artist": "Felice Taylor",
   "at": "2026-12-15T17:26:06.621Z",
+  "kind": "radio",
   "label": "Ace Music",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "funky soul",
@@ -264,8 +348,11 @@
   "vote": -1
  },
  "bc:11633300": {
+  "artist": "Benjamin Damage",
   "at": "2026-12-16T08:50:56.226Z",
+  "kind": "shop",
   "label": "Benjamin Damage",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -276,8 +363,11 @@
   "vote": -1
  },
  "bc:1164910889": {
+  "artist": "The Healing Power of Horses",
   "at": "2026-12-13T15:20:48.155Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "devotional",
   "tags": [
    "devotional"
@@ -285,8 +375,11 @@
   "vote": -1
  },
  "bc:1173303875": {
+  "artist": "Dave Kurtis",
   "at": "2026-12-13T15:25:47.632Z",
+  "kind": "new",
   "label": "Tasty Recordings",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "disco house",
@@ -301,8 +394,11 @@
   "vote": -1
  },
  "bc:1182960144": {
+  "artist": "Idle Means",
   "at": "2026-12-13T15:26:51.178Z",
+  "kind": "new",
   "label": "Transparent Audio",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "d&b",
@@ -315,8 +411,13 @@
   "vote": -1
  },
  "bc:1201890749": {
+  "artist": "Tiwayo",
   "at": "2026-12-13T16:04:36.650Z",
+  "kind": "radio",
   "label": "Tiwayo",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    " folkmusic",
@@ -329,8 +430,13 @@
   "vote": -1
  },
  "bc:1212507113": {
+  "artist": "Amo Amo & Nico Georis",
   "at": "2026-12-15T17:28:16.653Z",
+  "kind": "radio",
   "label": "Amo Amo & Nico Georis",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "ambient"
@@ -338,8 +444,11 @@
   "vote": -1
  },
  "bc:1214607233": {
+  "artist": "Isla Scott",
   "at": "2026-12-13T15:35:42.083Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -349,8 +458,13 @@
   "vote": 1
  },
  "bc:1222978274": {
+  "artist": "The Voodoos",
   "at": "2026-12-13T16:00:22.512Z",
+  "kind": "radio",
   "label": "Analog Africa",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "africa",
@@ -363,8 +477,11 @@
   "vote": -1
  },
  "bc:1234411130": {
+  "artist": "Crowdpleaser & St Plomb",
   "at": "2026-12-13T15:25:41.337Z",
+  "kind": "new",
   "label": "third ear recordings",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "#ambient",
@@ -377,8 +494,11 @@
   "vote": -1
  },
  "bc:1262498643": {
+  "artist": "Drex174",
   "at": "2026-12-13T15:44:46.504Z",
+  "kind": "new",
   "label": "Dispatch Recordings",
+  "radio": [],
   "section": "other",
   "tags": [
    "dispatch recordings",
@@ -392,8 +512,11 @@
   "vote": -1
  },
  "bc:1269548002": {
+  "artist": "Yhen",
   "at": "2026-12-13T15:46:25.458Z",
+  "kind": "new",
   "label": "The Get Down Records",
+  "radio": [],
   "section": "other",
   "tags": [
    "hip-hop",
@@ -408,8 +531,11 @@
   "vote": -1
  },
  "bc:1276247787": {
+  "artist": "CHESTERPERRY",
   "at": "2026-12-13T13:41:10.497Z",
+  "kind": "new",
   "label": "CHESTERPERRY",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -423,8 +549,13 @@
   "vote": 1
  },
  "bc:1292942110": {
+  "artist": "Nia Wyn",
   "at": "2026-12-13T16:06:17.804Z",
+  "kind": "radio",
   "label": "Nia Wyn",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -434,8 +565,11 @@
   "vote": -1
  },
  "bc:1293843879": {
+  "artist": "Saphileaum",
   "at": "2026-12-16T09:00:00.823Z",
+  "kind": "shop",
   "label": "Saphileaum",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "ambient",
@@ -449,8 +583,11 @@
   "vote": 1
  },
  "bc:1295347200": {
+  "artist": "High Rise",
   "at": "2026-12-13T14:21:02.335Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "r&b",
@@ -459,15 +596,23 @@
   "vote": 1
  },
  "bc:1301738718": {
+  "artist": null,
   "at": "2026-12-15T23:49:46.744Z",
+  "kind": null,
   "label": null,
+  "radio": [],
   "section": null,
   "tags": [],
   "vote": 1
  },
  "bc:1304892175": {
+  "artist": "Shabazz Palaces",
   "at": "2026-12-15T17:28:29.216Z",
+  "kind": "radio",
   "label": "Shabazz Palaces",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "alternative",
@@ -482,15 +627,21 @@
   "vote": -1
  },
  "bc:130593456": {
+  "artist": "Philip George, OBI F",
   "at": "2026-12-13T15:45:46.480Z",
+  "kind": "new",
   "label": "Dansu Discs",
+  "radio": [],
   "section": "other",
   "tags": [],
   "vote": -1
  },
  "bc:1312458824": {
+  "artist": "NikNak",
   "at": "2026-12-13T15:28:06.610Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -505,8 +656,11 @@
   "vote": -1
  },
  "bc:1326345073": {
+  "artist": "El Michels Affair",
   "at": "2026-12-15T20:40:26.800Z",
+  "kind": "shop",
   "label": "El Michels Affair",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "funk",
@@ -517,8 +671,11 @@
   "vote": 1
  },
  "bc:1349540844": {
+  "artist": "Critical Music",
   "at": "2026-12-13T15:25:35.291Z",
+  "kind": "new",
   "label": "Critical Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "critical music",
@@ -529,8 +686,11 @@
   "vote": -1
  },
  "bc:1364332774": {
+  "artist": "PARA",
   "at": "2026-12-13T15:47:07.611Z",
+  "kind": "new",
   "label": "Flexout Audio",
+  "radio": [],
   "section": "other",
   "tags": [
    "minimal drum & bass"
@@ -538,8 +698,11 @@
   "vote": 1
  },
  "bc:1372137457": {
+  "artist": "Radial Records",
   "at": "2026-12-16T08:46:56.711Z",
+  "kind": "shop",
   "label": "Radial Records",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -549,8 +712,11 @@
   "vote": -1
  },
  "bc:1391825742": {
+  "artist": "Fred V, Lottie Jones",
   "at": "2026-12-13T15:26:35.534Z",
+  "kind": "new",
   "label": "Hospital Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "dance",
@@ -565,8 +731,13 @@
   "vote": -1
  },
  "bc:1396022528": {
+  "artist": "Mobéy Lola Irizarry",
   "at": "2026-12-13T15:58:47.018Z",
+  "kind": "radio",
   "label": "Mobéy Lola Irizarry",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -577,8 +748,11 @@
   "vote": 1
  },
  "bc:1396768797": {
+  "artist": "Cartridge",
   "at": "2026-12-13T15:25:14.668Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -593,8 +767,13 @@
   "vote": -1
  },
  "bc:1398448184": {
+  "artist": "Unknown Artist",
   "at": "2026-12-16T08:57:06.608Z",
+  "kind": "radio",
   "label": "Groupe de Recherches des Concrètismes Inconnus",
+  "radio": [
+   "Ruf Dug"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -607,8 +786,13 @@
   "vote": -1
  },
  "bc:1406193785": {
+  "artist": "The Allergies",
   "at": "2026-12-13T16:05:11.279Z",
+  "kind": "radio",
   "label": "The Allergies",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "beats",
@@ -621,8 +805,11 @@
   "vote": -1
  },
  "bc:1415001777": {
+  "artist": "Asteris",
   "at": "2026-12-13T15:24:46.666Z",
+  "kind": "new",
   "label": "Mood Supplier Records",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "electronic",
@@ -633,8 +820,11 @@
   "vote": -1
  },
  "bc:1422642431": {
+  "artist": "Anonions",
   "at": "2026-12-13T13:23:00.503Z",
+  "kind": "new",
   "label": "beauty and disgust recordings",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -646,8 +836,11 @@
   "vote": -1
  },
  "bc:1423183624": {
+  "artist": "Matan Shani",
   "at": "2026-12-13T15:20:22.971Z",
+  "kind": "new",
   "label": "NOOX",
+  "radio": [],
   "section": "classical",
   "tags": [
    "classical",
@@ -659,8 +852,11 @@
   "vote": -1
  },
  "bc:1434074088": {
+  "artist": "WAX",
   "at": "2026-12-16T08:59:08.851Z",
+  "kind": "shop",
   "label": "WAX",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -671,8 +867,13 @@
   "vote": -1
  },
  "bc:1448257145": {
+  "artist": "Graham Coxon",
   "at": "2026-12-15T11:11:09.717Z",
+  "kind": "radio",
   "label": "Graham Coxon",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "rock",
@@ -683,15 +884,21 @@
   "vote": -1
  },
  "bc:1463356125": {
+  "artist": "JAYC",
   "at": "2026-12-13T15:46:50.088Z",
+  "kind": "new",
   "label": "Dansu Discs",
+  "radio": [],
   "section": "other",
   "tags": [],
   "vote": -1
  },
  "bc:1467632535": {
+  "artist": "Purple Penguin",
   "at": "2026-12-15T20:43:24.953Z",
+  "kind": "shop",
   "label": "Purple Penguin",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "beats",
@@ -702,8 +909,11 @@
   "vote": 1
  },
  "bc:147170243": {
+  "artist": "Mondo Love & Betrayal",
   "at": "2026-12-13T15:39:55.331Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "pop",
   "tags": [
    "pop",
@@ -717,8 +927,11 @@
   "vote": 1
  },
  "bc:1479362302": {
+  "artist": "House Of Quiet, Casey Garfield, Piper Wright",
   "at": "2026-12-13T15:34:09.611Z",
+  "kind": "new",
   "label": "John George Davidson",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -731,8 +944,11 @@
   "vote": -1
  },
  "bc:1487916231": {
+  "artist": "Ocean in a Bottle",
   "at": "2026-12-13T15:48:22.675Z",
+  "kind": "new",
   "label": "Ocean in a bottle",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -742,8 +958,13 @@
   "vote": 1
  },
  "bc:149254450": {
+  "artist": "Jorg Kuning",
   "at": "2026-12-15T11:12:01.813Z",
+  "kind": "radio",
   "label": "Jorg Kuning",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -752,8 +973,13 @@
   "vote": -1
  },
  "bc:1495987744": {
+  "artist": "Dub Syndicate",
   "at": "2026-12-15T17:26:55.329Z",
+  "kind": "radio",
   "label": "Dub Syndicate",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "reggae",
@@ -763,8 +989,13 @@
   "vote": 1
  },
  "bc:1498304782": {
+  "artist": "DJ ojo",
   "at": "2026-12-16T08:57:02.041Z",
+  "kind": "radio",
   "label": "Twin System",
+  "radio": [
+   "Ruf Dug"
+  ],
   "section": "on the radio",
   "tags": [
    "club",
@@ -776,8 +1007,11 @@
   "vote": -1
  },
  "bc:1531082308": {
+  "artist": "Limpit",
   "at": "2026-12-13T15:23:12.580Z",
+  "kind": "new",
   "label": "Paisley Dark Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "cosmic",
@@ -792,8 +1026,13 @@
   "vote": -1
  },
  "bc:1531657512": {
+  "artist": "Mauskovic Dance Band",
   "at": "2026-12-13T15:56:30.575Z",
+  "kind": "radio",
   "label": "Mauskovic Dance Band",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "world"
@@ -801,15 +1040,23 @@
   "vote": 1
  },
  "bc:1533533108": {
+  "artist": "Charly Records",
   "at": "2026-12-15T17:26:37.620Z",
+  "kind": "radio",
   "label": "Charly Records",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": 1
  },
  "bc:1533786304": {
+  "artist": "Gilles Torrent",
   "at": "2026-12-13T14:27:52.636Z",
+  "kind": "crate",
   "label": "Jazzman Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz",
@@ -823,8 +1070,13 @@
   "vote": -1
  },
  "bc:1534433975": {
+  "artist": "Alex Attias Productions",
   "at": "2026-12-13T15:53:30.215Z",
+  "kind": "radio",
   "label": "Alex Attias Productions",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -833,8 +1085,11 @@
   "vote": 1
  },
  "bc:1539236600": {
+  "artist": "Civil Service",
   "at": "2026-12-13T15:04:54.118Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -844,8 +1099,11 @@
   "vote": -1
  },
  "bc:15638317": {
+  "artist": "Ssssssnake",
   "at": "2026-12-13T15:07:31.783Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -860,8 +1118,11 @@
   "vote": -1
  },
  "bc:1576124662": {
+  "artist": "Sugar Bear & The Sensations",
   "at": "2026-12-13T14:21:42.423Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "r&b",
@@ -870,8 +1131,13 @@
   "vote": -1
  },
  "bc:1597291294": {
+  "artist": "NIKS",
   "at": "2026-12-13T16:03:41.284Z",
+  "kind": "radio",
   "label": "NIKS",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -882,8 +1148,13 @@
   "vote": -1
  },
  "bc:1606132969": {
+  "artist": "Silhouette Brown",
   "at": "2026-12-15T17:32:21.040Z",
+  "kind": "radio",
   "label": "Silhouette Brown",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -893,8 +1164,11 @@
   "vote": -1
  },
  "bc:1613647205": {
+  "artist": "ANNĒ",
   "at": "2026-12-16T09:48:53.597Z",
+  "kind": "shop",
   "label": "Mutual Rytm",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -913,8 +1187,13 @@
   "vote": -1
  },
  "bc:162369385": {
+  "artist": "DELODIO",
   "at": "2026-12-15T23:43:05.949Z",
+  "kind": "radio",
   "label": "DELODIO",
+  "radio": [
+   "Ruf Dug"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -922,8 +1201,13 @@
   "vote": 1
  },
  "bc:1625842161": {
+  "artist": "Abdur Razzaq & Rafiyq",
   "at": "2026-12-15T17:35:01.065Z",
+  "kind": "radio",
   "label": "Abdur Razzaq & Rafiyq",
+  "radio": [
+   "Carolina Soul"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -936,8 +1220,13 @@
   "vote": -1
  },
  "bc:1627691448": {
+  "artist": "East Coast Love Affair",
   "at": "2026-12-13T16:09:38.575Z",
+  "kind": "radio",
   "label": "Athens Of The North",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "dance",
@@ -947,8 +1236,11 @@
   "vote": 1
  },
  "bc:1651537798": {
+  "artist": "Reloader",
   "at": "2026-12-13T15:32:10.002Z",
+  "kind": "new",
   "label": "NUKG 24/7",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "2-step",
@@ -961,8 +1253,13 @@
   "vote": -1
  },
  "bc:1653402022": {
+  "artist": "Nina Simone",
   "at": "2026-12-15T17:34:45.173Z",
+  "kind": "radio",
   "label": "Barrio Groove Records",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "afro latin house",
@@ -975,8 +1272,13 @@
   "vote": -1
  },
  "bc:1659234730": {
+  "artist": "Khun Narin",
   "at": "2026-12-13T15:54:45.512Z",
+  "kind": "radio",
   "label": "Khun Narin",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "world"
@@ -984,8 +1286,11 @@
   "vote": 1
  },
  "bc:1660336972": {
+  "artist": "Maurizio Ravalico / Isambard Khroustaliov",
   "at": "2026-12-13T15:28:00.294Z",
+  "kind": "new",
   "label": "Not Applicable",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -998,8 +1303,13 @@
   "vote": -1
  },
  "bc:1665918322": {
+  "artist": "DJ Spivey",
   "at": "2026-12-15T17:32:36.997Z",
+  "kind": "radio",
   "label": "DJ Spivey",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "deep house",
@@ -1011,8 +1321,11 @@
   "vote": 1
  },
  "bc:1684709973": {
+  "artist": "Livio Tragtenberg",
   "at": "2026-12-13T15:33:52.119Z",
+  "kind": "new",
   "label": "scatterArchive",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "dick higgins",
@@ -1027,8 +1340,11 @@
   "vote": -1
  },
  "bc:1690414633": {
+  "artist": "Vangel",
   "at": "2026-12-13T15:28:58.303Z",
+  "kind": "new",
   "label": "FatBelly",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "electronic",
@@ -1040,8 +1356,11 @@
   "vote": 1
  },
  "bc:1703172511": {
+  "artist": "LRK Records",
   "at": "2026-12-13T15:42:51.945Z",
+  "kind": "new",
   "label": "LRK Records",
+  "radio": [],
   "section": "r&b/soul",
   "tags": [
    "r&b/soul",
@@ -1053,8 +1372,13 @@
   "vote": -1
  },
  "bc:1719237850": {
+  "artist": "LRK Records",
   "at": "2026-12-13T16:07:22.610Z",
+  "kind": "radio",
   "label": "LRK Records",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -1066,8 +1390,11 @@
   "vote": -1
  },
  "bc:1723657856": {
+  "artist": "Rail Replacement Bus Service",
   "at": "2026-12-13T15:35:12.669Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -1082,15 +1409,23 @@
   "vote": -1
  },
  "bc:1724992795": {
+  "artist": "Bailey Grey, GMOZ",
   "at": "2026-12-13T15:46:29.795Z",
+  "kind": "new",
   "label": "Carouse",
+  "radio": [],
   "section": "other",
   "tags": [],
   "vote": -1
  },
  "bc:1731718094": {
+  "artist": "The Sunburst Band feat. Tiffany T'Zelle",
   "at": "2026-12-16T09:26:57.454Z",
+  "kind": "radio",
   "label": "Z Records",
+  "radio": [
+   "Mi-Soul"
+  ],
   "section": "on the radio",
   "tags": [
    "deep house",
@@ -1108,8 +1443,11 @@
   "vote": 1
  },
  "bc:174579212": {
+  "artist": "Joseph McGann",
   "at": "2026-12-13T15:30:40.124Z",
+  "kind": "new",
   "label": "Young Echo Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -1120,8 +1458,13 @@
   "vote": -1
  },
  "bc:1761446884": {
+  "artist": "BurningSoleRecords",
   "at": "2026-12-13T16:08:31.549Z",
+  "kind": "radio",
   "label": "BurningSoleRecords",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "funk"
@@ -1129,8 +1472,11 @@
   "vote": -1
  },
  "bc:1775269396": {
+  "artist": "Voltage vs Todd Terry",
   "at": "2026-12-13T15:46:14.744Z",
+  "kind": "new",
   "label": "Viper Recordings",
+  "radio": [],
   "section": "other",
   "tags": [
    "dnb",
@@ -1140,8 +1486,13 @@
   "vote": -1
  },
  "bc:177740208": {
+  "artist": "Cleo Reed",
   "at": "2026-12-13T16:02:49.035Z",
+  "kind": "radio",
   "label": "Cleo Reed",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -1149,8 +1500,11 @@
   "vote": -1
  },
  "bc:1804361967": {
+  "artist": "Art Of Tones",
   "at": "2026-12-13T13:32:32.396Z",
+  "kind": "new",
   "label": "G.A.M.M. Enterprises",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "electronic",
@@ -1163,8 +1517,13 @@
   "vote": -1
  },
  "bc:1805188720": {
+  "artist": "Alexander Skancke",
   "at": "2026-12-15T17:30:46.281Z",
+  "kind": "radio",
   "label": "Alexander Skancke",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -1179,8 +1538,11 @@
   "vote": -1
  },
  "bc:180679375": {
+  "artist": "Kersegennom Twist",
   "at": "2026-12-13T15:27:08.662Z",
+  "kind": "new",
   "label": "BNA Sounds",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -1194,8 +1556,13 @@
   "vote": -1
  },
  "bc:1807053085": {
+  "artist": "War",
   "at": "2026-12-13T16:08:26.092Z",
+  "kind": "radio",
   "label": "NU-DJ-EDITS",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "deep house",
@@ -1208,8 +1575,11 @@
   "vote": -1
  },
  "bc:1818331784": {
+  "artist": "Yeah Yeah Noh",
   "at": "2026-12-13T15:04:45.084Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -1224,8 +1594,11 @@
   "vote": -1
  },
  "bc:1827391191": {
+  "artist": "Copper Sounds",
   "at": "2026-12-13T15:33:20.399Z",
+  "kind": "new",
   "label": "Collapsing Drums",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -1240,8 +1613,11 @@
   "vote": 1
  },
  "bc:1828839614": {
+  "artist": "DPR RECORDINGS",
   "at": "2026-12-13T15:21:49.923Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -1254,8 +1630,11 @@
   "vote": -1
  },
  "bc:1832650262": {
+  "artist": "Brokken",
   "at": "2026-12-13T13:35:42.227Z",
+  "kind": "new",
   "label": "NUKG 24/7",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "2-step",
@@ -1270,8 +1649,11 @@
   "vote": 1
  },
  "bc:1845298511": {
+  "artist": "A Flock Of Seagulls",
   "at": "2026-12-13T15:21:16.673Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -1284,8 +1666,11 @@
   "vote": -1
  },
  "bc:1855049355": {
+  "artist": "Jay York",
   "at": "2026-12-16T09:47:58.013Z",
+  "kind": "shop",
   "label": "TOCA",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -1298,8 +1683,11 @@
   "vote": -1
  },
  "bc:1860116296": {
+  "artist": "Various Artists",
   "at": "2026-12-16T00:19:06.408Z",
+  "kind": "new",
   "label": "Yamatai Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -1314,8 +1702,13 @@
   "vote": -1
  },
  "bc:1870249745": {
+  "artist": "PAURRO",
   "at": "2026-12-15T17:30:27.051Z",
+  "kind": "radio",
   "label": "PAURRO",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -1327,8 +1720,11 @@
   "vote": 1
  },
  "bc:1873128510": {
+  "artist": "Gentleman's Dub Club",
   "at": "2026-12-13T15:42:56.427Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "reggae",
   "tags": [
    "reggae",
@@ -1338,8 +1734,11 @@
   "vote": -1
  },
  "bc:1879357074": {
+  "artist": "Klinical",
   "at": "2026-12-13T15:31:18.424Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -1354,8 +1753,13 @@
   "vote": -1
  },
  "bc:1883359355": {
+  "artist": "Thee Sinseers",
   "at": "2026-12-13T16:06:29.225Z",
+  "kind": "radio",
   "label": "Thee Sinseers",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -1363,8 +1767,11 @@
   "vote": -1
  },
  "bc:1883453905": {
+  "artist": "Zero T",
   "at": "2026-12-13T15:33:09.898Z",
+  "kind": "new",
   "label": "Hospital Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "dance",
@@ -1379,8 +1786,11 @@
   "vote": 1
  },
  "bc:1906675461": {
+  "artist": "Sola",
   "at": "2026-12-16T09:24:13.985Z",
+  "kind": "new",
   "label": "Future Bounce",
+  "radio": [],
   "section": "acoustic",
   "tags": [
    "acoustic",
@@ -1391,8 +1801,11 @@
   "vote": -1
  },
  "bc:1924696559": {
+  "artist": "FaltyDL",
   "at": "2026-12-16T08:51:52.138Z",
+  "kind": "shop",
   "label": "FaltyDL",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -1405,8 +1818,13 @@
   "vote": -1
  },
  "bc:1927477033": {
+  "artist": "Bill Evans",
   "at": "2026-12-15T17:37:01.379Z",
+  "kind": "radio",
   "label": "Late Night Tales",
+  "radio": [
+   "Carolina Soul"
+  ],
   "section": "on the radio",
   "tags": [
    "bonobo",
@@ -1415,8 +1833,11 @@
   "vote": 1
  },
  "bc:1929038712": {
+  "artist": "Various Artists",
   "at": "2026-12-13T14:28:22.610Z",
+  "kind": "crate",
   "label": "Jazzman Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz",
@@ -1430,8 +1851,13 @@
   "vote": -1
  },
  "bc:1940198890": {
+  "artist": "The Groovers",
   "at": "2026-12-15T17:27:04.886Z",
+  "kind": "radio",
   "label": "Analog Africa",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "africa",
@@ -1444,8 +1870,11 @@
   "vote": -1
  },
  "bc:1965301513": {
+  "artist": "now",
   "at": "2026-12-13T15:07:13.726Z",
+  "kind": "new",
   "label": "beauty and disgust recordings",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -1457,8 +1886,13 @@
   "vote": -1
  },
  "bc:1967948089": {
+  "artist": "Sam Goku",
   "at": "2026-12-15T11:11:57.111Z",
+  "kind": "radio",
   "label": "Sam Goku",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -1466,8 +1900,13 @@
   "vote": -1
  },
  "bc:1968605492": {
+  "artist": "Marina Trench",
   "at": "2026-12-13T16:01:23.223Z",
+  "kind": "radio",
   "label": "Marina Trench",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "deep house",
@@ -1480,8 +1919,11 @@
   "vote": -1
  },
  "bc:1970268976": {
+  "artist": "Cassius Select",
   "at": "2026-12-13T15:25:29.361Z",
+  "kind": "new",
   "label": "Sneaker Social Club",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -1490,8 +1932,11 @@
   "vote": 1
  },
  "bc:1996153660": {
+  "artist": "Brain (ft. Gui, Spel & Leks)",
   "at": "2026-12-13T15:46:44.418Z",
+  "kind": "new",
   "label": "Dispatch Recordings",
+  "radio": [],
   "section": "other",
   "tags": [
    "brain",
@@ -1506,8 +1951,11 @@
   "vote": -1
  },
  "bc:1996949639": {
+  "artist": "Dust Theory",
   "at": "2026-12-13T15:30:10.192Z",
+  "kind": "new",
   "label": "Audiodeep Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -1522,8 +1970,13 @@
   "vote": -1
  },
  "bc:2000894006": {
+  "artist": "Tadeo",
   "at": "2026-12-16T09:03:40.011Z",
+  "kind": "radio",
   "label": "CMYKmusik",
+  "radio": [
+   "Ruf Dug"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -1533,8 +1986,11 @@
   "vote": -1
  },
  "bc:2004120403": {
+  "artist": "Warhammer",
   "at": "2026-12-13T15:44:36.948Z",
+  "kind": "new",
   "label": "Laced Records",
+  "radio": [],
   "section": "soundtrack",
   "tags": [
    "games music",
@@ -1549,8 +2005,11 @@
   "vote": -1
  },
  "bc:2021596179": {
+  "artist": "Monasterios",
   "at": "2026-12-13T15:06:18.485Z",
+  "kind": "new",
   "label": "Shore Dive Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -1564,8 +2023,11 @@
   "vote": 1
  },
  "bc:2023441377": {
+  "artist": "spiral",
   "at": "2026-12-13T15:48:32.975Z",
+  "kind": "new",
   "label": "KIA",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -1574,8 +2036,13 @@
   "vote": -1
  },
  "bc:2032097719": {
+  "artist": "Children Of Zeus",
   "at": "2026-12-16T08:56:12.943Z",
+  "kind": "radio",
   "label": "Children Of Zeus",
+  "radio": [
+   "Alexander Nut"
+  ],
   "section": "on the radio",
   "tags": [
    "hip-hop",
@@ -1587,8 +2054,11 @@
   "vote": -1
  },
  "bc:203386439": {
+  "artist": "Nazgul",
   "at": "2026-12-13T15:39:03.318Z",
+  "kind": "new",
   "label": "Tir Na Nog Production",
+  "radio": [],
   "section": "metal",
   "tags": [
    "black metal",
@@ -1603,8 +2073,11 @@
   "vote": 1
  },
  "bc:2047232926": {
+  "artist": "New Regency Orchestra",
   "at": "2026-12-13T14:26:33.233Z",
+  "kind": "crate",
   "label": "MR BONGO",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "big band",
@@ -1619,8 +2092,13 @@
   "vote": 1
  },
  "bc:2062228578": {
+  "artist": "Yufu",
   "at": "2026-12-15T16:59:34.678Z",
+  "kind": "radio",
   "label": "Yufu",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "classic soul",
@@ -1633,8 +2111,11 @@
   "vote": -1
  },
  "bc:2063426599": {
+  "artist": "Funkadelic",
   "at": "2026-12-15T20:45:51.790Z",
+  "kind": "shop",
   "label": "Maggot Brain",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "hard",
@@ -1646,8 +2127,11 @@
   "vote": 1
  },
  "bc:2069944108": {
+  "artist": "SFJ",
   "at": "2026-12-13T15:07:23.698Z",
+  "kind": "new",
   "label": "WONDERFULSOUND",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -1659,8 +2143,13 @@
   "vote": 1
  },
  "bc:2089197162": {
+  "artist": "Cleo Reed",
   "at": "2026-12-13T16:02:58.287Z",
+  "kind": "radio",
   "label": "Cleo Reed",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -1668,8 +2157,11 @@
   "vote": -1
  },
  "bc:2109722423": {
+  "artist": "Two-Piers",
   "at": "2026-12-13T15:07:39.984Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -1682,8 +2174,11 @@
   "vote": 1
  },
  "bc:2126492224": {
+  "artist": "blackliondubsuk",
   "at": "2026-12-13T15:43:16.475Z",
+  "kind": "new",
   "label": "blackliondubsuk",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "reggae",
@@ -1695,8 +2190,11 @@
   "vote": -1
  },
  "bc:214063710": {
+  "artist": "The Cindys",
   "at": "2026-12-13T15:08:29.770Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -1710,8 +2208,13 @@
   "vote": -1
  },
  "bc:2148435995": {
+  "artist": "The Astral Synth Transmitters",
   "at": "2026-12-13T15:55:08.171Z",
+  "kind": "radio",
   "label": "The Astral Synth Transmitters",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -1722,8 +2225,11 @@
   "vote": 1
  },
  "bc:2158004009": {
+  "artist": "Various Artists",
   "at": "2026-12-13T15:29:03.688Z",
+  "kind": "new",
   "label": "Yamatai Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -1738,8 +2244,11 @@
   "vote": -1
  },
  "bc:2162241224": {
+  "artist": "Kev Hopper",
   "at": "2026-12-13T15:03:31.234Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -1754,8 +2263,11 @@
   "vote": -1
  },
  "bc:2163630086": {
+  "artist": "AgainstMe",
   "at": "2026-12-16T08:52:37.971Z",
+  "kind": "shop",
   "label": "HAYES",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -1767,8 +2279,13 @@
   "vote": -1
  },
  "bc:2164982312": {
+  "artist": "Oriana Ikomo",
   "at": "2026-12-13T16:02:40.757Z",
+  "kind": "radio",
   "label": "Oriana Ikomo",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "alternative r&b",
@@ -1781,8 +2298,11 @@
   "vote": -1
  },
  "bc:2170307753": {
+  "artist": "Various Artists",
   "at": "2026-12-15T23:07:21.356Z",
+  "kind": "crate",
   "label": "Jazzman Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz"
@@ -1790,8 +2310,11 @@
   "vote": -1
  },
  "bc:2179773404": {
+  "artist": "blduk",
   "at": "2026-12-13T15:43:28.621Z",
+  "kind": "new",
   "label": "blackliondubsuk",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "reggae dub roots world",
@@ -1804,8 +2327,13 @@
   "vote": -1
  },
  "bc:2181245878": {
+  "artist": "Nídia & Valentina",
   "at": "2026-12-13T15:57:11.845Z",
+  "kind": "radio",
   "label": "Nídia & Valentina",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -1820,8 +2348,11 @@
   "vote": -1
  },
  "bc:2195011202": {
+  "artist": "Marlena Shaw",
   "at": "2026-12-13T14:28:15.066Z",
+  "kind": "crate",
   "label": "Jazzman Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz",
@@ -1834,8 +2365,11 @@
   "vote": 1
  },
  "bc:2215254648": {
+  "artist": "Various Artists",
   "at": "2026-12-13T15:47:11.586Z",
+  "kind": "new",
   "label": "Viper Recordings",
+  "radio": [],
   "section": "other",
   "tags": [
    "dnb",
@@ -1845,8 +2379,11 @@
   "vote": -1
  },
  "bc:2235135854": {
+  "artist": "KRÄX",
   "at": "2026-12-13T15:27:38.712Z",
+  "kind": "new",
   "label": "Flexout Audio",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -1858,8 +2395,11 @@
   "vote": -1
  },
  "bc:2236585292": {
+  "artist": "lateman",
   "at": "2026-12-13T14:06:07.043Z",
+  "kind": "new",
   "label": "The Druids Of Dub",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "140",
@@ -1872,8 +2412,11 @@
   "vote": 1
  },
  "bc:228255937": {
+  "artist": "KnightBlock",
   "at": "2026-12-13T14:02:36.090Z",
+  "kind": "new",
   "label": "Off-License",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -1884,8 +2427,13 @@
   "vote": 1
  },
  "bc:2286875319": {
+  "artist": "Cerrero y la Marea",
   "at": "2026-12-13T16:03:06.381Z",
+  "kind": "radio",
   "label": "Llorona Records",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "amapiano",
@@ -1900,8 +2448,11 @@
   "vote": -1
  },
  "bc:2291281416": {
+  "artist": "James Alexander Bright",
   "at": "2026-12-13T14:19:37.887Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "alternative",
@@ -1916,8 +2467,13 @@
   "vote": -1
  },
  "bc:2296017362": {
+  "artist": "Will Ho Ho Hofbauer",
   "at": "2026-12-13T16:03:37.129Z",
+  "kind": "radio",
   "label": "Will Hofbauer",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "christmas",
@@ -1928,8 +2484,11 @@
   "vote": -1
  },
  "bc:229777751": {
+  "artist": "XEELEE",
   "at": "2026-12-13T15:38:25.752Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "metal",
   "tags": [
    "metal",
@@ -1944,8 +2503,11 @@
   "vote": -1
  },
  "bc:2305765673": {
+  "artist": "0121 Beats",
   "at": "2026-12-13T13:25:43.498Z",
+  "kind": "new",
   "label": "Unlawful Beats",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -1955,8 +2517,11 @@
   "vote": -1
  },
  "bc:2306320960": {
+  "artist": "Hierophant",
   "at": "2026-12-13T15:38:29.181Z",
+  "kind": "new",
   "label": "Tir Na Nog Production",
+  "radio": [],
   "section": "metal",
   "tags": [
    "black metal",
@@ -1967,15 +2532,23 @@
   "vote": -1
  },
  "bc:2310918995": {
+  "artist": "Dark Entries Records",
   "at": "2026-12-16T09:50:36.094Z",
+  "kind": "shop",
   "label": "Dark Entries Records",
+  "radio": [],
   "section": "in the shops",
   "tags": [],
   "vote": -1
  },
  "bc:2326117384": {
+  "artist": "Gwenno",
   "at": "2026-12-13T15:55:50.975Z",
+  "kind": "radio",
   "label": "Gwenno",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "alternative",
@@ -1988,8 +2561,11 @@
   "vote": -1
  },
  "bc:2332929846": {
+  "artist": "BBE",
   "at": "2026-12-13T14:25:44.444Z",
+  "kind": "crate",
   "label": "BBE",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "cover",
@@ -1998,8 +2574,11 @@
   "vote": -1
  },
  "bc:2333070395": {
+  "artist": "Rory Green",
   "at": "2026-12-13T15:38:18.806Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "jazz",
   "tags": [
    "jazz",
@@ -2013,8 +2592,11 @@
   "vote": -1
  },
  "bc:2334494822": {
+  "artist": "Escape 1942",
   "at": "2026-12-13T15:08:16.840Z",
+  "kind": "new",
   "label": "Golden Mare Recording Co.",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -2027,15 +2609,21 @@
   "vote": -1
  },
  "bc:2349875819": {
+  "artist": null,
   "at": "2026-12-15T23:13:47.235Z",
+  "kind": null,
   "label": null,
+  "radio": [],
   "section": null,
   "tags": [],
   "vote": -1
  },
  "bc:2350290568": {
+  "artist": "Wil Bolton",
   "at": "2026-12-13T15:48:01.711Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -2048,8 +2636,11 @@
   "vote": 1
  },
  "bc:2351703539": {
+  "artist": "Keeler x Ruxi",
   "at": "2026-12-13T15:30:53.837Z",
+  "kind": "new",
   "label": "FatBelly",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "electronic",
@@ -2062,8 +2653,11 @@
   "vote": 1
  },
  "bc:2371560243": {
+  "artist": "The Family Grave",
   "at": "2026-12-13T15:04:39.851Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -2078,8 +2672,11 @@
   "vote": -1
  },
  "bc:2379588995": {
+  "artist": "FM Attack",
   "at": "2026-12-15T20:43:13.735Z",
+  "kind": "shop",
   "label": "FM Attack",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -2095,8 +2692,11 @@
   "vote": 1
  },
  "bc:2382778663": {
+  "artist": "James Alexander Bright & Faye Meana",
   "at": "2026-12-15T10:09:47.378Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "disco",
@@ -2106,8 +2706,11 @@
   "vote": -1
  },
  "bc:23830620": {
+  "artist": "Don Distorted",
   "at": "2026-12-13T13:48:51.114Z",
+  "kind": "new",
   "label": "GGM Digital",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "electronic",
@@ -2120,8 +2723,11 @@
   "vote": -1
  },
  "bc:2384787497": {
+  "artist": "Kublai, Freddy B, Zero T",
   "at": "2026-12-13T15:46:57.948Z",
+  "kind": "new",
   "label": "Sofa Sound",
+  "radio": [],
   "section": "other",
   "tags": [
    "zero t",
@@ -2133,15 +2739,23 @@
   "vote": -1
  },
  "bc:238837569": {
+  "artist": "OBF - DUBQUAKE RECORDS",
   "at": "2026-12-15T20:45:39.156Z",
+  "kind": "shop",
   "label": "OBF - DUBQUAKE RECORDS",
+  "radio": [],
   "section": "in the shops",
   "tags": [],
   "vote": -1
  },
  "bc:2388630175": {
+  "artist": "The Trip",
   "at": "2026-12-13T16:01:17.777Z",
+  "kind": "radio",
   "label": "The Trip",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -2151,8 +2765,11 @@
   "vote": -1
  },
  "bc:2397524272": {
+  "artist": "Freshly Squeezed Compilations",
   "at": "2026-12-13T13:51:27.899Z",
+  "kind": "new",
   "label": "Freshly Squeezed Music",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "dance",
@@ -2167,8 +2784,11 @@
   "vote": -1
  },
  "bc:2400116333": {
+  "artist": "LQD8",
   "at": "2026-12-13T14:08:43.741Z",
+  "kind": "new",
   "label": "Audiodeep Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -2183,8 +2803,11 @@
   "vote": -1
  },
  "bc:2407330183": {
+  "artist": "Modex",
   "at": "2026-12-13T15:23:15.456Z",
+  "kind": "new",
   "label": "Neptune Discs",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "electronic",
@@ -2194,8 +2817,11 @@
   "vote": -1
  },
  "bc:2407364181": {
+  "artist": "de Velden",
   "at": "2026-12-13T13:47:09.567Z",
+  "kind": "new",
   "label": "de Velden",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -2207,8 +2833,13 @@
   "vote": -1
  },
  "bc:2414073189": {
+  "artist": "Selva Discos",
   "at": "2026-12-13T16:01:41.009Z",
+  "kind": "radio",
   "label": "Selva Discos",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "brazil",
@@ -2219,8 +2850,11 @@
   "vote": -1
  },
  "bc:2424899498": {
+  "artist": "Mental Hygiene Terrorism Orchestra / Kisschase",
   "at": "2026-12-13T15:38:29.756Z",
+  "kind": "new",
   "label": "Eggy Tapes",
+  "radio": [],
   "section": "metal",
   "tags": [
    "metal",
@@ -2235,8 +2869,13 @@
   "vote": -1
  },
  "bc:2425966174": {
+  "artist": "Rim Kwaku",
   "at": "2026-12-13T15:56:54.388Z",
+  "kind": "radio",
   "label": "Rim Kwaku",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "world"
@@ -2244,8 +2883,13 @@
   "vote": 1
  },
  "bc:2429724117": {
+  "artist": "Michelle David & The True-tones",
   "at": "2026-12-13T16:04:25.182Z",
+  "kind": "radio",
   "label": "Michelle David & The True-tones",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -2255,8 +2899,13 @@
   "vote": -1
  },
  "bc:244323493": {
+  "artist": "The Womack Sisters",
   "at": "2026-12-16T08:56:31.303Z",
+  "kind": "radio",
   "label": "The Womack Sisters",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -2264,8 +2913,11 @@
   "vote": -1
  },
  "bc:2446366258": {
+  "artist": "Platinum City",
   "at": "2026-12-13T15:32:04.524Z",
+  "kind": "new",
   "label": "Do It Anyway Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "disco",
@@ -2276,8 +2928,11 @@
   "vote": -1
  },
  "bc:245284618": {
+  "artist": "AB",
   "at": "2026-12-13T13:26:21.635Z",
+  "kind": "new",
   "label": "Rewind Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "dembow",
@@ -2289,8 +2944,11 @@
   "vote": -1
  },
  "bc:2453969177": {
+  "artist": "GGM Digital",
   "at": "2026-12-13T15:26:41.995Z",
+  "kind": "new",
   "label": "GGM Digital",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "electronic",
@@ -2303,8 +2961,11 @@
   "vote": -1
  },
  "bc:2463902463": {
+  "artist": "Sola",
   "at": "2026-12-16T09:20:33.914Z",
+  "kind": "new",
   "label": "Future Bounce",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -2314,8 +2975,11 @@
   "vote": -1
  },
  "bc:24645867": {
+  "artist": "Biz",
   "at": "2026-12-16T08:59:20.493Z",
+  "kind": "shop",
   "label": "Biz",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "australian techno",
@@ -2328,8 +2992,13 @@
   "vote": -1
  },
  "bc:247268681": {
+  "artist": "BLUMITSU",
   "at": "2026-12-13T16:03:52.652Z",
+  "kind": "radio",
   "label": "BLUMITSU",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -2341,15 +3010,23 @@
   "vote": -1
  },
  "bc:2481678108": {
+  "artist": "Anneli Drecker",
   "at": "2026-12-16T08:56:43.543Z",
+  "kind": "radio",
   "label": "Above Board Projects",
+  "radio": [
+   "Ruf Dug"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": -1
  },
  "bc:2487414907": {
+  "artist": "Kettle Whistle",
   "at": "2026-12-13T15:33:46.526Z",
+  "kind": "new",
   "label": "Minimal Resource Manipulation",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -2361,8 +3038,13 @@
   "vote": -1
  },
  "bc:2491970012": {
+  "artist": "Tenor Saw",
   "at": "2026-12-15T11:11:45.966Z",
+  "kind": "radio",
   "label": "Common Ground International",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "reggae",
@@ -2377,8 +3059,11 @@
   "vote": 1
  },
  "bc:2493572942": {
+  "artist": "folding",
   "at": "2026-12-13T15:48:11.238Z",
+  "kind": "new",
   "label": "utility pole",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -2390,8 +3075,11 @@
   "vote": 1
  },
  "bc:249535883": {
+  "artist": "Lost Control",
   "at": "2026-12-13T15:31:32.038Z",
+  "kind": "new",
   "label": "Off-License",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -2402,8 +3090,11 @@
   "vote": -1
  },
  "bc:2501006952": {
+  "artist": "Morena",
   "at": "2026-12-13T14:23:06.403Z",
+  "kind": "crate",
   "label": "BBE",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "house",
@@ -2415,8 +3106,11 @@
   "vote": 1
  },
  "bc:2514079867": {
+  "artist": "Closed Eye Visualisation",
   "at": "2026-12-13T15:47:50.862Z",
+  "kind": "new",
   "label": "CrannBethadh/Triskelion",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -2428,15 +3122,25 @@
   "vote": -1
  },
  "bc:2516464049": {
+  "artist": "Phonica Records",
   "at": "2026-12-15T17:31:06.020Z",
+  "kind": "radio",
   "label": "Phonica Records",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": 1
  },
  "bc:251913297": {
+  "artist": "Dog on Acid",
   "at": "2026-12-15T17:30:34.059Z",
+  "kind": "radio",
   "label": "Dog on Acid",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -2451,8 +3155,11 @@
   "vote": -1
  },
  "bc:2526930482": {
+  "artist": "Ruadh",
   "at": "2026-12-13T15:38:24.803Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "metal",
   "tags": [
    "metal",
@@ -2466,8 +3173,13 @@
   "vote": -1
  },
  "bc:2536569872": {
+  "artist": "Ray Barretto",
   "at": "2026-12-13T16:09:14.182Z",
+  "kind": "radio",
   "label": "Ray Barretto",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "latin",
@@ -2479,8 +3191,13 @@
   "vote": -1
  },
  "bc:2550238113": {
+  "artist": "Ife Ogunjobi",
   "at": "2026-12-13T16:01:34.193Z",
+  "kind": "radio",
   "label": "Ife Ogunjobi",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "afrobeat",
@@ -2495,8 +3212,11 @@
   "vote": 1
  },
  "bc:2562041065": {
+  "artist": "Putrid intestinal necrotising haemorrhagic tissue",
   "at": "2026-12-13T15:34:18.070Z",
+  "kind": "new",
   "label": "SEPTIC TANK DISTRO",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -2507,8 +3227,11 @@
   "vote": -1
  },
  "bc:2563992294": {
+  "artist": "Crowdpleaser & St Plomb",
   "at": "2026-12-13T13:42:43.745Z",
+  "kind": "new",
   "label": "third ear recordings",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "#ambient",
@@ -2521,8 +3244,11 @@
   "vote": -1
  },
  "bc:2572416046": {
+  "artist": "Black Pyre",
   "at": "2026-12-13T15:38:27.844Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "metal",
   "tags": [
    "metal",
@@ -2536,8 +3262,13 @@
   "vote": -1
  },
  "bc:2581813543": {
+  "artist": "Oren Ambarchi",
   "at": "2026-12-13T15:56:10.585Z",
+  "kind": "radio",
   "label": "Oren Ambarchi",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "alternative",
@@ -2548,8 +3279,11 @@
   "vote": 1
  },
  "bc:2581919825": {
+  "artist": "Scheermann",
   "at": "2026-12-16T08:46:21.911Z",
+  "kind": "shop",
   "label": "SAMMLER",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -2559,8 +3293,13 @@
   "vote": -1
  },
  "bc:2593692256": {
+  "artist": "RAMP",
   "at": "2026-12-13T15:58:19.918Z",
+  "kind": "radio",
   "label": "RAMP",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -2573,8 +3312,11 @@
   "vote": 1
  },
  "bc:2614042847": {
+  "artist": "Kublai",
   "at": "2026-12-13T14:03:45.871Z",
+  "kind": "new",
   "label": "CIA Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "dnb",
@@ -2589,8 +3331,11 @@
   "vote": -1
  },
  "bc:2615485247": {
+  "artist": "Jeff Sova",
   "at": "2026-12-15T10:10:10.480Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "balearic",
@@ -2601,8 +3346,11 @@
   "vote": 1
  },
  "bc:2622405906": {
+  "artist": "Finn Rees",
   "at": "2026-12-16T09:16:07.630Z",
+  "kind": "crate",
   "label": "MR BONGO",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "broken beat",
@@ -2615,15 +3363,23 @@
   "vote": 1
  },
  "bc:2651342878": {
+  "artist": "Papa Records",
   "at": "2026-12-15T17:34:24.545Z",
+  "kind": "radio",
   "label": "Papa Records",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": -1
  },
  "bc:2668042794": {
+  "artist": "Rob Peters",
   "at": "2026-12-13T15:02:35.645Z",
+  "kind": "new",
   "label": "Rob Peters",
+  "radio": [],
   "section": "acoustic",
   "tags": [
    "acoustic",
@@ -2632,8 +3388,11 @@
   "vote": -1
  },
  "bc:2686981940": {
+  "artist": "The Prodigy",
   "at": "2026-12-16T08:52:30.471Z",
+  "kind": "shop",
   "label": "The Prodigy",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -2646,8 +3405,13 @@
   "vote": -1
  },
  "bc:2697883190": {
+  "artist": "The Valentines",
   "at": "2026-12-13T16:05:53.963Z",
+  "kind": "radio",
   "label": "Backbeats Magazine",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "afrosoul",
@@ -2660,8 +3424,11 @@
   "vote": -1
  },
  "bc:2712652588": {
+  "artist": "Ricardo Arias and Miguel Frasconi",
   "at": "2026-12-13T15:34:00.850Z",
+  "kind": "new",
   "label": "scatterArchive",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -2676,8 +3443,13 @@
   "vote": -1
  },
  "bc:2713215766": {
+  "artist": "Eddie Kendricks",
   "at": "2026-12-13T16:42:19.176Z",
+  "kind": "radio",
   "label": "Z Records",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "deep house",
@@ -2690,8 +3462,11 @@
   "vote": -1
  },
  "bc:2743389610": {
+  "artist": "Jordan Peak",
   "at": "2026-12-13T14:00:41.256Z",
+  "kind": "new",
   "label": "HARDLINE",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -2704,8 +3479,13 @@
   "vote": 1
  },
  "bc:2745106513": {
+  "artist": "Talking Heads",
   "at": "2026-12-13T15:53:17.491Z",
+  "kind": "radio",
   "label": "RetroWave Nostalgia Records",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "70s electronic",
@@ -2718,8 +3498,13 @@
   "vote": 1
  },
  "bc:2747313119": {
+  "artist": "The Temptations",
   "at": "2026-12-15T17:29:54.298Z",
+  "kind": "radio",
   "label": "Ultimate Soul Playlist",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "cinematic soul",
@@ -2732,8 +3517,11 @@
   "vote": 1
  },
  "bc:2763332227": {
+  "artist": "BANGERZ & SMASH",
   "at": "2026-12-13T15:24:57.185Z",
+  "kind": "new",
   "label": "KLR Records",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -2744,8 +3532,13 @@
   "vote": -1
  },
  "bc:2776338472": {
+  "artist": "Julion De'Angelo",
   "at": "2026-12-13T15:52:27.396Z",
+  "kind": "radio",
   "label": "Julion De'Angelo",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "funk",
@@ -2754,8 +3547,11 @@
   "vote": 1
  },
  "bc:2776460539": {
+  "artist": "JALA",
   "at": "2026-12-13T15:22:56.991Z",
+  "kind": "new",
   "label": "EarToGround Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "eartoground",
@@ -2764,8 +3560,11 @@
   "vote": -1
  },
  "bc:2778513009": {
+  "artist": "Fcukers",
   "at": "2026-12-16T00:09:41.620Z",
+  "kind": "shop",
   "label": "Fcukers",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -2777,8 +3576,11 @@
   "vote": 1
  },
  "bc:2782758781": {
+  "artist": "Odium Records",
   "at": "2026-12-13T15:38:23.584Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "metal",
   "tags": [
    "metal",
@@ -2789,8 +3591,13 @@
   "vote": -1
  },
  "bc:2784945991": {
+  "artist": "KADE MONROE",
   "at": "2026-12-13T16:09:05.277Z",
+  "kind": "radio",
   "label": "KADE MONROE",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -2803,8 +3610,11 @@
   "vote": -1
  },
  "bc:2788747591": {
+  "artist": "Bo Bensdorp",
   "at": "2026-12-13T13:34:32.530Z",
+  "kind": "new",
   "label": "Club Fantasy",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "90s",
@@ -2817,8 +3627,13 @@
   "vote": -1
  },
  "bc:2799228686": {
+  "artist": "Malcolm Strachan",
   "at": "2026-12-13T16:08:07.793Z",
+  "kind": "radio",
   "label": "Malcolm Strachan",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "bluenote",
@@ -2830,8 +3645,13 @@
   "vote": -1
  },
  "bc:2808312097": {
+  "artist": "Jameszoo",
   "at": "2026-12-13T15:52:52.751Z",
+  "kind": "radio",
   "label": "Jameszoo",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -2839,8 +3659,11 @@
   "vote": 1
  },
  "bc:2825216943": {
+  "artist": "Riff Kitten",
   "at": "2026-12-16T00:21:00.758Z",
+  "kind": "new",
   "label": "Freshly Squeezed Music",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "dance",
@@ -2855,8 +3678,11 @@
   "vote": -1
  },
  "bc:2828237951": {
+  "artist": "SETTLE DOWN",
   "at": "2026-12-13T15:24:10.457Z",
+  "kind": "new",
   "label": "Flexout Audio",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "electronic",
@@ -2869,15 +3695,21 @@
   "vote": -1
  },
  "bc:2836768213": {
+  "artist": "Definitive Recordings",
   "at": "2026-12-16T09:50:50.925Z",
+  "kind": "shop",
   "label": "Definitive Recordings",
+  "radio": [],
   "section": "in the shops",
   "tags": [],
   "vote": -1
  },
  "bc:2851612638": {
+  "artist": "Russell Nash",
   "at": "2026-12-13T15:23:52.993Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -2890,8 +3722,11 @@
   "vote": -1
  },
  "bc:2854614425": {
+  "artist": "Jah Jah Breaks",
   "at": "2026-12-13T15:22:51.338Z",
+  "kind": "new",
   "label": "Pickled Trax",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum & bass",
@@ -2906,8 +3741,11 @@
   "vote": -1
  },
  "bc:2857767568": {
+  "artist": "Junior Dread",
   "at": "2026-12-13T15:44:04.950Z",
+  "kind": "new",
   "label": "Shaolin Records",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "dancehall",
@@ -2920,8 +3758,11 @@
   "vote": -1
  },
  "bc:2862701707": {
+  "artist": "Klubfiller x Yannis G",
   "at": "2026-12-13T15:27:24.380Z",
+  "kind": "new",
   "label": "Ravelife",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "electronic",
@@ -2933,8 +3774,11 @@
   "vote": -1
  },
  "bc:2871919501": {
+  "artist": "Reflex Blue",
   "at": "2026-12-13T15:45:15.797Z",
+  "kind": "new",
   "label": "20/20 Vision",
+  "radio": [],
   "section": "other",
   "tags": [
    "berlin",
@@ -2947,8 +3791,11 @@
   "vote": 1
  },
  "bc:2878834636": {
+  "artist": "EIJER",
   "at": "2026-12-13T15:44:59.591Z",
+  "kind": "new",
   "label": "Metalheadz",
+  "radio": [],
   "section": "other",
   "tags": [
    "eijer",
@@ -2963,8 +3810,11 @@
   "vote": -1
  },
  "bc:2888396542": {
+  "artist": "v/a",
   "at": "2026-12-13T15:48:25.679Z",
+  "kind": "new",
   "label": "Institute For Alien Research",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -2977,15 +3827,21 @@
   "vote": -1
  },
  "bc:2892478676": {
+  "artist": "Various",
   "at": "2026-12-13T15:45:18.675Z",
+  "kind": "new",
   "label": "Claremont 56",
+  "radio": [],
   "section": "other",
   "tags": [],
   "vote": -1
  },
  "bc:2903353154": {
+  "artist": "Dust Theory",
   "at": "2026-12-13T13:50:19.185Z",
+  "kind": "new",
   "label": "Audiodeep Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "2-step garage",
@@ -3000,8 +3856,11 @@
   "vote": -1
  },
  "bc:2905708540": {
+  "artist": "Various Artists",
   "at": "2026-12-13T15:45:25.892Z",
+  "kind": "new",
   "label": "Viper Recordings",
+  "radio": [],
   "section": "other",
   "tags": [
    "dnbmusic",
@@ -3010,8 +3869,13 @@
   "vote": -1
  },
  "bc:2911392382": {
+  "artist": "Louie Vega presents Funki Cadets",
   "at": "2026-12-13T16:00:46.338Z",
+  "kind": "radio",
   "label": "Louie Vega",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -3024,8 +3888,11 @@
   "vote": -1
  },
  "bc:2912510169": {
+  "artist": "SAMA",
   "at": "2026-12-16T08:52:34.408Z",
+  "kind": "shop",
   "label": "Moving Pressure",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -3038,8 +3905,11 @@
   "vote": -1
  },
  "bc:2914058792": {
+  "artist": "Radman",
   "at": "2026-12-16T09:01:09.421Z",
+  "kind": "shop",
   "label": "Radman",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "acid",
@@ -3057,8 +3927,11 @@
   "vote": 1
  },
  "bc:294154274": {
+  "artist": "immortal replicator",
   "at": "2026-12-16T08:59:50.217Z",
+  "kind": "shop",
   "label": "immortal replicator",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -3070,8 +3943,13 @@
   "vote": 1
  },
  "bc:2944068716": {
+  "artist": "Capiuz",
   "at": "2026-12-13T16:04:07.159Z",
+  "kind": "radio",
   "label": "Capiuz",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "berlin",
@@ -3086,8 +3964,11 @@
   "vote": -1
  },
  "bc:294760593": {
+  "artist": "Matt O'Brien",
   "at": "2026-12-13T15:27:54.261Z",
+  "kind": "new",
   "label": "Off-key Industries",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "electronic",
@@ -3102,8 +3983,11 @@
   "vote": -1
  },
  "bc:2954119559": {
+  "artist": "Lady Dammage",
   "at": "2026-12-13T15:31:25.608Z",
+  "kind": "new",
   "label": "Darkside Unleashed",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "electronic",
@@ -3115,8 +3999,11 @@
   "vote": -1
  },
  "bc:2982174459": {
+  "artist": "Fila Brazillia",
   "at": "2026-12-15T20:44:16.912Z",
+  "kind": "shop",
   "label": "Fila Brazillia",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "david mcsherry",
@@ -3132,8 +4019,11 @@
   "vote": 1
  },
  "bc:2993514497": {
+  "artist": "blduk",
   "at": "2026-12-13T15:43:33.251Z",
+  "kind": "new",
   "label": "blackliondubsuk",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "reggae",
@@ -3144,8 +4034,11 @@
   "vote": -1
  },
  "bc:3036734425": {
+  "artist": "Dju",
   "at": "2026-12-13T15:29:53.196Z",
+  "kind": "new",
   "label": "Profound Sound",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "140",
@@ -3160,8 +4053,11 @@
   "vote": 1
  },
  "bc:3041723074": {
+  "artist": "Carey Harris and Michael Orr",
   "at": "2026-12-13T14:27:10.415Z",
+  "kind": "crate",
   "label": "MR BONGO",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "funk",
@@ -3174,8 +4070,11 @@
   "vote": -1
  },
  "bc:3042735141": {
+  "artist": "BNA",
   "at": "2026-12-13T15:29:20.400Z",
+  "kind": "new",
   "label": "BNA Sounds",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -3187,8 +4086,11 @@
   "vote": -1
  },
  "bc:3060227589": {
+  "artist": "Suzi MacGregor",
   "at": "2026-12-13T15:41:24.418Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "pop",
   "tags": [
    "pop",
@@ -3201,8 +4103,11 @@
   "vote": -1
  },
  "bc:3093005057": {
+  "artist": "El Calefón",
   "at": "2026-12-13T14:21:54.557Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "brazil",
@@ -3211,8 +4116,11 @@
   "vote": -1
  },
  "bc:310096768": {
+  "artist": "Datkid",
   "at": "2026-12-13T15:36:23.217Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "hip-hop/rap",
   "tags": [
    "hip-hop/rap",
@@ -3227,15 +4135,23 @@
   "vote": -1
  },
  "bc:3127674194": {
+  "artist": "Domingo Cura",
   "at": "2026-12-13T16:00:17.663Z",
+  "kind": "radio",
   "label": "BBE",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": 1
  },
  "bc:3135049798": {
+  "artist": "Andrew Leslie Hooker & Emil Karlsen",
   "at": "2026-12-13T13:37:14.953Z",
+  "kind": "new",
   "label": "scatterArchive",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "andrew leslie hooker",
@@ -3250,8 +4166,11 @@
   "vote": 1
  },
  "bc:3140383455": {
+  "artist": "Supersilent",
   "at": "2026-12-16T08:59:17.383Z",
+  "kind": "shop",
   "label": "Supersilent",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "experimental",
@@ -3262,8 +4181,13 @@
   "vote": -1
  },
  "bc:3148990195": {
+  "artist": "Clone Royal Oak",
   "at": "2026-12-15T17:33:41.532Z",
+  "kind": "radio",
   "label": "Clone Royal Oak",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -3272,8 +4196,13 @@
   "vote": -1
  },
  "bc:315740527": {
+  "artist": "Renegade Soundwave x Dreadzone",
   "at": "2026-12-15T17:29:15.815Z",
+  "kind": "radio",
   "label": "Jack Said What",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "united kingdom"
@@ -3281,8 +4210,11 @@
   "vote": -1
  },
  "bc:3184209517": {
+  "artist": "VÄLVĒ",
   "at": "2026-12-13T15:33:28.118Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -3293,8 +4225,11 @@
   "vote": 1
  },
  "bc:3184211083": {
+  "artist": "Dom & Roland / Benny L",
   "at": "2026-12-16T08:59:40.717Z",
+  "kind": "shop",
   "label": "Dom & Roland",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "dnb",
@@ -3307,8 +4242,13 @@
   "vote": -1
  },
  "bc:3189137411": {
+  "artist": "Jay Sound",
   "at": "2026-12-15T17:32:44.263Z",
+  "kind": "radio",
   "label": "Jay Sound",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -3316,8 +4256,11 @@
   "vote": 1
  },
  "bc:3191318193": {
+  "artist": "Toru Katsuta",
   "at": "2026-12-16T08:51:58.041Z",
+  "kind": "shop",
   "label": "Modwerks",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -3328,8 +4271,13 @@
   "vote": -1
  },
  "bc:3199065818": {
+  "artist": "kléo",
   "at": "2026-12-15T17:33:58.026Z",
+  "kind": "radio",
   "label": "kléo",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -3338,8 +4286,13 @@
   "vote": 1
  },
  "bc:3200140046": {
+  "artist": "Nídia & Valentina",
   "at": "2026-12-13T15:55:37.681Z",
+  "kind": "radio",
   "label": "Nídia & Valentina",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -3347,8 +4300,13 @@
   "vote": 1
  },
  "bc:3217510737": {
+  "artist": "Crackazat",
   "at": "2026-12-13T16:07:11.016Z",
+  "kind": "radio",
   "label": "Crackazat",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -3358,8 +4316,11 @@
   "vote": 1
  },
  "bc:3228220727": {
+  "artist": "Tenderlonious",
   "at": "2026-12-13T16:44:00.601Z",
+  "kind": "new",
   "label": "22a",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "22a",
@@ -3374,8 +4335,13 @@
   "vote": 1
  },
  "bc:3231160420": {
+  "artist": "Vampisoul",
   "at": "2026-12-13T16:02:28.943Z",
+  "kind": "radio",
   "label": "Vampisoul",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "afrobeat",
@@ -3388,8 +4354,13 @@
   "vote": 1
  },
  "bc:3239087534": {
+  "artist": "Jalen Ngonda",
   "at": "2026-12-13T16:07:54.237Z",
+  "kind": "radio",
   "label": "Jalen Ngonda",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "70s soul",
@@ -3402,8 +4373,13 @@
   "vote": 1
  },
  "bc:3261458784": {
+  "artist": "Cleo Reed",
   "at": "2026-12-13T16:02:45.219Z",
+  "kind": "radio",
   "label": "Cleo Reed",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -3418,8 +4394,11 @@
   "vote": -1
  },
  "bc:3263485174": {
+  "artist": "Flagburner",
   "at": "2026-12-13T15:38:28.539Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "metal",
   "tags": [
    "metal",
@@ -3430,8 +4409,13 @@
   "vote": -1
  },
  "bc:3264571582": {
+  "artist": "Kenny Larkin",
   "at": "2026-12-13T15:58:09.754Z",
+  "kind": "radio",
   "label": "Above Board Projects",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "detroit techno",
@@ -3440,8 +4424,13 @@
   "vote": 1
  },
  "bc:3290309828": {
+  "artist": "CAN",
   "at": "2026-12-16T08:57:56.260Z",
+  "kind": "radio",
   "label": "CAN",
+  "radio": [
+   "Carolina Soul"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -3452,8 +4441,11 @@
   "vote": 1
  },
  "bc:3292029044": {
+  "artist": "Faulty Lights",
   "at": "2026-12-13T15:30:27.971Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -3466,8 +4458,11 @@
   "vote": 1
  },
  "bc:3292182339": {
+  "artist": "Speed Hearse",
   "at": "2026-12-13T15:04:34.088Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -3478,8 +4473,13 @@
   "vote": -1
  },
  "bc:3317660410": {
+  "artist": "Lance Ferguson",
   "at": "2026-12-13T16:07:43.637Z",
+  "kind": "radio",
   "label": "Lance Ferguson",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "australia",
@@ -3489,8 +4489,11 @@
   "vote": 1
  },
  "bc:3345495568": {
+  "artist": "Dan Speed",
   "at": "2026-12-13T13:45:52.332Z",
+  "kind": "new",
   "label": "Dan Speed",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "4x4",
@@ -3502,8 +4505,13 @@
   "vote": -1
  },
  "bc:3364054093": {
+  "artist": "The Womack Sisters",
   "at": "2026-12-16T08:56:30.173Z",
+  "kind": "radio",
   "label": "The Womack Sisters",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -3511,8 +4519,11 @@
   "vote": -1
  },
  "bc:3367091013": {
+  "artist": "Various",
   "at": "2026-12-13T14:28:10.838Z",
+  "kind": "crate",
   "label": "Jazzman Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz",
@@ -3525,8 +4536,13 @@
   "vote": 1
  },
  "bc:3367325522": {
+  "artist": "Facta & K-LONE",
   "at": "2026-12-15T22:58:11.384Z",
+  "kind": "radio",
   "label": "Aus Music",
+  "radio": [
+   "Moxie"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -3534,8 +4550,13 @@
   "vote": 1
  },
  "bc:339697196": {
+  "artist": "Deetron",
   "at": "2026-12-13T16:01:02.928Z",
+  "kind": "radio",
   "label": "Deetron",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "90s house",
@@ -3550,8 +4571,11 @@
   "vote": -1
  },
  "bc:3398513380": {
+  "artist": "Duke Higham",
   "at": "2026-12-13T13:50:08.249Z",
+  "kind": "new",
   "label": "Profound Sound",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "140",
@@ -3566,8 +4590,11 @@
   "vote": 1
  },
  "bc:3400457831": {
+  "artist": "Factory Floor",
   "at": "2026-12-13T15:26:28.023Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -3581,8 +4608,13 @@
   "vote": -1
  },
  "bc:3400945629": {
+  "artist": "Scarlett O'Malley",
   "at": "2026-12-15T22:58:20.370Z",
+  "kind": "radio",
   "label": "Moxie",
+  "radio": [
+   "Moxie"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -3590,8 +4622,11 @@
   "vote": 1
  },
  "bc:3401948659": {
+  "artist": "My Bad Sister x CLSTRFCK",
   "at": "2026-12-13T14:12:06.379Z",
+  "kind": "new",
   "label": "Tantrum Records",
+  "radio": [],
   "section": "breaks",
   "tags": [
    "8hz",
@@ -3606,8 +4641,11 @@
   "vote": -1
  },
  "bc:3411856066": {
+  "artist": "Nubiyan Twist",
   "at": "2026-12-16T09:26:23.673Z",
+  "kind": "crate",
   "label": "Strut",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz",
@@ -3618,8 +4656,11 @@
   "vote": 1
  },
  "bc:3417544225": {
+  "artist": "JSPRV35",
   "at": "2026-12-16T08:45:51.990Z",
+  "kind": "shop",
   "label": "V35 Records",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -3628,8 +4669,13 @@
   "vote": -1
  },
  "bc:3417557036": {
+  "artist": "Monsieur Van Pratt",
   "at": "2026-12-13T16:06:08.994Z",
+  "kind": "radio",
   "label": "Monsieur Van Pratt",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -3641,8 +4687,13 @@
   "vote": -1
  },
  "bc:342473729": {
+  "artist": "Romaal Kultan",
   "at": "2026-12-13T15:57:17.126Z",
+  "kind": "radio",
   "label": "Romaal Kultan",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "acid",
@@ -3655,8 +4706,11 @@
   "vote": 1
  },
  "bc:3426487549": {
+  "artist": "slavestudios",
   "at": "2026-12-13T15:32:26.014Z",
+  "kind": "new",
   "label": "slavestudios",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "acid",
@@ -3671,8 +4725,11 @@
   "vote": 1
  },
  "bc:3428490880": {
+  "artist": "Bricolage VA",
   "at": "2026-12-13T15:29:32.437Z",
+  "kind": "new",
   "label": "Bricolage",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -3687,8 +4744,11 @@
   "vote": -1
  },
  "bc:3435683174": {
+  "artist": "DJ Stingray 313",
   "at": "2026-12-16T09:01:16.331Z",
+  "kind": "shop",
   "label": "DJ Stingray 313",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "313",
@@ -3706,8 +4766,13 @@
   "vote": -1
  },
  "bc:3436130884": {
+  "artist": "Todd Rundgren",
   "at": "2026-12-15T17:30:20.667Z",
+  "kind": "radio",
   "label": "Todd Rundgren",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "pop rock",
@@ -3720,8 +4785,11 @@
   "vote": -1
  },
  "bc:3436638485": {
+  "artist": "Dora Morelenbaum",
   "at": "2026-12-15T10:10:25.620Z",
+  "kind": "crate",
   "label": "MR BONGO",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "acoustic",
@@ -3736,8 +4804,13 @@
   "vote": -1
  },
  "bc:3436982317": {
+  "artist": "Telemakus",
   "at": "2026-12-16T08:56:54.524Z",
+  "kind": "radio",
   "label": "Telemakus",
+  "radio": [
+   "Alexander Nut"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -3749,8 +4822,13 @@
   "vote": 1
  },
  "bc:3452547472": {
+  "artist": "J Dilla",
   "at": "2026-12-13T15:53:10.524Z",
+  "kind": "radio",
   "label": "J Dilla",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "hip-hop/rap"
@@ -3758,8 +4836,11 @@
   "vote": 1
  },
  "bc:3460728800": {
+  "artist": "Jacques Chapelle",
   "at": "2026-12-13T14:00:00.967Z",
+  "kind": "new",
   "label": "Tantrum Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "90s",
@@ -3774,8 +4855,11 @@
   "vote": -1
  },
  "bc:3479126698": {
+  "artist": "blackliondubsuk",
   "at": "2026-12-13T15:43:50.448Z",
+  "kind": "new",
   "label": "blackliondubsuk",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "reggae",
@@ -3790,8 +4874,13 @@
   "vote": -1
  },
  "bc:3486591602": {
+  "artist": "R+R, Roland Leesker, Ricardo Villalobos",
   "at": "2026-12-15T17:31:43.339Z",
+  "kind": "radio",
   "label": "Secret Weapon Records",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -3802,8 +4891,11 @@
   "vote": -1
  },
  "bc:3500998070": {
+  "artist": "Inca Pax",
   "at": "2026-12-13T15:27:00.287Z",
+  "kind": "new",
   "label": "Tutamen",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "electronic",
@@ -3816,8 +4908,13 @@
   "vote": -1
  },
  "bc:3510651303": {
+  "artist": "L'Rain",
   "at": "2026-12-13T15:57:26.265Z",
+  "kind": "radio",
   "label": "L'Rain",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -3827,8 +4924,11 @@
   "vote": 1
  },
  "bc:3515135923": {
+  "artist": "Endlec",
   "at": "2026-12-16T09:00:52.749Z",
+  "kind": "shop",
   "label": "RENEGADE METHODZ",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -3843,8 +4943,11 @@
   "vote": -1
  },
  "bc:3526410947": {
+  "artist": "KLOUD",
   "at": "2026-12-13T15:27:20.508Z",
+  "kind": "new",
   "label": "Teletech",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "electronic",
@@ -3854,8 +4957,11 @@
   "vote": -1
  },
  "bc:3533422817": {
+  "artist": "Chris Hull",
   "at": "2026-12-13T15:35:17.809Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -3870,8 +4976,13 @@
   "vote": -1
  },
  "bc:353713456": {
+  "artist": "Ren Harvieu",
   "at": "2026-12-15T17:30:12.754Z",
+  "kind": "radio",
   "label": "Ren Harvieu",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "pop",
@@ -3883,8 +4994,11 @@
   "vote": -1
  },
  "bc:3545773789": {
+  "artist": "Eusebeia",
   "at": "2026-12-13T15:26:19.663Z",
+  "kind": "new",
   "label": "Western Lore",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "electronic",
@@ -3899,8 +5013,11 @@
   "vote": -1
  },
  "bc:3552521591": {
+  "artist": "Ken@Work",
   "at": "2026-12-13T15:30:59.597Z",
+  "kind": "new",
   "label": "Tasty Recordings",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "disco edit",
@@ -3914,8 +5031,11 @@
   "vote": -1
  },
  "bc:3561879977": {
+  "artist": "Roy Ayers",
   "at": "2026-12-13T16:42:07.122Z",
+  "kind": "crate",
   "label": "BBE",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "electronic",
@@ -3928,8 +5048,13 @@
   "vote": -1
  },
  "bc:3567158875": {
+  "artist": "Lenna Bahule & Ben Jacov",
   "at": "2026-12-13T16:04:13.399Z",
+  "kind": "radio",
   "label": "Lenna Bahule & Ben Jacov",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "bailefunk",
@@ -3941,8 +5066,13 @@
   "vote": -1
  },
  "bc:3575230034": {
+  "artist": "™Shall I Bruk It",
   "at": "2026-12-13T16:42:31.904Z",
+  "kind": "radio",
   "label": "™Shall I Bruk It",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "broken beat",
@@ -3954,8 +5084,11 @@
   "vote": -1
  },
  "bc:3599852190": {
+  "artist": "james K",
   "at": "2026-12-16T09:00:09.236Z",
+  "kind": "shop",
   "label": "james K",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -3967,8 +5100,11 @@
   "vote": -1
  },
  "bc:3625609792": {
+  "artist": "The Noisy Line",
   "at": "2026-12-13T15:29:15.598Z",
+  "kind": "new",
   "label": "Freshly Squeezed Music",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "balkan",
@@ -3983,8 +5119,11 @@
   "vote": -1
  },
  "bc:3650523763": {
+  "artist": "The Swing Bot",
   "at": "2026-12-13T15:28:26.148Z",
+  "kind": "new",
   "label": "Freshly Squeezed Music",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "dance",
@@ -3999,8 +5138,11 @@
   "vote": -1
  },
  "bc:3652663148": {
+  "artist": "Various Artists",
   "at": "2026-12-13T14:28:28.638Z",
+  "kind": "crate",
   "label": "Jazzman Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz",
@@ -4010,8 +5152,13 @@
   "vote": -1
  },
  "bc:3663868170": {
+  "artist": "Tulei",
   "at": "2026-12-13T15:54:25.993Z",
+  "kind": "radio",
   "label": "Tulei",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -4022,8 +5169,11 @@
   "vote": 1
  },
  "bc:3670113927": {
+  "artist": "David Delarre",
   "at": "2026-12-13T15:34:39.373Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -4036,8 +5186,11 @@
   "vote": -1
  },
  "bc:3672493034": {
+  "artist": "Two-Piers",
   "at": "2026-12-13T15:09:10.776Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -4050,8 +5203,13 @@
   "vote": -1
  },
  "bc:369316738": {
+  "artist": "Space Ghost",
   "at": "2026-12-16T00:04:30.778Z",
+  "kind": "radio",
   "label": "Space Ghost",
+  "radio": [
+   "Moxie"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -4059,8 +5217,13 @@
   "vote": 1
  },
  "bc:3696215056": {
+  "artist": "Canned Heat",
   "at": "2026-12-15T17:27:22.672Z",
+  "kind": "radio",
   "label": "This Is... 1960 - 1979",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "cumbia pop",
@@ -4073,8 +5236,11 @@
   "vote": -1
  },
  "bc:3696515496": {
+  "artist": "LJM.",
   "at": "2026-12-16T09:00:24.569Z",
+  "kind": "shop",
   "label": "LJM.",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "alternative",
@@ -4087,8 +5253,13 @@
   "vote": -1
  },
  "bc:3712864105": {
+  "artist": "Reginald Omas Mamode IV",
   "at": "2026-12-15T17:30:07.689Z",
+  "kind": "radio",
   "label": "Reginald Omas Mamode IV",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "hip-hop/rap",
@@ -4099,8 +5270,11 @@
   "vote": 1
  },
  "bc:3713662478": {
+  "artist": "Neptune Discs",
   "at": "2026-12-13T15:29:07.278Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "electronic",
@@ -4110,8 +5284,11 @@
   "vote": -1
  },
  "bc:3740306533": {
+  "artist": "Norken & Mijaga",
   "at": "2026-12-13T15:23:22.820Z",
+  "kind": "new",
   "label": "Hydrogen Dukebox Records",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -4124,8 +5301,11 @@
   "vote": -1
  },
  "bc:3756223417": {
+  "artist": "KeTrab",
   "at": "2026-12-13T15:45:39.238Z",
+  "kind": "new",
   "label": "Nota Fortis Records",
+  "radio": [],
   "section": "other",
   "tags": [
    "#acidtechno",
@@ -4137,8 +5317,11 @@
   "vote": -1
  },
  "bc:3773524600": {
+  "artist": "Ghettofix Revolution, Raggo Zulu Rebel, George Palmer",
   "at": "2026-12-13T15:43:55.688Z",
+  "kind": "new",
   "label": "Ghettofix Revolution Records",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "reggae",
@@ -4153,8 +5336,11 @@
   "vote": -1
  },
  "bc:3777877455": {
+  "artist": "Käälm",
   "at": "2026-12-13T15:08:20.527Z",
+  "kind": "new",
   "label": "Shore Dive Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -4168,8 +5354,11 @@
   "vote": -1
  },
  "bc:3779156929": {
+  "artist": "Ancient Stone",
   "at": "2026-12-13T15:43:40.748Z",
+  "kind": "new",
   "label": "Shaolin Records",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "dancehall",
@@ -4184,8 +5373,11 @@
   "vote": -1
  },
  "bc:3792251890": {
+  "artist": "Inland Years",
   "at": "2026-12-13T15:02:54.685Z",
+  "kind": "new",
   "label": "Safe Suburban Home Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -4198,8 +5390,11 @@
   "vote": -1
  },
  "bc:3793104298": {
+  "artist": "A LARGE SHEET OF MUSCLE",
   "at": "2026-12-13T15:21:08.107Z",
+  "kind": "new",
   "label": "U G ORGANIC THROAT BLOWER",
+  "radio": [],
   "section": "devotional",
   "tags": [
    "devotional",
@@ -4210,8 +5405,11 @@
   "vote": -1
  },
  "bc:3793753086": {
+  "artist": "Rob Peters",
   "at": "2026-12-13T15:02:47.463Z",
+  "kind": "new",
   "label": "Rob Peters",
+  "radio": [],
   "section": "acoustic",
   "tags": [
    "acoustic",
@@ -4220,8 +5418,11 @@
   "vote": -1
  },
  "bc:3797208516": {
+  "artist": "0121 Beats & The Bline",
   "at": "2026-12-13T13:26:08.351Z",
+  "kind": "new",
   "label": "Unlawful Beats",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -4231,8 +5432,13 @@
   "vote": -1
  },
  "bc:3801798920": {
+  "artist": "Donato Dozzy",
   "at": "2026-12-15T11:12:05.646Z",
+  "kind": "radio",
   "label": "Donato Dozzy",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -4245,8 +5451,13 @@
   "vote": -1
  },
  "bc:3808064735": {
+  "artist": "Maceo Parker",
   "at": "2026-12-15T17:26:47.527Z",
+  "kind": "radio",
   "label": "Maceo Parker",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "funk",
@@ -4257,8 +5468,13 @@
   "vote": -1
  },
  "bc:3817786028": {
+  "artist": "DJ AKEE",
   "at": "2026-12-13T16:01:26.197Z",
+  "kind": "radio",
   "label": "DJ AKEE",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "deep house",
@@ -4270,8 +5486,13 @@
   "vote": -1
  },
  "bc:3821261850": {
+  "artist": "Riddim Chango Records",
   "at": "2026-12-15T17:29:03.322Z",
+  "kind": "radio",
   "label": "Riddim Chango Records",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -4281,8 +5502,13 @@
   "vote": -1
  },
  "bc:3823400160": {
+  "artist": "Space Ghost",
   "at": "2026-12-16T00:04:06.383Z",
+  "kind": "radio",
   "label": "Space Ghost",
+  "radio": [
+   "Moxie"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -4290,15 +5516,23 @@
   "vote": 1
  },
  "bc:3832538639": {
+  "artist": "Ron Trent",
   "at": "2026-12-15T17:34:35.796Z",
+  "kind": "radio",
   "label": "Sacred Medicine",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": -1
  },
  "bc:3847339547": {
+  "artist": "The Teknoist, Dolphin, DJ Tox",
   "at": "2026-12-13T15:28:35.362Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "electronic",
@@ -4313,8 +5547,11 @@
   "vote": -1
  },
  "bc:3857158846": {
+  "artist": "DJ SICKFUCK",
   "at": "2026-12-13T15:05:07.920Z",
+  "kind": "new",
   "label": "Clan Destine Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -4329,15 +5566,23 @@
   "vote": -1
  },
  "bc:3861067037": {
+  "artist": "Benedikt Frey",
   "at": "2026-12-13T15:46:41.046Z",
+  "kind": "new",
   "label": "Club Blanco",
+  "radio": [],
   "section": "other",
   "tags": [],
   "vote": 1
  },
  "bc:386756277": {
+  "artist": "Junior Dell & The D-Lites",
   "at": "2026-12-13T16:06:03.427Z",
+  "kind": "radio",
   "label": "Original Gravity",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "latin",
@@ -4352,8 +5597,11 @@
   "vote": 1
  },
  "bc:3869355746": {
+  "artist": "slavestudios",
   "at": "2026-12-13T15:28:13.108Z",
+  "kind": "new",
   "label": "slavestudios",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "acid",
@@ -4368,8 +5616,13 @@
   "vote": -1
  },
  "bc:3891547507": {
+  "artist": "The Womack Sisters",
   "at": "2026-12-16T08:56:32.678Z",
+  "kind": "radio",
   "label": "The Womack Sisters",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -4377,8 +5630,13 @@
   "vote": -1
  },
  "bc:389381728": {
+  "artist": "Cameo Blush",
   "at": "2026-12-13T16:03:46.650Z",
+  "kind": "radio",
   "label": "Cameo Blush",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic"
@@ -4386,8 +5644,13 @@
   "vote": -1
  },
  "bc:3900007600": {
+  "artist": "David Lynch",
   "at": "2026-12-15T17:32:05.787Z",
+  "kind": "radio",
   "label": "David Lynch",
+  "radio": [
+   "Bradley Zero"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -4399,8 +5662,13 @@
   "vote": -1
  },
  "bc:3928931212": {
+  "artist": "Victor Davies",
   "at": "2026-12-13T16:05:27.436Z",
+  "kind": "radio",
   "label": "Victor Davies",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "world"
@@ -4408,8 +5676,11 @@
   "vote": -1
  },
  "bc:3945681219": {
+  "artist": "0121 Beats",
   "at": "2026-12-13T13:43:45.078Z",
+  "kind": "new",
   "label": "Unlawful Beats",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -4419,8 +5690,11 @@
   "vote": -1
  },
  "bc:3953747504": {
+  "artist": "Hodge",
   "at": "2026-12-13T15:22:23.784Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "electronic",
@@ -4435,15 +5709,25 @@
   "vote": -1
  },
  "bc:3954506034": {
+  "artist": "Ginger Baker",
   "at": "2026-12-13T15:54:57.398Z",
+  "kind": "radio",
   "label": "BBE",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": -1
  },
  "bc:3984036197": {
+  "artist": "Paul Jeffrey",
   "at": "2026-12-15T17:35:08.043Z",
+  "kind": "radio",
   "label": "Paul Jeffrey",
+  "radio": [
+   "Carolina Soul"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -4453,8 +5737,11 @@
   "vote": -1
  },
  "bc:3995799449": {
+  "artist": "Motorik Road Trip",
   "at": "2026-12-13T15:06:22.293Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -4467,8 +5754,11 @@
   "vote": -1
  },
  "bc:3998689550": {
+  "artist": "Juweeriya Janno & Sven Kacirek",
   "at": "2026-12-13T15:24:35.477Z",
+  "kind": "new",
   "label": "Hive Mind Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -4481,8 +5771,11 @@
   "vote": -1
  },
  "bc:4009322754": {
+  "artist": "Dokku",
   "at": "2026-12-13T15:26:06.724Z",
+  "kind": "new",
   "label": "HARDLINE",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -4495,8 +5788,11 @@
   "vote": 1
  },
  "bc:4012034292": {
+  "artist": "CLAN DESTINE CLICK",
   "at": "2026-12-13T15:05:02.871Z",
+  "kind": "new",
   "label": "Clan Destine Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -4511,8 +5807,11 @@
   "vote": -1
  },
  "bc:4016210013": {
+  "artist": "Kenneth Jordan",
   "at": "2026-12-16T09:23:57.571Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "disco",
@@ -4522,8 +5821,13 @@
   "vote": -1
  },
  "bc:4018269943": {
+  "artist": "Allysha Joy",
   "at": "2026-12-16T09:07:02.266Z",
+  "kind": "radio",
   "label": "Allysha Joy",
+  "radio": [
+   "Alexander Nut"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul",
@@ -4536,8 +5840,11 @@
   "vote": -1
  },
  "bc:4020559604": {
+  "artist": "Seba, Paradox",
   "at": "2026-12-13T15:46:10.543Z",
+  "kind": "new",
   "label": "R&S Records",
+  "radio": [],
   "section": "other",
   "tags": [
    "drum & bass",
@@ -4550,8 +5857,11 @@
   "vote": -1
  },
  "bc:4032765912": {
+  "artist": "Primordial State",
   "at": "2026-12-16T08:59:12.367Z",
+  "kind": "shop",
   "label": "Primordial State",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -4562,15 +5872,21 @@
   "vote": -1
  },
  "bc:4038488665": {
+  "artist": "Headhigh, Jude Bradshaw",
   "at": "2026-12-13T15:45:32.219Z",
+  "kind": "new",
   "label": "Carouse",
+  "radio": [],
   "section": "other",
   "tags": [],
   "vote": -1
  },
  "bc:405191516": {
+  "artist": "Unlawful Beats",
   "at": "2026-12-13T15:28:47.417Z",
+  "kind": "new",
   "label": "Unlawful Beats",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -4580,8 +5896,13 @@
   "vote": -1
  },
  "bc:4057397870": {
+  "artist": "Make A Dance",
   "at": "2026-12-16T09:02:27.595Z",
+  "kind": "radio",
   "label": "Make A Dance",
+  "radio": [
+   "Moxie"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -4593,8 +5914,11 @@
   "vote": 1
  },
  "bc:4067284607": {
+  "artist": "Enzo is Burning",
   "at": "2026-12-13T15:30:20.333Z",
+  "kind": "new",
   "label": "Trick",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic"
@@ -4602,8 +5926,11 @@
   "vote": -1
  },
  "bc:410327192": {
+  "artist": "Don Glori",
   "at": "2026-12-13T16:41:51.997Z",
+  "kind": "crate",
   "label": "MR BONGO",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "house",
@@ -4616,8 +5943,11 @@
   "vote": 1
  },
  "bc:4103292459": {
+  "artist": "CHESTERPERRY",
   "at": "2026-12-13T13:42:10.589Z",
+  "kind": "new",
   "label": "CHESTERPERRY",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -4632,8 +5962,11 @@
   "vote": -1
  },
  "bc:4116417723": {
+  "artist": "Various Artists",
   "at": "2026-12-13T16:41:59.657Z",
+  "kind": "crate",
   "label": "BBE",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "bbe music",
@@ -4647,8 +5980,11 @@
   "vote": -1
  },
  "bc:4129729671": {
+  "artist": "KTALINDJ",
   "at": "2026-12-13T15:27:44.588Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "electronic",
@@ -4663,8 +5999,13 @@
   "vote": -1
  },
  "bc:4138098926": {
+  "artist": "Rocafort Records",
   "at": "2026-12-13T16:00:34.016Z",
+  "kind": "radio",
   "label": "Rocafort Records",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "boogaloo",
@@ -4677,8 +6018,11 @@
   "vote": -1
  },
  "bc:4153112182": {
+  "artist": "Unlawful Beats",
   "at": "2026-12-13T15:32:54.565Z",
+  "kind": "new",
   "label": "Unlawful Beats",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -4688,8 +6032,11 @@
   "vote": -1
  },
  "bc:416640462": {
+  "artist": "Wah Wah 45s",
   "at": "2026-12-13T15:24:41.741Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "breaks",
   "tags": [
    "broken beat",
@@ -4704,8 +6051,13 @@
   "vote": -1
  },
  "bc:4167528481": {
+  "artist": "Miquifaye Music aka Anthony Nicholson",
   "at": "2026-12-13T16:42:37.909Z",
+  "kind": "radio",
   "label": "Miquifaye Music aka Anthony Nicholson",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -4718,8 +6070,13 @@
   "vote": -1
  },
  "bc:4180398672": {
+  "artist": "The Womack Sisters",
   "at": "2026-12-16T08:56:28.998Z",
+  "kind": "radio",
   "label": "The Womack Sisters",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -4727,8 +6084,13 @@
   "vote": -1
  },
  "bc:4195374500": {
+  "artist": "Seo",
   "at": "2026-12-13T16:00:37.971Z",
+  "kind": "radio",
   "label": "Seo",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "afrotech",
@@ -4743,8 +6105,11 @@
   "vote": -1
  },
  "bc:4197624879": {
+  "artist": "Velvet Sunset",
   "at": "2026-12-13T15:07:45.545Z",
+  "kind": "new",
   "label": "Shore Dive Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -4759,8 +6124,11 @@
   "vote": -1
  },
  "bc:4207323014": {
+  "artist": "pyncher",
   "at": "2026-12-13T15:44:32.872Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "rock",
   "tags": [
    "rock",
@@ -4770,8 +6138,13 @@
   "vote": -1
  },
  "bc:4213465725": {
+  "artist": "The Juks",
   "at": "2026-12-13T16:05:23.044Z",
+  "kind": "radio",
   "label": "The Juks",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "reggae",
@@ -4783,8 +6156,11 @@
   "vote": -1
  },
  "bc:4215687989": {
+  "artist": "Harmony Index",
   "at": "2026-12-16T09:52:45.374Z",
+  "kind": "shop",
   "label": "Harmony Index",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "pop"
@@ -4792,8 +6168,13 @@
   "vote": -1
  },
  "bc:4219592761": {
+  "artist": "Yufu",
   "at": "2026-12-13T16:09:21.285Z",
+  "kind": "radio",
   "label": "Yufu",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "afro-cuban",
@@ -4808,8 +6189,13 @@
   "vote": 1
  },
  "bc:4220908780": {
+  "artist": "Ossie",
   "at": "2026-12-13T16:01:11.073Z",
+  "kind": "radio",
   "label": "Ossie",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "bass",
@@ -4822,8 +6208,13 @@
   "vote": -1
  },
  "bc:4231244686": {
+  "artist": "RBTS WIN",
   "at": "2026-12-15T17:29:38.285Z",
+  "kind": "radio",
   "label": "bernie",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -4836,8 +6227,13 @@
   "vote": -1
  },
  "bc:4247183401": {
+  "artist": "GiGi FM",
   "at": "2026-12-13T16:03:12.449Z",
+  "kind": "radio",
   "label": "GiGi FM",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -4849,8 +6245,11 @@
   "vote": -1
  },
  "bc:4253805446": {
+  "artist": "K-65",
   "at": "2026-12-13T14:01:03.820Z",
+  "kind": "new",
   "label": "Terbium Records",
+  "radio": [],
   "section": "breaks",
   "tags": [
    "electronic",
@@ -4862,8 +6261,11 @@
   "vote": -1
  },
  "bc:4255312789": {
+  "artist": "Dan Dolby",
   "at": "2026-12-13T15:33:33.586Z",
+  "kind": "new",
   "label": "Dittany of Crete",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -4875,8 +6277,11 @@
   "vote": -1
  },
  "bc:4265304968": {
+  "artist": "Curtiss Deejay",
   "at": "2026-12-13T15:29:40.866Z",
+  "kind": "new",
   "label": "KLR Records",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "electronic",
@@ -4887,8 +6292,11 @@
   "vote": -1
  },
  "bc:4268480750": {
+  "artist": "Tocca",
   "at": "2026-12-13T15:32:40.080Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "electronic",
@@ -4900,8 +6308,11 @@
   "vote": 1
  },
  "bc:4270240351": {
+  "artist": "Lucy Claire",
   "at": "2026-12-13T15:20:15.635Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "classical",
   "tags": [
    "classical",
@@ -4916,8 +6327,13 @@
   "vote": 1
  },
  "bc:427260031": {
+  "artist": "CARISTA",
   "at": "2026-12-13T16:03:57.149Z",
+  "kind": "radio",
   "label": "CARISTA",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -4929,8 +6345,11 @@
   "vote": -1
  },
  "bc:429164081": {
+  "artist": "2 Bit Orchestra",
   "at": "2026-12-13T15:08:08.296Z",
+  "kind": "new",
   "label": "Anthony Reynolds",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative"
@@ -4938,8 +6357,11 @@
   "vote": -1
  },
  "bc:43003238": {
+  "artist": "Red Axes",
   "at": "2026-12-13T15:46:00.940Z",
+  "kind": "new",
   "label": "20/20 Vision",
+  "radio": [],
   "section": "other",
   "tags": [
    "house",
@@ -4949,8 +6371,13 @@
   "vote": 1
  },
  "bc:461250777": {
+  "artist": "LeRoy Hutson",
   "at": "2026-12-13T15:53:07.249Z",
+  "kind": "radio",
   "label": "LeRoy Hutson",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "chicago",
@@ -4963,8 +6390,11 @@
   "vote": -1
  },
  "bc:477881373": {
+  "artist": "808 State vs Humanoid",
   "at": "2026-12-16T08:50:51.889Z",
+  "kind": "shop",
   "label": "THE FUTURE SOUND OF LONDON",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -4974,8 +6404,13 @@
   "vote": -1
  },
  "bc:485073297": {
+  "artist": "Ghost Funk Orchestra",
   "at": "2026-12-13T16:08:17.632Z",
+  "kind": "radio",
   "label": "Ghost Funk Orchestra",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "deep funk",
@@ -4987,8 +6422,13 @@
   "vote": -1
  },
  "bc:489266897": {
+  "artist": "Horace Andy",
   "at": "2026-12-15T17:28:42.867Z",
+  "kind": "radio",
   "label": "$heitan",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -4997,8 +6437,11 @@
   "vote": -1
  },
  "bc:49171631": {
+  "artist": "Kevin Figes",
   "at": "2026-12-13T15:38:13.425Z",
+  "kind": "new",
   "label": "Pig Records",
+  "radio": [],
   "section": "jazz",
   "tags": [
    "jazz",
@@ -5010,8 +6453,11 @@
   "vote": -1
  },
  "bc:493031849": {
+  "artist": "Kersegennom Twist",
   "at": "2026-12-13T15:27:17.287Z",
+  "kind": "new",
   "label": "BNA Sounds",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "electronic",
@@ -5023,8 +6469,13 @@
   "vote": -1
  },
  "bc:513870391": {
+  "artist": "Cleo Reed",
   "at": "2026-12-13T16:02:53.435Z",
+  "kind": "radio",
   "label": "Cleo Reed",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b/soul"
@@ -5032,8 +6483,11 @@
   "vote": -1
  },
  "bc:522488859": {
+  "artist": "Isla Callister",
   "at": "2026-12-13T15:35:02.606Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -5048,8 +6502,11 @@
   "vote": -1
  },
  "bc:523246600": {
+  "artist": "Ella Thompson",
   "at": "2026-12-16T09:20:13.381Z",
+  "kind": "crate",
   "label": "MR BONGO",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "r&b",
@@ -5064,8 +6521,11 @@
   "vote": 1
  },
  "bc:525997311": {
+  "artist": "James Ruskin",
   "at": "2026-12-16T08:47:27.658Z",
+  "kind": "shop",
   "label": "James Ruskin",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -5075,8 +6535,11 @@
   "vote": -1
  },
  "bc:541506524": {
+  "artist": "BBE",
   "at": "2026-12-13T14:24:21.158Z",
+  "kind": "crate",
   "label": "BBE",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "12\"",
@@ -5091,8 +6554,13 @@
   "vote": 1
  },
  "bc:54435843": {
+  "artist": "Roland Haynes Jr. & Phenix",
   "at": "2026-12-13T16:09:34.514Z",
+  "kind": "radio",
   "label": "Athens Of The North",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -5101,8 +6569,11 @@
   "vote": -1
  },
  "bc:550858333": {
+  "artist": "FENIM0RE",
   "at": "2026-12-16T09:50:45.692Z",
+  "kind": "shop",
   "label": "Vault Records",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "fenim0re",
@@ -5116,8 +6587,13 @@
   "vote": -1
  },
  "bc:55181583": {
+  "artist": "BEAK>",
   "at": "2026-12-15T17:29:08.071Z",
+  "kind": "radio",
   "label": "BEAK>",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "experimental",
@@ -5130,8 +6606,13 @@
   "vote": -1
  },
  "bc:558760108": {
+  "artist": "The Umlauts",
   "at": "2026-12-15T17:29:30.184Z",
+  "kind": "radio",
   "label": "The Umlauts",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "alternative"
@@ -5139,8 +6620,11 @@
   "vote": -1
  },
  "bc:559493729": {
+  "artist": "Duoscience",
   "at": "2026-12-13T15:30:00.296Z",
+  "kind": "new",
   "label": "M Ocean Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "d&b",
@@ -5153,8 +6637,13 @@
   "vote": -1
  },
  "bc:563042151": {
+  "artist": "AGBEKO",
   "at": "2026-12-13T16:08:04.863Z",
+  "kind": "radio",
   "label": "AGBEKO",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "afrobeat",
@@ -5166,8 +6655,11 @@
   "vote": 1
  },
  "bc:567375111": {
+  "artist": "Mirrortalk",
   "at": "2026-12-13T15:05:25.494Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -5179,8 +6671,11 @@
   "vote": -1
  },
  "bc:567860024": {
+  "artist": "Kevin Corcoran & Franki Wals",
   "at": "2026-12-13T15:34:14.007Z",
+  "kind": "new",
   "label": "scatterArchive",
+  "radio": [],
   "section": "experimental",
   "tags": [
    "experimental",
@@ -5195,8 +6690,11 @@
   "vote": -1
  },
  "bc:572745880": {
+  "artist": "Ursula VI",
   "at": "2026-12-16T09:50:40.690Z",
+  "kind": "shop",
   "label": "Ursula VI",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "alternative",
@@ -5208,15 +6706,21 @@
   "vote": -1
  },
  "bc:573602751": {
+  "artist": "Toolroom",
   "at": "2026-12-16T09:50:57.156Z",
+  "kind": "shop",
   "label": "Toolroom",
+  "radio": [],
   "section": "in the shops",
   "tags": [],
   "vote": -1
  },
  "bc:576638266": {
+  "artist": "Stöj Snak",
   "at": "2026-12-13T15:48:37.769Z",
+  "kind": "new",
   "label": "TNSrecords",
+  "radio": [],
   "section": "punk",
   "tags": [
    "punk",
@@ -5229,8 +6733,13 @@
   "vote": -1
  },
  "bc:577825419": {
+  "artist": "Roland Brival",
   "at": "2026-12-13T16:02:35.373Z",
+  "kind": "radio",
   "label": "Roland Brival",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -5242,8 +6751,11 @@
   "vote": -1
  },
  "bc:579982955": {
+  "artist": "slavestudios",
   "at": "2026-12-13T15:28:18.725Z",
+  "kind": "new",
   "label": "slavestudios",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "acid",
@@ -5258,8 +6770,11 @@
   "vote": -1
  },
  "bc:581079333": {
+  "artist": "Otto Benson",
   "at": "2026-12-16T00:12:28.551Z",
+  "kind": "shop",
   "label": "WNOADIARWB",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -5274,8 +6789,13 @@
   "vote": 1
  },
  "bc:607519310": {
+  "artist": "Joe Harvey-Whyte",
   "at": "2026-12-16T08:57:46.261Z",
+  "kind": "radio",
   "label": "Joe Harvey-Whyte",
+  "radio": [
+   "Ruf Dug"
+  ],
   "section": "on the radio",
   "tags": [
    "ambient",
@@ -5288,8 +6808,11 @@
   "vote": -1
  },
  "bc:628890035": {
+  "artist": "Band Of Holy Joy / Strange Flesh",
   "at": "2026-12-13T15:03:39.363Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -5304,8 +6827,11 @@
   "vote": -1
  },
  "bc:642707213": {
+  "artist": "NEIL LAR",
   "at": "2026-12-13T15:06:47.037Z",
+  "kind": "new",
   "label": "Clan Destine Records",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -5319,8 +6845,11 @@
   "vote": 1
  },
  "bc:649398981": {
+  "artist": "Mary Dillon, Neil Martin & Dónal O'Connor",
   "at": "2026-12-13T15:35:09.282Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -5335,8 +6864,13 @@
   "vote": -1
  },
  "bc:654160980": {
+  "artist": "Yusef Lateef",
   "at": "2026-12-15T17:35:07.792Z",
+  "kind": "radio",
   "label": "Yusef Lateef",
+  "radio": [
+   "Carolina Soul"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -5347,8 +6881,13 @@
   "vote": -1
  },
  "bc:667212096": {
+  "artist": "Carrie Cleveland",
   "at": "2026-12-15T16:58:58.065Z",
+  "kind": "radio",
   "label": "Kalita Records",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "african",
@@ -5361,8 +6900,13 @@
   "vote": -1
  },
  "bc:66823130": {
+  "artist": "Otis Mensah",
   "at": "2026-12-13T15:58:27.174Z",
+  "kind": "radio",
   "label": "Otis Mensah",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "alternarap",
@@ -5375,8 +6919,11 @@
   "vote": -1
  },
  "bc:671449930": {
+  "artist": "Moldevik",
   "at": "2026-12-13T15:44:11.196Z",
+  "kind": "new",
   "label": "Shaolin Records",
+  "radio": [],
   "section": "reggae",
   "tags": [
    "dancehall",
@@ -5391,8 +6938,11 @@
   "vote": -1
  },
  "bc:676984302": {
+  "artist": "Jaegerossa",
   "at": "2026-12-13T15:30:34.012Z",
+  "kind": "new",
   "label": "Do It Anyway Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "disco",
@@ -5403,8 +6953,13 @@
   "vote": -1
  },
  "bc:678047812": {
+  "artist": "Nao",
   "at": "2026-12-13T16:09:30.585Z",
+  "kind": "radio",
   "label": "Nao",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "funk",
@@ -5417,8 +6972,11 @@
   "vote": 1
  },
  "bc:699609804": {
+  "artist": "Oxxultus/Blutasche",
   "at": "2026-12-13T15:38:37.421Z",
+  "kind": "new",
   "label": "Tir Na Nog Production",
+  "radio": [],
   "section": "metal",
   "tags": [
    "black metal",
@@ -5429,8 +6987,11 @@
   "vote": -1
  },
  "bc:713421913": {
+  "artist": "Black Axess",
   "at": "2026-12-16T09:20:27.348Z",
+  "kind": "crate",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "funk",
@@ -5440,8 +7001,13 @@
   "vote": -1
  },
  "bc:716403166": {
+  "artist": "The Womack Sisters",
   "at": "2026-12-16T08:55:50.198Z",
+  "kind": "radio",
   "label": "The Womack Sisters",
+  "radio": [
+   "Craig Charles"
+  ],
   "section": "on the radio",
   "tags": [
    "r&b",
@@ -5451,8 +7017,13 @@
   "vote": -1
  },
  "bc:719673748": {
+  "artist": "David Walters",
   "at": "2026-12-15T17:27:34.632Z",
+  "kind": "radio",
   "label": "David Walters",
+  "radio": [
+   "Don Letts"
+  ],
   "section": "on the radio",
   "tags": [
    "latin hip hop",
@@ -5462,8 +7033,11 @@
   "vote": -1
  },
  "bc:728503744": {
+  "artist": "Brian Jackson",
   "at": "2026-12-13T16:42:02.576Z",
+  "kind": "crate",
   "label": "BBE",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "bbe",
@@ -5478,8 +7052,11 @@
   "vote": -1
  },
  "bc:735891053": {
+  "artist": "Joe Smoke",
   "at": "2026-12-13T15:37:52.637Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "hip-hop/rap",
   "tags": [
    "hip-hop/rap",
@@ -5491,8 +7068,11 @@
   "vote": -1
  },
  "bc:743107798": {
+  "artist": "Gilles Torrent",
   "at": "2026-12-13T14:28:00.859Z",
+  "kind": "crate",
   "label": "Jazzman Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "jazz",
@@ -5507,8 +7087,13 @@
   "vote": -1
  },
  "bc:749422867": {
+  "artist": "Lovellious",
   "at": "2026-12-13T15:53:59.244Z",
+  "kind": "radio",
   "label": "Lovellious",
+  "radio": [
+   "Gilles Peterson"
+  ],
   "section": "on the radio",
   "tags": [
    "2-step",
@@ -5521,8 +7106,11 @@
   "vote": -1
  },
  "bc:765177481": {
+  "artist": "CRYME",
   "at": "2026-12-13T15:24:22.520Z",
+  "kind": "new",
   "label": "Neptune Discs",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "deep house",
@@ -5532,8 +7120,11 @@
   "vote": -1
  },
  "bc:771484911": {
+  "artist": "KTALINDJ",
   "at": "2026-12-13T15:31:22.290Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic",
@@ -5548,8 +7139,11 @@
   "vote": -1
  },
  "bc:77529209": {
+  "artist": "2 Brothers On The 4th Floor",
   "at": "2026-12-15T20:44:53.835Z",
+  "kind": "shop",
   "label": "Eurodance Forever",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "90s-techno",
@@ -5562,8 +7156,11 @@
   "vote": -1
  },
  "bc:781661929": {
+  "artist": "Notte Brigante",
   "at": "2026-12-16T08:51:48.232Z",
+  "kind": "shop",
   "label": "Notte Brigante",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -5573,8 +7170,13 @@
   "vote": -1
  },
  "bc:786213610": {
+  "artist": "Barbara Recordings",
   "at": "2026-12-15T17:34:14.966Z",
+  "kind": "radio",
   "label": "Barbara Recordings",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [
    "broken beat",
@@ -5587,8 +7189,11 @@
   "vote": -1
  },
  "bc:794463062": {
+  "artist": "1224 Project",
   "at": "2026-12-13T15:12:17.620Z",
+  "kind": "new",
   "label": "NOOX",
+  "radio": [],
   "section": "classical",
   "tags": [
    "classical",
@@ -5600,8 +7205,11 @@
   "vote": 1
  },
  "bc:801485794": {
+  "artist": "Prospector Sound",
   "at": "2026-12-16T08:47:35.641Z",
+  "kind": "shop",
   "label": "Just Music",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -5611,8 +7219,11 @@
   "vote": -1
  },
  "bc:804124696": {
+  "artist": "Rami & Ben Hixon",
   "at": "2026-12-16T08:52:06.605Z",
+  "kind": "shop",
   "label": "Ben Hixon",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "deep house",
@@ -5628,8 +7239,11 @@
   "vote": -1
  },
  "bc:810413714": {
+  "artist": "Tim Reaper",
   "at": "2026-12-16T08:52:24.343Z",
+  "kind": "shop",
   "label": "Tim Reaper",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "drum&bass",
@@ -5640,8 +7254,11 @@
   "vote": 1
  },
  "bc:814308233": {
+  "artist": "Brennan",
   "at": "2026-12-16T08:51:41.783Z",
+  "kind": "shop",
   "label": "Limousine Dream",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "deep house",
@@ -5651,8 +7268,11 @@
   "vote": -1
  },
  "bc:818230182": {
+  "artist": "Rhythim Is Rhythim",
   "at": "2026-12-13T15:32:14.427Z",
+  "kind": "new",
   "label": "Network Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electronic"
@@ -5660,15 +7280,23 @@
   "vote": 1
  },
  "bc:821543605": {
+  "artist": "BBE",
   "at": "2026-12-13T15:58:57.230Z",
+  "kind": "radio",
   "label": "BBE",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": -1
  },
  "bc:829376135": {
+  "artist": "Heist",
   "at": "2026-12-13T15:45:35.923Z",
+  "kind": "new",
   "label": "Metalheadz",
+  "radio": [],
   "section": "other",
   "tags": [
    "casanova",
@@ -5682,8 +7310,11 @@
   "vote": -1
  },
  "bc:839674268": {
+  "artist": "MTNLLY",
   "at": "2026-12-13T15:38:07.699Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "jazz",
   "tags": [
    "jazz",
@@ -5694,8 +7325,11 @@
   "vote": -1
  },
  "bc:846685149": {
+  "artist": "Jetstream Pony",
   "at": "2026-12-13T15:05:14.063Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -5708,8 +7342,11 @@
   "vote": -1
  },
  "bc:859171901": {
+  "artist": "Dean McMullen",
   "at": "2026-12-13T15:34:55.778Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -5724,8 +7361,11 @@
   "vote": -1
  },
  "bc:863518853": {
+  "artist": "The Jazz Speculators",
   "at": "2026-12-13T15:08:57.433Z",
+  "kind": "new",
   "label": "InformSpecMusic",
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -5738,8 +7378,11 @@
   "vote": -1
  },
  "bc:864868674": {
+  "artist": "Mulholland",
   "at": "2026-12-13T15:31:59.825Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "electronic",
@@ -5754,8 +7397,11 @@
   "vote": 1
  },
  "bc:884389543": {
+  "artist": "Fokuz Recordings",
   "at": "2026-12-16T09:00:37.767Z",
+  "kind": "shop",
   "label": "Fokuz Recordings",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "chilled out",
@@ -5768,8 +7414,11 @@
   "vote": -1
  },
  "bc:936040423": {
+  "artist": "Markus Suckut",
   "at": "2026-12-16T09:48:57.344Z",
+  "kind": "shop",
   "label": "Fuse Imprint",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "cure",
@@ -5785,8 +7434,13 @@
   "vote": -1
  },
  "bc:944430697": {
+  "artist": "Frank Foster",
   "at": "2026-12-16T08:57:19.988Z",
+  "kind": "radio",
   "label": "Frank Foster",
+  "radio": [
+   "Carolina Soul"
+  ],
   "section": "on the radio",
   "tags": [
    "jazz",
@@ -5798,8 +7452,13 @@
   "vote": -1
  },
  "bc:954887190": {
+  "artist": "DJ Ram",
   "at": "2026-12-13T16:03:18.032Z",
+  "kind": "radio",
   "label": "Baalti",
+  "radio": [
+   "Jamz Supernova"
+  ],
   "section": "on the radio",
   "tags": [
    "electronic",
@@ -5814,8 +7473,11 @@
   "vote": -1
  },
  "bc:966916028": {
+  "artist": "Pat's Alternative Bus Tour",
   "at": "2026-12-13T15:08:24.561Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "alternative",
   "tags": [
    "alternative",
@@ -5824,8 +7486,11 @@
   "vote": -1
  },
  "bc:97543970": {
+  "artist": "Samson A.K",
   "at": "2026-12-16T08:59:27.819Z",
+  "kind": "shop",
   "label": "Samson A.K",
+  "radio": [],
   "section": "in the shops",
   "tags": [
    "electronic",
@@ -5841,22 +7506,33 @@
   "vote": -1
  },
  "bc:985382619": {
+  "artist": "Sound Signature",
   "at": "2026-12-15T17:33:21.653Z",
+  "kind": "radio",
   "label": "Sound Signature",
+  "radio": [
+   "Touching Bass"
+  ],
   "section": "on the radio",
   "tags": [],
   "vote": -1
  },
  "bc:992963267": {
+  "artist": null,
   "at": "2026-12-15T23:18:19.926Z",
+  "kind": null,
   "label": null,
+  "radio": [],
   "section": null,
   "tags": [],
   "vote": 1
  },
  "bc:995388221": {
+  "artist": "US + THEM",
   "at": "2026-12-16T00:18:58.204Z",
+  "kind": "new",
   "label": "Hospital Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "dancefloor drum & bass",
@@ -5871,8 +7547,11 @@
   "vote": 1
  },
  "dg:38697546": {
+  "artist": "Eddie Cheeba",
   "at": "2026-12-13T13:50:32.478Z",
+  "kind": "new",
   "label": "Z Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "disco",
@@ -5884,8 +7563,11 @@
   "vote": 1
  },
  "dg:38717643": {
+  "artist": "Duck Sauce",
   "at": "2026-12-13T14:59:10.220Z",
+  "kind": "crate",
   "label": "3Beat",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "house",
@@ -5896,8 +7578,11 @@
   "vote": -1
  },
  "dg:38818713": {
+  "artist": "Charles Bradley",
   "at": "2026-12-13T14:57:53.813Z",
+  "kind": "crate",
   "label": "Dunham",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "soul",
@@ -5906,8 +7591,11 @@
   "vote": -1
  },
  "dg:38883546": {
+  "artist": "Groundation",
   "at": "2026-12-13T14:57:39.584Z",
+  "kind": "crate",
   "label": "Reggae Archive Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "roots reggae",
@@ -5917,8 +7605,11 @@
   "vote": 1
  },
  "dg:38888832": {
+  "artist": "Vibronics",
   "at": "2026-12-13T14:57:04.160Z",
+  "kind": "crate",
   "label": "Scoops",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "dub",
@@ -5928,8 +7619,11 @@
   "vote": 1
  },
  "dg:38888934": {
+  "artist": "Vibronics",
   "at": "2026-12-13T14:56:19.862Z",
+  "kind": "crate",
   "label": "Scoops",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "dub",
@@ -5939,8 +7633,11 @@
   "vote": 1
  },
  "dg:38950695": {
+  "artist": "Dubkasm",
   "at": "2026-12-13T14:53:14.280Z",
+  "kind": "crate",
   "label": "Partial Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "dub",
@@ -5950,8 +7647,11 @@
   "vote": 1
  },
  "dg:39004601": {
+  "artist": "Boogsie",
   "at": "2026-12-13T14:51:33.815Z",
+  "kind": "crate",
   "label": "Mr Bongo",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "steel band",
@@ -5964,8 +7664,11 @@
   "vote": 1
  },
  "dg:39008837": {
+  "artist": "Various",
   "at": "2026-12-13T14:51:05.926Z",
+  "kind": "crate",
   "label": "Peckings Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "rocksteady",
@@ -5974,8 +7677,11 @@
   "vote": 1
  },
  "dg:39021389": {
+  "artist": "Clusterfuck",
   "at": "2026-12-15T20:00:53.189Z",
+  "kind": "new",
   "label": "Tantrum Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "punk",
@@ -5985,8 +7691,11 @@
   "vote": -1
  },
  "dg:39021716": {
+  "artist": "Raye Cole",
   "at": "2026-12-13T14:50:28.275Z",
+  "kind": "crate",
   "label": "Original Gravity",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "soul",
@@ -5997,8 +7706,11 @@
   "vote": 1
  },
  "dg:39024869": {
+  "artist": "Skloss",
   "at": "2026-12-15T20:02:50.312Z",
+  "kind": "new",
   "label": "Fuzz Club Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "noise rock",
@@ -6009,8 +7721,11 @@
   "vote": -1
  },
  "dg:39033104": {
+  "artist": "IXXUS",
   "at": "2026-12-15T19:51:43.618Z",
+  "kind": "new",
   "label": "BrainRave Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6019,8 +7734,11 @@
   "vote": -1
  },
  "dg:39034157": {
+  "artist": "Vital Elements, Garret Jr.",
   "at": "2026-12-15T19:52:44.304Z",
+  "kind": "new",
   "label": "Evergreen Jungle",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6030,8 +7748,11 @@
   "vote": 1
  },
  "dg:39035318": {
+  "artist": "Diasiva",
   "at": "2026-12-15T19:51:38.138Z",
+  "kind": "new",
   "label": "Venom Inc",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6040,8 +7761,11 @@
   "vote": -1
  },
  "dg:39036593": {
+  "artist": "Waeys",
   "at": "2026-12-15T19:53:02.071Z",
+  "kind": "new",
   "label": "Critical Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6050,8 +7774,11 @@
   "vote": 1
  },
  "dg:39037451": {
+  "artist": "Klangsberg",
   "at": "2026-12-15T20:01:35.691Z",
+  "kind": "new",
   "label": "Anjunadeep Explorations",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "progressive breaks",
@@ -6060,8 +7787,11 @@
   "vote": 1
  },
  "dg:39038567": {
+  "artist": "Glaciers Of Ice",
   "at": "2026-12-15T20:00:57.371Z",
+  "kind": "new",
   "label": "Fogged Entity",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "dark ambient",
@@ -6072,8 +7802,11 @@
   "vote": -1
  },
  "dg:39049061": {
+  "artist": "Laura Fisher",
   "at": "2026-12-15T20:01:44.308Z",
+  "kind": "new",
   "label": "Cruel Nature Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "synth-pop",
@@ -6085,8 +7818,11 @@
   "vote": -1
  },
  "dg:39049739": {
+  "artist": "BSEARL",
   "at": "2026-12-15T20:07:05.984Z",
+  "kind": "new",
   "label": "Pull Up Recordings",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "bass music",
@@ -6097,8 +7833,11 @@
   "vote": 1
  },
  "dg:39050966": {
+  "artist": "Nathaniel Best",
   "at": "2026-12-13T14:49:58.284Z",
+  "kind": "crate",
   "label": "Celestial Echo",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "gospel",
@@ -6108,8 +7847,11 @@
   "vote": -1
  },
  "dg:39056057": {
+  "artist": "Fold",
   "at": "2026-12-15T20:07:36.438Z",
+  "kind": "new",
   "label": "FLDIN2",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "uk garage",
@@ -6118,8 +7860,11 @@
   "vote": -1
  },
  "dg:39057299": {
+  "artist": "Phil Black",
   "at": "2026-12-15T20:02:06.991Z",
+  "kind": "new",
   "label": "Juggernaut City Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "synthpunk",
@@ -6132,8 +7877,11 @@
   "vote": -1
  },
  "dg:39061913": {
+  "artist": "Black Doldrums",
   "at": "2026-12-15T20:00:25.074Z",
+  "kind": "new",
   "label": "Fuzz Club Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "post-punk",
@@ -6146,8 +7894,11 @@
   "vote": -1
  },
  "dg:39062111": {
+  "artist": "Subjects",
   "at": "2026-12-15T19:52:17.146Z",
+  "kind": "new",
   "label": "Deep Jungle",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "jungle",
@@ -6157,8 +7908,11 @@
   "vote": 1
  },
  "dg:39063341": {
+  "artist": "Scuba",
   "at": "2026-12-15T20:08:21.309Z",
+  "kind": "new",
   "label": "Ingram",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "bass music",
@@ -6170,8 +7924,11 @@
   "vote": 1
  },
  "dg:39063416": {
+  "artist": "Scuba",
   "at": "2026-12-15T20:08:15.629Z",
+  "kind": "new",
   "label": "Ingram",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "bass music",
@@ -6183,8 +7940,11 @@
   "vote": 1
  },
  "dg:39063620": {
+  "artist": "Drone",
   "at": "2026-12-15T20:07:20.988Z",
+  "kind": "new",
   "label": "Ingram",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "uk garage",
@@ -6196,8 +7956,11 @@
   "vote": 1
  },
  "dg:39069227": {
+  "artist": "Pink Opaque",
   "at": "2026-12-15T20:02:26.791Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "europop",
@@ -6207,8 +7970,11 @@
   "vote": -1
  },
  "dg:39069638": {
+  "artist": "Alex Howard",
   "at": "2026-12-15T20:03:01.054Z",
+  "kind": "new",
   "label": "Infinite Expanse",
+  "radio": [],
   "section": "folk",
   "tags": [
    "ambient",
@@ -6219,8 +7985,11 @@
   "vote": -1
  },
  "dg:39069806": {
+  "artist": "Kit",
   "at": "2026-12-15T19:51:52.719Z",
+  "kind": "new",
   "label": "Full Cycle Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6230,8 +7999,11 @@
   "vote": -1
  },
  "dg:39076985": {
+  "artist": "Moodymann",
   "at": "2026-12-13T14:33:31.945Z",
+  "kind": "crate",
   "label": "Peacefrog Records",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "gospel",
@@ -6242,8 +8014,11 @@
   "vote": -1
  },
  "dg:39078692": {
+  "artist": "Marc Almond, The Gaslight Troubadours",
   "at": "2026-12-15T20:01:51.305Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "chanson",
@@ -6254,8 +8029,11 @@
   "vote": -1
  },
  "dg:39079289": {
+  "artist": "Adam F",
   "at": "2026-12-15T19:51:23.294Z",
+  "kind": "new",
   "label": "181 Recordings",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6264,8 +8042,11 @@
   "vote": 1
  },
  "dg:39079763": {
+  "artist": "Various",
   "at": "2026-12-16T09:24:53.986Z",
+  "kind": "new",
   "label": "BBE Music",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "rhythm & blues",
@@ -6278,8 +8059,11 @@
   "vote": -1
  },
  "dg:39079823": {
+  "artist": "HMS Morris",
   "at": "2026-12-15T20:01:02.165Z",
+  "kind": "new",
   "label": "Bubblewrap Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "alternative rock",
@@ -6291,8 +8075,11 @@
   "vote": -1
  },
  "dg:39081173": {
+  "artist": "Midge Ure",
   "at": "2026-12-15T20:01:59.932Z",
+  "kind": "new",
   "label": "Chrysalis",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "synth-pop",
@@ -6302,8 +8089,11 @@
   "vote": -1
  },
  "dg:39082638": {
+  "artist": "Metanoia",
   "at": "2026-12-15T19:52:03.793Z",
+  "kind": "new",
   "label": "Neuroheadz",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6312,8 +8102,11 @@
   "vote": -1
  },
  "dg:39082863": {
+  "artist": "Various",
   "at": "2026-12-15T19:52:29.829Z",
+  "kind": "new",
   "label": "Dream Schemes",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6323,8 +8116,11 @@
   "vote": -1
  },
  "dg:39095211": {
+  "artist": "Jana Tyrrell",
   "at": "2026-12-15T20:01:11.217Z",
+  "kind": "new",
   "label": "My Pet Flamingo",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "hyperpop",
@@ -6335,8 +8131,11 @@
   "vote": -1
  },
  "dg:39096129": {
+  "artist": "G3, Nakamura Minami",
   "at": "2026-12-15T20:07:49.799Z",
+  "kind": "new",
   "label": "Moveltraxx",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "bass music",
@@ -6348,8 +8147,11 @@
   "vote": -1
  },
  "dg:39099645": {
+  "artist": "Koven",
   "at": "2026-12-15T19:49:57.235Z",
+  "kind": "new",
   "label": "UKF Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6358,8 +8160,11 @@
   "vote": -1
  },
  "dg:39105336": {
+  "artist": "NonRev",
   "at": "2026-12-15T19:50:52.371Z",
+  "kind": "new",
   "label": "Sonic Force Recordings",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6369,8 +8174,11 @@
   "vote": -1
  },
  "dg:39110967": {
+  "artist": "Ela Minus, Nick León",
   "at": "2026-12-15T19:58:13.736Z",
+  "kind": "new",
   "label": "Smugglers Way",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "latin",
@@ -6379,8 +8187,11 @@
   "vote": -1
  },
  "dg:39113871": {
+  "artist": "Peeb",
   "at": "2026-12-15T19:51:07.495Z",
+  "kind": "new",
   "label": "Transmute Recordings",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "jungle",
@@ -6390,8 +8201,11 @@
   "vote": 1
  },
  "dg:39118917": {
+  "artist": "MachineCode",
   "at": "2026-12-15T19:50:17.187Z",
+  "kind": "new",
   "label": "MachineCode Recordings",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6400,8 +8214,11 @@
   "vote": 1
  },
  "dg:39118998": {
+  "artist": "Nectax",
   "at": "2026-12-15T19:50:37.614Z",
+  "kind": "new",
   "label": "Drum&BassArena",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "jungle",
@@ -6410,8 +8227,11 @@
   "vote": -1
  },
  "dg:39119010": {
+  "artist": "Catching Cairo, Benny Page",
   "at": "2026-12-15T19:49:10.783Z",
+  "kind": "new",
   "label": "Drum&BassArena",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6420,8 +8240,11 @@
   "vote": 1
  },
  "dg:39119031": {
+  "artist": "CLOVA",
   "at": "2026-12-15T19:49:22.954Z",
+  "kind": "new",
   "label": "Drum&BassArena",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6430,8 +8253,11 @@
   "vote": -1
  },
  "dg:39119109": {
+  "artist": "Modu",
   "at": "2026-12-15T19:50:25.764Z",
+  "kind": "new",
   "label": "C4C Limited",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6440,8 +8266,11 @@
   "vote": -1
  },
  "dg:39119853": {
+  "artist": "XAM Duo",
   "at": "2026-12-15T20:00:16.056Z",
+  "kind": "new",
   "label": "Wrong Speed Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "vaporwave",
@@ -6450,8 +8279,11 @@
   "vote": -1
  },
  "dg:39125394": {
+  "artist": "Beren",
   "at": "2026-12-15T19:57:56.216Z",
+  "kind": "new",
   "label": "Sokol Keep",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "dungeon synth",
@@ -6460,8 +8292,11 @@
   "vote": -1
  },
  "dg:39128976": {
+  "artist": "Stereo Mind",
   "at": "2026-12-15T19:59:50.744Z",
+  "kind": "new",
   "label": "Centrik Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "progressive breaks",
@@ -6470,8 +8305,11 @@
   "vote": 1
  },
  "dg:39135114": {
+  "artist": "dBridge",
   "at": "2026-12-15T19:49:33.610Z",
+  "kind": "new",
   "label": "FabricLive",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6482,8 +8320,11 @@
   "vote": -1
  },
  "dg:39136545": {
+  "artist": "Epoch",
   "at": "2026-12-15T20:05:22.983Z",
+  "kind": "new",
   "label": "Pond Life Party",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "dubstep",
@@ -6492,8 +8333,11 @@
   "vote": 1
  },
  "dg:39138126": {
+  "artist": "The Owl Service",
   "at": "2026-12-15T20:00:07.736Z",
+  "kind": "new",
   "label": "Hobby-Horse",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "indie pop",
@@ -6506,8 +8350,11 @@
   "vote": -1
  },
  "dg:39139464": {
+  "artist": "Various",
   "at": "2026-12-15T20:06:38.067Z",
+  "kind": "new",
   "label": "Tectonic",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "dubstep",
@@ -6518,8 +8365,11 @@
   "vote": 1
  },
  "dg:39146472": {
+  "artist": "Jan Loup",
   "at": "2026-12-15T20:05:29.382Z",
+  "kind": "new",
   "label": "Oscilla Sound",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "dubstep",
@@ -6529,8 +8379,11 @@
   "vote": -1
  },
  "dg:39146529": {
+  "artist": "Rhythm Coalition Inc",
   "at": "2026-12-15T20:05:37.838Z",
+  "kind": "new",
   "label": "Pirate Cutz Records",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "uk garage",
@@ -6540,8 +8393,11 @@
   "vote": 1
  },
  "dg:39149811": {
+  "artist": "Voyeur",
   "at": "2026-12-15T20:00:12.130Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "noise",
@@ -6551,8 +8407,11 @@
   "vote": -1
  },
  "dg:39150342": {
+  "artist": "Dead Animal Assembly Plant",
   "at": "2026-12-15T19:58:04.270Z",
+  "kind": "new",
   "label": "Armalyte Industries",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "industrial metal",
@@ -6562,8 +8421,11 @@
   "vote": -1
  },
  "dg:39150693": {
+  "artist": "Various",
   "at": "2026-12-15T20:06:48.498Z",
+  "kind": "new",
   "label": "Wormwood Dubs",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "uk garage",
@@ -6572,8 +8434,11 @@
   "vote": -1
  },
  "dg:39153168": {
+  "artist": "Seba, Paradox",
   "at": "2026-12-15T19:51:16.623Z",
+  "kind": "new",
   "label": "R & S Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6582,8 +8447,11 @@
   "vote": 1
  },
  "dg:39155727": {
+  "artist": "Pharaoh Overlord",
   "at": "2026-12-15T19:59:39.058Z",
+  "kind": "new",
   "label": "Rocket Recordings",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "krautrock",
@@ -6595,8 +8463,11 @@
   "vote": 1
  },
  "dg:39156168": {
+  "artist": "Elaine Paige",
   "at": "2026-12-13T15:41:14.551Z",
+  "kind": "new",
   "label": "Westway Music",
+  "radio": [],
   "section": "pop",
   "tags": [
    "vocal",
@@ -6606,8 +8477,11 @@
   "vote": -1
  },
  "dg:39158370": {
+  "artist": "mtbrd",
   "at": "2026-12-15T19:58:49.298Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "hip hop",
@@ -6616,8 +8490,11 @@
   "vote": 1
  },
  "dg:39159342": {
+  "artist": "DJ Carlito",
   "at": "2026-12-16T00:07:05.101Z",
+  "kind": "new",
   "label": "House Fire Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -6626,8 +8503,11 @@
   "vote": 1
  },
  "dg:39164610": {
+  "artist": "Telekura",
   "at": "2026-12-15T20:00:03.442Z",
+  "kind": "new",
   "label": "Straight Lines Are Fine",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "indie pop",
@@ -6640,8 +8520,11 @@
   "vote": -1
  },
  "dg:39166308": {
+  "artist": "Rowl",
   "at": "2026-12-15T20:06:14.417Z",
+  "kind": "new",
   "label": "The Moth Club",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "dubstep",
@@ -6650,8 +8533,11 @@
   "vote": -1
  },
  "dg:39168633": {
+  "artist": "Allen Wootton",
   "at": "2026-12-13T15:49:47.562Z",
+  "kind": "new",
   "label": "Trule",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "tribal",
@@ -6666,8 +8552,11 @@
   "vote": -1
  },
  "dg:39168696": {
+  "artist": "Bashkka",
   "at": "2026-12-15T20:08:59.123Z",
+  "kind": "new",
   "label": "fabric Originals",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -6680,8 +8569,11 @@
   "vote": 1
  },
  "dg:39170031": {
+  "artist": "2 On A Tip, Paul Ibiza",
   "at": "2026-12-15T19:46:20.556Z",
+  "kind": "new",
   "label": "Ibiza Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "jungle",
@@ -6690,8 +8582,11 @@
   "vote": -1
  },
  "dg:39171537": {
+  "artist": "Lady Jane",
   "at": "2026-12-13T15:42:47.919Z",
+  "kind": "new",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "r&b/soul",
   "tags": [
    "soul",
@@ -6700,8 +8595,11 @@
   "vote": -1
  },
  "dg:39173340": {
+  "artist": "Momoko Gill",
   "at": "2026-12-16T09:20:47.260Z",
+  "kind": "new",
   "label": "Strut",
+  "radio": [],
   "section": "jazz",
   "tags": [
    "soul-jazz",
@@ -6711,8 +8609,11 @@
   "vote": -1
  },
  "dg:39173535": {
+  "artist": "TVAM, Sharon Van Etten",
   "at": "2026-12-15T19:57:13.588Z",
+  "kind": "new",
   "label": "Psychic Data",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "coldwave",
@@ -6722,8 +8623,11 @@
   "vote": 1
  },
  "dg:39174255": {
+  "artist": "Ric Pecchi",
   "at": "2026-12-15T20:03:58.039Z",
+  "kind": "new",
   "label": "Big Limbo Records",
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -6732,8 +8636,11 @@
   "vote": -1
  },
  "dg:39174531": {
+  "artist": "josh & sam who are twins",
   "at": "2026-12-13T16:44:12.851Z",
+  "kind": "new",
   "label": "Anjunadeep Explorations",
+  "radio": [],
   "section": "breaks",
   "tags": [
    "breakbeat",
@@ -6744,8 +8651,11 @@
   "vote": -1
  },
  "dg:39176082": {
+  "artist": "Blanck Mass",
   "at": "2026-12-15T19:53:36.335Z",
+  "kind": "new",
   "label": "Invada",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "soundtrack",
@@ -6755,8 +8665,11 @@
   "vote": -1
  },
  "dg:39177501": {
+  "artist": "3 Daft Monkeys",
   "at": "2026-12-15T20:02:55.460Z",
+  "kind": "new",
   "label": "3 Daft Monkeys",
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -6766,8 +8679,11 @@
   "vote": -1
  },
  "dg:39179592": {
+  "artist": "Beth Miller",
   "at": "2026-12-13T15:34:33.616Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk, world, & country"
@@ -6775,8 +8691,11 @@
   "vote": -1
  },
  "dg:39183042": {
+  "artist": "Hum Of The Green Star",
   "at": "2026-12-15T19:54:37.291Z",
+  "kind": "new",
   "label": "Turquoise Coal",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "future pop",
@@ -6791,8 +8710,11 @@
   "vote": -1
  },
  "dg:39183093": {
+  "artist": "Phil Minton, Theo Nugraha",
   "at": "2026-12-15T19:55:47.900Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "sound art",
@@ -6805,8 +8727,11 @@
   "vote": 1
  },
  "dg:39183234": {
+  "artist": "Xtro Ghost",
   "at": "2026-12-15T19:57:43.404Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "darkwave",
@@ -6815,8 +8740,11 @@
   "vote": 1
  },
  "dg:39184392": {
+  "artist": "Alewya",
   "at": "2026-12-15T19:53:09.431Z",
+  "kind": "new",
   "label": "LDN Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "soul",
@@ -6828,8 +8756,11 @@
   "vote": -1
  },
  "dg:39184497": {
+  "artist": "Alok Verma",
   "at": "2026-12-13T15:34:26.663Z",
+  "kind": "new",
   "label": "Alok Verma Productions",
+  "radio": [],
   "section": "folk",
   "tags": [
    "spirituals",
@@ -6838,8 +8769,11 @@
   "vote": -1
  },
  "dg:39184536": {
+  "artist": "Alok Verma",
   "at": "2026-12-13T15:34:30.721Z",
+  "kind": "new",
   "label": "Alok Verma Productions",
+  "radio": [],
   "section": "folk",
   "tags": [
    "spirituals",
@@ -6848,8 +8782,11 @@
   "vote": -1
  },
  "dg:39184563": {
+  "artist": "Alok Verma",
   "at": "2026-12-13T15:34:27.712Z",
+  "kind": "new",
   "label": "Alok Verma Productions",
+  "radio": [],
   "section": "folk",
   "tags": [
    "spirituals",
@@ -6858,8 +8795,11 @@
   "vote": -1
  },
  "dg:39184578": {
+  "artist": "Alok Verma",
   "at": "2026-12-13T15:34:28.600Z",
+  "kind": "new",
   "label": "Alok Verma Productions",
+  "radio": [],
   "section": "folk",
   "tags": [
    "spirituals",
@@ -6868,8 +8808,11 @@
   "vote": -1
  },
  "dg:39184581": {
+  "artist": "Soft Cell",
   "at": "2026-12-15T19:56:34.666Z",
+  "kind": "new",
   "label": "Republic Of Music",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "synth-pop",
@@ -6879,8 +8822,11 @@
   "vote": -1
  },
  "dg:39185151": {
+  "artist": "Unholy Lovers",
   "at": "2026-12-15T19:57:26.653Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "goth rock",
@@ -6889,8 +8835,11 @@
   "vote": -1
  },
  "dg:39185235": {
+  "artist": "Unholy Lovers",
   "at": "2026-12-15T19:57:21.407Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "electronic",
   "tags": [
    "goth rock",
@@ -6899,8 +8848,11 @@
   "vote": -1
  },
  "dg:39185772": {
+  "artist": "Soul Intent",
   "at": "2026-12-15T19:47:11.278Z",
+  "kind": "new",
   "label": "Lossless Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6909,8 +8861,11 @@
   "vote": -1
  },
  "dg:39186849": {
+  "artist": "Humaniztikz",
   "at": "2026-12-16T09:24:20.612Z",
+  "kind": "new",
   "label": "Life Is Music Entertainment",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -6923,8 +8878,11 @@
   "vote": -1
  },
  "dg:39188685": {
+  "artist": "K-Series",
   "at": "2026-12-15T19:54:41.519Z",
+  "kind": "new",
   "label": "Tidy Two",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "hard trance",
@@ -6933,8 +8891,11 @@
   "vote": -1
  },
  "dg:39188955": {
+  "artist": "Haste, Dertie Bassett",
   "at": "2026-12-15T19:46:46.914Z",
+  "kind": "new",
   "label": "Twilight",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "jungle",
@@ -6943,8 +8904,11 @@
   "vote": -1
  },
  "dg:39192636": {
+  "artist": "Akinsa",
   "at": "2026-12-15T19:46:28.650Z",
+  "kind": "new",
   "label": "Third Foundation",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6953,8 +8917,11 @@
   "vote": -1
  },
  "dg:39193569": {
+  "artist": "Frente Cumbiero, Mad Professor",
   "at": "2026-12-13T14:32:02.239Z",
+  "kind": "crate",
   "label": "Ariwa",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "cumbia",
@@ -6965,8 +8932,11 @@
   "vote": 1
  },
  "dg:39194154": {
+  "artist": "Spike",
   "at": "2026-12-15T19:56:48.991Z",
+  "kind": "new",
   "label": "Gob Nation",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "synth-pop",
@@ -6976,8 +8946,11 @@
   "vote": -1
  },
  "dg:39194952": {
+  "artist": "Various",
   "at": "2026-12-15T19:47:17.765Z",
+  "kind": "new",
   "label": "Defected",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -6989,8 +8962,11 @@
   "vote": -1
  },
  "dg:39198114": {
+  "artist": "36",
   "at": "2026-12-13T15:22:13.279Z",
+  "kind": "new",
   "label": "Pure Life Records",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -6999,8 +8975,11 @@
   "vote": -1
  },
  "dg:39198246": {
+  "artist": "Radio Bremen",
   "at": "2026-12-15T19:56:25.037Z",
+  "kind": "new",
   "label": "Saturday Night Sunday Morning Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "krautrock",
@@ -7009,8 +8988,11 @@
   "vote": -1
  },
  "dg:39198399": {
+  "artist": "Project Zeus",
   "at": "2026-12-15T19:46:51.098Z",
+  "kind": "new",
   "label": "BrainRave Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7019,8 +9001,11 @@
   "vote": -1
  },
  "dg:39198603": {
+  "artist": "The Sick Man Of Europe",
   "at": "2026-12-15T19:56:55.722Z",
+  "kind": "new",
   "label": "Leaf",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "post-punk",
@@ -7031,8 +9016,11 @@
   "vote": -1
  },
  "dg:39199029": {
+  "artist": "C Crook",
   "at": "2026-12-13T15:49:59.354Z",
+  "kind": "new",
   "label": "Utopian Mechanics",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "idm",
@@ -7045,8 +9033,11 @@
   "vote": -1
  },
  "dg:39201663": {
+  "artist": "James Holvay",
   "at": "2026-12-16T09:28:56.808Z",
+  "kind": "new",
   "label": "LRK Records",
+  "radio": [],
   "section": "r&b/soul",
   "tags": [
    "soul",
@@ -7055,8 +9046,11 @@
   "vote": -1
  },
  "dg:39203025": {
+  "artist": "Beloyd",
   "at": "2026-12-13T14:31:15.532Z",
+  "kind": "crate",
   "label": "Expansion",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "soul",
@@ -7065,8 +9059,11 @@
   "vote": -1
  },
  "dg:39203277": {
+  "artist": "Ear Crumpet",
   "at": "2026-12-15T10:49:26.564Z",
+  "kind": "new",
   "label": "Burselm Crypt Recordings",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "experimental",
@@ -7076,8 +9073,11 @@
   "vote": 1
  },
  "dg:39203673": {
+  "artist": "Sairie",
   "at": "2026-12-15T20:04:02.368Z",
+  "kind": "new",
   "label": "Hollow Hill Records",
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -7086,8 +9086,11 @@
   "vote": -1
  },
  "dg:39204048": {
+  "artist": "Dajaé",
   "at": "2026-12-16T09:20:39.661Z",
+  "kind": "new",
   "label": "Big Love",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7098,8 +9101,11 @@
   "vote": -1
  },
  "dg:39205545": {
+  "artist": "Björk",
   "at": "2026-12-15T19:53:22.513Z",
+  "kind": "new",
   "label": "One Little Independent",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "choral",
@@ -7110,8 +9116,11 @@
   "vote": 1
  },
  "dg:39205944": {
+  "artist": "Pigeon",
   "at": "2026-12-15T19:55:59.821Z",
+  "kind": "new",
   "label": "Resident",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "post-punk",
@@ -7123,8 +9132,11 @@
   "vote": -1
  },
  "dg:39212850": {
+  "artist": "Archive, ORF Vienna Radio Symphony Orchestra",
   "at": "2026-12-13T15:49:52.992Z",
+  "kind": "new",
   "label": "Dangervisit",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "trip hop",
@@ -7136,8 +9148,11 @@
   "vote": -1
  },
  "dg:39212964": {
+  "artist": "DexterBeat",
   "at": "2026-12-13T13:47:43.966Z",
+  "kind": "new",
   "label": "Dirty Kitchen Rave",
+  "radio": [],
   "section": "breaks",
   "tags": [
    "breaks",
@@ -7147,8 +9162,11 @@
   "vote": -1
  },
  "dg:39213222": {
+  "artist": "Kid Ellipsis",
   "at": "2026-12-13T14:01:35.039Z",
+  "kind": "new",
   "label": "Dirty Kitchen Rave",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "dubstep",
@@ -7157,8 +9175,11 @@
   "vote": -1
  },
  "dg:39214500": {
+  "artist": "Melé",
   "at": "2026-12-15T19:55:32.996Z",
+  "kind": "new",
   "label": "Defected",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "tropical house",
@@ -7167,8 +9188,11 @@
   "vote": 1
  },
  "dg:39214635": {
+  "artist": "Flevans",
   "at": "2026-12-15T19:54:24.908Z",
+  "kind": "new",
   "label": "Nearby Bear Recordings",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "funk",
@@ -7178,8 +9202,11 @@
   "vote": 1
  },
  "dg:39214650": {
+  "artist": "Thereza Bazar's Dollar",
   "at": "2026-12-13T15:40:50.752Z",
+  "kind": "new",
   "label": "Energise Records",
+  "radio": [],
   "section": "pop",
   "tags": [
    "pop"
@@ -7187,8 +9214,11 @@
   "vote": -1
  },
  "dg:39215043": {
+  "artist": "Wormboys",
   "at": "2026-12-13T15:40:58.469Z",
+  "kind": "new",
   "label": "Skep Wax",
+  "radio": [],
   "section": "pop",
   "tags": [
    "indie pop",
@@ -7197,8 +9227,11 @@
   "vote": -1
  },
  "dg:39216264": {
+  "artist": "Beans On Toast",
   "at": "2026-12-13T15:34:31.693Z",
+  "kind": "new",
   "label": "Beans On Toast Music",
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -7207,8 +9240,11 @@
   "vote": -1
  },
  "dg:39217173": {
+  "artist": "Lily Allen",
   "at": "2026-12-13T15:40:23.384Z",
+  "kind": "new",
   "label": "BMG",
+  "radio": [],
   "section": "pop",
   "tags": [
    "pop"
@@ -7216,8 +9252,11 @@
   "vote": -1
  },
  "dg:39220842": {
+  "artist": "Bluey",
   "at": "2026-12-13T15:41:46.866Z",
+  "kind": "new",
   "label": "Splash Blue",
+  "radio": [],
   "section": "r&b/soul",
   "tags": [
    "contemporary r&b",
@@ -7227,8 +9266,11 @@
   "vote": -1
  },
  "dg:39220905": {
+  "artist": "Perception, Thunderkats, D-Dubz",
   "at": "2026-12-15T20:05:08.760Z",
+  "kind": "new",
   "label": "Moodswing",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "uk garage",
@@ -7237,8 +9279,11 @@
   "vote": 1
  },
  "dg:39223266": {
+  "artist": "Freya Skye",
   "at": "2026-12-13T15:40:08.560Z",
+  "kind": "new",
   "label": "Hollywood Records",
+  "radio": [],
   "section": "pop",
   "tags": [
    "bubblegum",
@@ -7247,8 +9292,11 @@
   "vote": -1
  },
  "dg:39223269": {
+  "artist": "Pem(3)",
   "at": "2026-12-13T15:40:42.946Z",
+  "kind": "new",
   "label": "Fascination Street Records",
+  "radio": [],
   "section": "pop",
   "tags": [
    "alt-pop",
@@ -7259,8 +9307,11 @@
   "vote": -1
  },
  "dg:39224766": {
+  "artist": "Lime Garden",
   "at": "2026-12-13T15:40:36.007Z",
+  "kind": "new",
   "label": "So Young Records",
+  "radio": [],
   "section": "pop",
   "tags": [
    "alt-pop",
@@ -7269,8 +9320,11 @@
   "vote": -1
  },
  "dg:39225099": {
+  "artist": "Half Deaf Clatch",
   "at": "2026-12-13T15:09:52.815Z",
+  "kind": "new",
   "label": "Speak Up Recordings",
+  "radio": [],
   "section": "blues",
   "tags": [
    "country blues",
@@ -7280,8 +9334,11 @@
   "vote": -1
  },
  "dg:39225555": {
+  "artist": "James Yorkston",
   "at": "2026-12-15T20:03:06.420Z",
+  "kind": "new",
   "label": "Domino",
+  "radio": [],
   "section": "folk",
   "tags": [
    "folk",
@@ -7290,8 +9347,11 @@
   "vote": -1
  },
  "dg:39225768": {
+  "artist": "DJ Killbits",
   "at": "2026-12-15T10:47:55.164Z",
+  "kind": "self",
   "label": null,
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "experimental",
@@ -7300,8 +9360,11 @@
   "vote": -1
  },
  "dg:39225873": {
+  "artist": "Anizo",
   "at": "2026-12-15T19:46:32.755Z",
+  "kind": "new",
   "label": "Stonx Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7310,8 +9373,11 @@
   "vote": -1
  },
  "dg:39228930": {
+  "artist": "Double Geography",
   "at": "2026-12-15T10:48:40.895Z",
+  "kind": "new",
   "label": "Natural Progression",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -7321,8 +9387,11 @@
   "vote": 1
  },
  "dg:39229638": {
+  "artist": "Raiden",
   "at": "2026-12-15T19:47:07.133Z",
+  "kind": "new",
   "label": "Offkey",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7331,8 +9400,11 @@
   "vote": -1
  },
  "dg:39230235": {
+  "artist": "LOTD",
   "at": "2026-12-16T09:29:11.605Z",
+  "kind": "new",
   "label": "Electric Dance Music",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "idm",
@@ -7346,8 +9418,11 @@
   "vote": 1
  },
  "dg:39230916": {
+  "artist": "QZB",
   "at": "2026-12-15T19:47:03.336Z",
+  "kind": "new",
   "label": "Critical Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7358,8 +9433,11 @@
   "vote": -1
  },
  "dg:39232077": {
+  "artist": "Frank Farrell, Ben Stevens",
   "at": "2026-12-13T13:51:17.635Z",
+  "kind": "new",
   "label": "Vicious Circle Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hard house",
@@ -7368,8 +9446,11 @@
   "vote": -1
  },
  "dg:39232179": {
+  "artist": "Nastia Reigel",
   "at": "2026-12-13T14:12:20.106Z",
+  "kind": "new",
   "label": "Blueprint",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "techno",
@@ -7378,8 +9459,11 @@
   "vote": -1
  },
  "dg:39232314": {
+  "artist": "Jimmy Chou, Mrs. Cee",
   "at": "2026-12-13T14:00:24.001Z",
+  "kind": "new",
   "label": "AVA White",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -7388,8 +9472,11 @@
   "vote": -1
  },
  "dg:39232431": {
+  "artist": "Binary Ensemble, Sickcode, Kiddy, Galaxyy",
   "at": "2026-12-13T13:33:56.907Z",
+  "kind": "new",
   "label": "AVA Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -7398,8 +9485,11 @@
   "vote": -1
  },
  "dg:39232503": {
+  "artist": "Genix",
   "at": "2026-12-13T13:51:46.736Z",
+  "kind": "new",
   "label": "Anjunabeats",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -7408,8 +9498,11 @@
   "vote": -1
  },
  "dg:39232536": {
+  "artist": "Dosem",
   "at": "2026-12-13T13:49:48.873Z",
+  "kind": "new",
   "label": "Anjunadeep",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "progressive house",
@@ -7418,8 +9511,11 @@
   "vote": -1
  },
  "dg:39232551": {
+  "artist": "Dosem",
   "at": "2026-12-13T13:49:43.878Z",
+  "kind": "new",
   "label": "Anjunadeep",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "progressive house",
@@ -7428,8 +9524,11 @@
   "vote": -1
  },
  "dg:39232638": {
+  "artist": "Above & Beyond",
   "at": "2026-12-13T13:26:43.457Z",
+  "kind": "new",
   "label": "Anjunachill",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "downtempo",
@@ -7442,8 +9541,11 @@
   "vote": -1
  },
  "dg:39234927": {
+  "artist": "Dom & Roland",
   "at": "2026-12-13T13:58:59.248Z",
+  "kind": "new",
   "label": "Sun And Bass Recordings",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7452,8 +9554,11 @@
   "vote": -1
  },
  "dg:39235080": {
+  "artist": "Dreya V",
   "at": "2026-12-13T13:49:53.832Z",
+  "kind": "new",
   "label": "REALM Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7462,8 +9567,11 @@
   "vote": -1
  },
  "dg:39235101": {
+  "artist": "Darco",
   "at": "2026-12-13T13:46:00.088Z",
+  "kind": "new",
   "label": "When Stars Align",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "tech house",
@@ -7472,8 +9580,11 @@
   "vote": -1
  },
  "dg:39235335": {
+  "artist": "Luke Alessi",
   "at": "2026-12-13T14:08:50.147Z",
+  "kind": "new",
   "label": "Coffee Cola",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "tech house",
@@ -7482,8 +9593,11 @@
   "vote": -1
  },
  "dg:39241554": {
+  "artist": "Dan McCann, Paul Jennings",
   "at": "2026-12-13T13:46:08.054Z",
+  "kind": "new",
   "label": "Toolbox Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hard house",
@@ -7492,8 +9606,11 @@
   "vote": -1
  },
  "dg:39241620": {
+  "artist": "Deelicious, Random But Raw",
   "at": "2026-12-13T13:47:15.637Z",
+  "kind": "new",
   "label": "D'Licious Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hard house",
@@ -7502,8 +9619,11 @@
   "vote": -1
  },
  "dg:39241716": {
+  "artist": "Ali Wilson, Raxyl",
   "at": "2026-12-13T13:27:51.949Z",
+  "kind": "new",
   "label": "Neonate",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hard house",
@@ -7513,8 +9633,11 @@
   "vote": -1
  },
  "dg:39242874": {
+  "artist": "Cash Carrera",
   "at": "2026-12-13T13:40:02.151Z",
+  "kind": "new",
   "label": "Cash Carrera",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "cloud rap",
@@ -7526,8 +9649,11 @@
   "vote": -1
  },
  "dg:39242991": {
+  "artist": "Nomas",
   "at": "2026-12-13T14:12:31.888Z",
+  "kind": "new",
   "label": "Joof Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -7536,8 +9662,11 @@
   "vote": -1
  },
  "dg:39244044": {
+  "artist": "Kelly Finnigan",
   "at": "2026-12-16T09:27:49.457Z",
+  "kind": "new",
   "label": "Colemine Records",
+  "radio": [],
   "section": "r&b/soul",
   "tags": [
    "soul",
@@ -7546,8 +9675,11 @@
   "vote": 1
  },
  "dg:39244683": {
+  "artist": "GXD, Elle Vee",
   "at": "2026-12-13T13:59:09.584Z",
+  "kind": "new",
   "label": "AVA Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "progressive trance",
@@ -7556,8 +9688,11 @@
   "vote": -1
  },
  "dg:39245727": {
+  "artist": "Nikky Cream",
   "at": "2026-12-13T14:12:25.496Z",
+  "kind": "new",
   "label": "OneSeventy",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "happy hardcore",
@@ -7566,8 +9701,11 @@
   "vote": -1
  },
  "dg:39248178": {
+  "artist": "DJ Sabrina The Teenage DJ",
   "at": "2026-12-13T13:48:31.914Z",
+  "kind": "new",
   "label": "Spells On The Telly",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7577,8 +9715,11 @@
   "vote": -1
  },
  "dg:39248523": {
+  "artist": "Lerosa",
   "at": "2026-12-13T14:06:54.884Z",
+  "kind": "new",
   "label": "Floodplain",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "electro",
@@ -7588,8 +9729,11 @@
   "vote": -1
  },
  "dg:39248697": {
+  "artist": "Because Of Art, Antony Szmierek",
   "at": "2026-12-13T13:33:35.994Z",
+  "kind": "new",
   "label": "Stress Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "progressive house",
@@ -7598,8 +9742,11 @@
   "vote": -1
  },
  "dg:39248937": {
+  "artist": "Retrospect, Edo",
   "at": "2026-12-15T16:55:28.720Z",
+  "kind": "new",
   "label": "Hand In Hand Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "acid house",
@@ -7611,8 +9758,11 @@
   "vote": -1
  },
  "dg:39248976": {
+  "artist": "Bop",
   "at": "2026-12-13T13:34:49.864Z",
+  "kind": "new",
   "label": "Microfunk Music",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "dubstep",
@@ -7623,8 +9773,11 @@
   "vote": -1
  },
  "dg:39249261": {
+  "artist": "Doppenberg",
   "at": "2026-12-13T13:49:36.996Z",
+  "kind": "new",
   "label": "FSOE Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -7633,8 +9786,11 @@
   "vote": -1
  },
  "dg:39253341": {
+  "artist": "Chris Gialanze",
   "at": "2026-12-13T13:44:16.449Z",
+  "kind": "new",
   "label": "ec2a",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "tech house",
@@ -7645,8 +9801,11 @@
   "vote": -1
  },
  "dg:39254433": {
+  "artist": "Norken, Mijaga",
   "at": "2026-12-13T14:12:42.031Z",
+  "kind": "new",
   "label": "Hydrogen Dukebox",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "idm",
@@ -7657,8 +9816,11 @@
   "vote": -1
  },
  "dg:39259551": {
+  "artist": "Dave 'Love' Lee",
   "at": "2026-12-13T13:46:41.421Z",
+  "kind": "new",
   "label": "Z Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7673,8 +9835,11 @@
   "vote": -1
  },
  "dg:39260262": {
+  "artist": "Kelly O",
   "at": "2026-12-13T14:01:28.626Z",
+  "kind": "new",
   "label": "MKK Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "eurodance",
@@ -7685,8 +9850,11 @@
   "vote": -1
  },
  "dg:39262227": {
+  "artist": "Joshua Idehen",
   "at": "2026-12-13T14:00:49.234Z",
+  "kind": "new",
   "label": "Heavenly Recordings",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7697,8 +9865,11 @@
   "vote": -1
  },
  "dg:39262317": {
+  "artist": "Kitty Ca$h",
   "at": "2026-12-13T14:02:03.808Z",
+  "kind": "new",
   "label": "Defected",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7707,8 +9878,11 @@
   "vote": -1
  },
  "dg:39265989": {
+  "artist": "Meridian, Nekaybaw Afrika",
   "at": "2026-12-15T16:55:20.879Z",
+  "kind": "new",
   "label": "The Disco Express",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7718,8 +9892,11 @@
   "vote": -1
  },
  "dg:39266109": {
+  "artist": "Aerium, Avalon 62",
   "at": "2026-12-13T13:27:20.299Z",
+  "kind": "new",
   "label": "Rated Records",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -7728,8 +9905,11 @@
   "vote": -1
  },
  "dg:39266271": {
+  "artist": "Gai Barone",
   "at": "2026-12-13T13:51:37.721Z",
+  "kind": "new",
   "label": "Stripped Recordings",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "progressive house",
@@ -7740,8 +9920,11 @@
   "vote": -1
  },
  "dg:39266280": {
+  "artist": "Aerium, Avalon 62",
   "at": "2026-12-13T13:27:02.729Z",
+  "kind": "new",
   "label": "Before The Noise",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -7750,8 +9933,11 @@
   "vote": -1
  },
  "dg:39266337": {
+  "artist": "Aerium, Avalon 62",
   "at": "2026-12-13T13:27:34.682Z",
+  "kind": "new",
   "label": "Pure Breaks",
+  "radio": [],
   "section": "breaks",
   "tags": [
    "breakbeat",
@@ -7760,8 +9946,11 @@
   "vote": -1
  },
  "dg:39267159": {
+  "artist": "Known:Unknown",
   "at": "2026-12-16T00:18:16.773Z",
+  "kind": "new",
   "label": "Individual",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7770,8 +9959,11 @@
   "vote": -1
  },
  "dg:39267189": {
+  "artist": "AR8",
   "at": "2026-12-16T00:18:10.958Z",
+  "kind": "new",
   "label": "MEGALODON RECORDINGS",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7784,8 +9976,11 @@
   "vote": -1
  },
  "dg:39267318": {
+  "artist": "J:Kenzo",
   "at": "2026-12-13T13:59:45.543Z",
+  "kind": "new",
   "label": "Artikal Music UK",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "bass music",
@@ -7796,8 +9991,11 @@
   "vote": -1
  },
  "dg:39267519": {
+  "artist": "Viiah",
   "at": "2026-12-16T00:19:12.606Z",
+  "kind": "new",
   "label": "Intense Records",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7806,8 +10004,11 @@
   "vote": -1
  },
  "dg:39269928": {
+  "artist": "Cash Carrera",
   "at": "2026-12-13T13:39:54.178Z",
+  "kind": "new",
   "label": "Cash Carrera",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "cloud rap",
@@ -7818,8 +10019,11 @@
   "vote": -1
  },
  "dg:39271338": {
+  "artist": "Ezkill",
   "at": "2026-12-13T13:51:00.809Z",
+  "kind": "new",
   "label": "Arkonda",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "happy hardcore",
@@ -7829,8 +10033,11 @@
   "vote": -1
  },
  "dg:39271368": {
+  "artist": "Diakronik",
   "at": "2026-12-13T13:47:49.791Z",
+  "kind": "new",
   "label": "Arkonda",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "happy hardcore",
@@ -7840,8 +10047,11 @@
   "vote": -1
  },
  "dg:39271395": {
+  "artist": "GCG",
   "at": "2026-12-13T13:59:04.818Z",
+  "kind": "new",
   "label": "Arkonda",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "happy hardcore",
@@ -7851,8 +10061,11 @@
   "vote": -1
  },
  "dg:39271461": {
+  "artist": "Elxr",
   "at": "2026-12-13T13:50:44.376Z",
+  "kind": "new",
   "label": "Arkonda",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "happy hardcore",
@@ -7862,8 +10075,11 @@
   "vote": -1
  },
  "dg:39271911": {
+  "artist": "Bjorn Salvador, Raphloo",
   "at": "2026-12-13T13:34:27.490Z",
+  "kind": "new",
   "label": "Sag & Tre",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "deep house",
@@ -7873,8 +10089,11 @@
   "vote": -1
  },
  "dg:39275061": {
+  "artist": "Mr Beatnick",
   "at": "2026-12-13T14:11:59.363Z",
+  "kind": "new",
   "label": "Tartelet Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "deep house",
@@ -7886,8 +10105,11 @@
   "vote": 1
  },
  "dg:39276174": {
+  "artist": "Alpha Steppa, Pasnbesa",
   "at": "2026-12-13T14:29:53.787Z",
+  "kind": "crate",
   "label": "Steppas",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "dub",
@@ -7896,8 +10118,11 @@
   "vote": -1
  },
  "dg:39276381": {
+  "artist": "Another Country $$$$",
   "at": "2026-12-13T13:28:19.905Z",
+  "kind": "new",
   "label": "Spinny Nights",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "hyperpop",
@@ -7906,8 +10131,11 @@
   "vote": -1
  },
  "dg:39276405": {
+  "artist": "Isa Gordon",
   "at": "2026-12-13T13:59:33.839Z",
+  "kind": "new",
   "label": "Lost Map Records",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "abstract",
@@ -7917,8 +10145,11 @@
   "vote": -1
  },
  "dg:39277869": {
+  "artist": "ASC, Aural Imbalance",
   "at": "2026-12-13T13:33:11.022Z",
+  "kind": "new",
   "label": "Spatial",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7927,8 +10158,11 @@
   "vote": -1
  },
  "dg:39277899": {
+  "artist": "Dave 'Love' Lee",
   "at": "2026-12-13T16:42:14.194Z",
+  "kind": "new",
   "label": "Z Records",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "deep house",
@@ -7941,8 +10175,11 @@
   "vote": -1
  },
  "dg:39277962": {
+  "artist": "Kutiman",
   "at": "2026-12-13T14:04:20.801Z",
+  "kind": "new",
   "label": "Siyal Music",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "drum n bass",
@@ -7953,8 +10190,11 @@
   "vote": -1
  },
  "dg:39279384": {
+  "artist": "Alain Reverb",
   "at": "2026-12-13T13:27:43.719Z",
+  "kind": "new",
   "label": "Alain Reverb Corporation",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "dub",
@@ -7963,8 +10203,11 @@
   "vote": -1
  },
  "dg:39280470": {
+  "artist": "Kiskadee, Jody Wisternoff, James Grant, Ren Ocean",
   "at": "2026-12-13T14:01:42.237Z",
+  "kind": "new",
   "label": "Anjunadeep",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "progressive house",
@@ -7973,8 +10216,11 @@
   "vote": -1
  },
  "dg:39280515": {
+  "artist": "Michael James",
   "at": "2026-12-13T14:10:48.448Z",
+  "kind": "new",
   "label": "Murmurations.Label",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "deep house",
@@ -7983,8 +10229,11 @@
   "vote": -1
  },
  "dg:39281460": {
+  "artist": "Mona Yim",
   "at": "2026-12-13T14:11:30.476Z",
+  "kind": "new",
   "label": "Forever Days",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -7993,8 +10242,11 @@
   "vote": -1
  },
  "dg:39281744": {
+  "artist": "Alina Baraz",
   "at": "2026-12-15T11:18:13.566Z",
+  "kind": "crate",
   "label": "Mom + Pop",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "contemporary r&b",
@@ -8006,8 +10258,11 @@
   "vote": -1
  },
  "dg:39285347": {
+  "artist": "Kloset",
   "at": "2026-12-13T14:02:12.350Z",
+  "kind": "new",
   "label": "Anjunabeats",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "progressive house",
@@ -8016,8 +10271,11 @@
   "vote": -1
  },
  "dg:39286346": {
+  "artist": "Various",
   "at": "2026-12-16T00:19:03.628Z",
+  "kind": "new",
   "label": "Kemet",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "jungle",
@@ -8026,8 +10284,11 @@
   "vote": -1
  },
  "dg:39287111": {
+  "artist": "Various",
   "at": "2026-12-13T16:42:09.691Z",
+  "kind": "new",
   "label": "BBE Music",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -8039,8 +10300,11 @@
   "vote": -1
  },
  "dg:39287225": {
+  "artist": "Makito & Kaichi",
   "at": "2026-12-15T23:51:21.490Z",
+  "kind": "new",
   "label": "Drumstream",
+  "radio": [],
   "section": "breaks",
   "tags": [
    "breaks",
@@ -8053,8 +10317,11 @@
   "vote": 1
  },
  "dg:39287531": {
+  "artist": "Delgado",
   "at": "2026-12-13T13:47:27.294Z",
+  "kind": "new",
   "label": "Monkey Junk",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -8063,8 +10330,11 @@
   "vote": -1
  },
  "dg:39287729": {
+  "artist": "Delgado",
   "at": "2026-12-13T13:47:34.673Z",
+  "kind": "new",
   "label": "Monkey Junk",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "house",
@@ -8073,8 +10343,11 @@
   "vote": -1
  },
  "dg:39288605": {
+  "artist": "Johnny Clarke",
   "at": "2026-12-13T14:29:17.576Z",
+  "kind": "crate",
   "label": "Ariwa",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "dub",
@@ -8083,8 +10356,11 @@
   "vote": 1
  },
  "dg:39289364": {
+  "artist": "L.D.F., Byron The Aquarius",
   "at": "2026-12-13T14:05:42.894Z",
+  "kind": "new",
   "label": "Quintessentials",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "deep house",
@@ -8093,8 +10369,11 @@
   "vote": -1
  },
  "dg:39289535": {
+  "artist": "Invicious, Flinke Herrie",
   "at": "2026-12-13T13:59:24.906Z",
+  "kind": "new",
   "label": "Gearbox Overdrive",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hardcore",
@@ -8103,8 +10382,11 @@
   "vote": -1
  },
  "dg:39290972": {
+  "artist": "Luxe & Leisure",
   "at": "2026-12-13T14:09:49.086Z",
+  "kind": "new",
   "label": "TimeSlave Recordings",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "chillwave",
@@ -8114,8 +10396,11 @@
   "vote": 1
  },
  "dg:39292075": {
+  "artist": "Tim Reaper",
   "at": "2026-12-16T00:18:42.605Z",
+  "kind": "new",
   "label": "Steel City Dance Discs",
+  "radio": [],
   "section": "drum & bass",
   "tags": [
    "jungle",
@@ -8125,8 +10410,11 @@
   "vote": -1
  },
  "dg:39294562": {
+  "artist": "Isam Hadjih",
   "at": "2026-12-13T13:59:39.689Z",
+  "kind": "new",
   "label": "Anjunadeep Explorations",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "progressive house",
@@ -8135,8 +10423,11 @@
   "vote": -1
  },
  "dg:39294664": {
+  "artist": "Mike Griego, David A Diaz",
   "at": "2026-12-13T14:11:24.325Z",
+  "kind": "new",
   "label": "Anjunadeep Explorations",
+  "radio": [],
   "section": "house & disco",
   "tags": [
    "deep house",
@@ -8147,8 +10438,11 @@
   "vote": 1
  },
  "dg:39294697": {
+  "artist": "Cephas Azariah, Kidnap",
   "at": "2026-12-13T13:40:11.370Z",
+  "kind": "new",
   "label": "Anjunachill",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -8160,8 +10454,11 @@
   "vote": -1
  },
  "dg:39295276": {
+  "artist": "Korzi",
   "at": "2026-12-13T14:03:38.952Z",
+  "kind": "new",
   "label": "Left, Right & Centre",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "bass music",
@@ -8171,8 +10468,11 @@
   "vote": -1
  },
  "dg:39295963": {
+  "artist": "Inigo Kennedy",
   "at": "2026-12-13T13:59:19.964Z",
+  "kind": "new",
   "label": "Asymmetric",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "techno",
@@ -8181,8 +10481,11 @@
   "vote": 1
  },
  "dg:39303484": {
+  "artist": "Cesco",
   "at": "2026-12-13T13:40:19.615Z",
+  "kind": "new",
   "label": "1985 Music",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "uk garage",
@@ -8193,8 +10496,11 @@
   "vote": 1
  },
  "dg:39317551": {
+  "artist": "DJ X-Style",
   "at": "2026-12-13T13:48:46.427Z",
+  "kind": "new",
   "label": "For Those That Know",
+  "radio": [],
   "section": "breaks",
   "tags": [
    "breakbeat",
@@ -8204,8 +10510,11 @@
   "vote": -1
  },
  "dg:39338398": {
+  "artist": "Adjuzt, Bmberjck",
   "at": "2026-12-13T13:26:54.939Z",
+  "kind": "new",
   "label": "Gearbox Digital",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hardstyle",
@@ -8214,8 +10523,11 @@
   "vote": -1
  },
  "dg:39348130": {
+  "artist": "Exoform",
   "at": "2026-12-13T13:50:53.270Z",
+  "kind": "new",
   "label": "Gearbox Digital",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hardstyle",
@@ -8224,8 +10536,11 @@
   "vote": -1
  },
  "dg:39350542": {
+  "artist": "Asteroid, Mark Wilks",
   "at": "2026-12-13T13:33:19.388Z",
+  "kind": "new",
   "label": "FSOE Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -8234,8 +10549,11 @@
   "vote": -1
  },
  "dg:39352132": {
+  "artist": "Kaval",
   "at": "2026-12-13T14:01:19.432Z",
+  "kind": "new",
   "label": "Timeisnow",
+  "radio": [],
   "section": "garage & bass",
   "tags": [
    "bass music",
@@ -8245,8 +10563,11 @@
   "vote": -1
  },
  "dg:39354577": {
+  "artist": "Greg Downey",
   "at": "2026-12-13T13:52:10.553Z",
+  "kind": "new",
   "label": "Skullduggery",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "techno",
@@ -8255,8 +10576,11 @@
   "vote": -1
  },
  "dg:39357496": {
+  "artist": "FKN, Tom Bro, Emily Orchard",
   "at": "2026-12-13T13:51:12.642Z",
+  "kind": "new",
   "label": "Pure Trance Recordings",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "trance",
@@ -8265,8 +10589,11 @@
   "vote": -1
  },
  "dg:39358579": {
+  "artist": "Geoff Kirkwood, Fiona Brice",
   "at": "2026-12-13T13:51:59.631Z",
+  "kind": "new",
   "label": "Athens Of The North",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "abstract",
@@ -8275,8 +10602,11 @@
   "vote": -1
  },
  "dg:39371602": {
+  "artist": "Mackenzies",
   "at": "2026-12-13T14:10:03.665Z",
+  "kind": "new",
   "label": "Last Night From Glasgow",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "indie rock",
@@ -8287,8 +10617,11 @@
   "vote": 1
  },
  "dg:39378211": {
+  "artist": "Juno!",
   "at": "2026-12-13T14:00:55.493Z",
+  "kind": "new",
   "label": "Last Night From Glasgow",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "bouncy techno",
@@ -8298,8 +10631,11 @@
   "vote": -1
  },
  "dg:39385021": {
+  "artist": "Daire",
   "at": "2026-12-13T13:46:15.414Z",
+  "kind": "new",
   "label": "Nothing But Trouble",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "techno",
@@ -8309,8 +10645,11 @@
   "vote": -1
  },
  "dg:39395773": {
+  "artist": "Lisa Lashes",
   "at": "2026-12-13T14:08:29.920Z",
+  "kind": "new",
   "label": "Tidy",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "hard house",
@@ -8319,8 +10658,11 @@
   "vote": -1
  },
  "dg:39396118": {
+  "artist": "Cleric, Aidan Rudd",
   "at": "2026-12-13T13:42:20.708Z",
+  "kind": "new",
   "label": "Clergy",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "techno",
@@ -8329,8 +10671,11 @@
   "vote": -1
  },
  "dg:39396346": {
+  "artist": "Amanda Whiting",
   "at": "2026-12-13T13:38:29.202Z",
+  "kind": "new",
   "label": "First Word Records",
+  "radio": [],
   "section": "jazz",
   "tags": [
    "contemporary",
@@ -8342,8 +10687,11 @@
   "vote": -1
  },
  "dg:39396436": {
+  "artist": "Nadine Hurley",
   "at": "2026-12-13T14:12:14.627Z",
+  "kind": "new",
   "label": "Katpis Tapes",
+  "radio": [],
   "section": "trance & hardcore",
   "tags": [
    "witch house",
@@ -8353,8 +10701,11 @@
   "vote": -1
  },
  "dg:39398221": {
+  "artist": "Goat",
   "at": "2026-12-13T14:29:02.507Z",
+  "kind": "crate",
   "label": "Rocket Recordings",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "art rock",
@@ -8366,8 +10717,11 @@
   "vote": 1
  },
  "dg:39398539": {
+  "artist": "Ian Boddy, Field Lines Cartographer, Sulk Rooms",
   "at": "2026-12-13T13:59:12.854Z",
+  "kind": "new",
   "label": "DiN",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "ambient",
@@ -8378,8 +10732,11 @@
   "vote": -1
  },
  "dg:39399529": {
+  "artist": "Mal-One",
   "at": "2026-12-13T14:10:14.718Z",
+  "kind": "new",
   "label": "Punk Art Records",
+  "radio": [],
   "section": "electronic",
   "tags": [
    "electro house",
@@ -8389,8 +10746,11 @@
   "vote": -1
  },
  "dg:39399637": {
+  "artist": "DJ Andy Russell",
   "at": "2026-12-13T13:48:25.968Z",
+  "kind": "new",
   "label": "Low Gravity Recordings",
+  "radio": [],
   "section": "ambient & downtempo",
   "tags": [
    "downtempo",
@@ -8399,8 +10759,11 @@
   "vote": -1
  },
  "dg:39402376": {
+  "artist": "Dino Kasunic",
   "at": "2026-12-13T13:47:58.088Z",
+  "kind": "new",
   "label": "Kitchen Spasm",
+  "radio": [],
   "section": "techno & electro",
   "tags": [
    "techno",
@@ -8410,8 +10773,11 @@
   "vote": -1
  },
  "dg:39440483": {
+  "artist": "The Joubert Singers",
   "at": "2026-12-16T09:24:09.666Z",
+  "kind": "crate",
   "label": "Elias Productions",
+  "radio": [],
   "section": "reissues & label digs",
   "tags": [
    "gospel",
