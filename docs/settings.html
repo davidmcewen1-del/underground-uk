@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#141412">
 <title>Settings</title>
-<link rel="stylesheet" href="assets/style.css?v=5a4696f3">
+<link rel="stylesheet" href="assets/style.css?v=bec253ff">
 </head>
 <body data-worker="https://underground-votes.davidmcewen1.workers.dev">
-<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">This week</a><a href="backlog.html" data-page="backlog.html">Still to listen</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">Liked</a><a href="radio.html" data-page="radio.html">Radio</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a></div></div><a class="nav-settings nav-search" href="search.html" data-page="search.html">Search</a><a class="nav-settings nav-gear" href="settings.html" data-page="settings.html">Settings</a></nav>
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">This week</a><a href="backlog.html" data-page="backlog.html">Still to listen</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="radio.html" data-page="radio.html">📻 Radio</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a></div></div><a class="nav-settings nav-search" href="search.html" data-page="search.html" aria-label="Search">🔍</a><a class="nav-settings nav-gear" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
 <header class="top compact"><div><h1>Settings</h1>
 <p class="sub">Saved on this device only, so each device can be set up for its own speaker.</p></div></header>
 <main class="settings" id="settings">
@@ -41,12 +41,23 @@
    <input type="password" id="set-pin" inputmode="numeric" placeholder="PIN" aria-label="PIN">
    <button type="button" class="btn" id="pin-save">Save PIN</button><button type="button" class="btn" id="pin-forget">Forget</button></div>
   <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option><option value="covers">Covers</option></select></label>
-  <label class="gen-row"><span>Digest shows at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
+  <label class="gen-row"><span>Weekly pages show at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
    <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>
   <label class="gen-row"><span>After a vote in the player</span><select id="set-advance"><option value="on">Move on to the next record</option>
    <option value="off">Keep playing this one</option></select></label>
   <label class="gen-row"><span>Records only on Spotify</span><select id="set-bconly"><option value="off">Show them (marked Spotify)</option>
    <option value="on">Hide them (Bandcamp only)</option></select></label>
+  <label class="gen-row"><span>Radio flow</span><select id="set-flow"><option value="tight">Tight: closest tempo and key</option>
+   <option value="relaxed">Relaxed: close, with some surprises</option><option value="shuffle">Shuffle: any order</option></select></label>
+  <label class="gen-row"><span>Keys shown as</span><select id="set-keys"><option value="camelot">Camelot (8A)</option>
+   <option value="musical">Musical (A minor)</option><option value="both">Both (8A (A minor))</option></select></label>
+ </section>
+ <section class="set-card">
+  <h2>This week's groups</h2>
+  <p class="sub">The order of the groups on the week's pages, and which to show. A group switched off is left out
+  (it doesn't play or count either). The records still arrive, so switching it back on brings them back.</p>
+  <ol class="group-order" id="set-groups"><li data-id="new"><label><input type="checkbox" checked> New releases</label><span><button type="button" class="btn" data-move="up" aria-label="Move New releases up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move New releases down">↓</button></span></li><li data-id="crate"><label><input type="checkbox" checked> Reissues &amp; label digs</label><span><button type="button" class="btn" data-move="up" aria-label="Move Reissues &amp; label digs up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move Reissues &amp; label digs down">↓</button></span></li><li data-id="radio"><label><input type="checkbox" checked> Played on the radio</label><span><button type="button" class="btn" data-move="up" aria-label="Move Played on the radio up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move Played on the radio down">↓</button></span></li><li data-id="shop"><label><input type="checkbox" checked> New in the shops</label><span><button type="button" class="btn" data-move="up" aria-label="Move New in the shops up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move New in the shops down">↓</button></span></li><li data-id="artists"><label><input type="checkbox" checked> Artists you liked</label><span><button type="button" class="btn" data-move="up" aria-label="Move Artists you liked up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move Artists you liked down">↓</button></span></li><li data-id="because"><label><input type="checkbox" checked> Because you liked</label><span><button type="button" class="btn" data-move="up" aria-label="Move Because you liked up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move Because you liked down">↓</button></span></li><li data-id="daily"><label><input type="checkbox" checked> Bandcamp Daily</label><span><button type="button" class="btn" data-move="up" aria-label="Move Bandcamp Daily up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move Bandcamp Daily down">↓</button></span></li><li data-id="self"><label><input type="checkbox" checked> Self-released</label><span><button type="button" class="btn" data-move="up" aria-label="Move Self-released up">↑</button><button type="button" class="btn" data-move="down" aria-label="Move Self-released down">↓</button></span></li></ol>
+  <button type="button" class="btn" id="set-groups-reset">Back to the usual order</button>
  </section>
  <span id="vote-status" class="status" role="status"></span>
 </main>
@@ -78,7 +89,7 @@
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="assets/eq.js?v=5a4696f3"></script>
-<script src="assets/app.js?v=5a4696f3"></script>
+<script src="assets/eq.js?v=bec253ff"></script>
+<script src="assets/app.js?v=bec253ff"></script>
 </body>
 </html>

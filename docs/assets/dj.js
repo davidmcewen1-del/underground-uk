@@ -7,6 +7,7 @@
 // tempo is its starting point); grid fixes are kept per track on this device.
 (function () {
   "use strict";
+  const keyName = (c) => (window.keyName ? window.keyName(c) : c);
   const root = document.querySelector("main.dj");
   if (!root) return;
   const worker = (document.body.dataset.worker || "").replace(/\/$/, "");
@@ -153,7 +154,7 @@
       names.appendChild(el("strong", "", t.title));
       names.appendChild(el("span", "", t.artist));
       row.appendChild(names);
-      row.appendChild(el("span", "dj-meta", (offline.has(id) ? "⬇ " : "") + (a.bpm ? Math.round(a.bpm) + " · " + a.camelot : "…")));
+      row.appendChild(el("span", "dj-meta", (offline.has(id) ? "⬇ " : "") + (a.bpm ? Math.round(a.bpm) + " · " + keyName(a.camelot) : "…")));
       decks.forEach((d) => {
         const b = el("button", "btn dj-load", d.letter);
         b.type = "button";
@@ -202,7 +203,7 @@
     nextBox.hidden = !picks.length;
     if (!picks.length) return;
     const other = decks.find((d) => d !== live);
-    nextBox.appendChild(el("p", "dj-next-head", "Mixes well with deck " + live.letter + " (" + Math.round(refBpm) + " BPM" + (live.key() ? ", " + live.key() : "") + "):"));
+    nextBox.appendChild(el("p", "dj-next-head", "Mixes well with deck " + live.letter + " (" + Math.round(refBpm) + " BPM" + (live.key() ? ", " + keyName(live.key()) : "") + "):"));
     const strip = el("div", "dj-next-row");
     picks.forEach((p) => {
       const t = crate[p.id], a = info[p.id];
@@ -211,7 +212,7 @@
       tile.setAttribute("aria-label", "Load " + t.title + " on deck " + other.letter);
       tile.appendChild(cover(a.art || t.art, "dj-next-art"));
       tile.appendChild(el("strong", "", t.title));
-      tile.appendChild(el("span", "dj-meta", Math.round(a.bpm) + " · " + (a.camelot || "?") + " → " + other.letter));
+      tile.appendChild(el("span", "dj-meta", Math.round(a.bpm) + " · " + (keyName(a.camelot) || "?") + " → " + other.letter));
       tile.addEventListener("click", () => {
         if (other.playing() && !confirm("Deck " + other.letter + " is playing. Load this track over it?")) return;
         other.load(p.id);
@@ -671,7 +672,7 @@
 
     function paintBpm() {
       $(".d-bpm-n").textContent = bpm ? (localBpm() * d.rate()).toFixed(1) : "—";
-      $(".d-key").textContent = camelot;
+      $(".d-key").textContent = keyName(camelot);
       const pct = Number(tempo.value);
       $(".d-pct").textContent = (pct > 0 ? "+" : "") + pct.toFixed(2) + "%";
       if (d.onTempo) d.onTempo();

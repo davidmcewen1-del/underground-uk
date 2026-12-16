@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141412">
+<title>Hugur Hluti</title>
+<link rel="stylesheet" href="../assets/style.css?v=bec253ff">
+</head>
+<body data-worker="https://underground-votes.davidmcewen1.workers.dev">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="../index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="../index.html" data-page="index.html">This week</a><a href="../backlog.html" data-page="backlog.html">Still to listen</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="../liked.html" data-page="liked.html">👍 Liked</a><a href="../radio.html" data-page="radio.html">📻 Radio</a><a href="../set.html" data-page="set.html">Set crate</a><a href="../dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="../labels.html" data-page="labels.html">Labels</a></div></div><a class="nav-settings nav-search" href="../search.html" data-page="search.html" aria-label="Search">🔍</a><a class="nav-settings nav-gear" href="../settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
+<header class="top"><div><p class="crumb"><a href="../labels.html">← All labels</a></p>
+<h1>Hugur Hluti</h1><p class="sub">UK · 1 record on your weekly pages</p></div></header>
+<main class="label-page">
+<section class="label-about"><div><div class="links"><a class="btn bc" href="https://hugurhluti.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a></div><button type="button" class="save" data-save-key="bc:hugurhluti" data-save-name="Hugur Hluti" data-save-url="https://hugurhluti.bandcamp.com" data-save-kind="artist" aria-pressed="false"><span class="star" aria-hidden="true">☆</span> Save artist</button></div></section><dl class="label-facts"><dt>Styles</dt><dd>art rock, outsider art, experimental, alternative, diy, psychedelic rock</dd></dl>
+<p class="status" id="vote-status" role="status"></p>
+<h2>On your weekly pages <span class="count">1</span></h2><div class="grid"><article class="card" data-key="bc:101356029" data-kind="self"
+ data-city="Sheffield, UK" data-pick="random">
+ <div class="art"><img src="https://f4.bcbits.com/img/a1885660050_2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="badge">Random pick</span></div>
+ <div class="body">
+  <h3><a class="more" href="../release.html?k=bc:101356029">Better Late or Never</a></h3>
+  <p class="artist">Hugur Hluti</p>
+  <p class="meta">Self-released · Sheffield, UK · 2026-10-23</p>
+  <ul class="tags"><li>experimental</li><li>diy</li><li>alternative</li><li>art rock</li><li>outsider art</li><li>psychedelic rock</li></ul>
+  <div class="links"><button type="button" class="btn play" data-player="bc:album:101356029" aria-label="Play Better Late or Never">▶ Play</button><a class="btn bc" href="https://hugurhluti.bandcamp.com/album/better-late-or-never" target="_blank" rel="noopener">Bandcamp</a></div>
+  <div class="vote" role="group" aria-label="Rate this release">
+   <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
+   <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  </div>
+  <button type="button" class="save" data-save-key="bc:hugurhluti" data-save-name="Hugur Hluti" data-save-url="https://hugurhluti.bandcamp.com" data-save-kind="artist" aria-pressed="false"><span class="star" aria-hidden="true">☆</span> Save artist</button>
+ </div>
+</article></div>
+<p class="hint">Tap ☆ Save (or give one of their releases a 👍) and this page will show their whole back catalogue after the next Friday update.</p>
+</main>
+<div id="player" class="player" hidden>
+ <div class="player-head">
+  <button type="button" id="pl-prev" class="pl-btn pl-rel" aria-label="Previous release">‹ Release</button>
+  <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
+  <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
+  <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
+  <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
+  <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
+ </div>
+ <div id="pl-audio" class="au" hidden>
+  <div class="au-row">
+   <button type="button" id="au-prev" class="pl-btn" aria-label="Previous track">⏮</button>
+   <button type="button" id="au-toggle" class="pl-btn au-main" aria-label="Pause">⏸</button>
+   <button type="button" id="au-next" class="pl-btn" aria-label="Next track">⏭</button>
+   <div class="au-info">
+    <button type="button" id="au-name" class="au-name" aria-expanded="false" aria-controls="au-list"></button>
+    <div class="au-seek-row">
+     <span id="au-at" class="au-time">0:00</span>
+     <input id="au-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Position in track">
+     <span id="au-len" class="au-time">0:00</span>
+    </div>
+   </div>
+  </div>
+  <ol id="au-list" class="au-list" hidden></ol>
+ </div>
+ <div id="pl-frame"></div>
+</div>
+<script src="../assets/eq.js?v=bec253ff"></script>
+<script src="../assets/app.js?v=bec253ff"></script>
+</body>
+</html>

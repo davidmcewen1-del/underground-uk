@@ -1,3 +1,17 @@
+// Keys as Camelot (8A) or musical names (A minor), as chosen in Settings.
+window.keyName = (cam) => {
+  if (!cam) return cam || "";
+  let mode = "camelot";
+  try { mode = localStorage.getItem("key-names") || "camelot"; } catch (e) { /* default */ }
+  if (mode === "camelot") return cam;
+  const m = /^(\d{1,2})([AB])$/.exec(cam);
+  if (!m) return cam;
+  const minor = ["Ab", "Eb", "Bb", "F", "C", "G", "D", "A", "E", "B", "F#", "C#"];
+  const major = ["B", "F#", "Db", "Ab", "Eb", "Bb", "F", "C", "G", "D", "A", "E"];
+  const i = Number(m[1]) - 1;
+  const name = m[2] === "A" ? minor[i] + " minor" : major[i] + " major";
+  return mode === "both" ? cam + " (" + name + ")" : name;
+};
 // Sound settings for this device: an output EQ for everyday listening (separate from the
 // Decks' channel EQs), and the Settings page that edits it. Saved in this browser only, since
 // each device plays through its own speaker.
@@ -341,6 +355,38 @@
     pref("set-show", "show-filter", "unvoted");
     pref("set-advance", "advance-vote", "on");
     pref("set-bconly", "bc-only", "off");
+    pref("set-flow", "radio-flow", "relaxed");
+    pref("set-keys", "key-names", "camelot");
+    // The groups on a week's page: their order and which to show.
+    const groupList = document.getElementById("set-groups");
+    if (groupList) {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem("groups") || "{}"); } catch (e) { saved = {}; }
+      const items = Array.from(groupList.children);
+      const order = saved.order || [];
+      items.sort((a, b) => (order.indexOf(a.dataset.id) + 1 || 99) - (order.indexOf(b.dataset.id) + 1 || 99) ||
+        items.indexOf(a) - items.indexOf(b)).forEach((li) => groupList.appendChild(li));
+      items.forEach((li) => { li.querySelector("input").checked = !(saved.hidden || []).includes(li.dataset.id); });
+      const store = () => {
+        const lis = Array.from(groupList.children);
+        localStorage.setItem("groups", JSON.stringify({ order: lis.map((li) => li.dataset.id),
+          hidden: lis.filter((li) => !li.querySelector("input").checked).map((li) => li.dataset.id) }));
+        say("Saved");
+      };
+      groupList.addEventListener("change", store);
+      groupList.addEventListener("click", (e) => {
+        const b = e.target.closest("button");
+        if (!b) return;
+        const li = b.closest("li");
+        if (b.dataset.move === "up" && li.previousElementSibling) groupList.insertBefore(li, li.previousElementSibling);
+        if (b.dataset.move === "down" && li.nextElementSibling) groupList.insertBefore(li.nextElementSibling, li);
+        store();
+      });
+      document.getElementById("set-groups-reset").addEventListener("click", () => {
+        localStorage.removeItem("groups");
+        location.reload();
+      });
+    }
 
     paintPresets("");
     render();
