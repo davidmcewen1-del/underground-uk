@@ -511,6 +511,21 @@
   ],
   "vote": -1
  },
+ "bc:1268511534": {
+  "artist": "standing on the corner",
+  "at": "2026-12-16T17:24:38.658Z",
+  "kind": "radio",
+  "label": "standing on the corner",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "experimental"
+  ],
+  "vote": -1
+ },
  "bc:1269548002": {
   "artist": "Yhen",
   "at": "2026-12-13T15:46:25.458Z",
@@ -4063,6 +4078,22 @@
   ],
   "vote": -1
  },
+ "bc:3043069187": {
+  "artist": "Black Tambourine",
+  "at": "2026-12-16T17:26:37.355Z",
+  "kind": "radio",
+  "label": "Black Tambourine",
+  "radio": [
+   "Carolina Soul"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "noisy pop",
+   "shoegaze"
+  ],
+  "vote": -1
+ },
  "bc:3060227589": {
   "artist": "Suzi MacGregor",
   "at": "2026-12-13T15:41:24.418Z",
@@ -5954,6 +5985,21 @@
    "house",
    "jazz",
    "soul"
+  ],
+  "vote": -1
+ },
+ "bc:4129608131": {
+  "artist": "standing on the corner",
+  "at": "2026-12-16T17:24:37.702Z",
+  "kind": "radio",
+  "label": "standing on the corner",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "experimental"
   ],
   "vote": -1
  },
