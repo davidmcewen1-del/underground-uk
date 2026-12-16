@@ -127,10 +127,12 @@
     return img;
   }
 
+  // The chosen set in its order, or every saved track by tempo.
+  const setIds = () => (source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x])
+    : Object.keys(crate).sort((x, y) => ((info[x] || {}).bpm || 999) - ((info[y] || {}).bpm || 999)));
   function renderLib() {
     const q = (find.value || "").toLowerCase();
-    let ids = source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x])
-      : Object.keys(crate).sort((x, y) => ((info[x] || {}).bpm || 999) - ((info[y] || {}).bpm || 999));
+    let ids = setIds();
     if (q) ids = ids.filter((x) => (crate[x].title + " " + crate[x].artist).toLowerCase().includes(q));
     // Mark what mixes with the deck that's playing and loudest on the crossfader.
     const live = decks.filter((d) => d.playing()).sort((d1, d2) => d2.level() - d1.level())[0];
@@ -545,6 +547,26 @@
       locked: () => locked,
       unlock() { if (locked) { locked = false; corr = 0; errs = []; setRate(); paintSync(); } },
       hasGrid,
+      // For the auto mix.
+      pos: () => media.currentTime || 0,
+      duration: () => media.duration || 0,
+      seek(t) { media.currentTime = t; },
+      start() { audio(); return media.play(); },
+      stop() { media.pause(); },
+      lock() { if (!locked) $(".d-sync").click(); return locked; },
+      setTempo(pct) { d.unlock(); tempo.value = pct; setRate(); },
+      tempoPct: () => Number(tempo.value),
+      beatLen: () => period(),
+      // The first bar line at or after t (or at or before, with `before`), counting bars in groups of
+      // `every` from bar 1, so 4 gives 4-bar phrase starts. Null without a beat grid.
+      barLine(t, every, before) {
+        if (!hasGrid()) return null;
+        const step = 4 * (every || 1);
+        let i = before ? Math.floor(idxAt(t) + 1e-6) : Math.ceil(idxAt(t) - 1e-6);
+        const off = (((i - bar0) % step) + step) % step;
+        i = before ? i - off : i + (off ? step - off : 0);
+        return i >= 0 ? timeAt(i) : null;
+      },
       level: () => (nodes.xf ? nodes.xf.gain.value * nodes.fader.gain.value : 0),
       wire() {
         nodes.trim = ctx.createGain();
@@ -1205,7 +1227,8 @@
         <p class="out-help">Bluetooth arrives late, about 150–250 ms. To line it up: CUE the deck that's playing, turn the
           headphone knob to CUE, and raise the delay until the headphones and the speaker sound as one. Negative values delay the speaker instead.</p>
       </div>
-      <p class="out-note status" role="status"></p>`;
+      <p class="out-note status" role="status"></p>
+      <p><button type="button" class="btn" id="dj-out-done">Done</button></p>`;
     outBox.querySelectorAll('input[name="dj-mode"]').forEach((r) => r.addEventListener("change", () => {
       outs.mode = r.value; saveOuts(); outNote(""); audio(); route();
       outBox.querySelector(".out-two").hidden = outs.mode !== "two";
@@ -1222,6 +1245,7 @@
     });
     delay.addEventListener("dblclick", () => { delay.value = 0; delay.dispatchEvent(new Event("input")); });
     outBox.querySelector("#dj-find-outs").addEventListener("click", () => listOuts(true));
+    outBox.querySelector("#dj-out-done").addEventListener("click", () => { outBox.hidden = true; outBtn.setAttribute("aria-expanded", "false"); });
   }
   async function listOuts(ask) {
     if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) { renderOuts([]); return; }
@@ -1253,6 +1277,7 @@
   document.addEventListener("keydown", (e) => {
     if ((e.target.closest && e.target.closest("input[type=search], input[type=text], select")) || e.metaKey || e.ctrlKey || e.repeat && !nudgeKeys[e.key.toLowerCase()]) return;
     const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    if (auto && (keys[k] || cueKeys[e.key] || nudgeKeys[k] || k === "ArrowLeft" || k === "ArrowRight")) autoStop("Auto mix off: you took over.");
     if (keys[k]) { keys[k](); e.preventDefault(); }
     else if (cueKeys[e.key]) { const [deck, i] = cueKeys[e.key]; audio(); decks[deck].hotCue(i, e.shiftKey); e.preventDefault(); }
     else if (nudgeKeys[k] && !e.repeat) { decks[nudgeKeys[k][0]].nudgeOn(nudgeKeys[k][1]); e.preventDefault(); }
@@ -1265,6 +1290,133 @@
     const k = e.key.toLowerCase();
     if (nudgeKeys[k]) decks[nudgeKeys[k][0]].nudgeOff();
   });
+
+  // --- Auto mix: plays the chosen set in its order, mixing each track into the next ---------
+  // Beatmatched when both tracks have a beat grid and their tempos are within 6%: the next track
+  // starts synced on its first bar, on a 4-bar line of the one playing, and comes in over 16 bars
+  // with the bass swapped halfway. Otherwise an 8-second crossfade near the end. Touch the
+  // crossfader, a fader, an EQ or a deck and it hands over to you (volume and headphones don't count).
+  const autoBtn = document.getElementById("dj-auto"), autoNote = document.getElementById("dj-autonote");
+  let auto = null;
+  const sideOf = (d) => (decks.indexOf(d) === 0 ? -1 : 1);
+  const chOf = (d) => mixer.querySelector(`[data-ch="${d.letter}"]`);
+  function setXf(v) { xfInput.value = v; applyCrossfader(); }
+  function setLow(d, db) { chOf(d).querySelector('input[data-eq="LOW"]').value = db; if (d.applyMixer) d.applyMixer(); }
+  function setFader(d, v) { chOf(d).querySelector(".fader").value = v; if (d.applyMixer) d.applyMixer(); }
+  const nameOf = (id) => (crate[id] ? crate[id].title : "");
+  function autoStop(message) {
+    auto = null;
+    autoBtn.setAttribute("aria-pressed", "false");
+    autoBtn.textContent = "▶ Auto mix";
+    autoNote.textContent = message || "";
+  }
+  async function autoStart() {
+    const ids = setIds();
+    if (ids.length < 2) { say("Auto mix needs at least two tracks in the chosen set."); return; }
+    audio();
+    let live = decks.find((d) => d.playing() && ids.includes(d.id));
+    const me = auto = { ids, live: null, i: 0, plan: null, loading: null };
+    autoBtn.setAttribute("aria-pressed", "true");
+    autoBtn.textContent = "■ Stop auto mix";
+    decks.forEach((d) => { setLow(d, 0); setFader(d, 1); });
+    if (live) { // carry on from the track that's playing
+      decks.filter((d) => d !== live).forEach((d) => { d.unlock(); d.stop(); });
+      me.i = ids.indexOf(live.id);
+    } else {
+      decks.forEach((d) => { d.unlock(); d.stop(); });
+      live = decks[0];
+      autoNote.textContent = "Auto mix: loading the first track…";
+      if (live.id !== ids[0] || !live.duration()) await live.load(ids[0]);
+      if (auto !== me) return;
+      if (!live.duration()) { autoStop("Auto mix: the first track wouldn't load."); return; }
+      live.setTempo(0);
+      live.seek(live.barLine(0, 1) || 0);
+      live.start();
+    }
+    me.live = live;
+    setXf(sideOf(live));
+  }
+  // How the playing track (L) hands over to the next (N), in L's track seconds.
+  function plan(L, N) {
+    const lb = L.bpmNow(), nb = N.bpmNow() / (1 + N.tempoPct() / 100);
+    let r = lb && nb ? lb / nb : 0;
+    while (r && r > 1.5) r /= 2;
+    while (r && r < 0.75) r *= 2;
+    const nIn = N.barLine(0, 1) || 0;
+    const dur = L.duration(), now = L.pos();
+    if (L.hasGrid() && N.hasGrid() && r && Math.abs(r - 1) <= 0.06) {
+      const bl = L.beatLen();
+      let start = L.barLine(dur - 72 * bl, 4, true);          // 16 bars, ending 2 bars before the end
+      if (start === null || start < now + bl) start = L.barLine(now + 4 * bl, 1); // late: from the next bar
+      const end = Math.min(start + 64 * bl, dur - 0.5);
+      if (start !== null && end - start > 8 * bl) return { beat: true, start, end, nIn };
+    }
+    let start = Math.max(now + 1, dur - 10 * L.rate());       // an 8-second crossfade, 2 s before the end
+    const onBar = L.barLine(start, 1, true);
+    if (onBar !== null && onBar > now + 0.5 && start - onBar < 4) start = onBar;
+    return { beat: false, start, end: Math.min(dur - 0.2, start + 8 * L.rate()), nIn };
+  }
+  function autoTick() {
+    if (!auto || !auto.live) return;
+    const L = auto.live, N = decks.find((d) => d !== L);
+    const nextId = auto.ids[auto.i + 1];
+    if (nextId && N.id !== nextId && !auto.loading) { // get the next track ready on the other deck
+      N.unlock(); N.stop(); setLow(N, 0);
+      const me = auto;
+      auto.plan = null;
+      auto.loading = N.load(nextId).then(() => {
+        if (auto !== me) return;
+        auto.loading = null;
+        if (!N.duration()) { auto.ids.splice(auto.i + 1, 1); say("Auto mix skipped “" + nameOf(nextId) + "”: it wouldn't load."); }
+      });
+      return;
+    }
+    const ready = nextId && N.id === nextId && !auto.loading && N.duration() > 0;
+    if (ready && !auto.plan) auto.plan = plan(L, N);
+    const p = auto.plan, t = L.pos();
+    const count = " (" + (auto.i + 1) + " of " + auto.ids.length + ")";
+    if (!nextId) {
+      autoNote.textContent = "Auto mix: last track" + count;
+      if (!L.playing() && L.duration() && t >= L.duration() - 0.3) autoStop("Auto mix: the set has finished.");
+      return;
+    }
+    if (!p) { autoNote.textContent = "Auto mix: getting “" + nameOf(nextId) + "” ready" + count; return; }
+    if (!p.started) {
+      const wait = Math.max(0, (p.start - t) / L.rate());
+      autoNote.textContent = "Auto mix" + count + ": next “" + nameOf(nextId) + "”, " +
+        (p.beat ? "beatmatched mix" : "crossfade (tempos too far apart to beatmatch)") + " in " + clock(wait);
+      if (t >= p.start - 0.02 || !L.playing()) {
+        p.started = true;
+        setLow(N, p.beat ? -26 : 0);
+        N.setTempo(0);
+        N.seek(p.nIn);
+        if (p.beat) N.lock();
+        N.start();
+      }
+      return;
+    }
+    const k = Math.min(1, Math.max(0, (t - p.start) / (p.end - p.start)));
+    setXf(sideOf(L) + (sideOf(N) - sideOf(L)) * k);
+    if (p.beat && k >= 0.5 && !p.swapped) { p.swapped = true; setLow(N, 0); setLow(L, -26); } // bass swap
+    autoNote.textContent = "Auto mix" + count + ": mixing into “" + nameOf(nextId) + "”";
+    if (k >= 1 || !L.playing()) { // done: the new track is the one playing
+      L.stop(); L.unlock(); setLow(L, 0);
+      N.unlock();
+      setXf(sideOf(N));
+      auto.live = N; auto.i += 1; auto.plan = null;
+      renderLib();
+    }
+  }
+  setInterval(autoTick, 100);
+  autoBtn.addEventListener("click", () => { if (auto) autoStop("Auto mix off."); else autoStart(); });
+  // Your hands on the mix: the auto mix lets go.
+  const takeOver = (e) => {
+    if (!auto || !e.isTrusted || !e.target.closest) return;
+    if (e.target.closest("#dj-master, .phones, .ch-cue, .knob-name")) return;
+    if (e.type === "click" && !e.target.closest("button")) return;
+    autoStop("Auto mix off: you took over.");
+  };
+  ["input", "click"].forEach((t) => root.querySelector(".dj-row").addEventListener(t, takeOver, true));
 
   // --- Record the mix -------------------------------------------------------------------
   const recBtn = document.getElementById("dj-rec"), recOut = document.getElementById("dj-recout");

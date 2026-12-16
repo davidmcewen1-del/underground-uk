@@ -1,4 +1,30 @@
 {
+ "bc:1009597854": {
+  "ref": "bc:track:1009597854",
+  "tracks": [
+   {
+    "bpm": 123.16,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 244,
+    "title": "Cravo E Canela (Cloves & Cinnamon)"
+   }
+  ]
+ },
+ "bc:1072519319": {
+  "ref": "bc:track:1072519319",
+  "tracks": [
+   {
+    "bpm": 168.98,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 204,
+    "title": "Stout"
+   }
+  ]
+ },
  "bc:1124108665": {
   "ref": "bc:track:1124108665",
   "tracks": [
@@ -118,6 +144,56 @@
    }
   ]
  },
+ "bc:1364332774": {
+  "ref": "bc:album:1364332774",
+  "tracks": [
+   {
+    "bpm": 86.99,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 248,
+    "title": "Jestermaxx"
+   },
+   {
+    "bpm": 87.0,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 1,
+    "seconds": 254,
+    "title": "Show You"
+   },
+   {
+    "bpm": 86.99,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 2,
+    "seconds": 266,
+    "title": "IKR (Ft. Brief)"
+   },
+   {
+    "bpm": 86.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 3,
+    "seconds": 251,
+    "title": "Firepower (Kublai Remix)"
+   }
+  ]
+ },
+ "bc:1396022528": {
+  "ref": "bc:track:1396022528",
+  "tracks": [
+   {
+    "bpm": 152.35,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 198,
+    "title": "El Mundo Se Acabó (feat. MACHIRAN)"
+   }
+  ]
+ },
  "bc:1467632535": {
   "ref": "bc:album:1467632535",
   "tracks": [
@@ -227,6 +303,103 @@
    }
   ]
  },
+ "bc:1487916231": {
+  "ref": "bc:album:1487916231",
+  "tracks": [
+   {
+    "bpm": 127.97,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 348,
+    "title": "Orbit 1"
+   },
+   {
+    "bpm": 117.15,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 1,
+    "seconds": 348,
+    "title": "Orbit 2"
+   },
+   {
+    "bpm": 122.17,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 348,
+    "title": "Orbit 3"
+   },
+   {
+    "bpm": 103.15,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 3,
+    "seconds": 348,
+    "title": "Orbit 4"
+   },
+   {
+    "bpm": 172.75,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 4,
+    "seconds": 468,
+    "title": "Orbit 5"
+   }
+  ]
+ },
+ "bc:1495987744": {
+  "ref": "bc:track:1495987744",
+  "tracks": [
+   {
+    "bpm": 161.95,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 344,
+    "title": "Roots Commandment"
+   }
+  ]
+ },
+ "bc:1531657512": {
+  "ref": "bc:track:1531657512",
+  "tracks": [
+   {
+    "bpm": 158.0,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 204,
+    "title": "Boca del Cielo"
+   }
+  ]
+ },
+ "bc:1533533108": {
+  "ref": "bc:track:1533533108",
+  "tracks": [
+   {
+    "bpm": 88.21,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 169,
+    "title": "Got To Getcha"
+   }
+  ]
+ },
+ "bc:1534433975": {
+  "ref": "bc:track:1534433975",
+  "tracks": [
+   {
+    "bpm": 128.01,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 234,
+    "title": "Moody feat. Tarah Petersen"
+   }
+  ]
+ },
  "bc:162369385": {
   "ref": "bc:track:162369385",
   "tracks": [
@@ -237,6 +410,40 @@
     "n": 0,
     "seconds": 268,
     "title": "MINAMATOS"
+   }
+  ]
+ },
+ "bc:1627691448": {
+  "ref": "bc:album:1627691448",
+  "tracks": [
+   {
+    "bpm": 129.0,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 397,
+    "title": "Chicago"
+   },
+   {
+    "bpm": 129.83,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 1,
+    "seconds": 811,
+    "title": "Back on You (feat. Crystal Winds)"
+   }
+  ]
+ },
+ "bc:1659234730": {
+  "ref": "bc:track:1659234730",
+  "tracks": [
+   {
+    "bpm": 141.28,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 190,
+    "title": "Lam Sing (ลำซิ่ง)"
    }
   ]
  },
@@ -329,6 +536,88 @@
    }
   ]
  },
+ "bc:2148435995": {
+  "ref": "bc:track:2148435995",
+  "tracks": [
+   {
+    "bpm": 135.0,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 336,
+    "title": "Myhaka Mousso"
+   }
+  ]
+ },
+ "bc:2350290568": {
+  "ref": "bc:album:2350290568",
+  "tracks": [
+   {
+    "bpm": 161.77,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 418,
+    "title": "A Kestrel Over the Marshes"
+   },
+   {
+    "bpm": 130.22,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 440,
+    "title": "Ferry Lane"
+   },
+   {
+    "bpm": 174.29,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 2,
+    "seconds": 446,
+    "title": "Lammas Meadow"
+   },
+   {
+    "bpm": 139.43,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 3,
+    "seconds": 404,
+    "title": "Algal Bloom"
+   },
+   {
+    "bpm": 111.59,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 392,
+    "title": "Abandoned Filter Beds"
+   },
+   {
+    "bpm": 123.99,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 5,
+    "seconds": 382,
+    "title": "Ragwort"
+   },
+   {
+    "bpm": 145.31,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 6,
+    "seconds": 436,
+    "title": "Coppermill Tower"
+   },
+   {
+    "bpm": 152.14,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 7,
+    "seconds": 482,
+    "title": "Waterglades"
+   }
+  ]
+ },
  "bc:2379588995": {
   "ref": "bc:album:2379588995",
   "tracks": [
@@ -414,6 +703,60 @@
    }
   ]
  },
+ "bc:2425966174": {
+  "ref": "bc:track:2425966174",
+  "tracks": [
+   {
+    "bpm": 117.37,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 0,
+    "seconds": 364,
+    "title": "Love Me For Real (Nik Weston Edit)"
+   }
+  ]
+ },
+ "bc:2491970012": {
+  "ref": "bc:album:2491970012",
+  "tracks": []
+ },
+ "bc:2493572942": {
+  "ref": "bc:album:2493572942",
+  "tracks": [
+   {
+    "bpm": 123.35,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 790,
+    "title": "un"
+   },
+   {
+    "bpm": 160.02,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 216,
+    "title": "salvager"
+   },
+   {
+    "bpm": 80.03,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 2,
+    "seconds": 163,
+    "title": "present green"
+   },
+   {
+    "bpm": 100.0,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 3,
+    "seconds": 189,
+    "title": "alex song"
+   }
+  ]
+ },
  "bc:2516464049": {
   "ref": "bc:track:2516464049",
   "tracks": [
@@ -424,6 +767,130 @@
     "n": 0,
     "seconds": 460,
     "title": "Thinkin' About It"
+   }
+  ]
+ },
+ "bc:2550238113": {
+  "ref": "bc:track:2550238113",
+  "tracks": [
+   {
+    "bpm": 119.99,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 174,
+    "title": "Face Your Front"
+   }
+  ]
+ },
+ "bc:2581813543": {
+  "ref": "bc:track:2581813543",
+  "tracks": [
+   {
+    "bpm": 163.63,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 361,
+    "title": "Eptá"
+   }
+  ]
+ },
+ "bc:2593692256": {
+  "ref": "bc:track:2593692256",
+  "tracks": [
+   {
+    "bpm": 98.04,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 0,
+    "seconds": 198,
+    "title": "The Old One Two"
+   }
+  ]
+ },
+ "bc:2615485247": {
+  "ref": "bc:album:2615485247",
+  "tracks": [
+   {
+    "bpm": 113.51,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 258,
+    "title": "Belvedere Point"
+   },
+   {
+    "bpm": 124.52,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 1,
+    "seconds": 324,
+    "title": "Bright Eyes"
+   },
+   {
+    "bpm": 133.0,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 2,
+    "seconds": 197,
+    "title": "Del Vista"
+   },
+   {
+    "bpm": 93.01,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 3,
+    "seconds": 207,
+    "title": "Monarch"
+   },
+   {
+    "bpm": 118.52,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 349,
+    "title": "All Smiles"
+   },
+   {
+    "bpm": 115.0,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 5,
+    "seconds": 212,
+    "title": "Blue Zones"
+   },
+   {
+    "bpm": 99.67,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 6,
+    "seconds": 227,
+    "title": "A New Day"
+   },
+   {
+    "bpm": 116.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 7,
+    "seconds": 291,
+    "title": "Drifter"
+   },
+   {
+    "bpm": 152.19,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 8,
+    "seconds": 362,
+    "title": "Dazed and Dazzled"
+   },
+   {
+    "bpm": 92.03,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 9,
+    "seconds": 221,
+    "title": "Follow Me"
    }
   ]
  },
@@ -464,6 +931,19 @@
    }
   ]
  },
+ "bc:2745106513": {
+  "ref": "bc:track:2745106513",
+  "tracks": [
+   {
+    "bpm": 114.4,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 296,
+    "title": "This Must Be the Place (Naive Melody) (2005 remaster)"
+   }
+  ]
+ },
  "bc:2747313119": {
   "ref": "bc:track:2747313119",
   "tracks": [
@@ -474,6 +954,19 @@
     "n": 0,
     "seconds": 228,
     "title": "Just My Imagination (Running Away With Me)"
+   }
+  ]
+ },
+ "bc:2776338472": {
+  "ref": "bc:track:2776338472",
+  "tracks": [
+   {
+    "bpm": 83.17,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 0,
+    "seconds": 425,
+    "title": "Karma"
    }
   ]
  },
@@ -567,6 +1060,19 @@
     "n": 10,
     "seconds": 181,
     "title": "Feel The Real"
+   }
+  ]
+ },
+ "bc:2808312097": {
+  "ref": "bc:track:2808312097",
+  "tracks": [
+   {
+    "bpm": 153.77,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 0,
+    "seconds": 160,
+    "title": "Part 1"
    }
   ]
  },
@@ -782,6 +1288,19 @@
    }
   ]
  },
+ "bc:3127674194": {
+  "ref": "bc:track:3127674194",
+  "tracks": [
+   {
+    "bpm": 130.45,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 245,
+    "title": "Mincura"
+   }
+  ]
+ },
  "bc:3189137411": {
   "ref": "bc:track:3189137411",
   "tracks": [
@@ -805,6 +1324,212 @@
     "n": 0,
     "seconds": 377,
     "title": "Sand Waves (D.J. Deckwitz Remix)"
+   }
+  ]
+ },
+ "bc:3200140046": {
+  "ref": "bc:track:3200140046",
+  "tracks": [
+   {
+    "bpm": 130.01,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 0,
+    "seconds": 240,
+    "title": "Rapido"
+   }
+  ]
+ },
+ "bc:3217510737": {
+  "ref": "bc:track:3217510737",
+  "tracks": [
+   {
+    "bpm": 96.0,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 240,
+    "title": "Watchu Say"
+   }
+  ]
+ },
+ "bc:3228220727": {
+  "ref": "bc:album:3228220727",
+  "tracks": [
+   {
+    "bpm": 92.47,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 0,
+    "seconds": 432,
+    "title": "Ghana"
+   },
+   {
+    "bpm": 146.66,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 1,
+    "seconds": 210,
+    "title": "Autumn Leaves"
+   },
+   {
+    "bpm": 110.18,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 2,
+    "seconds": 242,
+    "title": "Oedo Bushi"
+   },
+   {
+    "bpm": 113.23,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 3,
+    "seconds": 363,
+    "title": "Song For My Father"
+   },
+   {
+    "bpm": 91.9,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 4,
+    "seconds": 321,
+    "title": "In A Sentimental Mood"
+   },
+   {
+    "bpm": 126.3,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 5,
+    "seconds": 206,
+    "title": "Dale's Corner"
+   }
+  ]
+ },
+ "bc:3231160420": {
+  "ref": "bc:track:3231160420",
+  "tracks": [
+   {
+    "bpm": 129.32,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 164,
+    "title": "HAPINESS IS A WARM PUSSIN"
+   }
+  ]
+ },
+ "bc:3239087534": {
+  "ref": "bc:track:3239087534",
+  "tracks": [
+   {
+    "bpm": 116.7,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 201,
+    "title": "Doctrine of Love"
+   }
+  ]
+ },
+ "bc:3264571582": {
+  "ref": "bc:album:3264571582",
+  "tracks": [
+   {
+    "bpm": 153.29,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 208,
+    "title": "Hello"
+   },
+   {
+    "bpm": 136.07,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 1,
+    "seconds": 273,
+    "title": "Azimuth"
+   },
+   {
+    "bpm": 105.02,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 2,
+    "seconds": 408,
+    "title": "Track"
+   },
+   {
+    "bpm": 70.0,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 3,
+    "seconds": 421,
+    "title": "ESP"
+   },
+   {
+    "bpm": 133.16,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 4,
+    "seconds": 376,
+    "title": "Funk In Space"
+   },
+   {
+    "bpm": 70.22,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 5,
+    "seconds": 438,
+    "title": "Harmonics"
+   },
+   {
+    "bpm": 137.7,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 6,
+    "seconds": 341,
+    "title": "Tedra"
+   },
+   {
+    "bpm": 93.13,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 7,
+    "seconds": 187,
+    "title": "Doppler"
+   },
+   {
+    "bpm": 138.54,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 8,
+    "seconds": 251,
+    "title": "Wires"
+   },
+   {
+    "bpm": 137.21,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 9,
+    "seconds": 384,
+    "title": "Q"
+   },
+   {
+    "bpm": 124.13,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 10,
+    "seconds": 333,
+    "title": "Wondering"
+   },
+   {
+    "bpm": 138.06,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 11,
+    "seconds": 389,
+    "title": "Q (Right Brain Remix)"
    }
   ]
  },
@@ -847,6 +1572,19 @@
     "n": 2,
     "seconds": 461,
     "title": "Song For My Father"
+   }
+  ]
+ },
+ "bc:3317660410": {
+  "ref": "bc:track:3317660410",
+  "tracks": [
+   {
+    "bpm": 102.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 243,
+    "title": "Cold Bear"
    }
   ]
  },
@@ -897,6 +1635,19 @@
    }
   ]
  },
+ "bc:342473729": {
+  "ref": "bc:track:342473729",
+  "tracks": [
+   {
+    "bpm": 126.91,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 321,
+    "title": "Untitled"
+   }
+  ]
+ },
  "bc:3436982317": {
   "ref": "bc:track:3436982317",
   "tracks": [
@@ -907,6 +1658,45 @@
     "n": 0,
     "seconds": 167,
     "title": "Revival with Mndsgn, Karriem Riggins"
+   }
+  ]
+ },
+ "bc:3452547472": {
+  "ref": "bc:track:3452547472",
+  "tracks": [
+   {
+    "bpm": 93.01,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 0,
+    "seconds": 177,
+    "title": "Workinonit"
+   }
+  ]
+ },
+ "bc:3510651303": {
+  "ref": "bc:track:3510651303",
+  "tracks": [
+   {
+    "bpm": 100.49,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 283,
+    "title": "elmyra"
+   }
+  ]
+ },
+ "bc:3663868170": {
+  "ref": "bc:track:3663868170",
+  "tracks": [
+   {
+    "bpm": 125.13,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 0,
+    "seconds": 322,
+    "title": "Volo"
    }
   ]
  },
@@ -949,6 +1739,50 @@
    }
   ]
  },
+ "bc:3861067037": {
+  "ref": "bc:album:3861067037",
+  "tracks": [
+   {
+    "bpm": 123.52,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 436,
+    "title": "Benedikt Frey - Around The World"
+   },
+   {
+    "bpm": 135.01,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 1,
+    "seconds": 373,
+    "title": "Benedikt Frey - Disobedience (Civil)"
+   },
+   {
+    "n": 2,
+    "seconds": 300,
+    "title": "Benedikt Frey - Trace"
+   },
+   {
+    "n": 3,
+    "seconds": 457,
+    "title": "Benedikt Frey - Trace (Edward remix)"
+   }
+  ]
+ },
+ "bc:386756277": {
+  "ref": "bc:track:386756277",
+  "tracks": [
+   {
+    "bpm": 90.0,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 0,
+    "seconds": 185,
+    "title": "I Second That Emotion"
+   }
+  ]
+ },
  "bc:4057397870": {
   "ref": "bc:track:4057397870",
   "tracks": [
@@ -959,6 +1793,32 @@
     "n": 0,
     "seconds": 90,
     "title": "B - Dub Wise Fashun"
+   }
+  ]
+ },
+ "bc:410327192": {
+  "ref": "bc:track:410327192",
+  "tracks": [
+   {
+    "bpm": 122.17,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 202,
+    "title": "Canton Strut"
+   }
+  ]
+ },
+ "bc:4219592761": {
+  "ref": "bc:track:4219592761",
+  "tracks": [
+   {
+    "bpm": 143.65,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 0,
+    "seconds": 213,
+    "title": "A Scorpio Affair"
    }
   ]
  },
@@ -1047,6 +1907,19 @@
    }
   ]
  },
+ "bc:563042151": {
+  "ref": "bc:track:563042151",
+  "tracks": [
+   {
+    "bpm": 171.03,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 481,
+    "title": "Know How"
+   }
+  ]
+ },
  "bc:581079333": {
   "ref": "bc:album:581079333",
   "tracks": [
@@ -1129,6 +2002,19 @@
     "n": 9,
     "seconds": 243,
     "title": "Catch You Later"
+   }
+  ]
+ },
+ "bc:678047812": {
+  "ref": "bc:track:678047812",
+  "tracks": [
+   {
+    "bpm": 95.04,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 166,
+    "title": "Eugene"
    }
   ]
  },
@@ -2115,6 +3001,139 @@
    }
   ]
  },
+ "dg:39203277": {
+  "ref": "bc:album:1576072976",
+  "tracks": [
+   {
+    "bpm": 108.02,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 153,
+    "title": "Receeding quiffs"
+   },
+   {
+    "bpm": 98.62,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 186,
+    "title": "Ubangi mud"
+   },
+   {
+    "bpm": 151.54,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 2,
+    "seconds": 182,
+    "title": "Bad thrills"
+   },
+   {
+    "bpm": 70.58,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 3,
+    "seconds": 126,
+    "title": "Vincible"
+   },
+   {
+    "bpm": 151.56,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 4,
+    "seconds": 158,
+    "title": "Twmffat cariad"
+   },
+   {
+    "bpm": 110.02,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 5,
+    "seconds": 148,
+    "title": "Secondhand Ford Anglia"
+   },
+   {
+    "bpm": 163.21,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 6,
+    "seconds": 141,
+    "title": "Big Twang"
+   },
+   {
+    "bpm": 99.23,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 7,
+    "seconds": 127,
+    "title": "Carl Merkins"
+   },
+   {
+    "bpm": 106.63,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 8,
+    "seconds": 178,
+    "title": "Do do dream"
+   },
+   {
+    "bpm": 70.48,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 9,
+    "seconds": 169,
+    "title": "Keep away from the corners"
+   },
+   {
+    "bpm": 136.91,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 10,
+    "seconds": 186,
+    "title": "One night of electricity"
+   },
+   {
+    "bpm": 132.89,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 11,
+    "seconds": 149,
+    "title": "Wild for bop"
+   },
+   {
+    "bpm": 95.22,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 12,
+    "seconds": 129,
+    "title": "Spitting feathers"
+   },
+   {
+    "bpm": 142.07,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 13,
+    "seconds": 112,
+    "title": "Funny urges"
+   },
+   {
+    "bpm": 102.34,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 14,
+    "seconds": 125,
+    "title": "Trembling knees"
+   },
+   {
+    "bpm": 121.72,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 15,
+    "seconds": 184,
+    "title": "Vestless"
+   }
+  ]
+ },
  "dg:39205545": {
   "ref": "bc:album:2926553983",
   "tracks": [
@@ -2425,6 +3444,83 @@
     "n": 0,
     "seconds": 313,
     "title": "The Dream"
+   }
+  ]
+ },
+ "dg:39228930": {
+  "ref": "bc:album:4232040558",
+  "tracks": [
+   {
+    "bpm": 129.99,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 297,
+    "title": "Grinding The Grid"
+   },
+   {
+    "bpm": 103.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 1,
+    "seconds": 280,
+    "title": "Slides and Dire Straights"
+   },
+   {
+    "bpm": 118.66,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 2,
+    "seconds": 259,
+    "title": "Bad Landscape I"
+   },
+   {
+    "bpm": 93.26,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 3,
+    "seconds": 296,
+    "title": "Dust Charts"
+   },
+   {
+    "bpm": 124.7,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 4,
+    "seconds": 154,
+    "title": "Bad Landscape II"
+   },
+   {
+    "bpm": 108.95,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 5,
+    "seconds": 289,
+    "title": "Locust Supermarket"
+   },
+   {
+    "bpm": 124.55,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 6,
+    "seconds": 336,
+    "title": "Surfacing Again"
+   },
+   {
+    "bpm": 130.0,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 7,
+    "seconds": 230,
+    "title": "Breakfast in Flatland"
+   },
+   {
+    "bpm": 160.16,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 8,
+    "seconds": 423,
+    "title": "Tales from a Termite Mound"
    }
   ]
  },

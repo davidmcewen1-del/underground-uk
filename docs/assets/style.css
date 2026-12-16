@@ -417,10 +417,12 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .phones-head { font-size: 0.7rem; font-weight: 800; color: var(--muted); }
 .phones-ends { display: flex; justify-content: space-between; }
 .mixer.no-cue .ch-cue, .mixer.no-cue .phones { display: none; }
+.dj-out[hidden] { display: none; }
 .dj-out { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 12px; display: grid; gap: 10px; }
 .out-modes { display: grid; gap: 6px; }
 .out-mode { display: flex; gap: 8px; align-items: baseline; }
 .out-mode:has(input:disabled) { color: var(--muted); }
+.out-two[hidden] { display: none; }
 .out-two { display: grid; gap: 8px; }
 .out-two select { max-width: 100%; }
 .out-delay { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
