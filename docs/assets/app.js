@@ -950,7 +950,159 @@
         registerCards(made);
       }).catch(() => { if (q === bcAsked) bcNote.textContent = "Couldn't reach Bandcamp: try again in a moment."; });
     }
+    // --- A Spotify link pasted in: find its records on Bandcamp -------------------------------------
+    const SPOTIFY = /(?:open\.spotify\.com\/(?:intl-[a-z-]+\/)?|spotify:)(track|album|playlist)[\/:]([A-Za-z0-9]{22})/;
+    let spAsked = "", spRun = 0;
+    // Titles without the bits Bandcamp won't have: (feat. …), [Remastered], " - 2011 Remaster", " - Radio Edit".
+    const clean = (t) => String(t || "").replace(/\s*[([](feat|ft|with|prod|from|remaster|explicit)[^)\]]*[)\]]/gi, "")
+      .replace(/\s+-\s+(\d{4}\s+)?(remaster(ed)?|single|radio edit|edit|mono|stereo|original mix|live)\b.*$/i, "").trim();
+    // The same record, not a remix or bootleg of it: the artist matches and the title is the same once
+    // punctuation, "(feat. …)" and an "Artist - " in front are taken away.
+    const bare = (t) => fold(clean(t)).replace(/[^a-z0-9]+/g, "");
+    function bestMatch(results, title, artists, wantAlbum) {
+      const t = bare(title), names = artists.map((a) => bare(a)).filter(Boolean);
+      const artistOk = (r) => { const a = bare(r.artist); return names.some((n) => a === n || a.includes(n) || (a.length > 3 && n.includes(a))); };
+      const titleOk = (r) => {
+        let x = bare(r.title);
+        names.forEach((n) => { if (x.startsWith(n) && x.length > n.length) x = x.slice(n.length); }); // "Artist - Title"
+        return x === t;
+      };
+      const ok = results.filter((r) => artistOk(r) && titleOk(r));
+      return ok.find((r) => r.kind === (wantAlbum ? "album" : "track")) || ok[0] || null;
+    }
+    const findOnBandcamp = (q) => fetch(worker + "/find?q=" + encodeURIComponent(q.slice(0, 80))).then((r) => r.json()).then((d) => d.results || []).catch(() => []);
+    function wire(cards) {
+      cards.forEach((card) => {
+        paint(card);
+        card.querySelectorAll(".vote button").forEach((b) =>
+          b.addEventListener("click", () => vote(card, Number(b.dataset.vote)).then((v) => votedOn(card, v))));
+      });
+      registerCards(cards);
+    }
+    const spLink = (kind, id) => "https://open.spotify.com/" + kind + "/" + id;
+    async function spotifyShow(link) {
+      const m = SPOTIFY.exec(link);
+      if (!m || m[0] === spAsked) return;
+      spAsked = m[0];
+      const run = ++spRun;
+      bcAsked = "";
+      out.innerHTML = ""; bcOut.innerHTML = ""; bcHead.hidden = false;
+      bcHead.textContent = "From Spotify";
+      note.textContent = "";
+      bcNote.textContent = "Reading the Spotify link…";
+      let d;
+      try {
+        d = await fetch(worker + "/spotify?u=" + encodeURIComponent(link)).then((r) => r.json());
+        if (d.error) throw new Error(d.error);
+      } catch (e) {
+        if (run === spRun) bcNote.textContent = /not found|http|fetch/i.test(e.message) || !e.message ? "Couldn't read that Spotify link (the vote server may need updating)." : "Couldn't read that link: " + e.message;
+        return;
+      }
+      if (run !== spRun) return;
+      const by = (d.by || []).join(", ");
+      bcHead.textContent = "From Spotify: " + d.name + (by && d.kind !== "playlist" ? " by " + by : "");
+      if (d.kind !== "playlist") {
+        // One track or album: search Bandcamp for it, the best match first.
+        bcNote.textContent = "Looking on Bandcamp…";
+        const results = await findOnBandcamp(((d.by || [])[0] || "") + " " + clean(d.name));
+        if (run !== spRun) return;
+        const best = bestMatch(results, d.name, d.by || [], d.kind === "album");
+        const rest = results.filter((r) => r !== best).slice(0, 11);
+        bcNote.innerHTML = best ? "Found it on Bandcamp. 👍 it and the next hourly update adds it to This week, under You found."
+          : esc(d.name) + " doesn't seem to be on Bandcamp. " + (rest.length ? "These came up instead. " : "") +
+            `<a href="${esc(d.link)}" target="_blank" rel="noopener">Open it in Spotify ↗</a>`;
+        bcOut.innerHTML = (best ? [best] : []).concat(best ? [] : rest).map(bcCard).join("");
+        if (best) bcOut.firstElementChild.classList.add("best-match");
+        wire(Array.from(bcOut.querySelectorAll(".card")));
+        return;
+      }
+      // A playlist: every track in turn (three at a time), each matched by artist and title.
+      const list = d.tracks || [];
+      const found = [], missing = [];
+      let done = 0;
+      const progress = () => { bcNote.textContent = "Checking Bandcamp: " + done + " of " + list.length + " · found " + found.length; };
+      progress();
+      let next = 0;
+      async function worker1() {
+        while (next < list.length && run === spRun) {
+          const i = next++, t = list[i];
+          const results = await findOnBandcamp(((t.artists || [])[0] || "") + " " + clean(t.title));
+          if (run !== spRun) return;
+          const best = bestMatch(results, t.title, t.artists || [], false);
+          if (best) {
+            found.push({ i, r: best, t });
+            found.sort((x, y) => x.i - y.i);
+            const holder = document.createElement("div");
+            holder.innerHTML = bcCard(best);
+            const card = holder.firstElementChild;
+            card.dataset.order = String(i);
+            const was = card.querySelector(".meta");
+            if (was) was.insertAdjacentHTML("afterend", `<p class="meta sp-was">${i + 1}. on Spotify: ${esc(t.title)}</p>`);
+            const after = Array.from(bcOut.querySelectorAll(".card")).find((c) => Number(c.dataset.order) > i);
+            bcOut.insertBefore(card, after || null);
+            wire([card]);
+          } else missing.push({ i, t });
+          done++;
+          progress();
+        }
+      }
+      await Promise.all([worker1(), worker1(), worker1()]);
+      if (run !== spRun) return;
+      missing.sort((x, y) => x.i - y.i);
+      const tracksFound = found.filter((f) => f.r.kind === "track");
+      bcNote.innerHTML = "Found " + found.length + " of " + list.length + " on Bandcamp" +
+        (list.length >= 100 ? " (Spotify shows the first 100 tracks of a playlist)" : "") + ". ";
+      if (tracksFound.length) {
+        const copy = document.createElement("button");
+        copy.type = "button"; copy.className = "btn sp-copy";
+        copy.textContent = "+ Copy the " + tracksFound.length + " found into a new set";
+        copy.addEventListener("click", () => copyToSet(d.name, tracksFound.map((f) => f.r), copy));
+        bcNote.appendChild(copy);
+      }
+      if (missing.length) {
+        const box = document.createElement("details");
+        box.className = "sp-missing";
+        box.innerHTML = `<summary>Not on Bandcamp (${missing.length})</summary><ol>` + missing.map(({ i, t }) =>
+          `<li value="${i + 1}">${esc(t.title)} · ${esc((t.artists || []).join(", "))} <a href="${esc(spLink("track", t.id))}" target="_blank" rel="noopener">Spotify ↗</a></li>`).join("") + "</ol>";
+        bcOut.after(box);
+      }
+    }
+    // Copy found tracks into a new set (in the playlist's order). Each is added quietly, then one update
+    // works out tempo and key for all of them.
+    async function copyToSet(name, matches, button) {
+      if (!pin && !(await askPin())) return;
+      const setName = (name || "From Spotify").slice(0, 60);
+      const lid = (setName.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "spotify") +
+        "-" + Math.random().toString(36).slice(2, 5);
+      button.disabled = true;
+      const ids = [];
+      try {
+        for (const r of matches) {
+          const tid = "bc:track:" + r.id + ":0";
+          button.textContent = "Adding " + (ids.length + 1) + " of " + matches.length + "…";
+          await call("/set", { method: "POST", body: JSON.stringify({ id: tid, title: r.title, artist: r.artist,
+            release: r.album || r.title, rkey: "bc:" + r.id, url: r.url, n: 0, quiet: true }) });
+          setItems[tid] = { title: r.title, artist: r.artist, release: r.album || r.title, rkey: "bc:" + r.id, url: r.url, n: 0 };
+          ids.push(tid);
+        }
+        const res = await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, name: setName, tracks: ids, run: true }) });
+        setLists[lid] = res.list;
+        button.textContent = "✓ Copied into the set “" + setName + "”";
+        say("Set made: " + setName + " (" + ids.length + " tracks). Tempo and key come with the next update.");
+      } catch (e) {
+        button.disabled = false;
+        button.textContent = "Try again (" + ids.length + " added so far)";
+        say(e.message === "pin" ? "Your PIN wasn't accepted." : "Couldn't finish copying: try again.");
+      }
+    }
+
     function show() {
+      const pasted = searchBox.value.trim();
+      if (SPOTIFY.test(pasted)) { clearTimeout(bcTimer); spotifyShow(pasted); return; }
+      if (spAsked) {  // back to typing: leave Spotify mode
+        spAsked = ""; spRun++; bcHead.textContent = "On Bandcamp";
+        const old = document.querySelector(".sp-missing"); if (old) old.remove();
+      }
       const words = fold(searchBox.value).split(/\s+/).filter(Boolean);
       out.innerHTML = "";
       clearTimeout(bcTimer);
