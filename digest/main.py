@@ -671,8 +671,8 @@ class Run:
             except Exception as exc:
                 log.warning("Bandcamp page %s failed: %s", hit["url"], exc)
                 continue
-            if not rel or not self._take(rel, seen):
-                continue
+            if not rel or not rel.get("streams") or not self._take(rel, seen):
+                continue  # (nothing to play yet: a later run picks it up once it has)
             seen.add(sig)
             rel.update(radio=names, pick="radio", label_url=rel.get("label_url") or site_root(hit["url"]))
             new.append(rel)
@@ -753,8 +753,8 @@ class Run:
             except Exception as exc:
                 log.warning("Bandcamp page %s failed: %s", hit["url"], exc)
                 continue
-            if not rel:
-                continue
+            if not rel or not rel.get("streams"):
+                continue  # nothing to play yet (a pre-order), or streaming turned off
             self.track_label(rel)
             if self.excluded(rel) or not self._take(rel, seen):
                 continue

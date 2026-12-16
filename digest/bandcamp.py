@@ -252,6 +252,9 @@ class Bandcamp:
             "tags": [k.lower() for k in keywords if k],
             "artwork": ld.get("image").replace("_10.jpg", "_2.jpg") if isinstance(ld.get("image"), str) else None,
             "release_date": released,
+            # Tracks with audio to play: none on a pre-order before its previews go up, or when
+            # the artist has turned streaming off
+            "streams": len(re.findall(r'(?:"|&quot;)file(?:"|&quot;):\{', page)),
         }
 
     def release_from_page(self, url, label=None, label_url=None):
@@ -279,6 +282,7 @@ class Bandcamp:
             "discogs_url": None,
             "spotify_url": None,
             "enriched": True,
+            "streams": d["streams"],
         }
 
     def enrich(self, rel):
