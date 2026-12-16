@@ -523,3 +523,4 @@ body.list .sp-mark { display: none; }
 /* Radio page */
 .radio-h { font-size: 1rem; margin: 18px 0 8px; color: var(--muted); }
 .radio-bar { flex-wrap: wrap; }
+.more-pages { margin: 0; padding-left: 18px; line-height: 1.9; }

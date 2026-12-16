@@ -245,11 +245,14 @@ def _asset_version():
 
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
-    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"),
-                ("radio.html", "📻 Radio"), ("recent.html", "Played")]),
-    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks"), ("taste.html", "My taste")]),
-    ("Browse", [("search.html", "🔍 Search"), ("labels.html", "Labels"), ("archive.html", "Archive")]),
+    ("Listen", [("index.html", "This week"), ("backlog.html", "Still to listen"), ("radio.html", "📻 Radio")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
+    ("Browse", [("search.html", "🔍 Search"), ("labels.html", "Labels")]),
 ]
+# Pages used now and then: listed on the Settings page (⚙) instead of the bar.
+MORE_PAGES = [("recent.html", "Played", "what you've played on this device"),
+              ("taste.html", "My taste", "what your votes say about your styles and labels"),
+              ("archive.html", "Archive", "every week's page")]
 
 
 def site_nav(prefix):
@@ -609,6 +612,10 @@ def settings_page(cfg):
     body = """<header class="top compact"><div><h1>Settings</h1>
 <p class="sub">Saved on this device only, so each device can be set up for its own speaker.</p></div></header>
 <main class="settings" id="settings">
+ <section class="set-card">
+  <h2>Other pages</h2>
+  <ul class="more-pages">""" + "".join(f'<li><a href="{h}">{escape(t)}</a>: {escape(d)}</li>' for h, t, d in MORE_PAGES) + """</ul>
+ </section>
  <section class="set-card">
   <h2>Sound EQ</h2>
   <p class="sub">For everyday listening in the player (the Decks have their own channel EQs). When it's on, the sound
