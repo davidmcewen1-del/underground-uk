@@ -215,6 +215,47 @@
     }
   }
 
+  // On the Liked page a 👎 (or clearing the 👍) fades the record out, with a few seconds to undo it.
+  const likedPage = document.querySelector("main.liked");
+  const leaving = {}; // key -> timer
+  let toast = null;
+  function recount() {
+    document.querySelectorAll(".genre, .cat").forEach((section) => {
+      const n = section.querySelectorAll(".card:not([hidden])").length;
+      section.hidden = n === 0;
+      const count = section.querySelector(".count");
+      if (count) count.textContent = n;
+      const chip = section.id && document.querySelector('.chip[data-target="' + section.id + '"]');
+      if (chip) { chip.hidden = n === 0; const cn = chip.querySelector(".n"); if (cn) cn.textContent = n; }
+    });
+  }
+  function leaveLiked(key, now) {
+    const copies = cards.filter((c) => c.dataset.key === key);
+    clearTimeout(leaving[key]);
+    if (now === 1) { copies.forEach((c) => c.classList.remove("leaving")); delete leaving[key]; if (toast) toast.hidden = true; return; }
+    copies.forEach((c) => c.classList.add("leaving"));
+    const title = (copies[0] && copies[0].querySelector("h3") || {}).textContent || "That record";
+    if (!toast) {
+      toast = document.createElement("div");
+      toast.className = "toast";
+      toast.setAttribute("role", "status");
+      document.body.appendChild(toast);
+    }
+    toast.innerHTML = "";
+    toast.appendChild(document.createTextNode(title.trim() + " is leaving Liked "));
+    const undo = document.createElement("button");
+    undo.type = "button"; undo.className = "btn"; undo.textContent = "↶ Undo";
+    undo.addEventListener("click", () => { if (copies[0]) vote(copies[0], 1); });
+    toast.appendChild(undo);
+    toast.hidden = false;
+    leaving[key] = setTimeout(() => {
+      copies.forEach((c) => { c.hidden = true; c.classList.remove("leaving"); });
+      delete leaving[key];
+      toast.hidden = true;
+      recount();
+    }, 6000);
+  }
+
   async function vote(card, value) {
     if (!worker) { say("Voting isn't set up yet."); return; }
     if (!pin && !(await askPin())) return;
@@ -232,6 +273,7 @@
       paintBar();
       say("Saved");
       applyFilters();
+      if (likedPage) leaveLiked(key, next);
       return next;
     } catch (e) {
       if (e.message === "pin") { pin = null; say("PIN needed again — tap a thumb to enter it."); }
@@ -690,12 +732,33 @@
   function radioPick(s, prev) {
     const items = radioData && radioData.items || [];
     const chain = s.past.concat(s.now ? [s.now] : [], s.q); // everything played, playing and queued, in order
-    const recentRel = new Set(chain.slice(-40).map((x) => x.k).concat(prev ? [prev.k] : [], s.bad));
     const lastArtists = new Set(chain.slice(-4).map((x) => x.a.toLowerCase()));
     const lastLabels = new Set(chain.slice(-2).map((x) => (x.l || "").toLowerCase()).filter(Boolean));
-    const ok = (x) => votes[x.k] !== -1 && (!s.style || x.tags.includes(s.style));
-    let pool = items.filter((x) => ok(x) && !recentRel.has(x.k) && !lastArtists.has(x.a.toLowerCase()) && !lastLabels.has((x.l || "").toLowerCase()));
-    if (!pool.length) pool = items.filter((x) => ok(x) && !s.bad.includes(x.k) && (!prev || x.k !== prev.k));
+    const liked = (x) => votes[x.k] !== -1 && !s.bad.includes(x.k);
+    const inStyle = (x) => !s.style || s.widened || x.tags.includes(s.style);
+    // No record again until about three quarters of your likes have played.
+    // In a chosen style every record plays once before it moves on to the rest.
+    const fresh = (filter, share) => {
+      const rels = new Set(items.filter(filter).map((x) => x.k));
+      const window = Math.max(1, Math.floor(rels.size * share));
+      const recent = new Set(chain.slice(-window).map((x) => x.k).concat(prev ? [prev.k] : []));
+      return items.filter((x) => filter(x) && !recent.has(x.k) && !lastArtists.has(x.a.toLowerCase()) && !lastLabels.has((x.l || "").toLowerCase()));
+    };
+    let pool = fresh((x) => liked(x) && inStyle(x), s.style && !s.widened ? 1 : 0.75);
+    if (!pool.length && s.style && !s.widened) {
+      // Everything in the style has played: carry on with the rest of your likes (similar tags still win, below).
+      s.widened = true;
+      say("Played all your “" + s.style + "” records: carrying on with similar ones from the rest of your likes.");
+      pool = fresh(liked, 0.75);
+    }
+    if (!pool.length) {
+      // Has to repeat: the records played longest ago.
+      const last = {};
+      chain.forEach((x, i) => { last[x.k] = i; });
+      const all = items.filter((x) => liked(x) && inStyle(x) && (!prev || x.k !== prev.k));
+      all.sort((a, b) => (last[a.k] ?? -1) - (last[b.k] ?? -1));
+      pool = all.slice(0, Math.max(1, Math.ceil(all.length / 4)));
+    }
     if (!pool.length) return null;
     let flow = "relaxed";
     try { flow = localStorage.getItem("radio-flow") || "relaxed"; } catch (e) { /* default */ }
@@ -707,6 +770,7 @@
         pen += camelotGap(prev.cam, x.cam) * 3;
       } else pen += 8;
       if (prev) pen -= 2 * Math.min(2, x.tags.filter((t) => prev.tags.includes(t)).length);
+      if (s.widened && s.style && x.tags.includes(s.style)) pen -= 4;
       return [pen, x];
     }).sort((a, b) => a[0] - b[0]);
     return scored[Math.floor(Math.random() * Math.min(flow === "tight" ? 2 : 4, scored.length))][1];
@@ -806,7 +870,7 @@
     };
     startBtn.addEventListener("click", () => radioStart(styleSel.value));
     stopBtn.addEventListener("click", () => { document.getElementById("pl-close").click(); radioSave(null); });
-    styleSel.addEventListener("change", () => { const s = radioState(); if (s) { s.style = styleSel.value; s.q = []; radioFill(s); radioSave(s); } });
+    styleSel.addEventListener("change", () => { const s = radioState(); if (s) { s.style = styleSel.value; s.widened = false; s.q = []; radioFill(s); radioSave(s); } });
     loadRadioData().then(() => {
       const counts = {};
       radioData.items.forEach((x) => x.tags.forEach((t) => { counts[t] = (counts[t] || 0) + 1; }));
