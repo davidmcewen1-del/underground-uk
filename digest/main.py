@@ -1022,6 +1022,8 @@ def analyse_liked(cfg, all_votes, digests):
         r = meta[k]
         out.append({"k": k, "t": r.get("title") or "", "a": r.get("artist") or "", "l": r.get("label") or "",
                     "art": r.get("artwork") or "", "p": render._player_ref(r), "tags": (r.get("tags") or [])[:8],
+                    # its playlists on the Liked page (one by genre if no style tag makes one), for the radio's style list
+                    "s": render.playlist_tags(r) or [render._genre({x: y for x, y in r.items() if x not in ("radio", "shop", "crate")})],
                     "tr": [[t["n"], t["title"], t.get("seconds", 0), t.get("bpm"), t.get("camelot")]
                            for t in (store.get(k) or {}).get("tracks", [])]})
     (render.DOCS / "radio-data.json").write_text(json.dumps({"releases": out}, ensure_ascii=False), encoding="utf-8")

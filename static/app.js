@@ -711,7 +711,7 @@
         // One entry per track worth playing (at least a minute long); a release not read yet is one entry (a random track).
         const items = [];
         d.releases.forEach((r) => {
-          const base = { k: r.k, rt: r.t, a: r.a, l: r.l, art: r.art, p: r.p, tags: r.tags || [] };
+          const base = { k: r.k, rt: r.t, a: r.a, l: r.l, art: r.art, p: r.p, tags: r.tags || [], styles: r.s || r.tags || [] };
           const tr = (r.tr || []).filter((t) => !t[2] || t[2] >= 60);
           if (!tr.length) items.push(Object.assign({ n: -1, title: "", bpm: null, cam: null }, base));
           tr.forEach((t) => items.push(Object.assign({ n: t[0], title: t[1], bpm: t[3], cam: t[4] }, base)));
@@ -735,7 +735,7 @@
     const lastArtists = new Set(chain.slice(-4).map((x) => x.a.toLowerCase()));
     const lastLabels = new Set(chain.slice(-2).map((x) => (x.l || "").toLowerCase()).filter(Boolean));
     const liked = (x) => votes[x.k] !== -1 && !s.bad.includes(x.k);
-    const inStyle = (x) => !s.style || s.widened || x.tags.includes(s.style);
+    const inStyle = (x) => !s.style || s.widened || x.styles.includes(s.style);
     // No record again until about three quarters of your likes have played.
     // In a chosen style every record plays once before it moves on to the rest.
     const fresh = (filter, share) => {
@@ -770,7 +770,7 @@
         pen += camelotGap(prev.cam, x.cam) * 3;
       } else pen += 8;
       if (prev) pen -= 2 * Math.min(2, x.tags.filter((t) => prev.tags.includes(t)).length);
-      if (s.widened && s.style && x.tags.includes(s.style)) pen -= 4;
+      if (s.widened && s.style && x.styles.includes(s.style)) pen -= 4;
       return [pen, x];
     }).sort((a, b) => a[0] - b[0]);
     return scored[Math.floor(Math.random() * Math.min(flow === "tight" ? 2 : 4, scored.length))][1];
@@ -873,9 +873,9 @@
     styleSel.addEventListener("change", () => { const s = radioState(); if (s) { s.style = styleSel.value; s.widened = false; s.q = []; radioFill(s); radioSave(s); } });
     loadRadioData().then(() => {
       const counts = {};
-      radioData.items.forEach((x) => x.tags.forEach((t) => { counts[t] = (counts[t] || 0) + 1; }));
-      Object.entries(counts).filter(([, n]) => n >= 6).sort((a, b) => b[1] - a[1]).slice(0, 30)
-        .forEach(([t, n]) => styleSel.appendChild(new Option(t + " (" + n + ")", t)));
+      radioData.releases.forEach((r) => (r.s || r.tags || []).forEach((t) => { counts[t] = (counts[t] || 0) + 1; })); // the Liked page's playlists
+      Object.entries(counts).filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).slice(0, 30)
+        .forEach(([t, n]) => styleSel.appendChild(new Option(t + " (" + n + " records)", t)));
       const s = radioState();
       if (s && s.style) styleSel.value = s.style;
       const total = radioData.items.length, known = radioData.items.filter((x) => x.bpm).length;
@@ -1011,10 +1011,11 @@
     const b = document.getElementById("pl-set");
     if (!b) return;
     b.hidden = !tracks.length || !currentRef.startsWith("bc:");
-    const inSet = Boolean(setItems[setId()]);
-    const lid = currentList();
-    b.textContent = inSet ? "✓ In crate" : "+ Set" + (lid ? " (" + setLists[lid].name + ")" : "");
+    const id = setId(), inSet = Boolean(setItems[id]);
+    const sets = Object.values(setLists).filter((l) => l.tracks.includes(id));
+    b.textContent = !inSet ? "+ Set" : sets.length === 1 ? "✓ " + sets[0].name : sets.length ? "✓ " + sets.length + " sets" : "✓ In crate";
     b.setAttribute("aria-pressed", String(inSet));
+    if (setMenu && !setMenu.hidden) fillSetMenu();
   }
   paintSetButton = paintSet;
   async function toggleSet(n) {
@@ -1051,8 +1052,127 @@
       else say("Couldn't change the set crate — has the vote server been updated?");
     }
   }
+  // + Set in the player: a list of tick boxes, the crate and each set, to file the playing track in several.
   const setButton = document.getElementById("pl-set");
-  if (setButton) setButton.addEventListener("click", toggleSet);
+  let setMenu = null;
+  async function addToCrate(n) {
+    const id = setId(n), t = tracks[n];
+    if (setItems[id]) return id;
+    const link = current.querySelector("a.btn.bc");
+    const artist = document.getElementById("pl-artist").textContent;
+    const r = await call("/set", { method: "POST", body: JSON.stringify({
+      id: id, title: t.title, artist: t.artist || artist,
+      release: current.dataset.release || document.getElementById("pl-title").textContent,
+      rkey: current.dataset.key || "", url: link ? link.href : (current.dataset.url || ""), n: n }) });
+    setItems[id] = r.item;
+    return id;
+  }
+  let setMenuAll = false; // "More sets…" opened
+  const recentSets = () => { try { return JSON.parse(localStorage.getItem("set-recent") || "[]"); } catch (e) { return []; } };
+  async function fileIn(lid, on) { // lid "" = the crate itself
+    if (lid) { try { localStorage.setItem("set-recent", JSON.stringify([lid].concat(recentSets().filter((x) => x !== lid)).slice(0, 20))); } catch (e) { /* private mode */ } }
+    const n = trackNo, id = setId(n), name = (tracks[n] || {}).title || "this track";
+    try {
+      if (!lid) {
+        if (on) { await addToCrate(n); say("Added to your set crate: " + name); }
+        else {
+          await call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) });
+          delete setItems[id];
+          for (const [l, list] of Object.entries(setLists)) {
+            if (list.tracks.includes(id)) setLists[l] = (await call("/lists", { method: "POST", body: JSON.stringify({ id: l, tracks: list.tracks.filter((x) => x !== id) }) })).list;
+          }
+          say("Taken out of your crate and every set");
+        }
+      } else {
+        if (on) await addToCrate(n);
+        const t = setLists[lid].tracks;
+        const tracksNow = on ? (t.includes(id) ? t : t.concat([id])) : t.filter((x) => x !== id);
+        setLists[lid] = (await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, tracks: tracksNow }) })).list;
+        say((on ? "Added to “" : "Taken out of “") + setLists[lid].name + "”");
+      }
+    } catch (e) {
+      if (e.message === "pin") { pin = null; say("PIN needed again — tap again to enter it."); }
+      else say("Couldn't change your sets — try again.");
+    }
+    paintSet();
+    if (renderSet) renderSet();
+  }
+  function fillSetMenu() {
+    const id = setId(), inCrate = Boolean(setItems[id]);
+    setMenu.innerHTML = "";
+    const head = document.createElement("p");
+    head.className = "set-menu-head";
+    head.textContent = (tracks[trackNo] || {}).title || "This track";
+    setMenu.appendChild(head);
+    const tick = (label, checked, onChange, extra) => {
+      const row = document.createElement("label");
+      row.className = "set-menu-row" + (extra ? " " + extra : "");
+      const box = document.createElement("input");
+      box.type = "checkbox"; box.checked = checked;
+      box.addEventListener("change", () => { box.disabled = true; onChange(box.checked); });
+      row.appendChild(box);
+      row.appendChild(document.createTextNode(" " + label));
+      setMenu.appendChild(row);
+    };
+    tick("Crate (all saved tracks)", inCrate, (on) => fileIn("", on), "crate");
+    // Not every set: the ones this track is in and the 5 used last (all of them if there are only a few).
+    const all = Object.entries(setLists).sort((a, b) => a[1].name.localeCompare(b[1].name));
+    const recent = recentSets().filter((l) => setLists[l]).slice(0, 5);
+    const shown = all.length <= 6 || setMenuAll ? all
+      : all.filter(([lid, l]) => (inCrate && l.tracks.includes(id)) || recent.includes(lid));
+    const rows = [];
+    shown.forEach(([lid, l]) => { tick(l.name, inCrate && l.tracks.includes(id), (on) => fileIn(lid, on)); rows.push([l.name.toLowerCase(), setMenu.lastChild]); });
+    if (setMenuAll && all.length > 6) {  // a box to find a set by name
+      const find = document.createElement("input");
+      find.type = "search"; find.className = "set-menu-find"; find.placeholder = "Find a set…";
+      find.addEventListener("input", () => { const q = find.value.trim().toLowerCase(); rows.forEach(([n, row]) => { row.hidden = Boolean(q) && !n.includes(q); }); });
+      setMenu.insertBefore(find, setMenu.children[2]);
+    } else if (shown.length < all.length) {
+      const more = document.createElement("button");
+      more.type = "button"; more.className = "btn set-menu-more"; more.textContent = "More sets (" + (all.length - shown.length) + ")…";
+      more.addEventListener("click", () => { setMenuAll = true; fillSetMenu(); });
+      setMenu.appendChild(more);
+    }
+    const foot = document.createElement("div");
+    foot.className = "set-menu-foot";
+    const make = document.createElement("button");
+    make.type = "button"; make.className = "btn"; make.textContent = "+ New set…";
+    make.addEventListener("click", async () => {
+      const name = (prompt("Name for the new set (e.g. Warm-up, Peak time):") || "").trim();
+      if (!name) return;
+      const lid = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + "-" + Math.random().toString(36).slice(2, 6);
+      try {
+        setLists[lid] = (await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, name: name, tracks: [] }) })).list;
+        await fileIn(lid, true);
+      } catch (e) { say("Couldn't make the set — try again."); }
+    });
+    const done = document.createElement("button");
+    done.type = "button"; done.className = "btn"; done.textContent = "Done";
+    done.addEventListener("click", () => { setMenu.hidden = true; });
+    foot.appendChild(make); foot.appendChild(done);
+    setMenu.appendChild(foot);
+  }
+  if (setButton) setButton.addEventListener("click", async (e) => {
+    e.stopPropagation();
+    if (!tracks.length || !current) return;
+    if (!worker) { say("The set crate isn't set up yet."); return; }
+    if (!pin && !(await askPin())) return;
+    if (!setMenu) {
+      setMenu = document.createElement("div");
+      setMenu.className = "set-menu";
+      setMenu.setAttribute("role", "dialog");
+      setMenu.setAttribute("aria-label", "File this track");
+      setMenu.hidden = true;
+      setMenu.addEventListener("click", (ev) => ev.stopPropagation());
+      document.body.appendChild(setMenu);
+      document.addEventListener("click", () => { setMenu.hidden = true; });
+    }
+    if (!setMenu.hidden) { setMenu.hidden = true; return; }
+    setMenuAll = false;
+    fillSetMenu();
+    setMenu.style.bottom = (bar ? bar.offsetHeight + 8 : 80) + "px";
+    setMenu.hidden = false;
+  });
   document.querySelectorAll("button.play-all").forEach((b) => b.addEventListener("click", (e) => {
     e.preventDefault(); // it sits in the section's heading: don't fold or unfold it
     e.stopPropagation();
@@ -1403,7 +1523,7 @@
       await saveList(id, { name: name, tracks: [] });
       localStorage.setItem("set-list", id);
       renderSet();
-      say("Made “" + name + "”. While it's chosen here, + Set in the player adds to it.");
+      say("Made “" + name + "”. Tap + Set in the player to file tracks in it.");
     });
     document.getElementById("set-rename").addEventListener("click", () => {
       const id = pick.value;
