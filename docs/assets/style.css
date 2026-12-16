@@ -416,8 +416,7 @@ body.list .vote button { flex: none; width: 44px; font-size: 1.1rem; }
 .ch-name { text-align: center; font-weight: 800; }
 .knob { display: flex; flex-direction: column; font-size: 0.7rem; font-weight: 700; color: var(--muted); }
 .knob input { width: 100%; }
-.knob-name { all: unset; cursor: pointer; font: inherit; color: inherit; padding: 2px 0; text-decoration: underline dotted; text-underline-offset: 3px; }
-.knob-name:active { color: var(--accent); }
+.knob-name { padding: 2px 0; letter-spacing: 0.04em; }
 .ch-reset { font-size: 0.7rem; padding: 4px 6px; margin: 2px 0 4px; }
 .kill { font-size: 0.65rem; font-weight: 800; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--muted); min-height: 26px; }
 .kill[aria-pressed="true"] { background: var(--down); color: var(--bg); border-color: var(--down); }
