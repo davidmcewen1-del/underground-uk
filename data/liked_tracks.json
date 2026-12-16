@@ -3896,6 +3896,19 @@
    }
   ]
  },
+ "bc:708665849": {
+  "ref": "bc:track:708665849",
+  "tracks": [
+   {
+    "bpm": 122.18,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 170,
+    "title": "SUPERNOVA"
+   }
+  ]
+ },
  "bc:794463062": {
   "ref": "bc:album:794463062",
   "tracks": [

@@ -511,6 +511,21 @@
   ],
   "vote": -1
  },
+ "bc:1267604742": {
+  "artist": "Unlawful DJs & Chris Cam - Found A Feeling 2026",
+  "at": "2026-12-16T18:44:40.664Z",
+  "kind": "new",
+  "label": "KLR Records",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "bassline house",
+   "handbag house",
+   "speed garage"
+  ],
+  "vote": -1
+ },
  "bc:1268511534": {
   "artist": "standing on the corner",
   "at": "2026-12-16T17:24:38.658Z",
@@ -544,24 +559,6 @@
    "vinyl"
   ],
   "vote": -1
- },
- "bc:1276247787": {
-  "artist": "CHESTERPERRY",
-  "at": "2026-12-13T13:41:10.497Z",
-  "kind": "new",
-  "label": "CHESTERPERRY",
-  "radio": [],
-  "section": "garage & bass",
-  "tags": [
-   "electronic",
-   "dubstep",
-   "footwork",
-   "grime",
-   "jungle",
-   "refix",
-   "techno"
-  ],
-  "vote": 1
  },
  "bc:1292942110": {
   "artist": "Nia Wyn",
@@ -903,6 +900,27 @@
   ],
   "vote": -1
  },
+ "bc:1447998172": {
+  "artist": "Lucas Walters, Dominique Simone",
+  "at": "2026-12-16T18:46:12.605Z",
+  "kind": "radio",
+  "label": "Lucas Walters",
+  "radio": [
+   "Soweto Kinch"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "contemporary jazz",
+   "jazz",
+   "jazz fusion",
+   "r&b",
+   "soul",
+   "alternative jazz",
+   "spiritual jazz",
+   "uk jazz"
+  ],
+  "vote": -1
+ },
  "bc:1448257145": {
   "artist": "Graham Coxon",
   "at": "2026-12-15T11:11:09.717Z",
@@ -1120,6 +1138,25 @@
    "disco house boogie jazz funk"
   ],
   "vote": 1
+ },
+ "bc:1538937142": {
+  "artist": "John B",
+  "at": "2026-12-16T18:46:41.545Z",
+  "kind": "radio",
+  "label": "John B",
+  "radio": [
+   "SHERELLE"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "d&b",
+   "drum & bass",
+   "electro",
+   "electronic",
+   "jungle",
+   "darkwave"
+  ],
+  "vote": -1
  },
  "bc:1539236600": {
   "artist": "Civil Service",
@@ -1478,6 +1515,22 @@
    "soul"
   ],
   "vote": 1
+ },
+ "bc:1741015830": {
+  "artist": "Halogenix",
+  "at": "2026-12-16T18:46:57.552Z",
+  "kind": "radio",
+  "label": "Halogenix",
+  "radio": [
+   "SHERELLE"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "bass music",
+   "drum & bass"
+  ],
+  "vote": -1
  },
  "bc:174579212": {
   "artist": "Joseph McGann",
@@ -2479,21 +2532,6 @@
    "bass-music",
    "dub",
    "dubstep"
-  ],
-  "vote": 1
- },
- "bc:228255937": {
-  "artist": "KnightBlock",
-  "at": "2026-12-13T14:02:36.090Z",
-  "kind": "new",
-  "label": "Off-License",
-  "radio": [],
-  "section": "drum & bass",
-  "tags": [
-   "drum & bass",
-   "dubstep",
-   "electronic",
-   "halftime dnb"
   ],
   "vote": 1
  },
@@ -3647,6 +3685,21 @@
   ],
   "vote": -1
  },
+ "bc:2765489347": {
+  "artist": "Unlawful Djs 7 Dj DT Ft Stasi",
+  "at": "2026-12-16T18:44:45.557Z",
+  "kind": "new",
+  "label": "KLR Records",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "bassline house",
+   "handbag house",
+   "speed garage"
+  ],
+  "vote": -1
+ },
  "bc:2776338472": {
   "artist": "Julion De'Angelo",
   "at": "2026-12-13T15:52:27.396Z",
@@ -3905,6 +3958,22 @@
    "tech house"
   ],
   "vote": 1
+ },
+ "bc:2872088314": {
+  "artist": "yourboykiran",
+  "at": "2026-12-16T18:44:51.048Z",
+  "kind": "new",
+  "label": "Future Bounce",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "140",
+   "electronic",
+   "club edit",
+   "flip",
+   "jersey club"
+  ],
+  "vote": -1
  },
  "bc:2878834636": {
   "artist": "EIJER",
@@ -4408,6 +4477,25 @@
    "electronic"
   ],
   "vote": 1
+ },
+ "bc:3201350338": {
+  "artist": "Tim Reaper",
+  "at": "2026-12-16T18:46:29.598Z",
+  "kind": "radio",
+  "label": "Tim Reaper",
+  "radio": [
+   "SHERELLE"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "drum & bass",
+   "drum&bass",
+   "electronic",
+   "jungle",
+   "hyperdub",
+   "united kingdom"
+  ],
+  "vote": -1
  },
  "bc:3217510737": {
   "artist": "Crackazat",
@@ -5482,6 +5570,24 @@
   ],
   "vote": -1
  },
+ "bc:3772553644": {
+  "artist": "ZULI",
+  "at": "2026-12-16T18:46:52.379Z",
+  "kind": "radio",
+  "label": "ZULI",
+  "radio": [
+   "SHERELLE"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "hip hop",
+   "bass",
+   "beats",
+   "techno and variations"
+  ],
+  "vote": -1
+ },
  "bc:3773524600": {
   "artist": "Ghettofix Revolution, Raggo Zulu Rebel, George Palmer",
   "at": "2026-12-13T15:43:55.688Z",
@@ -6024,6 +6130,25 @@
    "neo-soul",
    "r&b",
    "soul"
+  ],
+  "vote": -1
+ },
+ "bc:4018725843": {
+  "artist": "Special Request",
+  "at": "2026-12-16T18:46:35.566Z",
+  "kind": "radio",
+  "label": "Together with Ukraine",
+  "radio": [
+   "SHERELLE"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "160",
+   "electronic",
+   "drum & bass",
+   "dubstep",
+   "footwork",
+   "uk garage"
   ],
   "vote": -1
  },
@@ -7205,6 +7330,21 @@
   ],
   "vote": -1
  },
+ "bc:708665849": {
+  "artist": "Runkus",
+  "at": "2026-12-16T18:47:16.787Z",
+  "kind": "radio",
+  "label": "Runkus",
+  "radio": [
+   "David Rodigan"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "dancehall",
+   "reggae"
+  ],
+  "vote": 1
+ },
  "bc:713421913": {
   "artist": "Black Axess",
   "at": "2026-12-16T09:20:27.348Z",
@@ -7485,18 +7625,6 @@
    "tech house"
   ],
   "vote": -1
- },
- "bc:818230182": {
-  "artist": "Rhythim Is Rhythim",
-  "at": "2026-12-13T15:32:14.427Z",
-  "kind": "new",
-  "label": "Network Records",
-  "radio": [],
-  "section": "electronic",
-  "tags": [
-   "electronic"
-  ],
-  "vote": 1
  },
  "bc:821543605": {
   "artist": "BBE",
@@ -8164,22 +8292,6 @@
   "tags": [
    "jungle",
    "drum n bass",
-   "electronic"
-  ],
-  "vote": 1
- },
- "dg:39063341": {
-  "artist": "Scuba",
-  "at": "2026-12-15T20:08:21.309Z",
-  "kind": "new",
-  "label": "Ingram",
-  "radio": [],
-  "section": "garage & bass",
-  "tags": [
-   "bass music",
-   "techno",
-   "breaks",
-   "uk garage",
    "electronic"
   ],
   "vote": 1
@@ -9435,33 +9547,6 @@
   ],
   "vote": -1
  },
- "dg:39214500": {
-  "artist": "Melé",
-  "at": "2026-12-15T19:55:32.996Z",
-  "kind": "new",
-  "label": "Defected",
-  "radio": [],
-  "section": "electronic",
-  "tags": [
-   "tropical house",
-   "electronic"
-  ],
-  "vote": 1
- },
- "dg:39214635": {
-  "artist": "Flevans",
-  "at": "2026-12-15T19:54:24.908Z",
-  "kind": "new",
-  "label": "Nearby Bear Recordings",
-  "radio": [],
-  "section": "electronic",
-  "tags": [
-   "funk",
-   "electronic",
-   "funk / soul"
-  ],
-  "vote": 1
- },
  "dg:39214650": {
   "artist": "Thereza Bazar's Dollar",
   "at": "2026-12-13T15:40:50.752Z",
@@ -9564,6 +9649,18 @@
    "indie pop",
    "pop",
    "folk, world, & country"
+  ],
+  "vote": -1
+ },
+ "dg:39223593": {
+  "artist": "Evil Ed",
+  "at": "2026-12-16T18:45:08.875Z",
+  "kind": "new",
+  "label": "Hidden Identity Productions",
+  "radio": [],
+  "section": "hip-hop/rap",
+  "tags": [
+   "hip hop"
   ],
   "vote": -1
  },
@@ -10932,6 +11029,21 @@
   ],
   "vote": -1
  },
+ "dg:39396010": {
+  "artist": "44th Move",
+  "at": "2026-12-16T18:45:02.037Z",
+  "kind": "new",
+  "label": "Black Acre",
+  "radio": [],
+  "section": "hip-hop/rap",
+  "tags": [
+   "jazzy hip-hop",
+   "contemporary jazz",
+   "hip hop",
+   "jazz"
+  ],
+  "vote": -1
+ },
  "dg:39396118": {
   "artist": "Cleric, Aidan Rudd",
   "at": "2026-12-13T13:42:20.708Z",
@@ -11002,6 +11114,19 @@
    "ambient",
    "berlin-school",
    "idm",
+   "electronic"
+  ],
+  "vote": -1
+ },
+ "dg:39399472": {
+  "artist": "Shayk",
+  "at": "2026-12-16T18:44:26.136Z",
+  "kind": "new",
+  "label": "Everything Is Perfect Records",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "grime",
    "electronic"
   ],
   "vote": -1
