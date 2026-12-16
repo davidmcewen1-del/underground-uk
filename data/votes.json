@@ -181,6 +181,20 @@
   ],
   "vote": 1
  },
+ "bc:1124108665": {
+  "at": "2026-12-16T08:55:05.345Z",
+  "label": "NTEIBINT",
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "nu disco",
+   "pop",
+   "electronica",
+   "indie"
+  ],
+  "vote": 1
+ },
  "bc:1127067477": {
   "at": "2026-12-15T17:29:23.047Z",
   "label": "Barry Adamson",
@@ -234,6 +248,18 @@
    "r&b/soul",
    "trapsoul",
    "world soul"
+  ],
+  "vote": -1
+ },
+ "bc:11633300": {
+  "at": "2026-12-16T08:50:56.226Z",
+  "label": "Benjamin Damage",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "techno.",
+   "uk techno",
+   "techno"
   ],
   "vote": -1
  },
@@ -484,6 +510,17 @@
   ],
   "vote": 1
  },
+ "bc:1372137457": {
+  "at": "2026-12-16T08:46:56.711Z",
+  "label": "Radial Records",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "dance",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:1391825742": {
   "at": "2026-12-13T15:26:35.534Z",
   "label": "Hospital Records",
@@ -671,6 +708,19 @@
    "experimental"
   ],
   "vote": 1
+ },
+ "bc:1498304782": {
+  "at": "2026-12-16T08:57:02.041Z",
+  "label": "Twin System",
+  "section": "on the radio",
+  "tags": [
+   "club",
+   "experimental",
+   "experimental techno",
+   "sound design",
+   "techno"
+  ],
+  "vote": -1
  },
  "bc:1531082308": {
   "at": "2026-12-13T15:23:12.580Z",
@@ -1222,6 +1272,20 @@
   ],
   "vote": 1
  },
+ "bc:1924696559": {
+  "at": "2026-12-16T08:51:52.138Z",
+  "label": "FaltyDL",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "breakbeat",
+   "dance",
+   "electronica",
+   "house",
+   "new york"
+  ],
+  "vote": -1
+ },
  "bc:1927477033": {
   "at": "2026-12-15T17:37:01.379Z",
   "label": "Late Night Tales",
@@ -1377,6 +1441,19 @@
   "tags": [
    "experimental",
    "industrial"
+  ],
+  "vote": -1
+ },
+ "bc:2032097719": {
+  "at": "2026-12-16T08:56:12.943Z",
+  "label": "Children Of Zeus",
+  "section": "on the radio",
+  "tags": [
+   "hip-hop",
+   "r&b/soul",
+   "rap",
+   "rnb",
+   "soul"
   ],
   "vote": -1
  },
@@ -1544,6 +1621,19 @@
    "melodic",
    "pop",
    "songwriting"
+  ],
+  "vote": -1
+ },
+ "bc:2163630086": {
+  "at": "2026-12-16T08:52:37.971Z",
+  "label": "HAYES",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "electronic music",
+   "minimal techno",
+   "rave",
+   "techno"
   ],
   "vote": -1
  },
@@ -2028,6 +2118,15 @@
   ],
   "vote": -1
  },
+ "bc:244323493": {
+  "at": "2026-12-16T08:56:31.303Z",
+  "label": "The Womack Sisters",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
  "bc:2446366258": {
   "at": "2026-12-13T15:32:04.524Z",
   "label": "Do It Anyway Records",
@@ -2078,6 +2177,13 @@
    "techno",
    "uk electro"
   ],
+  "vote": -1
+ },
+ "bc:2481678108": {
+  "at": "2026-12-16T08:56:43.543Z",
+  "label": "Above Board Projects",
+  "section": "on the radio",
+  "tags": [],
   "vote": -1
  },
  "bc:2487414907": {
@@ -2280,6 +2386,17 @@
   ],
   "vote": 1
  },
+ "bc:2581919825": {
+  "at": "2026-12-16T08:46:21.911Z",
+  "label": "SAMMLER",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "dub techno",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:2593692256": {
   "at": "2026-12-13T15:58:19.918Z",
   "label": "RAMP",
@@ -2336,6 +2453,20 @@
   "tags": [
    "acoustic",
    "singer-songwriter"
+  ],
+  "vote": -1
+ },
+ "bc:2686981940": {
+  "at": "2026-12-16T08:52:30.471Z",
+  "label": "The Prodigy",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "big beat",
+   "breakbeat hardcore",
+   "electronica",
+   "rave",
+   "techno"
   ],
   "vote": -1
  },
@@ -2710,6 +2841,20 @@
   ],
   "vote": -1
  },
+ "bc:2912510169": {
+  "at": "2026-12-16T08:52:34.408Z",
+  "label": "Moving Pressure",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "techno.",
+   "deep techno",
+   "electronic music",
+   "hypnotic techno",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:2944068716": {
   "at": "2026-12-13T16:04:07.159Z",
   "label": "Capiuz",
@@ -2930,6 +3075,18 @@
   ],
   "vote": 1
  },
+ "bc:3191318193": {
+  "at": "2026-12-16T08:51:58.041Z",
+  "label": "Modwerks",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "sci-fi techno",
+   "undergrond",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:3199065818": {
   "at": "2026-12-15T17:33:58.026Z",
   "label": "kléo",
@@ -3092,6 +3249,15 @@
   ],
   "vote": -1
  },
+ "bc:3364054093": {
+  "at": "2026-12-16T08:56:30.173Z",
+  "label": "The Womack Sisters",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
  "bc:3367091013": {
   "at": "2026-12-13T14:28:10.838Z",
   "label": "Jazzman Records",
@@ -3187,6 +3353,16 @@
   ],
   "vote": -1
  },
+ "bc:3417544225": {
+  "at": "2026-12-16T08:45:51.990Z",
+  "label": "V35 Records",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "techno"
+  ],
+  "vote": -1
+ },
  "bc:3417557036": {
   "at": "2026-12-13T16:06:08.994Z",
   "label": "Monsieur Van Pratt",
@@ -3275,6 +3451,19 @@
    "musica autoral"
   ],
   "vote": -1
+ },
+ "bc:3436982317": {
+  "at": "2026-12-16T08:56:54.524Z",
+  "label": "Telemakus",
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "neo-soul",
+   "acid jazz",
+   "instrumental",
+   "jazz hip-hop"
+  ],
+  "vote": 1
  },
  "bc:3452547472": {
   "at": "2026-12-13T15:53:10.524Z",
@@ -3852,6 +4041,15 @@
   ],
   "vote": -1
  },
+ "bc:3891547507": {
+  "at": "2026-12-16T08:56:32.678Z",
+  "label": "The Womack Sisters",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
  "bc:389381728": {
   "at": "2026-12-13T16:03:46.650Z",
   "label": "Cameo Blush",
@@ -4143,6 +4341,15 @@
   ],
   "vote": -1
  },
+ "bc:4180398672": {
+  "at": "2026-12-16T08:56:28.998Z",
+  "label": "The Womack Sisters",
+  "section": "on the radio",
+  "tags": [
+   "r&b/soul"
+  ],
+  "vote": -1
+ },
  "bc:4195374500": {
   "at": "2026-12-13T16:00:37.971Z",
   "label": "Seo",
@@ -4370,6 +4577,17 @@
   ],
   "vote": -1
  },
+ "bc:477881373": {
+  "at": "2026-12-16T08:50:51.889Z",
+  "label": "THE FUTURE SOUND OF LONDON",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "ambient electronic",
+   "classical"
+  ],
+  "vote": -1
+ },
  "bc:485073297": {
   "at": "2026-12-13T16:08:17.632Z",
   "label": "Ghost Funk Orchestra",
@@ -4441,6 +4659,17 @@
    "celtic music",
    "fiddle",
    "gaelic"
+  ],
+  "vote": -1
+ },
+ "bc:525997311": {
+  "at": "2026-12-16T08:47:27.658Z",
+  "label": "James Ruskin",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "james ruskin",
+   "techno"
   ],
   "vote": -1
  },
@@ -4749,6 +4978,17 @@
   ],
   "vote": -1
  },
+ "bc:716403166": {
+  "at": "2026-12-16T08:55:50.198Z",
+  "label": "The Womack Sisters",
+  "section": "on the radio",
+  "tags": [
+   "r&b",
+   "r&b/soul",
+   "soul"
+  ],
+  "vote": -1
+ },
  "bc:719673748": {
   "at": "2026-12-15T17:27:34.632Z",
   "label": "David Walters",
@@ -4860,6 +5100,17 @@
   ],
   "vote": -1
  },
+ "bc:781661929": {
+  "at": "2026-12-16T08:51:48.232Z",
+  "label": "Notte Brigante",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "france",
+   "experimental"
+  ],
+  "vote": -1
+ },
  "bc:786213610": {
   "at": "2026-12-15T17:34:14.966Z",
   "label": "Barbara Recordings",
@@ -4886,6 +5137,57 @@
    "jazz"
   ],
   "vote": 1
+ },
+ "bc:801485794": {
+  "at": "2026-12-16T08:47:35.641Z",
+  "label": "Just Music",
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "ambient",
+   "ambient electronic"
+  ],
+  "vote": -1
+ },
+ "bc:804124696": {
+  "at": "2026-12-16T08:52:06.605Z",
+  "label": "Ben Hixon",
+  "section": "in the shops",
+  "tags": [
+   "deep house",
+   "electronic",
+   "house",
+   "tech house",
+   "chill",
+   "dance",
+   "downtempo",
+   "techno",
+   "vocal house"
+  ],
+  "vote": -1
+ },
+ "bc:810413714": {
+  "at": "2026-12-16T08:52:24.343Z",
+  "label": "Tim Reaper",
+  "section": "in the shops",
+  "tags": [
+   "drum&bass",
+   "electronic",
+   "jungle",
+   "united kingdom"
+  ],
+  "vote": 1
+ },
+ "bc:814308233": {
+  "at": "2026-12-16T08:51:41.783Z",
+  "label": "Limousine Dream",
+  "section": "in the shops",
+  "tags": [
+   "deep house",
+   "house",
+   "tech house"
+  ],
+  "vote": -1
  },
  "bc:818230182": {
   "at": "2026-12-13T15:32:14.427Z",

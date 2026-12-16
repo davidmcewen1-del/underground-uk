@@ -197,7 +197,9 @@
     try {
       await call("/vote", { method: "POST", body: JSON.stringify({ key: key, vote: next }) });
       if (next) votes[key] = next; else delete votes[key];
-      paint(card);
+      paint(card); // and every other copy of this release (the record page, the player bar)
+      cards.forEach((c) => { if (c !== card && c.dataset.key === key) paint(c); });
+      paintBar();
       say("Saved");
       applyFilters();
       return next;
@@ -1278,10 +1280,11 @@
 
   // Load your votes and saved labels from the vote server (needs the PIN).
   function loadMine() {
-    if (cards.length || document.getElementById("record")) {
+    if (cards.length || document.getElementById("record") || current) {
       call("/votes").then((all) => {
         Object.keys(all).forEach((k) => (votes[k] = all[k].vote));
         cards.forEach(paint);
+        paintBar(); // a release still playing from another page: show its vote too
         applyFilters();
       }).catch((e) => { if (e.message === "pin") pin = null; });
     }
