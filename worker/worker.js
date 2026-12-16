@@ -1,6 +1,6 @@
 // Cloudflare Worker that stores thumbs up/down votes in Workers KV.
 //
-// People (version 6): the owner's PIN is the secret VOTE_KEY and their data has no prefix, as before.
+// People (version 6, ready copies of sets and a wrong-PIN limit in 7): the owner's PIN is the secret VOTE_KEY and their data has no prefix, as before.
 // Anyone else the owner adds gets their own PIN; the PIN alone says who is asking, and their votes,
 // saved labels, set crate and sets live under "p:<name>:". The owner manages people with /people.
 //   GET  /check   -> {ok, user}  ("owner" or the person's name)
@@ -103,12 +103,29 @@ export default {
     const auth = request.headers.get("Authorization") || "";
     const given = auth.startsWith("Bearer ") ? auth.slice(7) : "";
     let user = null, P = "";
+    // Wrong PINs: after 10 different ones from one address in 15 minutes, stop checking for a while, so
+    // a PIN can't be found by trying them all. Only different PINs count: a device still holding an old
+    // PIN sends the same one on every page and mustn't lock out the house. Kept in Cloudflare's cache
+    // (free, no KV writes).
+    const slot = new Request("https://wrong-pins.invalid/" + encodeURIComponent(request.headers.get("CF-Connecting-IP") || "unknown"));
+    const seen = await caches.default.match(slot);
+    const wrong = seen ? await seen.json().catch(() => []) : [];
+    if (wrong.length >= 10) return reply({ error: "too many wrong PINs: wait 15 minutes" }, 429);
     if (env.VOTE_KEY && given === env.VOTE_KEY) user = "owner";
     else if (given.length >= 4 && given.length <= 40) {
       const name = await env.VOTES.get("k:" + await pinHash(given));
       if (name) { user = name; P = "p:" + name + ":"; }
     }
-    if (!user) return reply({ error: "unauthorised" }, 401);
+    if (!user) {
+      if (given) {
+        const h = (await pinHash(given)).slice(0, 12);
+        if (!wrong.includes(h)) {
+          wrong.push(h);
+          ctx.waitUntil(caches.default.put(slot, new Response(JSON.stringify(wrong), { headers: { "Cache-Control": "max-age=900" } })));
+        }
+      }
+      return reply({ error: "unauthorised" }, 401);
+    }
     const owner = user === "owner";
 
     const path = new URL(request.url).pathname;
@@ -155,7 +172,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 6, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 7, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -177,7 +194,22 @@ export default {
       return out;
     };
 
-    // Votes and saved labels are read on every page, so a ready copy of each is kept under one key
+    // Named sets: each is its own key holding the set itself (not metadata).
+    const readLists = async (prefix) => {
+      const out = {};
+      let cursor;
+      do {
+        const page = await env.VOTES.list({ prefix, cursor });
+        for (const k of page.keys) {
+          const value = await env.VOTES.get(k.name, "json");
+          if (value) out[k.name.slice(prefix.length)] = value;
+        }
+        cursor = page.list_complete ? undefined : page.cursor;
+      } while (cursor);
+      return out;
+    };
+
+    // Votes, saved labels, the set crate and sets are read on every page, so a ready copy of each is kept under one key
     // ("x:copy:v:", "x:copy:s:"): one read instead of listing every key (the free plan allows 100,000
     // reads a day but only 1,000 lists). Each change updates the copy; it is rebuilt from the keys
     // themselves every 6 hours, and whenever it is missing, so it can never drift for long.
@@ -185,7 +217,7 @@ export default {
     const readAll = async (prefix) => {
       const copy = await env.VOTES.get("x:copy:" + prefix, "json");
       if (copy && Date.now() - Date.parse(copy.built) < COPY_HOURS * 3600e3) return copy.items;
-      const items = await listAll(prefix);
+      const items = /(^|:)l:$/.test(prefix) ? await readLists(prefix) : await listAll(prefix);
       await env.VOTES.put("x:copy:" + prefix, JSON.stringify({ built: new Date().toISOString(), items }));
       return items;
     };
@@ -200,26 +232,13 @@ export default {
     if (path === "/saved" && request.method === "GET") return reply(await readAll(P + "s:"));
 
     // Everyone's data for the hourly update (owner only).
-    const readLists = async (prefix) => {
-      const out = {};
-      let cursor;
-      do {
-        const page = await env.VOTES.list({ prefix, cursor });
-        for (const k of page.keys) {
-          const value = await env.VOTES.get(k.name, "json");
-          if (value) out[k.name.slice(prefix.length)] = value;
-        }
-        cursor = page.list_complete ? undefined : page.cursor;
-      } while (cursor);
-      return out;
-    };
     if (path === "/all" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
       const what = { votes: "v:", saved: "s:", set: "t:", lists: "l:" }[url.searchParams.get("what")];
       if (!what) return reply({ error: "what?" }, 400);
-      const read = (prefix) => (what === "l:" ? readLists(prefix) : what === "t:" ? listAll(prefix) : readAll(prefix));
+      const read = (prefix) => readAll(prefix);
       const out = { owner: await read(what), people: {} };
-      const people = await env.VOTES.list({ prefix: "u:" });
+      const people = await env.VOTES.list({ prefix: "u:" }); // one list a call; the hourly update makes 4
       for (const k of people.keys) out.people[k.name.slice(2)] = await read("p:" + k.name.slice(2) + ":" + what);
       return reply(out);
     }
@@ -245,7 +264,7 @@ export default {
       return reply({ ok: true });
     }
 
-    if (path === "/set" && request.method === "GET") return reply(await listAll(P + "t:"));
+    if (path === "/set" && request.method === "GET") return reply(await readAll(P + "t:"));
 
     if (path === "/set" && request.method === "POST") {
       let body;
@@ -256,6 +275,7 @@ export default {
       }
       if (b.remove) {
         await env.VOTES.delete(P + "t:" + b.id);
+        await changeCopy(P + "t:", b.id, null);
         return reply({ ok: true });
       }
       const found = await env.VOTES.getWithMetadata(P + "t:" + b.id);
@@ -272,10 +292,11 @@ export default {
         at: old.at || new Date().toISOString(),
       };
       await env.VOTES.put(P + "t:" + b.id, "", { metadata: meta });
+      await changeCopy(P + "t:", b.id, meta);
       return reply({ ok: true, item: meta });
     }
 
-    if (path === "/lists" && request.method === "GET") return reply(await readLists(P + "l:"));
+    if (path === "/lists" && request.method === "GET") return reply(await readAll(P + "l:"));
 
     if (path === "/lists" && request.method === "POST") {
       let body;
@@ -284,6 +305,7 @@ export default {
       if (typeof b.id !== "string" || !/^[a-z0-9-]{1,60}$/.test(b.id)) return reply({ error: "bad id" }, 400);
       if (b.remove) {
         await env.VOTES.delete(P + "l:" + b.id);
+        await changeCopy(P + "l:", b.id, null);
         return reply({ ok: true });
       }
       const old = (await env.VOTES.get(P + "l:" + b.id, "json")) || {};
@@ -297,6 +319,7 @@ export default {
         at: old.at || new Date().toISOString(),
       };
       await env.VOTES.put(P + "l:" + b.id, JSON.stringify(list));
+      await changeCopy(P + "l:", b.id, list);
       return reply({ ok: true, list });
     }
 
