@@ -138,8 +138,8 @@ shows = [
 # take turns. Up to max_records a week, sorted by your taste on the page.
 # Piccadilly genre numbers: 6 house/techno, 8 funk/soul/jazz/broken beat, 9 bass/garage/jungle,
 # 10 hip hop/R&B, 22 disco/boogie, 23 reggae/dub, 24 balearic/downbeat, 26 world/African/Latin.
-# (Phonica, Norman, Bleep, Boomkat, Honest Jon's, Rough Trade and Sounds of the Universe turn automated
-# readers away.) Juno style pages: see JUNO_STYLES in digest/shops.py.
+# (Phonica, Norman, Bleep, Boomkat, Juno, Honest Jon's, Rough Trade and Sounds of the Universe turn
+# automated readers away.)
 max_minutes = 35              # time limit for looking the records up on Bandcamp
 max_records = 120
 max_per_shop = 20            # so no one shop fills the section
@@ -152,10 +152,9 @@ shops = [
   { name = "Clone",              clone = "https://clone.nl/all/new" },            # Rotterdam
   { name = "Redeye Records",     redeye = ["drum-and-bass", "bass-music", "house-disco", "funk-hip-hop-soul",
                                            "balearic-and-downtempo", "reggae", "techno-electro"] },   # Sheffield
-  { name = "Juno",               juno = ["house", "deep-house", "techno-music", "drumandbass", "garage", "bass",
-                                         "disco", "broken-beat", "jazz", "soul", "hip-hop", "electro",
-                                         "leftfield", "downtempo"] },   # London
 ]
+# Juno (London) is left out: it lets home connections in but blocks GitHub's servers, where the
+# weekly run happens (a "Just a moment..." check, 2026-12-16). Its reader stays in shops.py.
 
 [discogs]
 delay_seconds = 1.1           # Discogs allows 60 requests a minute
