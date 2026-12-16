@@ -1,6 +1,7 @@
 """Static HTML for GitHub Pages: docs/index.html, docs/digests/<week>.html, docs/archive.html."""
 import hashlib
 import json
+import re
 from urllib.parse import quote
 import shutil
 from collections import Counter
@@ -247,9 +248,38 @@ def count_line(releases):
     return f"{len(releases)} records" + (": " + " · ".join(parts) if len(parts) > 1 else "")
 
 
+CARD_TAGS = 4
+NOT_CARD_TAGS = {"united kingdom", "uk", "england", "scotland", "wales", "vinyl", "digital", "cassette"}
+
+
+def _card_tags(tags):
+    """At most CARD_TAGS style tags: places and formats left out, and a style said twice ("soul" and
+    "funk / soul") shown once."""
+    kept, words = [], set()
+    for t in tags or []:
+        low = t.lower().strip()
+        parts = {w.strip(" &") for w in re.split(r"[/,]", low) if w.strip(" &")}
+        if low in NOT_CARD_TAGS or not parts or parts & words:
+            continue
+        kept.append(t)
+        words |= parts | {low}
+        if len(kept) == CARD_TAGS:
+            break
+    return kept
+
+
+def _review(text):
+    """A shop's write-up, tidied: their curly quotes sometimes arrive as \ufffd, and long ones are cut."""
+    text = " ".join((text or "").replace("\ufffd", "'").split())
+    if len(text) >= 350 and text[-1] not in ".!?":
+        text = text.rsplit(" ", 1)[0] + "…"
+    return text
+
+
 def _card(rel, prefix=""):
     label = label_link(rel, prefix)
-    tags = "".join(f"<li>{escape(t)}</li>" for t in rel.get("tags") or [])
+    tags = "".join(f"<li>{escape(t)}</li>" for t in _card_tags(rel.get("tags")))
+    review = _review((rel.get("shop") or {}).get("review") if isinstance(rel.get("shop"), dict) else "")
     art = (f'<img src="{escape(rel["artwork"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
            if rel.get("artwork") else '<div class="noart" aria-hidden="true">♪</div>')
     pick = {"random": '<span class="badge">Random pick</span>',
@@ -266,7 +296,7 @@ def _card(rel, prefix=""):
         pick = f'<span class="badge fy">Played by {escape(" & ".join(rel["radio"]))}</span>'
     elif rel.get("shop"):
         shop = rel["shop"]
-        pick = (f'<span class="badge fy" title="{escape(shop.get("review") or "")}">'
+        pick = (f'<span class="badge fy">'
                 f'{escape(" & ".join(shop["names"]))}: {"pick of the week" if shop.get("pick") else "new in"}</span>')
     player = _player_ref(rel)
     play = (f'<button type="button" class="btn play" data-player="{escape(player)}" '
@@ -287,7 +317,7 @@ def _card(rel, prefix=""):
   <h3><a class="more" href="{prefix}release.html?k={escape(rel['key'])}">{escape(rel['title'])}</a></h3>
   <p class="artist">{escape(rel['artist'])}</p>
   <p class="meta">{label} · {escape(rel.get('city') or 'UK')} · {escape(rel.get('release_date') or '')}</p>
-  <ul class="tags">{tags}</ul>
+  {f'<p class="review" title="Tap to read it all">“{escape(review)}”</p>' if review else f'<ul class="tags">{tags}</ul>'}
   <div class="links">{play}{_link(rel.get('bandcamp_url') or (rel.get('bandcamp_match') or {}).get('url'), 'Bandcamp', 'bc')}{_link(rel.get('discogs_url'), 'Discogs', 'dg')}{_link(rel.get('spotify_url') or rel.get('spotify_search'), 'Spotify' if rel.get('spotify_url') else 'Find on Spotify', 'sp')}</div>
   <div class="vote" role="group" aria-label="Rate this release">
    <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
