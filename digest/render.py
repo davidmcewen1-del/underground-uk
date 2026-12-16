@@ -576,6 +576,7 @@ def set_page(cfg):
   <option value="key">Key (Camelot)</option></select></label>
  <label>Show <select id="set-show"><option value="">All</option><option value="tobuy">To buy</option>
   <option value="bought">Bought</option></select></label>
+ {VIEW_BUTTONS}
  <span id="set-total" class="status"></span>
  <span id="vote-status" class="status" role="status"></span>
 </section>
