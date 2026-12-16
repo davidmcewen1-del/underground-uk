@@ -87,6 +87,15 @@
   "key": "G minor",
   "seconds": 334
  },
+ "bc:album:967312640:5": {
+  "art": "https://f4.bcbits.com/img/a2256466694_2.jpg",
+  "bpm": 168.38,
+  "camelot": "3B",
+  "checked": "2026-12-16",
+  "grid": 0.114,
+  "key": "Db major",
+  "seconds": 206
+ },
  "bc:track:1870249745:0": {
   "art": "https://f4.bcbits.com/img/a1486002434_2.jpg",
   "bpm": 132.0,
