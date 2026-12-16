@@ -223,7 +223,9 @@
     const buttons = card.querySelectorAll(".vote button");
     buttons.forEach((b) => (b.disabled = true));
     try {
-      await call("/vote", { method: "POST", body: JSON.stringify({ key: key, vote: next }) });
+      const body = { key: key, vote: next };
+      if (card.dataset.found) body.url = card.dataset.found;  // found on Bandcamp: the hourly update adds it to This week
+      await call("/vote", { method: "POST", body: JSON.stringify(body) });
       if (next) votes[key] = next; else delete votes[key];
       paint(card); // and every other copy of this release (the record page, the player bar)
       cards.forEach((c) => { if (c !== card && c.dataset.key === key) paint(c); });
@@ -314,7 +316,7 @@
       shown.forEach((c) => { n[c.dataset.kind] = (n[c.dataset.kind] || 0) + 1; });
       const parts = [["new", "new releases"], ["crate", "reissues & label digs"], ["radio", "played on the radio"],
         ["shop", "new in the shops"], ["artists", "from artists you liked"], ["because", "because you liked"],
-        ["daily", "from Bandcamp Daily"], ["self", "self-released"]]
+        ["daily", "from Bandcamp Daily"], ["found", "you found"], ["self", "self-released"]]
         .filter(([k]) => n[k]).map(([k, w]) => n[k] + " " + w);
       line.textContent = shown.length + " records" + (parts.length > 1 && !line.dataset.plain ? ": " + parts.join(" · ") : "") + (line.dataset.after || "");
     }
@@ -835,10 +837,43 @@
         <div class="links"><button type="button" class="btn play" data-player="${esc(player)}" aria-label="Play ${esc(title)}">▶ Play</button></div>
         <div class="vote" role="group" aria-label="Rate this release"><button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button><button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button></div></div></article>`;
     }
+    // Bandcamp's own search, below the site's records: for anything that never came up on a weekly page.
+    const bcOut = document.getElementById("search-bc"), bcHead = document.getElementById("search-bc-h"), bcNote = document.getElementById("search-bc-note");
+    let bcTimer = null, bcAsked = "";
+    function bcCard(r) {
+      return `<article class="card" data-key="bc:${esc(r.id)}" data-found="${esc(r.url)}"><div class="art">${r.art ? `<img src="${esc(r.art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<div class="noart" aria-hidden="true">♪</div>'}</div>
+        <div class="body"><h3><a class="more" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3><p class="artist">${esc(r.artist)}</p>
+        <p class="meta">${r.kind === "track" ? "Track" + (r.album ? " from " + esc(r.album) : "") : "Album"} · on Bandcamp</p>
+        <div class="links"><button type="button" class="btn play" data-player="bc:${r.kind}:${esc(r.id)}" aria-label="Play ${esc(r.title)}">▶ Play</button></div>
+        <div class="vote" role="group" aria-label="Rate this release"><button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button><button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button></div></div></article>`;
+    }
+    function searchBandcamp(q, known) {
+      if (!bcOut || !worker) return;
+      if (q.length < 3) { bcOut.innerHTML = ""; bcHead.hidden = true; bcNote.textContent = ""; bcAsked = ""; return; }
+      if (q === bcAsked) return;
+      bcAsked = q;
+      bcHead.hidden = false;
+      bcNote.textContent = "Searching Bandcamp…";
+      fetch(worker + "/find?q=" + encodeURIComponent(q)).then((r) => r.json()).then((d) => {
+        if (q !== bcAsked) return;  // typed on since
+        const found = (d.results || []).filter((r) => !known.has("bc:" + r.id));
+        bcNote.textContent = d.error ? "Bandcamp search isn't working yet (the vote server needs updating)." :
+          found.length ? found.length + " on Bandcamp. 👍 one and the next hourly update adds it to This week, under You found." : "Nothing else on Bandcamp.";
+        bcOut.innerHTML = found.map(bcCard).join("");
+        const made = Array.from(bcOut.querySelectorAll(".card"));
+        made.forEach((card) => {
+          paint(card);
+          card.querySelectorAll(".vote button").forEach((b) =>
+            b.addEventListener("click", () => vote(card, Number(b.dataset.vote)).then((v) => votedOn(card, v))));
+        });
+        registerCards(made);
+      }).catch(() => { if (q === bcAsked) bcNote.textContent = "Couldn't reach Bandcamp: try again in a moment."; });
+    }
     function show() {
       const words = fold(searchBox.value).split(/\s+/).filter(Boolean);
       out.innerHTML = "";
-      if (!index || !words.length) { note.textContent = index ? index.length + " records to search." : "Loading…"; return; }
+      clearTimeout(bcTimer);
+      if (!index || !words.length) { note.textContent = index ? index.length + " records to search." : "Loading…"; searchBandcamp("", null); return; }
       const hits = index.filter((r) => { const text = r._t || (r._t = fold(r[1] + " " + r[2] + " " + r[3])); return words.every((w) => text.includes(w)); });
       note.textContent = hits.length ? hits.length + " found" + (hits.length > 60 ? ", showing the first 60" : "") : "Nothing found.";
       out.innerHTML = hits.slice(0, 60).map(cardFor).join("");
@@ -849,6 +884,8 @@
           b.addEventListener("click", () => vote(card, Number(b.dataset.vote)).then((v) => votedOn(card, v))));
       });
       registerCards(made);
+      const known = new Set(hits.map((r) => r[0]));
+      bcTimer = setTimeout(() => searchBandcamp(searchBox.value.trim(), known), 600);
     }
     fetch("data/search.json").then((r) => r.json()).then((d) => { index = d; show(); }).catch(() => { note.textContent = "Couldn't load the records."; });
     let timer = null;

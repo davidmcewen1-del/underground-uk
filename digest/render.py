@@ -149,7 +149,7 @@ def _player_ref(rel):
 def _kind(rel):
     """Where a record came from: the radio, a shop, crate digging (reissues and label digs) or the new-release feeds."""
     for flag, kind in (("radio", "radio"), ("shop", "shop"), ("artist_liked", "artists"), ("because", "because"),
-                       ("daily", "daily"), ("crate", "crate")):
+                       ("daily", "daily"), ("crate", "crate"), ("found", "found")):
         if rel.get(flag):
             return kind
     return "new"
@@ -161,6 +161,7 @@ CATEGORIES = [("new", "New releases", "new releases"), ("crate", "Reissues & lab
               ("artists", "Artists you liked", "from artists you liked"),
               ("because", "Because you liked", "because you liked"),
               ("daily", "Bandcamp Daily", "from Bandcamp Daily"),
+              ("found", "You found", "you found"),
               ("self", "Self-released", "self-released")]
 
 
@@ -292,6 +293,8 @@ def _card(rel, prefix=""):
                 f'{escape(" & ".join(rel["because"][:2]))}</span>')
     elif rel.get("daily"):
         pick = f'<span class="badge fy">Bandcamp Daily: {escape(rel["daily"])}</span>'
+    if rel.get("found"):
+        pick = '<span class="badge fl">You found this</span>'
     if rel.get("radio"):
         pick = f'<span class="badge fy">Played by {escape(" & ".join(rel["radio"]))}</span>'
     elif rel.get("shop"):
@@ -499,7 +502,8 @@ def search_page(cfg):
     body = f"""<header class="top">
  <div>
   <h1>Search</h1>
-  <p class="sub">Every record from every week: type part of a title, artist or label.</p>
+  <p class="sub">Every record from every week: type part of a title, artist or label. Bandcamp's own search
+  shows below, for records that never came up here.</p>
  </div>
 </header>
 <section class="filters search-bar" aria-label="Search">
@@ -508,7 +512,10 @@ def search_page(cfg):
  <span id="search-note" class="status" role="status"></span>
  <span id="vote-status" class="status" role="status"></span>
 </section>
-<main class="genres"><div class="grid" id="search-results"></div></main>
+<main class="genres"><div class="grid" id="search-results"></div>
+ <h2 id="search-bc-h" class="search-bc-h" hidden>On Bandcamp</h2>
+ <p id="search-bc-note" class="status"></p>
+ <div class="grid" id="search-bc"></div></main>
 {PLAYER}"""
     return _page("Search", body, "", cfg["votes"]["worker_url"])
 
@@ -1060,6 +1067,12 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
 
 
 # --- Label pages ---------------------------------------------------------
+VOTE_BUTTONS = """<div class="vote" role="group" aria-label="Rate this release">
+   <button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button>
+   <button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  </div>"""
+
+
 def _catalogue_tile(item):
     art = (f'<img src="{escape(item["art"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
            if item.get("art") else '<div class="noart" aria-hidden="true">♪</div>')
@@ -1070,13 +1083,19 @@ def _catalogue_tile(item):
     where = "Discogs" if "discogs.com" in item["url"] else "Bandcamp"
     meta = " · ".join(str(x) for x in (item.get("year"), item.get("catno")) if x)
     meta = f'<p class="meta">{escape(meta)}</p>' if meta else ""
-    return f"""<article class="card cat-item" data-key="cat:{escape(item['url'])}">
+    key, found, thumbs = f"cat:{item['url']}", "", ""
+    if (item.get("player") or "").startswith("bc:") and where == "Bandcamp":
+        # A vote here works like any other; a liked one joins This week under You found at the next update.
+        key, found = "bc:" + item["player"].split(":")[-1], f' data-found="{escape(item["url"])}"'
+        thumbs = VOTE_BUTTONS
+    return f"""<article class="card cat-item" data-key="{escape(key)}"{found}>
  <div class="art">{art}</div>
  <div class="body">
   <h3>{escape(item['title'])}</h3>
   <p class="artist">{escape(item.get('artist') or '')}</p>
   {meta}
   <div class="links">{play}{_link(item['url'], where, 'bc' if where == 'Bandcamp' else 'dg')}</div>
+  {thumbs}
  </div>
 </article>"""
 

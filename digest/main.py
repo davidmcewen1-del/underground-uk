@@ -1027,6 +1027,39 @@ def analyse_liked(cfg, all_votes, digests):
     (render.DOCS / "radio-data.json").write_text(json.dumps({"releases": out}, ensure_ascii=False), encoding="utf-8")
 
 
+def add_found(cfg, run, week, saved, digests, all_votes, most=25):
+    """Liked records with a Bandcamp link that no weekly page has: added to `week` with found=True.
+    Returns how many were added. One that can't be read is tried again after a week."""
+    known = {r["key"] for w in digests.values() for r in w}
+    todo = [(k, v["url"]) for k, v in all_votes.items() if v.get("vote", 0) > 0 and v.get("url") and k not in known]
+    if not todo:
+        return 0
+    failed = run.state.setdefault("found_failed", {})
+    retry = (date.today() - timedelta(days=7)).isoformat()
+    bc, added = Bandcamp(cfg["bandcamp"]), []
+    for key, url in todo[:most]:
+        if failed.get(key, "") > retry:
+            continue
+        try:
+            rel = bc.release_from_page(url)
+        except Exception as exc:
+            log.warning("Found record %s: %s", url, exc)
+            rel = None
+        if not rel:
+            failed[key] = date.today().isoformat()
+            continue
+        rel.update(key=key, found=True, pick="", label_url=rel.get("label_url") or site_root(url))
+        added.append(rel)
+        all_votes[key].update(label=rel.get("label"), tags=rel.get("tags") or [], artist=rel.get("artist"), kind="found")
+    if added:
+        saved["releases"] = saved["releases"] + added
+        digests[week] = saved["releases"]
+        save_json(f"digests/{week}.json", saved)
+        log.info("You found: added %d records to %s", len(added), week)
+    save_json("state.json", run.state)
+    return len(added)
+
+
 def rebuild(cfg):
     """Re-render the latest saved digest with the current page design (no fetching)."""
     digests = load_digests()
@@ -1049,6 +1082,13 @@ def rebuild(cfg):
         run.spotify(liked)
         save_json("spotify_cache.json", run.spotify_cache)
         save_json("state.json", run.state)
+    # Records you liked that were never on a weekly page (found with Search, or in a label's back
+    # catalogue): read their Bandcamp page and add them to this week, under You found.
+    try:
+        if add_found(cfg, run, week, saved, digests, all_votes):
+            meta = {r["key"]: r for w in digests.values() for r in w}
+    except Exception as exc:
+        log.warning("Adding records you found failed: %s", exc)
     # Records from older weeks were never searched on Bandcamp, so they played from Spotify:
     # search a batch each rebuild (your likes first, then the newest weeks) and use what's found.
     run.notes = getattr(run, "notes", [])

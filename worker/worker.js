@@ -85,6 +85,12 @@ export default {
       catch (e) { return reply({ error: String(e.message || e) }, 502); }
     }
 
+    // Search: Bandcamp's own search box, for records that never came up on a weekly page.
+    if (url.pathname === "/find" && request.method === "GET") {
+      try { return reply(await bandcampFind(url.searchParams.get("q"))); }
+      catch (e) { return reply({ error: String(e.message || e) }, 502); }
+    }
+
     if (!env.VOTE_KEY || request.headers.get("Authorization") !== `Bearer ${env.VOTE_KEY}`) {
       return reply({ error: "unauthorised" }, 401);
     }
@@ -95,7 +101,7 @@ export default {
 
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
-      const out = { version: 4, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 5, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -230,7 +236,7 @@ export default {
     if (path === "/vote" && request.method === "POST") {
       let body;
       try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
-      const { key, vote } = body || {};
+      const { key, vote, url: found } = body || {};
       if (typeof key !== "string" || !/^(bc|dg):\d{1,20}$/.test(key) || ![1, -1, 0].includes(vote)) {
         return reply({ error: "bad vote" }, 400);
       }
@@ -239,6 +245,8 @@ export default {
         await changeCopy("v:", key, null);
       } else {
         const meta = { vote, at: new Date().toISOString() };
+        // A record found with Search (not on any weekly page): its Bandcamp link, so the hourly update can add it.
+        if (typeof found === "string" && /^https:\/\/[^\s"<>\/]{3,100}\/(album|track)\/[^\s"<>]{1,200}$/.test(found)) meta.url = found;
         await env.VOTES.put("v:" + key, "", { metadata: meta });
         await changeCopy("v:", key, meta);
       }
@@ -248,6 +256,25 @@ export default {
     return reply({ error: "not found" }, 404);
   },
 };
+
+// Bandcamp's search (the suggestions under its search box): albums and tracks only, up to 24.
+async function bandcampFind(q) {
+  q = String(q || "").trim();
+  if (q.length < 2 || q.length > 80) throw new Error("bad search");
+  const res = await fetch("https://bandcamp.com/api/bcsearch_public_api/1/autocomplete_elastic", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0 (compatible; underground-uk search)" },
+    body: JSON.stringify({ search_text: q, search_filter: "", full_page: false, fan_id: null }),
+  });
+  if (!res.ok) throw new Error("bandcamp " + res.status);
+  const data = await res.json();
+  const found = ((data.auto || {}).results || [])
+    .filter((r) => (r.type === "a" || r.type === "t") && r.id && r.item_url_path)
+    .slice(0, 24)
+    .map((r) => ({ kind: r.type === "a" ? "album" : "track", id: String(r.id), title: r.name || "",
+                   artist: r.band_name || "", url: r.item_url_path, art: r.img || "", album: r.album_name || "" }));
+  return { results: found };
+}
 
 // Reads the track list from Bandcamp's own embedded player page for one release.
 async function bandcampTracks(ref, fresh) {

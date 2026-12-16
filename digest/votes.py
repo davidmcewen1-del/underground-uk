@@ -28,7 +28,8 @@ def sync(worker_url, vote_key, digests):
                       "section": _genre(rel) if rel else old.get("section"),
                       "artist": rel.get("artist") or old.get("artist"),
                       "radio": rel.get("radio") or old.get("radio") or [],
-                      "kind": _category(rel) if rel else old.get("kind")}
+                      "kind": _category(rel) if rel else old.get("kind"),
+                      "url": v.get("url") or old.get("url")}  # a record found with Search or on a label page
     for key in [k for k in votes if k not in remote]:
         del votes[key]  # vote was cleared on the page
     save_json("votes.json", votes)
