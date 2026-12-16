@@ -303,5 +303,6 @@ class Bandcamp:
                 rel["self_released"] = False
             if d["artwork"] and not rel.get("artwork"):
                 rel["artwork"] = d["artwork"]
+            rel["streams"] = d["streams"]  # 0: nothing to play here (vinyl/CD only, or streaming off)
         rel["enriched"] = True
         return rel

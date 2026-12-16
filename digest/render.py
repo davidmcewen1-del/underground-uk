@@ -108,7 +108,8 @@ def _link(url, text, cls):
 
 def _player_ref(rel):
     """What the player bar should load: Bandcamp first (its own or a match found by search), else Spotify."""
-    if rel.get("bandcamp_url") and rel["key"].startswith("bc:"):
+    # streams == 0: the page has no audio (vinyl/CD only, or streaming turned off); unknown counts as playable
+    if rel.get("bandcamp_url") and rel["key"].startswith("bc:") and rel.get("streams") != 0:
         kind = "track" if "/track/" in rel["bandcamp_url"] else "album"
         return f"bc:{kind}:{rel['key'][3:]}"
     if rel.get("bandcamp_match"):  # a Discogs release found on Bandcamp

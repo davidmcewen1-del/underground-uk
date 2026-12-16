@@ -13077,6 +13077,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "alternative",
     "indie",
@@ -13106,6 +13107,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": "https://open.spotify.com/album/4juwx3hIZlmohSkpEuETR3",
+   "streams": 7,
    "tags": [
     "r&b",
     "soul"
@@ -13129,6 +13131,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "r&b",
     "soul"
@@ -13152,6 +13155,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 9,
    "tags": [
     "brazil",
     "latin"
@@ -13175,6 +13179,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "disco",
     "r&b",
@@ -13199,6 +13204,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": "https://open.spotify.com/album/05nywCbUSzBKrAMmpNdFGl",
+   "streams": 10,
    "tags": [
     "balearic",
     "dance",
@@ -13224,6 +13230,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "bbe",
     "brian jackson",
@@ -13253,6 +13260,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 24,
    "tags": [
     "bbe music",
     "compilation",
@@ -13281,6 +13289,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": "https://open.spotify.com/album/6xJuimSbQF60tP9XQ6NI1A",
+   "streams": 1,
    "tags": [
     "house",
     "south africa",
@@ -13307,6 +13316,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "12\"",
     "african",
@@ -13336,6 +13346,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 14,
    "tags": [
     "cover",
     "radiohead"
@@ -13359,6 +13370,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 15,
    "tags": [
     "funk",
     "afrobeat",
@@ -13388,6 +13400,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 11,
    "tags": [
     "acoustic",
     "folk",
@@ -13417,6 +13430,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 0,
    "tags": [
     "brazilian",
     "folk",
@@ -13446,6 +13460,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": "https://open.spotify.com/album/4UnMvEHJmtWZJE5Aot3NxJ",
+   "streams": 1,
    "tags": [
     "big band",
     "jazz",
@@ -13475,6 +13490,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": "https://open.spotify.com/album/2qukLTYoB5Zp5DJs97STSg",
+   "streams": 20,
    "tags": [
     "electronic",
     "folk",
@@ -13504,6 +13520,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 9,
    "tags": [
     "funk",
     "gospel",
@@ -13531,6 +13548,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 0,
    "tags": [
     "funk",
     "jazz",
@@ -13557,6 +13575,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 8,
    "tags": [
     "jazz",
     "ethnic jazz",
@@ -13585,6 +13604,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 8,
    "tags": [
     "jazz",
     "ethnic jazz",
@@ -13614,6 +13634,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 11,
    "tags": [
     "jazz",
     "modal jazz",
@@ -13641,6 +13662,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "jazz",
     "soul",
@@ -13668,6 +13690,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 18,
    "tags": [
     "jazz",
     "blues",
@@ -13696,6 +13719,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 10,
    "tags": [
     "jazz",
     "modal jazz",
@@ -14890,6 +14914,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 3,
    "tags": [
     "disco",
     "r&b",
@@ -14914,6 +14939,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 7,
    "tags": [
     "funk",
     "r&b",
@@ -14938,6 +14964,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "disco",
     "r&b",
@@ -14962,6 +14989,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 6,
    "tags": [
     "electronic",
     "house",
@@ -14989,6 +15017,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 13,
    "tags": [
     "funk",
     "afrobeat",
@@ -15018,6 +15047,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "broken beat",
     "jazz",
@@ -15045,6 +15075,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 0,
    "tags": [
     "jazz",
     "fusion",
@@ -15071,6 +15102,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": "https://open.spotify.com/album/2JzTFDrTAZpkkndLO5RSNc",
+   "streams": 1,
    "tags": [
     "house",
     "jazz",
@@ -15098,6 +15130,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 16,
    "tags": [
     "electronic",
     "latin",
@@ -15126,6 +15159,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 10,
    "tags": [
     "r&b",
     "r&b/soul",
@@ -15155,6 +15189,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 16,
    "tags": [
     "jazz",
     "blues",
@@ -15181,6 +15216,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 16,
    "tags": [
     "jazz"
    ],
@@ -15203,6 +15239,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 14,
    "tags": [
     "jazz",
     "modal jazz",
@@ -15227,6 +15264,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 14,
    "tags": [
     "60's garage",
     "instrumental",
@@ -15256,6 +15294,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "soul",
     "jazz",
@@ -15281,6 +15320,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 8,
    "tags": [
     "funk",
     "jazz",
@@ -15307,6 +15347,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "blues",
     "r&b",
@@ -15332,6 +15373,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 12,
    "tags": [
     "world"
    ],
@@ -15354,6 +15396,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 5,
    "tags": [
     "afro house",
     "broken beat",
@@ -15380,6 +15423,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "jazz",
     "rnb",
@@ -15405,6 +15449,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 6,
    "tags": [
     "jazz",
     "funk",
@@ -15431,6 +15476,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 14,
    "tags": [
     "rock"
    ],
@@ -15453,6 +15499,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "electronic",
     "broken beat",
@@ -15479,6 +15526,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 13,
    "tags": [],
    "title": "Brownswood Recordings Best of 2026"
   },
@@ -15499,6 +15547,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 9,
    "tags": [
     "alternative",
     "r&b and neo-soul",
@@ -15526,6 +15575,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "alternative"
    ],
@@ -15548,6 +15598,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 0,
    "tags": [
     "jazz"
    ],
@@ -15570,6 +15621,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "black classical music",
     "jazz",
@@ -15594,6 +15646,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "electronic",
     "r&b",
@@ -15618,6 +15671,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "deconstructed club",
     "electronic",
@@ -15647,6 +15701,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "african",
     "afrobeat",
@@ -15676,6 +15731,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "neo-soul",
     "r&b",
@@ -15703,6 +15759,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "acoustic",
     "electronic",
@@ -15728,6 +15785,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "140",
     "electronic",
@@ -15754,6 +15812,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "electronic",
     "house",
@@ -15781,6 +15840,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "electronic"
    ],
@@ -15803,6 +15863,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 235,
    "tags": [
     "ambient",
     "beats",
@@ -15832,6 +15893,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 123,
    "tags": [
     "electronic",
     "loops",
@@ -15860,6 +15922,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 20,
    "tags": [
     "bradley zero",
     "club",
@@ -15889,6 +15952,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "electronic",
     "ambient techno",
@@ -15918,6 +15982,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "dub",
     "experimental",
@@ -15945,6 +16010,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 10,
    "tags": [
     "electronic",
     "touching bass",
@@ -15974,6 +16040,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "black music",
     "electronic",
@@ -16003,6 +16070,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 4,
    "tags": [
     "ambient",
     "experimental",
@@ -16029,6 +16097,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "dub",
     "experimental",
@@ -16056,6 +16125,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 10,
    "tags": [
     "alternative indie",
     "contemporary soul",
@@ -16085,6 +16155,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [],
    "title": "Ciccin"
   },
@@ -16105,6 +16176,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 3,
    "tags": [
     "experimental",
     "jazz",
@@ -16134,6 +16206,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 10,
    "tags": [
     "experimental",
     "jazz",
@@ -16158,6 +16231,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "experimental",
     "jazz",
@@ -16182,6 +16256,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 3,
    "tags": [
     "deep house",
     "electronic",
@@ -16210,6 +16285,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": "https://open.spotify.com/album/2p6QkIDrQemqZEUc9nrvIp",
+   "streams": 6,
    "tags": [
     "22a",
     "afrobeat",
@@ -16239,6 +16315,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 8,
    "tags": [
     "jazz",
     "jazz fusion",
@@ -16267,6 +16344,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 5,
    "tags": [
     "afro-latin",
     "jazz fusion",
@@ -16296,6 +16374,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 9,
    "tags": [
     "jazz",
     "jazz fusion",
@@ -16325,6 +16404,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 6,
    "tags": [
     "jazz",
     "jazz fusion",
@@ -16354,6 +16434,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 6,
    "tags": [
     "west african music",
     "colombian music",
@@ -16380,6 +16461,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "jazz",
     "jazz fusion",
@@ -16409,6 +16491,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 3,
    "tags": [
     "experimental",
     "dub",
@@ -16435,6 +16518,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 8,
    "tags": [
     "jazz",
     "ambient jazz",
@@ -16463,6 +16547,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 1,
    "tags": [
     "jazz",
     "ambient jazz",
@@ -16490,6 +16575,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 2,
    "tags": [
     "african",
     "south african hip hop",
@@ -16519,6 +16605,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 0,
    "tags": [
     "afro house",
     "cosmic disco",
@@ -16546,6 +16633,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 8,
    "tags": [
     "experimental",
     "cosmic funk",
@@ -21820,6 +21908,7 @@
    "self_released": false,
    "source": "bandcamp",
    "spotify_url": null,
+   "streams": 13,
    "tags": [
     "world"
    ],
