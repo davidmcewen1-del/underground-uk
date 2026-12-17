@@ -778,3 +778,8 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
 .siren-note { font-size: 0.8rem; color: var(--muted); }
 .siren-knobs { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 8px; margin: 8px 0; }
 .siren-knob { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 0.75rem; font-weight: 700; }
+
+.mic-head { margin-top: 16px !important; }
+.mic-talk { width: 100%; min-height: 96px; margin: 6px 0; }
+.mic-talk:disabled { opacity: 0.4; }
+.mic-talk.down { background: #16a34a; border-color: #16a34a; }

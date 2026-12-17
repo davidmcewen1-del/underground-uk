@@ -831,14 +831,14 @@ def dj_page(cfg):
 <section class="dj-out dj-sess" id="dj-sess" aria-label="Session" hidden></section>
 <main class="dj" data-part="a">
  <nav class="dj-parts" aria-label="Show">
-  <button type="button" data-part="a" aria-pressed="true">Deck A</button><button type="button" data-part="mix" aria-pressed="false">Mixer</button><button type="button" data-part="b" aria-pressed="false">Deck B</button><button type="button" data-part="bag" aria-pressed="false">🎒 Bag</button><button type="button" data-part="siren" aria-pressed="false">🚨 Siren</button>
+  <button type="button" data-part="a" aria-pressed="true">Deck A</button><button type="button" data-part="mix" aria-pressed="false">Mixer</button><button type="button" data-part="b" aria-pressed="false">Deck B</button><button type="button" data-part="bag" aria-pressed="false">🎒 Bag</button><button type="button" data-part="siren" aria-pressed="false">🚨 FX</button>
  </nav>
  <div class="dj-row">
   <section class="deck" data-deck="a" aria-label="Deck A"></section>
   <section class="mixer" aria-label="Mixer"></section>
   <section class="deck" data-deck="b" aria-label="Deck B"></section>
  </div>
- <section class="dj-siren" aria-label="Dub siren">
+ <section class="dj-siren" aria-label="Siren and mic">
   <h2>🚨 Dub siren</h2>
   <p class="sub">Hold a pad: the siren plays out of the speaker device, into the mix.</p>
   <div class="siren-pads">
@@ -853,6 +853,16 @@ def dj_page(cfg):
   <div class="siren-row"><span class="row-label">ECHO</span>
    <button type="button" class="btn siren-time" data-beats="0.25">¼</button><button type="button" class="btn siren-time on" data-beats="0.375">⅜</button><button type="button" class="btn siren-time" data-beats="0.5">½</button><button type="button" class="btn siren-time" data-beats="0.75">¾</button><button type="button" class="btn siren-time" data-beats="1">1</button>
    <span class="siren-note">beat, from the playing deck</span>
+  </div>
+  <h2 class="mic-head">🎤 Mic</h2>
+  <p class="sub">Talk over the mix: your voice comes out of the speaker device, about half a second late, so it suits shouts more than toasting on the beat. A headset mic (headphones with a mic) works best.</p>
+  <p><button type="button" class="btn" id="mic-on">🎤 Turn on the mic</button> <span class="mic-note status" role="status"></span></p>
+  <button type="button" class="siren-pad mic-talk" id="mic-talk" disabled>HOLD TO TALK</button>
+  <div class="siren-row"><span class="row-label">VOICE</span>
+   <button type="button" class="btn mic-voice on" data-voice="clean">Clean</button><button type="button" class="btn mic-voice" data-voice="radio">Radio</button><button type="button" class="btn mic-voice" data-voice="mega">Megaphone</button>
+  </div>
+  <div class="siren-knobs">
+   <label class="siren-knob"><span class="knob-name">ECHO</span><input type="range" id="mic-echo" min="0" max="1" step="0.01" value="0.3" data-def="0.3" aria-label="Mic echo"></label><label class="siren-knob"><span class="knob-name">REVERB</span><input type="range" id="mic-verb" min="0" max="1" step="0.01" value="0.2" data-def="0.2" aria-label="Mic reverb"></label><label class="siren-knob"><span class="knob-name">LEVEL</span><input type="range" id="mic-level" min="0" max="1" step="0.01" value="0.6" data-def="0.6" aria-label="Mic level"></label>
   </div>
  </section>
  <section class="dj-lib" aria-label="Tracks">
