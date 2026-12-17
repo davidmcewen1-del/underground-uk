@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#141412">
 <title>Decks</title>
-<link rel="stylesheet" href="assets/style.css?v=329ea8d9">
+<link rel="stylesheet" href="assets/style.css?v=e06e3d4a">
 </head>
 <body data-worker="https://underground-votes.davidmcewen1.workers.dev">
 <nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">This week</a><a href="backlog.html" data-page="backlog.html">Still to listen</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="radio.html" data-page="radio.html">📻 Radio</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a></div></div><a class="nav-settings nav-search" href="search.html" data-page="search.html" aria-label="Search">🔍</a><a class="nav-settings nav-inbox" href="inbox.html" data-page="inbox.html" aria-label="Inbox">📬<span class="nav-count" hidden></span></a><a class="nav-settings nav-gear" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
@@ -27,14 +27,14 @@
 <section class="dj-out dj-sess" id="dj-sess" aria-label="Session" hidden></section>
 <main class="dj" data-part="a">
  <nav class="dj-parts" aria-label="Show">
-  <button type="button" data-part="a" aria-pressed="true">Deck A</button><button type="button" data-part="mix" aria-pressed="false">Mixer</button><button type="button" data-part="b" aria-pressed="false">Deck B</button><button type="button" data-part="bag" aria-pressed="false">🎒 Bag</button><button type="button" data-part="siren" aria-pressed="false">🚨 Siren</button>
+  <button type="button" data-part="a" aria-pressed="true">Deck A</button><button type="button" data-part="mix" aria-pressed="false">Mixer</button><button type="button" data-part="b" aria-pressed="false">Deck B</button><button type="button" data-part="bag" aria-pressed="false">🎒 Bag</button><button type="button" data-part="siren" aria-pressed="false">🚨 FX</button>
  </nav>
  <div class="dj-row">
   <section class="deck" data-deck="a" aria-label="Deck A"></section>
   <section class="mixer" aria-label="Mixer"></section>
   <section class="deck" data-deck="b" aria-label="Deck B"></section>
  </div>
- <section class="dj-siren" aria-label="Dub siren">
+ <section class="dj-siren" aria-label="Siren and mic">
   <h2>🚨 Dub siren</h2>
   <p class="sub">Hold a pad: the siren plays out of the speaker device, into the mix.</p>
   <div class="siren-pads">
@@ -49,6 +49,16 @@
   <div class="siren-row"><span class="row-label">ECHO</span>
    <button type="button" class="btn siren-time" data-beats="0.25">¼</button><button type="button" class="btn siren-time on" data-beats="0.375">⅜</button><button type="button" class="btn siren-time" data-beats="0.5">½</button><button type="button" class="btn siren-time" data-beats="0.75">¾</button><button type="button" class="btn siren-time" data-beats="1">1</button>
    <span class="siren-note">beat, from the playing deck</span>
+  </div>
+  <h2 class="mic-head">🎤 Mic</h2>
+  <p class="sub">Talk over the mix: your voice comes out of the speaker device, about half a second late, so it suits shouts more than toasting on the beat. A headset mic (headphones with a mic) works best.</p>
+  <p><button type="button" class="btn" id="mic-on">🎤 Turn on the mic</button> <span class="mic-note status" role="status"></span></p>
+  <button type="button" class="siren-pad mic-talk" id="mic-talk" disabled>HOLD TO TALK</button>
+  <div class="siren-row"><span class="row-label">VOICE</span>
+   <button type="button" class="btn mic-voice on" data-voice="clean">Clean</button><button type="button" class="btn mic-voice" data-voice="radio">Radio</button><button type="button" class="btn mic-voice" data-voice="mega">Megaphone</button>
+  </div>
+  <div class="siren-knobs">
+   <label class="siren-knob"><span class="knob-name">ECHO</span><input type="range" id="mic-echo" min="0" max="1" step="0.01" value="0.3" data-def="0.3" aria-label="Mic echo"></label><label class="siren-knob"><span class="knob-name">REVERB</span><input type="range" id="mic-verb" min="0" max="1" step="0.01" value="0.2" data-def="0.2" aria-label="Mic reverb"></label><label class="siren-knob"><span class="knob-name">LEVEL</span><input type="range" id="mic-level" min="0" max="1" step="0.01" value="0.6" data-def="0.6" aria-label="Mic level"></label>
   </div>
  </section>
  <section class="dj-lib" aria-label="Tracks">
@@ -69,9 +79,9 @@
   <div id="dj-tracks" class="dj-tracks"><p class="none">Loading your crate…</p></div>
  </section>
 </main>
-<script src="assets/beats.js?v=329ea8d9"></script>
-<script src="assets/dj.js?v=329ea8d9"></script>
-<script src="assets/eq.js?v=329ea8d9"></script>
-<script src="assets/app.js?v=329ea8d9"></script>
+<script src="assets/beats.js?v=e06e3d4a"></script>
+<script src="assets/dj.js?v=e06e3d4a"></script>
+<script src="assets/eq.js?v=e06e3d4a"></script>
+<script src="assets/app.js?v=e06e3d4a"></script>
 </body>
 </html>

@@ -1896,7 +1896,8 @@
       return;
     }
     if (m.t === "hello") { sess.me = m.you; sess.offset = m.s - localNow(); return; }
-    if (m.t === "people") { sess.people = m.people; m.people.forEach((p) => p.user && sess.everyone.set(p.user, p.name)); paintSess(); return; }
+    if (m.t === "people") { sess.people = m.people; m.people.forEach((p) => p.user && sess.everyone.set(p.user, p.name)); micPeople(); paintSess(); return; }
+    if (m.t === "rtc") { if (m.to === sess.me) micSignal(m); return; }
     if (m.t === "call") { showCall(m); return; }
     if (m.t === "end") { endSession("The session ended: the speaker device left."); return; }
     if (sessRole === "host") {
@@ -1910,6 +1911,7 @@
         if (crate[m.id]) { loadedBy[d.letter] = m.name; d.load(m.id).then(hostDecks); say(m.name + " loaded deck " + d.letter + ": " + crate[m.id].title); }
       } else if (m.t === "auto") autoBtn.click();
       else if (m.t === "siren") sirenSet(m);
+      else if (m.t === "mic") micSet(m);
       return;
     }
     if (sessRole === "guest") {
@@ -1982,6 +1984,7 @@
     document.body.classList.remove("sess-guest", "in-sess");
     showCall(null);
     sirenStop();
+    micClose();
     if (siren.held) { siren.held = false; clearInterval(siren.keep); sirenBox.querySelectorAll(".siren-pad").forEach((p) => p.classList.remove("down")); }
     const tabs = document.querySelector(".dj-parts [data-part=a]");
     if (role === "guest" && root.dataset.part === "siren" && tabs) tabs.click();
@@ -2105,12 +2108,12 @@
     lim.threshold.value = -9; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.15;
     gate.gain.value = 0;
     lfo.connect(depth); depth.connect(o.frequency);
-    o.connect(gate); gate.connect(level); gate.connect(dly);
+    o.connect(gate); gate.connect(level); level.connect(dly); level.connect(lim);
     dly.connect(tone); tone.connect(clip); clip.connect(fbk); fbk.connect(dly);
-    clip.connect(level);
-    level.connect(lim); lim.connect(master);
+    clip.connect(lim);  // the echo return (the mic's echo comes back here too)
+    lim.connect(master);
     o.start(); lfo.start();
-    siren.eng = { o, lfo, depth, gate, dly, fbk, tone, level };
+    siren.eng = { o, lfo, depth, gate, dly, fbk, tone, level, lim };
     return siren.eng;
   }
   const SIREN_MODES = {           // LFO shape, base sweep rate (Hz), sweep depth (share of the pitch)
@@ -2118,6 +2121,7 @@
   function sirenSet(m) {
     const e = sirenEngine(), now = ctx.currentTime, mode = SIREN_MODES[m.mode] || SIREN_MODES.wail;
     const num = (x, d) => (Number.isFinite(Number(x)) ? Math.max(0, Math.min(1, Number(x))) : d);
+    if (m.echoOnly) { echoSet(e, m, now, num); return; }
     const f = 110 * Math.pow(2, num(m.pitch, 0.5) * 4.5);              // about 110 Hz to 2.5 kHz
     const shapes = ["sine", "triangle", "square", "sawtooth"];
     e.o.type = shapes.includes(m.shape) ? m.shape : "square";
@@ -2125,11 +2129,7 @@
     e.o.frequency.setTargetAtTime(f, now, 0.01);
     e.lfo.frequency.setTargetAtTime(mode[1] * Math.pow(4, num(m.rate, 0.5) * 2 - 1), now, 0.01);  // a quarter to 4 times
     e.depth.gain.setTargetAtTime(f * mode[2], now, 0.01);
-    const playing = decks.find((d) => d.playing() && d.beatLen()), beat = playing ? playing.beatLen() / playing.speed() : 0.5;
-    const beats = [0.25, 0.375, 0.5, 0.75, 1].includes(Number(m.beats)) ? Number(m.beats) : 0.375;
-    e.dly.delayTime.setTargetAtTime(Math.min(2.9, beat * beats), now, 0.05);
-    e.fbk.gain.setTargetAtTime(num(m.fb, 0.55) * 1.1, now, 0.02);       // past about 0.9 it runs away (the clipper holds it)
-    e.tone.frequency.setTargetAtTime(300 * Math.pow(2, num(m.tone, 0.55) * 5), now, 0.02);
+    echoSet(e, m, now, num);
     e.level.gain.setTargetAtTime(num(m.level, 0.5) * 0.6, now, 0.02);
     clearTimeout(siren.off);
     if (m.on) {
@@ -2137,9 +2137,180 @@
       siren.off = setTimeout(() => e.gate.gain.setTargetAtTime(0, ctx.currentTime, 0.02), 2500); // the phone went quiet
     } else e.gate.gain.setTargetAtTime(0, now, 0.02);
   }
+  function echoSet(e, m, now, num) {  // the dub echo, shared by the siren and the mic
+    const playing = decks.find((d) => d.playing() && d.beatLen()), beat = playing ? playing.beatLen() / playing.speed() : 0.5;
+    const beats = [0.25, 0.375, 0.5, 0.75, 1].includes(Number(m.beats)) ? Number(m.beats) : 0.375;
+    e.dly.delayTime.setTargetAtTime(Math.min(2.9, beat * beats), now, 0.05);
+    e.fbk.gain.setTargetAtTime(num(m.fb, 0.55) * 1.1, now, 0.02);       // past about 0.9 it runs away (the clipper holds it)
+    e.tone.frequency.setTargetAtTime(300 * Math.pow(2, num(m.tone, 0.55) * 5), now, 0.02);
+  }
   function sirenStop() {
     clearTimeout(siren.off);
     if (siren.eng) { siren.eng.gate.gain.setTargetAtTime(0, ctx.currentTime, 0.02); siren.eng.fbk.gain.setTargetAtTime(0, ctx.currentTime, 0.3); }
+  }
+
+  // Mic: a phone's voice to the speaker device. The phone sends its mic straight to the speaker device
+  // over the Wi-Fi (WebRTC; the session only introduces them), open only while TALK is held. The speaker
+  // device adds the voice effects and feeds it into its master. The phone doesn't play its own voice back.
+  const RTC = { iceServers: [{ urls: "stun:stun.cloudflare.com:3478" }] };
+  const mic = { stream: null, pc: null, held: false, keep: null, voice: "clean", queue: [], chains: new Map(), pcs: new Map(), verb: null };
+  const mk = (id) => document.getElementById("mic-" + id);
+  const micNote = (t) => { const n = sirenBox && sirenBox.querySelector(".mic-note"); if (n) n.textContent = t; };
+  const micParams = () => ({ voice: mic.voice, echo: Number(mk("echo").value), verb: Number(mk("verb").value), level: Number(mk("level").value),
+    beats: siren.beats, fb: Number(sk("fb").value), tone: Number(sk("tone").value) });
+  const hostId = () => (sess.people.find((p) => p.role === "host") || {}).id;
+  async function micStart() {
+    if (sessRole !== "guest") return;
+    try {
+      micNote("Asking for the mic…");
+      mic.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+    } catch (e) { micNote("No mic: " + (e.name === "NotAllowedError" ? "allow the microphone for this site in the browser's settings." : e.name || e)); return; }
+    const track = mic.stream.getAudioTracks()[0];
+    track.enabled = false;
+    const pc = mic.pc = new RTCPeerConnection(RTC);
+    pc.addTrack(track, mic.stream);
+    pc.onicecandidate = (e) => { if (e.candidate) sessSend({ t: "rtc", to: hostId(), ice: e.candidate.toJSON() }); };
+    pc.onconnectionstatechange = () => {
+      const st = pc.connectionState;
+      if (st === "connected") { micNote("Mic on: hold TALK to speak."); mk("talk").disabled = false; mk("on").textContent = "🎤 Mic on"; }
+      if (st === "failed") { micNote("Couldn't reach the speaker device over the Wi-Fi. Are you both on the same Wi-Fi?"); micClose(); }
+    };
+    micNote("Connecting to the speaker device…");
+    await pc.setLocalDescription(await pc.createOffer());
+    sessSend({ t: "rtc", to: hostId(), sdp: pc.localDescription.toJSON() });
+  }
+  async function micSignal(m) {
+    try {
+      if (sessRole === "host") {
+        if (m.sdp && m.sdp.type === "offer") {
+          const old = mic.pcs.get(m.from); if (old) old.close();
+          const pc = new RTCPeerConnection(RTC);
+          mic.pcs.set(m.from, pc);
+          pc.onicecandidate = (e) => { if (e.candidate) sessSend({ t: "rtc", to: m.from, ice: e.candidate.toJSON() }); };
+          pc.ontrack = (e) => micChain(m.from, e.streams[0] || new MediaStream([e.track]));
+          await pc.setRemoteDescription(m.sdp);
+          await pc.setLocalDescription(await pc.createAnswer());
+          sessSend({ t: "rtc", to: m.from, sdp: pc.localDescription.toJSON() });
+          (mic.queue[m.from] || []).forEach((c) => pc.addIceCandidate(c).catch(() => {})); mic.queue[m.from] = [];
+        } else if (m.ice) {
+          const pc = mic.pcs.get(m.from);
+          if (pc && pc.remoteDescription) pc.addIceCandidate(m.ice).catch(() => {});
+          else (mic.queue[m.from] = mic.queue[m.from] || []).push(m.ice);
+        }
+      } else if (mic.pc) {
+        if (m.sdp && m.sdp.type === "answer") {
+          await mic.pc.setRemoteDescription(m.sdp);
+          (mic.queue.g || []).forEach((c) => mic.pc.addIceCandidate(c).catch(() => {})); mic.queue.g = [];
+        } else if (m.ice) {
+          if (mic.pc.remoteDescription) mic.pc.addIceCandidate(m.ice).catch(() => {});
+          else (mic.queue.g = mic.queue.g || []).push(m.ice);
+        }
+      }
+    } catch (e) { /* a broken offer: the phone can try again */ }
+  }
+  // The speaker device: one chain per phone. Voice -> high-pass -> voice colour -> gate -> level -> limiter,
+  // with sends to the siren's dub echo and a reverb.
+  function micVerb() {
+    if (mic.verb) return mic.verb;
+    const len = Math.floor(ctx.sampleRate * 2.2), ir = ctx.createBuffer(2, len, ctx.sampleRate);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = ir.getChannelData(ch);
+      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3.5);
+    }
+    const conv = ctx.createConvolver(); conv.buffer = ir;
+    const out = ctx.createGain(); out.gain.value = 0.5;
+    conv.connect(out); out.connect(sirenEngine().lim);
+    return (mic.verb = conv);
+  }
+  function micChain(from, stream) {
+    audio();
+    const old = mic.chains.get(from); if (old) old.stop();
+    const el = new Audio(); el.muted = true; el.srcObject = stream; el.play().catch(() => {});  // Chrome only feeds Web Audio from a playing element
+    const src = ctx.createMediaStreamSource(stream), hp = ctx.createBiquadFilter(), bp = ctx.createBiquadFilter(), drive = ctx.createWaveShaper();
+    const gate = ctx.createGain(), level = ctx.createGain(), echo = ctx.createGain(), verb = ctx.createGain();
+    hp.type = "highpass"; hp.frequency.value = 120; hp.Q.value = 0.7;
+    bp.type = "allpass"; bp.frequency.value = 1500;
+    gate.gain.value = 0;
+    src.connect(hp); hp.connect(bp); bp.connect(drive); drive.connect(gate); gate.connect(level);
+    level.connect(sirenEngine().lim); level.connect(echo); level.connect(verb);
+    echo.connect(sirenEngine().dly); verb.connect(micVerb());
+    const c = { gate, level, echo, verb, bp, drive, off: null, stop() { try { src.disconnect(); level.disconnect(); } catch (e) { /* gone */ } el.srcObject = null; } };
+    mic.chains.set(from, c);
+  }
+  function micSet(m) {
+    const c = mic.chains.get(m.from);
+    if (!c) return;
+    const now = ctx.currentTime, num = (x, d) => (Number.isFinite(Number(x)) ? Math.max(0, Math.min(1, Number(x))) : d);
+    const v = m.voice === "radio" || m.voice === "mega" ? m.voice : "clean";
+    c.bp.type = v === "clean" ? "allpass" : "bandpass";
+    c.bp.Q.value = v === "mega" ? 1.4 : 0.9;
+    c.bp.frequency.value = v === "mega" ? 1800 : 1500;
+    if (v === "mega") {
+      const k = new Float32Array(1025);
+      for (let i = 0; i < k.length; i++) { const x = i / 512 - 1; k[i] = Math.tanh(4 * x) / Math.tanh(4); }
+      c.drive.curve = k;
+    } else c.drive.curve = null;
+    c.level.gain.setTargetAtTime(num(m.level, 0.6) * 1.5, now, 0.02);
+    c.echo.gain.setTargetAtTime(num(m.echo, 0.3), now, 0.02);
+    c.verb.gain.setTargetAtTime(num(m.verb, 0.2), now, 0.02);
+    sirenSet({ echoOnly: true, beats: m.beats, fb: m.fb, tone: m.tone });
+    clearTimeout(c.off);
+    if (m.on) {
+      c.gate.gain.setTargetAtTime(1, now, 0.01);
+      c.off = setTimeout(() => c.gate.gain.setTargetAtTime(0, ctx.currentTime, 0.05), 2500);
+    } else c.gate.gain.setTargetAtTime(0, now, 0.05);
+  }
+  function micPeople() {  // the speaker device: drop the chains of phones that left
+    if (sessRole !== "host") return;
+    const here = new Set(sess.people.map((p) => p.id));
+    for (const [id, pc] of mic.pcs) if (!here.has(id)) { pc.close(); mic.pcs.delete(id); const c = mic.chains.get(id); if (c) { c.stop(); mic.chains.delete(id); } }
+  }
+  function micClose() {
+    clearInterval(mic.keep); mic.held = false;
+    if (mic.pc) { mic.pc.close(); mic.pc = null; }
+    if (mic.stream) { mic.stream.getTracks().forEach((t) => t.stop()); mic.stream = null; }
+    for (const pc of mic.pcs.values()) pc.close();
+    mic.pcs.clear();
+    for (const c of mic.chains.values()) c.stop();
+    mic.chains.clear();
+    if (sirenBox) {
+      mk("talk").disabled = true; mk("talk").classList.remove("down");
+      mk("on").textContent = "🎤 Turn on the mic";
+    }
+  }
+  if (sirenBox) {
+    ["echo", "verb", "level"].forEach((k) => {
+      const x = mk(k);
+      rotary(x, "small");
+      x.addEventListener("dblclick", () => { x.value = x.dataset.def; x.dispatchEvent(new Event("input", { bubbles: true })); });
+      x.addEventListener("input", () => sessSend(Object.assign({ t: "mic", on: mic.held }, micParams())));
+    });
+    sirenBox.querySelectorAll(".mic-voice").forEach((b) => b.addEventListener("click", () => {
+      sirenBox.querySelectorAll(".mic-voice").forEach((x) => x.classList.toggle("on", x === b));
+      mic.voice = b.dataset.voice;
+      sessSend(Object.assign({ t: "mic", on: mic.held }, micParams()));
+    }));
+    mk("on").addEventListener("click", () => { if (!mic.pc) micStart(); });
+    const talk = mk("talk");
+    const let_go = () => {
+      if (!mic.held) return;
+      mic.held = false; clearInterval(mic.keep); talk.classList.remove("down");
+      if (mic.stream) mic.stream.getAudioTracks()[0].enabled = false;
+      sessSend(Object.assign({ t: "mic", on: false }, micParams()));
+    };
+    talk.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      if (!mic.stream) return;
+      try { talk.setPointerCapture(e.pointerId); } catch (err) { /* fine */ }
+      mic.held = true; talk.classList.add("down");
+      mic.stream.getAudioTracks()[0].enabled = true;
+      sessSend(Object.assign({ t: "mic", on: true }, micParams()));
+      clearInterval(mic.keep);
+      mic.keep = setInterval(() => sessSend(Object.assign({ t: "mic", on: true }, micParams())), 1000);
+    });
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach((t) => talk.addEventListener(t, let_go));
+    talk.addEventListener("contextmenu", (e) => e.preventDefault());
+    document.addEventListener("visibilitychange", () => { if (document.hidden) let_go(); });
   }
 
   // The panel (👥 Session in the header).
