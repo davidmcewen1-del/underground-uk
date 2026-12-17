@@ -1912,6 +1912,7 @@
       } else if (m.t === "auto") autoBtn.click();
       else if (m.t === "siren") sirenSet(m);
       else if (m.t === "mic") micSet(m);
+      else if (m.t === "click") { audio(); const w = ctxAt(m.at); if (w > ctx.currentTime) click(master, w, 0.5); }
       return;
     }
     if (sessRole === "guest") {
@@ -2038,7 +2039,7 @@
   }
   // A link that opens Decks with the code filled in.
   function shareLink() {
-    const link = location.origin + location.pathname + "?join=" + sess.code;
+    const link = joinLink();
     if (navigator.share) { navigator.share({ title: "Decks session", text: "Join my Decks session (code " + sess.code + ")", url: link }).catch(() => {}); return; }
     (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => sessNote("Link copied: " + link), () => sessNote(link));
   }
@@ -2313,6 +2314,164 @@
     document.addEventListener("visibilitychange", () => { if (document.hidden) let_go(); });
   }
 
+  // A QR code (byte mode, error correction level M, versions 1 to 6: up to 106 characters), as rows of
+  // true (dark) / false. Built here so the join code needs no outside service.
+  function qrMatrix(text) {
+    const bytes = Array.from(new TextEncoder().encode(text));
+    const EC = [0, 10, 16, 26, 18, 24, 16], BLOCKS = [0, 1, 1, 1, 2, 2, 4];
+    const raw = (v) => { let r = (16 * v + 128) * v + 64; if (v >= 2) { const n = Math.floor(v / 7) + 2; r -= (25 * n - 10) * n - 55; } return r; };
+    let ver = 1;
+    for (; ver <= 6; ver++) if (4 + 8 + 8 * bytes.length <= (Math.floor(raw(ver) / 8) - EC[ver] * BLOCKS[ver]) * 8) break;
+    if (ver > 6) return null;
+    const total = Math.floor(raw(ver) / 8), dataLen = total - EC[ver] * BLOCKS[ver];
+    // The bit stream: mode, length, the bytes, a terminator, then padding.
+    const bits = [];
+    const put = (v, n) => { for (let i = n - 1; i >= 0; i--) bits.push((v >>> i) & 1); };
+    put(4, 4); put(bytes.length, 8); bytes.forEach((b) => put(b, 8));
+    put(0, Math.min(4, dataLen * 8 - bits.length));
+    while (bits.length % 8) bits.push(0);
+    const data = [];
+    for (let i = 0; i < bits.length; i += 8) data.push(bits.slice(i, i + 8).reduce((a, b) => (a << 1) | b, 0));
+    for (let p = 0xec; data.length < dataLen; p ^= 0xec ^ 0x11) data.push(p);
+    // Reed-Solomon error correction over GF(256).
+    const mul = (x, y) => { let z = 0; for (let i = 7; i >= 0; i--) { z = (z << 1) ^ ((z >>> 7) * 0x11d); z ^= ((y >>> i) & 1) * x; } return z; };
+    const ecLen = EC[ver], div = new Array(ecLen).fill(0); div[ecLen - 1] = 1;
+    let root = 1;
+    for (let i = 0; i < ecLen; i++) {
+      for (let j = 0; j < ecLen; j++) { div[j] = mul(div[j], root); if (j + 1 < ecLen) div[j] ^= div[j + 1]; }
+      root = mul(root, 0x02);
+    }
+    const ecOf = (d) => { const r = new Array(ecLen).fill(0); for (const b of d) { const f = b ^ r.shift(); r.push(0); div.forEach((c, i) => (r[i] ^= mul(c, f))); } return r; };
+    const nb = BLOCKS[ver], shortLen = Math.floor(total / nb), nShort = nb - (total % nb), blocks = [];
+    for (let i = 0, k = 0; i < nb; i++) {
+      const len = shortLen - ecLen + (i < nShort ? 0 : 1), d = data.slice(k, k + len); k += len;
+      blocks.push({ d, e: ecOf(d) });
+    }
+    const words = [];
+    for (let i = 0; i <= shortLen - ecLen; i++) blocks.forEach((b) => { if (i < b.d.length) words.push(b.d[i]); });
+    for (let i = 0; i < ecLen; i++) blocks.forEach((b) => words.push(b.e[i]));
+    // The grid: finders, timing, alignment, format, then the data in the zigzag, masked.
+    const size = ver * 4 + 17, m = [], fn = [];
+    for (let y = 0; y < size; y++) { m.push(new Array(size).fill(false)); fn.push(new Array(size).fill(false)); }
+    const set = (x, y, dark) => { m[y][x] = dark; fn[y][x] = true; };
+    for (let i = 0; i < size; i++) { set(6, i, i % 2 === 0); set(i, 6, i % 2 === 0); }
+    [[3, 3], [size - 4, 3], [3, size - 4]].forEach(([cx, cy]) => {
+      for (let dy = -4; dy <= 4; dy++) for (let dx = -4; dx <= 4; dx++) {
+        const x = cx + dx, y = cy + dy, d = Math.max(Math.abs(dx), Math.abs(dy));
+        if (x >= 0 && x < size && y >= 0 && y < size) set(x, y, d !== 2 && d !== 4);
+      }
+    });
+    if (ver >= 2) { const a = ver * 4 + 10; for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) set(a + dx, a + dy, Math.max(Math.abs(dx), Math.abs(dy)) !== 1); }
+    const mask = 0, fmtData = (0 << 3) | mask;   // level M is 00
+    let rem = fmtData;
+    for (let i = 0; i < 10; i++) rem = (rem << 1) ^ ((rem >>> 9) * 0x537);
+    const fmt = ((fmtData << 10) | rem) ^ 0x5412, fb = (i) => ((fmt >>> i) & 1) === 1;
+    for (let i = 0; i <= 5; i++) set(8, i, fb(i));
+    set(8, 7, fb(6)); set(8, 8, fb(7)); set(7, 8, fb(8));
+    for (let i = 9; i < 15; i++) set(14 - i, 8, fb(i));
+    for (let i = 0; i < 8; i++) set(size - 1 - i, 8, fb(i));
+    for (let i = 8; i < 15; i++) set(8, size - 15 + i, fb(i));
+    set(8, size - 8, true);
+    let i = 0;
+    for (let right = size - 1; right >= 1; right -= 2) {
+      if (right === 6) right = 5;
+      for (let vert = 0; vert < size; vert++) for (let j = 0; j < 2; j++) {
+        const x = right - j, up = ((right + 1) & 2) === 0, y = up ? size - 1 - vert : vert;
+        if (fn[y][x]) continue;
+        let dark = i < words.length * 8 ? ((words[i >>> 3] >>> (7 - (i & 7))) & 1) === 1 : false;
+        i++;
+        if ((x + y) % 2 === 0) dark = !dark;  // mask 0
+        m[y][x] = dark;
+      }
+    }
+    return m;
+  }
+  function drawQr(canvas, text) {
+    const m = qrMatrix(text);
+    if (!m) { canvas.hidden = true; return; }
+    const cell = 5, quiet = 4, n = m.length, px = (n + quiet * 2) * cell;
+    canvas.width = canvas.height = px;
+    const g = canvas.getContext("2d");
+    g.fillStyle = "#fff"; g.fillRect(0, 0, px, px);
+    g.fillStyle = "#000";
+    m.forEach((row, y) => row.forEach((dark, x) => { if (dark) g.fillRect((x + quiet) * cell, (y + quiet) * cell, cell, cell); }));
+  }
+  const joinLink = () => location.origin + location.pathname + "?join=" + sess.code;
+
+  // Line up by measuring, like a delay finder: at one shared moment the speaker device clicks through the
+  // speaker and this phone clicks through its own speaker (0.8 s later, to tell them apart). The phone's
+  // mic hears both; the gap says how much later the speaker is than this phone's own output, which is the
+  // line-up. Three pairs, the middle one kept. Done with headphones out (wired ones are as quick as the
+  // phone's own speaker).
+  function click(dest, when, level) {
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.frequency.value = 2500;
+    g.gain.setValueAtTime(0, 0); g.gain.setValueAtTime(level, when); g.gain.exponentialRampToValueAtTime(0.001, when + 0.012);
+    o.connect(g); g.connect(dest); o.start(when); o.stop(when + 0.03);
+  }
+  // How much 2.5 kHz (the clicks' pitch) there is, sample by sample, over the last 2 ms: a narrow detector
+  // that ignores most room noise and finds a click's start to within a couple of milliseconds.
+  function clickLevel(x, sr) {
+    const w = Math.round(sr * 0.002), k = 2 * Math.PI * 2500 / sr, env = new Float32Array(x.length);
+    let si = 0, sq = 0;
+    const I = new Float32Array(x.length), Q = new Float32Array(x.length);
+    for (let n = 0; n < x.length; n++) {
+      I[n] = x[n] * Math.cos(k * n); Q[n] = x[n] * Math.sin(k * n);
+      si += I[n]; sq += Q[n];
+      if (n >= w) { si -= I[n - w]; sq -= Q[n - w]; }
+      env[n] = Math.hypot(si, sq) / w;
+    }
+    return env;
+  }
+  const ctxAt = (shared) => ctx.currentTime + (shared - sharedNow()) / 1000;
+  async function measureLineup() {
+    if (sessRole !== "guest") return;
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }); }
+    catch (e) { sessNote("No mic: allow the microphone for this site to measure."); return; }
+    audio();
+    const src = ctx.createMediaStreamSource(stream), sp = ctx.createScriptProcessor(4096, 1, 1), sink = ctx.createGain();
+    sink.gain.value = 0;
+    let chunks = null;
+    sp.onaudioprocess = (e) => { if (chunks) chunks.push(new Float32Array(e.inputBuffer.getChannelData(0))); };
+    src.connect(sp); sp.connect(sink); sink.connect(ctx.destination);
+    const sr = ctx.sampleRate, found = [];
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    try {
+      for (let k = 0; k < 3; k++) {
+        sessNote("Measuring… " + (k + 1) + " of 3");
+        chunks = [];
+        const T = sharedNow() + 700;
+        sessSend({ t: "click", at: T });
+        click(ctx.destination, ctxAt(T + 800), 0.8);
+        await wait(700 + 800 + 900);
+        const rec = chunks; chunks = null;
+        const x = new Float32Array(rec.reduce((n, c) => n + c.length, 0));
+        rec.reduce((o, c) => { x.set(c, o); return o + c.length; }, 0);
+        const env = clickLevel(x, sr);
+        let noise = 0; const quietN = Math.floor(sr * 0.4);
+        for (let i = 1; i < quietN; i++) noise = Math.max(noise, env[i]);
+        let peak = 0; for (let i = 0; i < env.length; i++) peak = Math.max(peak, env[i]);
+        const onset = (from, thr) => { for (let i = from; i < env.length; i++) if (env[i] > thr) return i; return -1; };
+        const a = onset(quietN, Math.max(noise * 4, peak * 0.03));
+        let later = 0; for (let i = a + Math.floor(sr * 0.3); a >= 0 && i < env.length; i++) later = Math.max(later, env[i]);
+        const b = a < 0 ? -1 : onset(a + Math.floor(sr * 0.3), Math.max(noise * 4, later * 0.3));  // set by the second click's own level
+        if (a >= 0 && b >= 0) found.push(800 - ((b - a) / sr) * 1000);
+      }
+    } finally {
+      stream.getTracks().forEach((t) => t.stop());
+      try { src.disconnect(); sp.disconnect(); sink.disconnect(); } catch (e) { /* gone */ }
+    }
+    const ok = found.filter((v) => v > -150 && v < 700).sort((p, q) => p - q);
+    if (ok.length < 2) { sessNote("Couldn't hear both clicks clearly. Turn the speaker up a little, keep the phone near you, and try again."); return; }
+    const ms = Math.round(ok[Math.floor(ok.length / 2)] / 5) * 5;
+    sess.lineup = Math.max(-100, Math.min(600, ms));
+    try { localStorage.setItem("dj-lineup", String(sess.lineup)); } catch (e) { /* ignore */ }
+    const r = sessBox.querySelector("#sess-lineup"); if (r) r.value = sess.lineup;
+    const o = sessBox.querySelector("#sess-lineup-n"); if (o) o.textContent = sess.lineup + " ms";
+    sessNote("Lined up: " + sess.lineup + " ms (measured " + ok.map((v) => Math.round(v)).join(", ") + "). Plug your headphones in; fine-tune by ear if you like.");
+  }
+
   // The panel (👥 Session in the header).
   const sessNote = (t) => { const n = sessBox && sessBox.querySelector(".sess-note"); if (n) n.textContent = t; };
   function paintSess() {
@@ -2338,6 +2497,7 @@
       sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
         <p class="sub">This device plays the speaker. Friends open Decks, tap 👥 Session and type <b>${sess.code}</b>, or open the link.</p>
         <p class="sess-who">${names || "Just you so far"}</p>
+        <p><canvas class="sess-qr" aria-label="QR code to join"></canvas><br><small>Point a phone's camera at this to join.</small></p>
         <p class="sess-row"><button type="button" class="btn" id="sess-copy">🔗 Send the link</button>
           <button type="button" class="btn" id="sess-save"${sess.played.length ? "" : " disabled"}>💾 Save the tracklist (${sess.played.length})</button></p>
         <p class="sess-note status" role="status"></p>
@@ -2350,13 +2510,16 @@
       });
       sessBox.querySelector("#sess-save").addEventListener("click", saveTracklist);
       sessBox.querySelector("#sess-copy").addEventListener("click", () => shareLink());
+      drawQr(sessBox.querySelector(".sess-qr"), joinLink());
     } else {
       sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
         <p class="sess-who">${names}</p>
         <label class="sess-lineup">Line up with the speaker <input type="range" id="sess-lineup" min="-100" max="600" step="5" value="${sess.lineup}">
           <output id="sess-lineup-n">${sess.lineup} ms</output></label>
-        <p class="sub">Plug wired headphones into this device. To line up: CUE the deck that's playing, turn the headphone knob
-          to CUE, and slide until your headphones and the speaker sound as one (Bluetooth speakers are usually 150–250 ms late).</p>
+        <p class="sess-row"><button type="button" class="btn" id="sess-measure">🎯 Line up automatically</button></p>
+        <p class="sub">Measuring: headphones out, the phone near you, the room not too loud. You'll hear three pairs of clicks
+          (the speaker, then this phone). Then plug wired headphones in. To fine-tune by ear: CUE the deck that's playing, turn the
+          headphone knob to CUE, and slide until your headphones and the speaker sound as one.</p>
         <p class="sess-note status" role="status"></p>
         <p><button type="button" class="btn" id="sess-leave">Leave</button> <button type="button" class="btn" id="sess-close">Done</button></p>`;
       const r = sessBox.querySelector("#sess-lineup");
@@ -2366,6 +2529,7 @@
         try { localStorage.setItem("dj-lineup", String(sess.lineup)); } catch (e) { /* ignore */ }
       });
       sessBox.querySelector("#sess-leave").addEventListener("click", () => endSession("You left the session."));
+      sessBox.querySelector("#sess-measure").addEventListener("click", measureLineup);
     }
     sessBox.querySelector("#sess-close").addEventListener("click", () => { sessBox.hidden = true; sessBtn.setAttribute("aria-expanded", "false"); });
   }
