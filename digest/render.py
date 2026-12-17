@@ -800,7 +800,7 @@ def settings_page(cfg):
    <button type="button" class="btn" id="owner-name-save">Save</button></div>
   <ul class="people" id="people-list"></ul>
   <div class="gen-row"><input type="text" id="person-name" placeholder="Name" aria-label="Name" maxlength="20" autocomplete="off">
-   <input type="text" id="person-pin" placeholder="Their PIN (4+ letters or numbers)" aria-label="Their PIN" maxlength="20" autocomplete="off">
+   <input type="text" id="person-pin" placeholder="Their PIN (6+ letters or numbers)" aria-label="Their PIN" maxlength="20" autocomplete="off">
    <button type="button" class="btn" id="person-add">Add</button></div>
  </section>
  <section class="set-card">

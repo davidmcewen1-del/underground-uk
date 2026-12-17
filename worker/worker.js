@@ -235,7 +235,7 @@ export default {
         await env.VOTES.delete("u:" + b.name);
         return reply({ ok: true });
       }
-      if (typeof b.pin !== "string" || !/^[0-9A-Za-z]{4,20}$/.test(b.pin)) return reply({ error: "PINs: 4 to 20 letters or numbers." }, 400);
+      if (typeof b.pin !== "string" || !/^[0-9A-Za-z]{6,20}$/.test(b.pin)) return reply({ error: "PINs: 6 to 20 letters or numbers." }, 400);
       if (b.pin === env.VOTE_KEY) return reply({ error: "That PIN is taken." }, 400);
       const hash = await pinHash(b.pin);
       const taken = await env.VOTES.get("k:" + hash);
@@ -249,7 +249,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 16, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 17, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },

@@ -345,7 +345,7 @@ window.keyName = (cam) => {
           const pinBtn = document.createElement("button");
           pinBtn.type = "button"; pinBtn.className = "btn"; pinBtn.textContent = "New PIN";
           pinBtn.addEventListener("click", () => {
-            const p = (prompt("New PIN for " + name + " (4+ letters or numbers):") || "").trim();
+            const p = (prompt("New PIN for " + name + " (6+ letters or numbers):") || "").trim();
             if (p) ask("/people", { name, pin: p }).then(() => say(name + "'s PIN changed")).catch((e) => say(e.message));
           });
           const rm = document.createElement("button");
