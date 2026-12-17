@@ -14,6 +14,18 @@
   const pin = localStorage.getItem("vote-pin");
   const status = document.getElementById("vote-status");
   const say = (t) => { if (status) status.textContent = t; };
+  // Deck session (B2B on several devices): set further down. A guest's own decks only follow the host.
+  let sessRole = null;            // null, "host" or "guest"
+  let sessSend = () => {};
+  // Loading a track: in a session a guest asks the host (the device on the speaker) to load it.
+  function loadDeck(d, id) {
+    if (sessRole === "guest") {
+      sessSend({ t: "load", deck: d.letter, id, item: crate[id], inf: info[id] || null });
+      say("Loading on deck " + d.letter + ": " + ((crate[id] || {}).title || ""));
+      return Promise.resolve();
+    }
+    return d.load(id);
+  }
   const el = (tag, cls, text) => {
     const e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -257,7 +269,7 @@
         const b = el("button", "btn dj-load", d.letter);
         b.type = "button";
         b.setAttribute("aria-label", "Load on deck " + d.letter);
-        b.addEventListener("click", () => sure(b, d, () => d.load(id)));
+        b.addEventListener("click", () => sure(b, d, () => loadDeck(d, id)));
         row.appendChild(b);
       });
       libBox.appendChild(row);
@@ -308,7 +320,7 @@
       tile.appendChild(cover(a.art || t.art, "dj-next-art"));
       tile.appendChild(el("strong", "", t.title));
       tile.appendChild(el("span", "dj-meta", Math.round(a.bpm) + " · " + (keyName(a.camelot) || "?") + " → " + other.letter));
-      tile.addEventListener("click", () => sure(tile, other, () => other.load(p.id)));
+      tile.addEventListener("click", () => sure(tile, other, () => loadDeck(other, p.id)));
       strip.appendChild(tile);
     });
     nextBox.appendChild(strip);
@@ -581,7 +593,7 @@
     let fix = { mult: 1, shift: 0, bar: null };
     // Sync: locked to the other deck, with small tempo corrections to hold the beats together.
     let locked = false, syncRate = 1, corr = 0, bias = 0, bend = 0, lastFollow = 0;
-    let errs = [], lastAdjust = 0, lastSeek = 0, farSince = 0, rateShown = 1;
+    let errs = [], lastAdjust = 0, lastSeek = 0, farSince = 0, rateShown = 1, forced = 0;
     const nodes = {};
     let meterBuf = null;
     const tempo = $(".d-tempo input");
@@ -662,6 +674,7 @@
       },
       level: () => (nodes.xf ? nodes.xf.gain.value * nodes.fader.gain.value : 0),
       speed: () => media.playbackRate || 1,
+      force(r) { forced = r || 0; setRate(); }, // a session guest: play at the host's speed
       // Loudness bar by bar (from the waveform), from the first downbeat: [{t, e}], for finding intros and outros.
       bars() {
         if (!hasGrid() || !peaks) return null;
@@ -784,7 +797,7 @@
       if (d.onTempo) d.onTempo();
     }
     function setRate() {
-      const r = locked ? syncRate * (1 + corr) : d.rate() * (1 + nudge + bend);
+      const r = forced || (locked ? syncRate * (1 + corr) : d.rate() * (1 + nudge + bend));
       // Only touch the speed when it really changes: on the iPad each change briefly restarts
       // the keylock's time-stretching, which stutters if done often.
       const rate = Math.max(0.5, Math.min(2, r));
@@ -1361,6 +1374,12 @@
     if (!io) return;
     [io.mainOut, io.merger, io.hpOut].forEach((n) => { try { n.disconnect(); } catch (e) { /* not connected */ } });
     if (io.cueEl) io.cueEl.pause();
+    if (sessRole === "guest") {  // a session guest: only the headphone mix (cue and master, by the knob), never the speaker
+      mixer.classList.remove("no-cue");
+      io.hpOut.connect(ctx.destination);
+      applyPhones();
+      return;
+    }
     if (outs.mode === "split") io.merger.connect(ctx.destination); // headphones: no Settings EQ
     else io.mainOut.connect(io.mainDest);
     applyPhones();
@@ -1451,6 +1470,7 @@
   const cueKeys = { "1": [0, 0], "2": [0, 1], "3": [0, 2], "4": [0, 3], "7": [1, 0], "8": [1, 1], "9": [1, 2], "0": [1, 3],
     "!": [0, 0], "@": [0, 1], "\"": [0, 1], "£": [0, 2], "#": [0, 2], "$": [0, 3], "&": [1, 0], "*": [1, 1], "(": [1, 2], ")": [1, 3] };
   document.addEventListener("keydown", (e) => {
+    if (sessRole === "guest") return; // in a session the keys belong to the device on the speaker
     if ((e.target.closest && e.target.closest("input[type=search], input[type=text], select")) || e.metaKey || e.ctrlKey || e.repeat && !nudgeKeys[e.key.toLowerCase()]) return;
     const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
     if (auto && (keys[k] || cueKeys[e.key] || nudgeKeys[k] || k === "ArrowLeft" || k === "ArrowRight")) autoStop("Auto mix off: you took over.");
@@ -1726,6 +1746,278 @@
     recStart = Date.now();
     recBtn.classList.add("rec-on");
   });
+
+  // --- Session: back to back on several devices -----------------------------------------------
+  // One device plays the speaker (the host). Others join with the code (guests): each runs these same
+  // decks for its own headphones only, follows the host's decks, and loads from its own record bag.
+  //  - Knobs, faders, the crossfader and tempo: every device sends what it turns; the host also sends any
+  //    change it sees 10 times a second (so Auto mix and syncing show everywhere).
+  //  - Buttons on the decks and mixer (play, cue, sync, loops, pads, KILL, CUE): a guest's tap is carried
+  //    out by the host; a play waits for the next beat of the deck that's playing (quantise).
+  //  - The host says where each deck is 4 times a second, with the time on a shared clock; guests keep
+  //    their copy there, played early or late by their "line up" delay to match the speaker.
+  const sessBtn = document.getElementById("dj-sessbtn"), sessBox = document.getElementById("dj-sess");
+  const sess = { ws: null, code: "", offset: 0, best: 1e9, people: [], applying: false, touched: new Map(),
+    last: new Map(), lineup: Number(localStorage.getItem("dj-lineup") || 150), timers: [], loading: {}, wake: null, retries: 0, me: "" };
+  const localNow = () => performance.timeOrigin + performance.now();
+  const sharedNow = () => localNow() + sess.offset;
+  const VERSION = Array.from(document.querySelectorAll("script[src]")).map((x) => (x.src.match(/v=([^&]+)/) || [])[1]).filter(Boolean)[0] || "";
+  // The controls kept the same everywhere, numbered in page order (every device has the same page).
+  const synced = () => Array.from(root.querySelectorAll('.dj-row input[type="range"], .dj-row select, .dj-row .kill, .dj-row .ch-cue, .dj-row .d-lock'))
+    .filter((x) => !x.closest(".phones"));
+  const valueOf = (x) => (x.matches("button") ? x.getAttribute("aria-pressed") : x.value);
+  const buttons = () => Array.from(root.querySelectorAll(".dj-row button")).filter((x) => !x.closest(".phones"));
+  sessSend = (m) => { if (sess.ws && sess.ws.readyState === 1) sess.ws.send(JSON.stringify(m)); };
+
+  function applyControls(v) {
+    const list = synced();
+    sess.applying = true;
+    try {
+      Object.entries(v).forEach(([i, val]) => {
+        const x = list[Number(i)];
+        if (!x || valueOf(x) === val) return;
+        if (sessRole === "guest" && Date.now() - (sess.touched.get(x) || 0) < 800) return; // you're turning it
+        if (x.matches("button")) x.click();
+        else { x.value = val; x.dispatchEvent(new Event("input", { bubbles: true })); x.dispatchEvent(new Event("change", { bubbles: true })); }
+        sess.last.set(Number(i), valueOf(x));
+      });
+    } finally { sess.applying = false; }
+  }
+  // What a guest turns: kept here at once and sent on.
+  ["input", "change"].forEach((type) => root.addEventListener(type, (e) => {
+    if (!sessRole || sess.applying || !e.target.matches || !e.target.matches("input, select")) return;
+    const i = synced().indexOf(e.target);
+    if (i < 0) return;
+    sess.touched.set(e.target, Date.now());
+    sess.last.set(i, valueOf(e.target));
+    sessSend({ t: "ctl", v: { [i]: valueOf(e.target) } });
+  }, true));
+  // A guest's taps on the decks and mixer go to the host (the phones' own headphone knobs stay here).
+  root.addEventListener("click", (e) => {
+    if (sessRole !== "guest" || sess.applying) return;
+    const b = e.target.closest && e.target.closest(".dj-row button");
+    if (!b || b.closest(".phones")) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    sessSend({ t: "tap", i: buttons().indexOf(b) });
+  }, true);
+  // Hold-to-clear pads, nudging and dragging the waveforms are for the device on the speaker.
+  root.addEventListener("pointerdown", (e) => {
+    if (sessRole === "guest" && e.target.closest && e.target.closest(".d-nudge, .d-wave, .d-zoom, .pad")) {
+      e.preventDefault(); e.stopImmediatePropagation();  // a pad's tap still goes to the host as a click
+    }
+  }, true);
+
+  // The host: carry out a guest's tap. A play (on a stopped deck, while the other plays) waits for the next beat.
+  function hostTap(i) {
+    const b = buttons()[i];
+    if (!b) return;
+    const go = () => { sess.applying = true; try { b.click(); } finally { sess.applying = false; } };
+    const deckBox = b.closest(".deck");
+    if (b.matches(".d-play") && deckBox) {
+      const d = decks.find((x) => x.letter.toLowerCase() === deckBox.dataset.deck), other = decks.find((x) => x !== d && x.playing());
+      if (d && !d.playing() && other && other.hasGrid() && other.beatLen()) {
+        const phase = other.beatPhase(), frac = ((phase % 1) + 1) % 1;
+        setTimeout(go, Math.max(0, (1 - frac) * other.beatLen() / other.speed() * 1000 - 5));
+        return;
+      }
+    }
+    go();
+  }
+  // The host: what each deck is doing, on the shared clock.
+  function deckState() {
+    return decks.map((d) => ({ id: d.id || "", item: d.id && crate[d.id] ? crate[d.id] : null, inf: d.id ? (info[d.id] || null) : null,
+      playing: d.playing(), pos: d.pos(), speed: d.speed() }));
+  }
+  function hostTick() {
+    const list = synced(), v = {};
+    list.forEach((x, i) => { const val = valueOf(x); if (sess.last.get(i) !== val) { v[i] = val; sess.last.set(i, val); } });
+    if (Object.keys(v).length) sessSend({ t: "ctl", v });
+  }
+  function hostDecks() { sessSend({ t: "deck", s: sharedNow(), d: deckState() }); }
+  function hostFull() {
+    const v = {};
+    synced().forEach((x, i) => (v[i] = valueOf(x)));
+    sessSend({ t: "full", version: VERSION, v, s: sharedNow(), d: deckState() });
+  }
+  // A guest: keep each deck where the host's is (heard through the line-up delay).
+  async function follow(s, list) {
+    for (let k = 0; k < decks.length && k < list.length; k++) {
+      const d = decks[k], h = list[k];
+      if (!h.id) { if (d.playing()) d.stop(); continue; }
+      if (d.id !== h.id) {
+        if (sess.loading[k] === h.id) continue;
+        if (h.item && !crate[h.id]) crate[h.id] = h.item;
+        if (h.inf && !info[h.id]) info[h.id] = h.inf;
+        if (!crate[h.id]) continue; // a file on the host's device: nothing to load here
+        sess.loading[k] = h.id;
+        try { await d.load(h.id); } catch (err) { /* try again with the next update */ }
+        sess.loading[k] = null;
+        if (d.id !== h.id) continue;
+      }
+      if (!d.duration()) continue;
+      d.force(h.speed);
+      const want = h.pos + (h.playing ? ((sharedNow() - s) / 1000) * h.speed : 0) - (h.playing ? (sess.lineup / 1000) * h.speed : 0);
+      if (h.playing && !d.playing()) { d.seek(Math.max(0, want + 0.06 * h.speed)); audio(); d.start().catch(() => {}); continue; }
+      if (!h.playing && d.playing()) d.stop();
+      const off = d.pos() - Math.max(0, want);
+      if (Math.abs(off) > (h.playing ? 0.035 : 0.02)) d.seek(Math.max(0, want));
+    }
+  }
+
+  // Clock: pings; the quickest round trips give the best estimate of the shared clock.
+  function ping() { sessSend({ t: "ping", c: localNow() }); }
+  function onMessage(m) {
+    if (m.t === "pong") {
+      const now = localNow(), rtt = now - m.c;
+      if (rtt <= sess.best * 1.5 || rtt < 60) { sess.best = Math.min(sess.best, rtt); sess.offset = m.s - (m.c + rtt / 2); }
+      return;
+    }
+    if (m.t === "hello") { sess.me = m.you; sess.offset = m.s - localNow(); return; }
+    if (m.t === "people") { sess.people = m.people; paintSess(); return; }
+    if (m.t === "end") { endSession("The session ended: the speaker device left."); return; }
+    if (sessRole === "host") {
+      if (m.t === "ctl") applyControls(m.v);
+      else if (m.t === "tap") hostTap(m.i);
+      else if (m.t === "load") {
+        const d = decks.find((x) => x.letter === m.deck);
+        if (!d || typeof m.id !== "string") return;
+        if (m.item && !crate[m.id]) crate[m.id] = m.item;
+        if (m.inf && !info[m.id]) info[m.id] = m.inf;
+        if (crate[m.id]) { d.load(m.id).then(hostDecks); say(m.name + " loaded deck " + d.letter + ": " + crate[m.id].title); }
+      } else if (m.t === "auto") autoBtn.click();
+      return;
+    }
+    if (sessRole === "guest") {
+      if (m.t === "full" && m.version && VERSION && m.version !== VERSION) say("The speaker device has a different version of Decks: pull down to refresh on both.");
+      if (m.t === "ctl" || m.t === "full") applyControls(m.v);
+      if ((m.t === "deck" || m.t === "full") && m.d) follow(m.s, m.d);
+    }
+  }
+
+  function connect(role, code) {
+    const url = worker.replace(/^http/, "ws") + "/session?code=" + code + "&role=" + role + "&auth=" + encodeURIComponent(pin);
+    return new Promise((ok, fail) => {
+      let opened = false;
+      const ws = new WebSocket(url);
+      ws.onopen = () => { opened = true; ok(ws); };
+      ws.onerror = () => { if (!opened) fail(new Error(role === "guest" ? "No session with that code (is the speaker device in it?)" : "Couldn't start the session")); };
+      ws.onmessage = (e) => { try { onMessage(JSON.parse(e.data)); } catch (err) { /* a bad message */ } };
+      ws.onclose = () => {
+        if (sess.ws !== ws || !sessRole) return;
+        if (sess.retries < 5) { sess.retries++; setTimeout(() => reconnect(), 1500 * sess.retries); }
+        else endSession("Lost the connection to the session.");
+      };
+    });
+  }
+  async function reconnect() {
+    if (!sessRole) return;
+    try { sess.ws = await connect(sessRole, sess.code); sess.retries = 0; if (sessRole === "host") hostFull(); paintSess(); }
+    catch (e) { if (sess.retries < 5) { sess.retries++; setTimeout(reconnect, 1500 * sess.retries); } else endSession("Lost the connection to the session."); }
+  }
+  async function keepAwake() {
+    try { if ("wakeLock" in navigator && document.visibilityState === "visible") sess.wake = await navigator.wakeLock.request("screen"); } catch (e) { /* not allowed */ }
+  }
+  document.addEventListener("visibilitychange", () => { if (sessRole && document.visibilityState === "visible") keepAwake(); });
+
+  async function startSession(role, code) {
+    if (!worker || !pin) { say("Sign in first (Settings)."); return; }
+    audio();
+    try {
+      if (role === "host") {
+        const letters = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+        for (let n = 0; n < 4 && !sess.ws; n++) {
+          code = Array.from({ length: 4 }, () => letters[Math.floor(Math.random() * letters.length)]).join("");
+          try { sess.ws = await connect("host", code); } catch (e) { if (n === 3) throw e; }
+        }
+      } else sess.ws = await connect("guest", code);
+    } catch (e) { sessNote(e.message); return; }
+    sessRole = role; sess.code = code; sess.retries = 0; sess.best = 1e9; sess.last = new Map();
+    mixer.classList.add("in-session");
+    document.body.classList.toggle("sess-guest", role === "guest");
+    if (auto && role === "guest") autoStop("");
+    route();
+    for (let i = 0; i < 5; i++) setTimeout(ping, i * 250);
+    sess.timers.push(setInterval(ping, 3000));
+    if (role === "host") {
+      sess.timers.push(setInterval(hostTick, 100), setInterval(hostDecks, 250), setInterval(hostFull, 2000));
+      hostFull();
+    } else decks.forEach((d) => { if (d.playing()) d.stop(); });
+    keepAwake();
+    paintSess();
+  }
+  function endSession(why) {
+    const role = sessRole;
+    sessRole = null;
+    sess.timers.forEach(clearInterval); sess.timers = [];
+    if (sess.ws) { try { sess.ws.close(1000, "left"); } catch (e) { /* gone */ } }
+    sess.ws = null; sess.people = [];
+    mixer.classList.remove("in-session");
+    document.body.classList.remove("sess-guest");
+    if (role === "guest") decks.forEach((d) => { d.force(0); if (d.playing()) d.stop(); });
+    if (sess.wake) { try { sess.wake.release(); } catch (e) { /* gone */ } sess.wake = null; }
+    route();
+    paintSess();
+    if (why) { say(why); sessNote(why); }
+  }
+
+  // The panel (👥 Session in the header).
+  const sessNote = (t) => { const n = sessBox && sessBox.querySelector(".sess-note"); if (n) n.textContent = t; };
+  function paintSess() {
+    if (!sessBtn) return;
+    sessBtn.textContent = sessRole ? "👥 " + sess.code + " · " + Math.max(1, sess.people.length) : "👥 Session";
+    sessBtn.classList.toggle("on", Boolean(sessRole));
+    if (sessBox.hidden) return;
+    const names = sess.people.map((p) => (p.role === "host" ? "🔊 " : "🎧 ") + p.name).join(", ");
+    if (!sessRole) {
+      sessBox.innerHTML = `<h2>👥 Back to back</h2>
+        <p class="sub">One device plays the speaker and starts the session; everyone else joins with its code, on their own
+          phone or tablet with headphones in. Everyone sees both decks and the mixer and can play them; each loads from their own record bag.</p>
+        <div class="sess-row"><button type="button" class="btn" id="sess-start">🔊 Start a session on this device</button></div>
+        <div class="sess-row"><input type="text" id="sess-code" maxlength="6" placeholder="Code" autocomplete="off" autocapitalize="characters" aria-label="Session code">
+          <button type="button" class="btn" id="sess-join">🎧 Join</button></div>
+        <p class="sess-note status" role="status"></p><p><button type="button" class="btn" id="sess-close">Done</button></p>`;
+      sessBox.querySelector("#sess-start").addEventListener("click", () => startSession("host"));
+      sessBox.querySelector("#sess-join").addEventListener("click", () => {
+        const c = sessBox.querySelector("#sess-code").value.trim().toUpperCase();
+        if (c) startSession("guest", c);
+      });
+    } else if (sessRole === "host") {
+      sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
+        <p class="sub">This device plays the speaker. Friends open Decks, tap 👥 Session and type <b>${sess.code}</b>.</p>
+        <p class="sess-who">${names || "Just you so far"}</p>
+        <p class="sess-note status" role="status"></p>
+        <p><button type="button" class="btn" id="sess-end">End the session</button> <button type="button" class="btn" id="sess-close">Done</button></p>`;
+      sessBox.querySelector("#sess-end").addEventListener("click", () => { if (confirm("End the session for everyone?")) endSession("Session ended."); });
+    } else {
+      sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
+        <p class="sess-who">${names}</p>
+        <label class="sess-lineup">Line up with the speaker <input type="range" id="sess-lineup" min="-100" max="600" step="5" value="${sess.lineup}">
+          <output id="sess-lineup-n">${sess.lineup} ms</output></label>
+        <p class="sub">Plug wired headphones into this device. To line up: CUE the deck that's playing, turn the headphone knob
+          to CUE, and slide until your headphones and the speaker sound as one (Bluetooth speakers are usually 150–250 ms late).</p>
+        <p class="sess-note status" role="status"></p>
+        <p><button type="button" class="btn" id="sess-leave">Leave</button> <button type="button" class="btn" id="sess-close">Done</button></p>`;
+      const r = sessBox.querySelector("#sess-lineup");
+      r.addEventListener("input", () => {
+        sess.lineup = Number(r.value);
+        sessBox.querySelector("#sess-lineup-n").textContent = sess.lineup + " ms";
+        try { localStorage.setItem("dj-lineup", String(sess.lineup)); } catch (e) { /* ignore */ }
+      });
+      sessBox.querySelector("#sess-leave").addEventListener("click", () => endSession("You left the session."));
+    }
+    sessBox.querySelector("#sess-close").addEventListener("click", () => { sessBox.hidden = true; sessBtn.setAttribute("aria-expanded", "false"); });
+  }
+  if (sessBtn) sessBtn.addEventListener("click", () => {
+    sessBox.hidden = !sessBox.hidden;
+    sessBtn.setAttribute("aria-expanded", String(!sessBox.hidden));
+    paintSess();
+  });
+  // Auto mix runs on the speaker device: a guest's tap asks it.
+  autoBtn.addEventListener("click", (e) => {
+    if (sessRole !== "guest") return;
+    e.stopImmediatePropagation();
+    sessSend({ t: "auto" });
+  }, true);
 
   // --- Animation: waveforms, meters, loops, record time -------------------------------------
   // Meters: segmented, in dB (-36 to +3), quick to rise and falling 24 dB a second, with a peak
