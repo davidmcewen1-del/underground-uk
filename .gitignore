@@ -7,3 +7,5 @@ keys.txt
 worker/.wrangler/
 worker/.dev.vars
 backup-unlocked.json
+
+restore-bulk.json

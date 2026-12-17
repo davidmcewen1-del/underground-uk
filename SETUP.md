@@ -146,3 +146,18 @@ Open `config.toml` on GitHub, click the pencil icon, edit, and **Commit changes*
 - **The Spotify login fails.** Redo step 5.4. If the Spotify Premium lapses, the playlist step stops until it's renewed.
 - **The schedule stops.** GitHub pauses schedules after 60 days with no activity. The weekly commit counts as activity,
   so this should only happen if the job keeps failing.
+
+## If the vote server ever loses its data
+
+Every hour the update saves a locked copy of everyone's votes, saved labels, set crate, sets and
+Decks cues in `data/backup.enc.json` (GitHub keeps every hourly version, so you can go back further).
+It's locked with the **Backup key** in `keys.txt` (also the GitHub secret `BACKUP_KEY`).
+
+- To read it: `python tools/open_backup.py` (writes `backup-unlocked.json`, kept out of git).
+- To put it back: `python tools/restore_backup.py`, then from the `worker` folder
+  `npx wrangler kv bulk put ../restore-bulk.json --binding VOTES --remote`.
+  Friends' PINs aren't in the backup: add each friend again in Settings → People with a PIN and
+  their data comes straight back. Delete `restore-bulk.json` afterwards (it holds everything unlocked).
+
+Tested 2026-12-17 on an empty local copy: every vote (with its date), label, crate track, set,
+shared set and Decks cue came back identical.
