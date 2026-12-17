@@ -50982,6 +50982,7 @@
   "source": "discogs"
  },
  "dg:1037292": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1037292,
@@ -51042,6 +51043,23 @@
   "last_checked": "2026-11-27",
   "name": "A.S.K.E",
   "parents": [],
+  "profile": {
+   "bio": "Anti-Social Kultur England. Label came to a close in 2025.\n\nEnglish label run by William Watts (2), specializing in Black Metal, Power Electronics/Noise, Techno and other outsider sounds.",
+   "image": "https://i.discogs.com/LY_Ayp3Exypc03ChhSLQ9R3nx4QCMli2V_iQmPzDT3U/rs:fit/g:sm/q:90/h:986/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMzcy/OTItMTY3OTg3Mzc2/Ny0yODc0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "death.luxe",
+     "url": "https://death.luxe/"
+    },
+    {
+     "text": "soundcloud.com/rottenalways",
+     "url": "https://soundcloud.com/rottenalways"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:104086": {
@@ -58545,6 +58563,7 @@
   "source": "discogs"
  },
  "dg:1280177": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1280177,
@@ -58607,6 +58626,39 @@
    "Black Hole Recordings",
    "Black Hole Recordings B.V."
   ],
+  "profile": {
+   "bio": "Trance label based in London, UK.",
+   "image": "https://i.discogs.com/2ij1R6BOv3VJEdVWIMOcfxMTlcpaaeVK_Hhs09vFPUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyODAx/NzctMTQ5OTY2NTcy/My01NzU5LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Black Hole Recordings",
+   "websites": [
+    {
+     "text": "hterecordings.com",
+     "url": "https://www.hterecordings.com"
+    },
+    {
+     "text": "soundcloud.com/hardtranceeurope",
+     "url": "https://soundcloud.com/hardtranceeurope"
+    },
+    {
+     "text": "facebook.com/hardtranceeurope",
+     "url": "https://www.facebook.com/hardtranceeurope"
+    },
+    {
+     "text": "twitter.com/HTErecordings",
+     "url": "https://twitter.com/HTErecordings"
+    },
+    {
+     "text": "instagram.com/hardtranceeurope",
+     "url": "https://www.instagram.com/hardtranceeurope"
+    },
+    {
+     "text": "blackholerecordings.com/labels/hte-recordings",
+     "url": "https://www.blackholerecordings.com/labels/hte-recordings/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1280487": {
@@ -59877,6 +59929,7 @@
   "source": "discogs"
  },
  "dg:1333070": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1333070,
@@ -59901,9 +59954,27 @@
   "last_checked": "2026-11-27",
   "name": "Claptrap",
   "parents": [],
+  "profile": {
+   "bio": "London based Part-time/Full-time dance music label.",
+   "image": "https://i.discogs.com/yvZeH7W58DNe_MTITSHzeN9y5tPS0i6klD7hlGzp72w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzMw/NzAtMTc2ODU4OTQz/OC03NjcwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "claptrap-clptrp.bandcamp.com",
+     "url": "https://claptrap-clptrp.bandcamp.com"
+    },
+    {
+     "text": "soundcloud.com/claptrap_clptrp",
+     "url": "https://soundcloud.com/claptrap_clptrp"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1333366": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1333366,
@@ -59960,6 +60031,43 @@
   "last_checked": "2026-11-27",
   "name": "Hive Mind Records",
   "parents": [],
+  "profile": {
+   "bio": "Brighton based vinyl led record label bringing you vintage and contemporary sounds from around the globe.",
+   "image": "https://i.discogs.com/L9FSIZFzx0IG_M7sdNN408oBzWm9BOc9wbrMfbk3_AM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzMz/NjYtMTUyMTQ3NDg4/Ni01Njk4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "hivemindrecords.co.uk",
+     "url": "https://www.hivemindrecords.co.uk"
+    },
+    {
+     "text": "hivemindrecords.bandcamp.com",
+     "url": "https://hivemindrecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/hivemindrecords",
+     "url": "https://www.facebook.com/hivemindrecords/"
+    },
+    {
+     "text": "youtube.com/@hivemindrecords1285",
+     "url": "https://www.youtube.com/@hivemindrecords1285"
+    },
+    {
+     "text": "instagram.com/hive_mind_records",
+     "url": "https://www.instagram.com/hive_mind_records/"
+    },
+    {
+     "text": "soundcloud.com/hivemindrecords",
+     "url": "https://soundcloud.com/hivemindrecords"
+    }
+   ],
+   "wiki": {
+    "extract": "Hive Mind is the fourth studio album by American R&B band the Internet, released on July 20, 2018, by Columbia Records. It was preceded by the singles \"Roll \", \"Come Over\" and \"La Di Da\".",
+    "title": "Hive Mind (The Internet album)",
+    "url": "https://en.wikipedia.org/wiki/Hive_Mind_(The_Internet_album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:1333387": {
@@ -64215,6 +64323,7 @@
   "source": "discogs"
  },
  "dg:1442061": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1442061,
@@ -64277,6 +64386,14 @@
   "parents": [
    "SILENT FORCE RECORDINGS"
   ],
+  "profile": {
+   "bio": "Sublabel of UK based Label Silent Force Recordings specialising in Old School influenced Atmospheric Jungle / Drum and Bass combined with new school production.",
+   "image": "https://i.discogs.com/Ni1L7GUhpzeEwKRVD3OGadxnHbMlZsOsw3FeTeSvfAA/rs:fit/g:sm/q:90/h:279/w:279/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NDIw/NjEtMTU1MDUxNDQ0/NS05MTM3LmpwZWc.jpeg",
+   "location": null,
+   "parent": "SILENT FORCE RECORDINGS",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1443122": {
@@ -67733,6 +67850,7 @@
   "source": "discogs"
  },
  "dg:1533775": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1533775,
@@ -67789,6 +67907,14 @@
   "last_checked": "2026-11-27",
   "name": "Awal Recordings America, Inc.",
   "parents": [],
+  "profile": {
+   "bio": "American branch of AWAL, global music company offering label and distribution services to independent artists.",
+   "image": "https://i.discogs.com/LH1QQZWy7FCIiu7DxkG4whpDrwPtU8wFAeuW4GWQDwU/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MzM3/NzUtMTU3OTM4MzYz/MS0yODAxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1533881": {
@@ -71365,6 +71491,7 @@
   "source": "discogs"
  },
  "dg:1631942": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1631942,
@@ -71398,6 +71525,23 @@
   "last_checked": "2026-11-27",
   "name": "The Moth Club",
   "parents": [],
+  "profile": {
+   "bio": "The Moth Club is an Independent record label presenting a unique musical approach, delving deep into electronica.\n\nWe present you inner self expression through music and art, whilst also taking inspiration from the moths delicate nature, we tend to find substance in ambience, releasing the music as a guide to focus and listen to the evolving space around us.\n\nAn Imprint curated by : Akira & Aethereal\n\nAn experimental Musical Club, bringing you freedom of art from selected sound workers all over the world.\n\nFounded in 2018 by Akira & Aethereal, this creative imprint is mostly focused on their productions and concepts, whilst also showcasing music from the most unique producers in underground electronics.",
+   "image": "https://i.discogs.com/N3uRqI9TL3bCaJRTtcxK-2MC4Tvz5LELSnazGtcJCr8/rs:fit/g:sm/q:90/h:332/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MzE5/NDItMTY0OTg4NDcy/MC04MTc4LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "themothclubbristol.bigcartel.com",
+     "url": "https://themothclubbristol.bigcartel.com"
+    },
+    {
+     "text": "themothclub.bandcamp.com",
+     "url": "https://themothclub.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1633348": {
@@ -72662,6 +72806,7 @@
   "source": "discogs"
  },
  "dg:1674489": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1674489,
@@ -72676,6 +72821,14 @@
   "last_checked": "2026-11-27",
   "name": "TW Records LTD",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:167638": {
@@ -74637,6 +74790,7 @@
   "source": "discogs"
  },
  "dg:174034": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 174034,
@@ -74679,6 +74833,18 @@
   "last_checked": "2026-11-27",
   "name": "Blur Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/quU2shX0BphiMoKNGd4_fh7OGA-bj4Ugg-4gqJR1Vq8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NDAz/NC0xNjcwNjYwNDI4/LTU4OTkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "Blur is the fifth studio album by the English rock band Blur, released on 10 February 1997 by Food Records. Blur had previously been broadly critical of American popular culture and their previous albums had become associated with the Britpop movement, particularly Parklife, which had helped them become one of Britain's leading pop acts. After their previous album, The Great Escape, the band faced media backlash and relationships between the members became strained.",
+    "title": "Blur (Blur album)",
+    "url": "https://en.wikipedia.org/wiki/Blur_(Blur_album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:1743549": {
@@ -74961,6 +75127,7 @@
   "source": "discogs"
  },
  "dg:1755449": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 1755449,
@@ -75023,6 +75190,31 @@
   "parents": [
    "Blah Records (6)"
   ],
+  "profile": {
+   "bio": "Originally founded in 2006 as a concept by Lee Scott and Alex Jennings - Blah Records has today become one of the UK's most consistent independent record labels.\nIt began falling into place when a period of growing hype built up by a very young Antiheroes (Lee Scott & Salar) led to the meeting between them and a certain Monster Under The Bed (now known as Milkavelli) during a headline Antiheroes show in London in 2004.\nDisenfranchised young people of different socio-economic backgrounds united in a way that few things like music are able to achieve. The result was the merging of the creative talents who assembled to form the notorious Children of The Damned crew who became synonymous with Blah Records.\nMolotov/Alex Jennings (High Focus Records) initially set up the label as a company with Lee Scott and had a significant role in making the early COTD albums a reality.\nEarly releases featured a different logo and the name Blah Records. If such a variation occures, still use  but add info to the release notes.",
+   "image": "https://i.discogs.com/yK3Oo3Qi49_VyO_ChB3TaOaKl1w6EELRVNNI2gW9xZ0/rs:fit/g:sm/q:90/h:270/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NTU0/NDktMTU3OTcxODQ4/OS0yMzkzLnBuZw.jpeg",
+   "location": null,
+   "parent": "Blah Records",
+   "websites": [
+    {
+     "text": "blahrecords.com/pages/about",
+     "url": "https://blahrecords.com/pages/about"
+    },
+    {
+     "text": "blahrecords.bandcamp.com",
+     "url": "https://blahrecords.bandcamp.com"
+    },
+    {
+     "text": "instagram.com/blahrecords",
+     "url": "https://www.instagram.com/blahrecords"
+    }
+   ],
+   "wiki": {
+    "extract": "Blah Records is a British hip hop and alternative hip hop record label owned and managed by Lee Scott and Salar Saajedi. It was founded by Lee Scott and producer Molotov in 2006, with label rapper Milkavelli also originally listed as a director. They originally started the label to release the music of their rap posse Children of the Damned. That group later evolved into Cult of the Damned, featuring many label artists.",
+    "title": "Blah Records",
+    "url": "https://en.wikipedia.org/wiki/Blah_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1755869": {
@@ -78421,6 +78613,7 @@
   "source": "discogs"
  },
  "dg:185": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 185,
@@ -78470,6 +78663,43 @@
   "parents": [
    "Planet Mu Records Ltd."
   ],
+  "profile": {
+   "bio": "Planet Mu was started in 1995 as an imprint on Virgin on which to release µ-Ziq and other, similar artists.\n\nWhen it turned out that Virgin didn't do well in marketing this kind of music, Mike Paradinas set up the label independently in 1998. This is where the ZIQ... catalog numbers start.",
+   "image": "https://i.discogs.com/B6WxeImqX2GcglD6086RzT1nxyjvKgOxeP1tq_k6qXQ/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NS0x/NzgzNDIyNTg1LTU5/NTkuanBlZw.jpeg",
+   "location": null,
+   "parent": "Planet Mu Records Ltd.",
+   "websites": [
+    {
+     "text": "planet.mu",
+     "url": "https://planet.mu"
+    },
+    {
+     "text": "planetmu.bandcamp.com",
+     "url": "https://planetmu.bandcamp.com"
+    },
+    {
+     "text": "store.planet.mu",
+     "url": "https://store.planet.mu"
+    },
+    {
+     "text": "facebook.com/pages/Planet-Mu-OFFICIAL/122946584458507",
+     "url": "https://www.facebook.com/pages/Planet-Mu-OFFICIAL/122946584458507"
+    },
+    {
+     "text": "x.com/Planetmurecords",
+     "url": "https://x.com/Planetmurecords"
+    },
+    {
+     "text": "soundcloud.com/planetmurecords",
+     "url": "https://soundcloud.com/planetmurecords"
+    }
+   ],
+   "wiki": {
+    "extract": "Planet Mu is an English electronic music record label created and run by Mike Paradinas, also known as μ-Ziq. The label started out as a subsidiary of Virgin Records then Paradinas set up the label independent of Virgin. After releasing intelligent dance music, the label moved to jungle and breakcore, and then grime and dubstep and later footwork. The label also releases the music of Paradinas under various aliases such as μ-Ziq, Kid Spatula, and Tusken Raiders. It celebrated its 30th anniversary in 2025.",
+    "title": "Planet Mu",
+    "url": "https://en.wikipedia.org/wiki/Planet_Mu"
+   }
+  },
   "source": "discogs"
  },
  "dg:1850506": {
@@ -79846,6 +80076,7 @@
   "source": "discogs"
  },
  "dg:1876033": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1876033,
@@ -79864,6 +80095,14 @@
   "last_checked": "2026-11-27",
   "name": "Rave Tunes",
   "parents": [],
+  "profile": {
+   "bio": "UK bootleg label.",
+   "image": "https://i.discogs.com/TubtHIMbBXZXZbsRH_-V1qdOrT2QHsXZpC4tot1DJrU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NzYw/MzMtMTc5Mjg2Mzgz/Mi04MjQ3LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1876470": {
@@ -80379,6 +80618,7 @@
   "source": "discogs"
  },
  "dg:1894610": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1894610,
@@ -80440,6 +80680,23 @@
   "last_checked": "2026-12-12",
   "name": "Neksus Sound",
   "parents": [],
+  "profile": {
+   "bio": "and  have come together to create Neksus Sound, a label born out of the necessity for a home for a new and ever increasingly popular sound that has stemmed from jump up drum & bass. For years Annix & Simula have been making music that doesn’t quite fit in, so the next logical step was to create a home for it. Neksus will showcase only the best in hybrid jump up drum & bass. For years and year, jump up has struggled to be accepted by the rest of drum & bass due to it’s very niche sound.,Nexus plans to finally give the hybrid sound some justice and show the potential of the influence of jump up d&b. Neksus Sound will uphold the highest quality, in both ideas and the music.",
+   "image": "https://i.discogs.com/7HW9rlDIboOHfFy1FRR5INZCjEA4z4aEKQ6XMGoxoHI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4OTQ2/MTAtMTU5OTMxNTYy/MC04OTYzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/neksussound",
+     "url": "https://www.facebook.com/neksussound"
+    },
+    {
+     "text": "soundcloud.com/neksussound",
+     "url": "https://soundcloud.com/neksussound"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1894647": {
@@ -81079,6 +81336,7 @@
   "source": "discogs"
  },
  "dg:1913098": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1913098,
@@ -81094,6 +81352,14 @@
   "last_checked": "2026-11-27",
   "name": "Juga-Naut",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1913817": {
@@ -82757,6 +83023,7 @@
   "source": "discogs"
  },
  "dg:1940768": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1940768,
@@ -82798,6 +83065,14 @@
   "last_checked": "2026-11-27",
   "name": "Exit Planet Earth",
   "parents": [],
+  "profile": {
+   "bio": "Series of",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1942271": {
@@ -84441,6 +84716,7 @@
   "source": "discogs"
  },
  "dg:20632": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 20632,
@@ -84485,6 +84761,31 @@
   "last_checked": "2026-10-30",
   "name": "Dust Science Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Electronic label based in South Yorkshire, Sheffield, UK.",
+   "image": "https://i.discogs.com/zi_d321DzvTLPKBICmutJgcO85-A1I8pezw2GXyaEek/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwNjMy/LTE1MTY1NjE0OTct/OTc5Ni5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "dustscience.com",
+     "url": "https://www.dustscience.com"
+    },
+    {
+     "text": "duststore.com",
+     "url": "https://www.duststore.com"
+    },
+    {
+     "text": "theblackdog.bandcamp.com",
+     "url": "https://theblackdog.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/pages/Dust-Science/280374955606",
+     "url": "https://www.facebook.com/pages/Dust-Science/280374955606"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2066": {
@@ -87344,6 +87645,7 @@
   "source": "discogs"
  },
  "dg:2212366": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2212366,
@@ -87397,6 +87699,14 @@
   "last_checked": "2026-11-27",
   "name": "Freedom Sounds",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2215267": {
@@ -92614,6 +92924,7 @@
   "source": "discogs"
  },
  "dg:25777": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 25777,
@@ -92671,6 +92982,39 @@
   "last_checked": "2026-11-27",
   "name": "Perc Trax",
   "parents": [],
+  "profile": {
+   "bio": "London based label owned and run by Ali Wells aka Perc. Releasing techno, industrial and experimental music on all formats. Key artists include Truss, Forward Strategy Group, Mondkopf, Sawf and Perc himself. In 2013 Perc Trax launched an additional sub-label called Perc Trax Ltd.",
+   "image": "https://i.discogs.com/bXEozDCmWjaXL8xuJLQkO7HmSmEtFG1tJxnjXBm473k/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1Nzc3/LTEzOTI3MzQ3NzUt/NTAzOC5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "perctrax.bandcamp.com",
+     "url": "http://perctrax.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/PercTrax",
+     "url": "http://www.facebook.com/PercTrax"
+    },
+    {
+     "text": "instagram.com/perctrax",
+     "url": "http://www.instagram.com/perctrax"
+    },
+    {
+     "text": "mixcloud.com/PercTrax",
+     "url": "http://www.mixcloud.com/PercTrax"
+    },
+    {
+     "text": "soundcloud.com/perc",
+     "url": "http://soundcloud.com/perc"
+    },
+    {
+     "text": "perctraxmusic.tumblr.com",
+     "url": "http://perctraxmusic.tumblr.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2589": {
@@ -93783,6 +94127,7 @@
   "source": "discogs"
  },
  "dg:2686367": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2686367,
@@ -93845,6 +94190,14 @@
   "parents": [
    "Kniteforce Records"
   ],
+  "profile": {
+   "bio": "UK electronic label.",
+   "image": "https://i.discogs.com/ui8HEs5O8JvFlPhZPeg1NjMf__ITMnHUn-ILBn68UqU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2ODYz/NjctMTY0ODE1MjY1/Mi02NjM2LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Kniteforce Records",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2694194": {
@@ -96315,6 +96668,7 @@
   "source": "discogs"
  },
  "dg:2859047": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2859047,
@@ -96353,6 +96707,19 @@
   "last_checked": "2026-11-27",
   "name": "Pretty Swede Records",
   "parents": [],
+  "profile": {
+   "bio": "\"Pretty Swede Records\" is a record label owned by Tove Lo, with artist development and services company Mtheory. “It’s amazing, I have a lot of freedom, and it’s been fun to work with Mtheory. I’m a pop girl, but I like to make things weird and be in full control of the whole vision. This is the perfect way to put out exactly what I want.”",
+   "image": "https://i.discogs.com/7Tkc1Bja2ZU3cLvteW-xnfNeA-uu3uS7WLMMIGlr6wI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTkw/NDctMTcxNjc3MDc5/Mi0yNDQ4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "beatport.com/de/label/pretty-swede-records/104757",
+     "url": "https://www.beatport.com/de/label/pretty-swede-records/104757"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2859764": {
@@ -102239,6 +102606,7 @@
   "source": "discogs"
  },
  "dg:3314631": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3314631,
@@ -102253,6 +102621,14 @@
   "last_checked": "2026-11-27",
   "name": "Resonant Postcards",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:331592": {
@@ -107105,6 +107481,7 @@
   "source": "discogs"
  },
  "dg:3610033": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3610033,
@@ -107132,6 +107509,23 @@
   "last_checked": "2026-11-27",
   "name": "Nurelic Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent Underground House & Garage record label originally based out of North London, UK.",
+   "image": "https://i.discogs.com/q9eQmhiBMPWLRJkS--7ChodBY77xj6w6LYbpXSv-N68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2MTAw/MzMtMTc0NjYyMzg0/MC05MTA5LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "djnurelic.com",
+     "url": "https://djnurelic.com/"
+    },
+    {
+     "text": "djnurelic.bandcamp.com/music",
+     "url": "https://djnurelic.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3613510": {
@@ -107168,6 +107562,7 @@
   "source": "discogs"
  },
  "dg:3617428": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3617428,
@@ -107181,6 +107576,14 @@
   "last_checked": "2026-11-27",
   "name": "In The Field Recordings",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3617656": {
@@ -108087,6 +108490,7 @@
   "source": "discogs"
  },
  "dg:3670655": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3670655,
@@ -108110,6 +108514,14 @@
   "parents": [
    "SILENT FORCE RECORDINGS"
   ],
+  "profile": {
+   "bio": "Sublabel of Silent Force Recordings. Limited series of 12 releases of coloured 10\" vinyls based on the 12 Titans of Greek Mythology.",
+   "image": "https://i.discogs.com/J5lrEA84munwwpNvmg32kvjdG2rivB6mC6INmxLE-hk/rs:fit/g:sm/q:90/h:547/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2NzA2/NTUtMTcxMzYxNzcy/My0xNjY0LmpwZWc.jpeg",
+   "location": null,
+   "parent": "SILENT FORCE RECORDINGS",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3677077": {
@@ -109309,6 +109721,7 @@
   "source": "discogs"
  },
  "dg:37250": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 37250,
@@ -109366,6 +109779,39 @@
   "last_checked": "2026-11-27",
   "name": "Polyvinyl Record Company",
   "parents": [],
+  "profile": {
+   "bio": "Independent label based in Champaign, Illinois. Founded in 1996 by  and Darcie Knight Lunsford.",
+   "image": "https://i.discogs.com/pQOtHWVoNpAj8e5LsILiVnuGqvqgdxgYrrc7A3ZJd2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3MjUw/LTE1MDM5NTQyNjEt/NTI1Ny5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "polyvinylrecords.com",
+     "url": "http://www.polyvinylrecords.com"
+    },
+    {
+     "text": "polyvinylrecords.bandcamp.com",
+     "url": "http://polyvinylrecords.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/polyvinylrecords",
+     "url": "http://www.facebook.com/polyvinylrecords"
+    },
+    {
+     "text": "instagram.com/polyvinylrecords",
+     "url": "http://instagram.com/polyvinylrecords"
+    },
+    {
+     "text": "polyvinylrecords.tumblr.com",
+     "url": "http://polyvinylrecords.tumblr.com"
+    },
+    {
+     "text": "twitter.com/Polyvinyl",
+     "url": "http://twitter.com/Polyvinyl"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3731077": {
@@ -110542,6 +110988,7 @@
   "source": "discogs"
  },
  "dg:3815500": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3815500,
@@ -110557,6 +111004,14 @@
   "last_checked": "2026-11-27",
   "name": "In The Dance",
   "parents": [],
+  "profile": {
+   "bio": "Label run by Nail Tolliday.",
+   "image": "https://i.discogs.com/SQ_Qohx7o0xNPnvXu_ZRk9HUeqb0MIxnp-MYgaghi-I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4MTU1/MDAtMTcyNjQxNDYw/MC05MzcyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:381567": {
@@ -110663,6 +111118,7 @@
   "source": "discogs"
  },
  "dg:3817438": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3817438,
@@ -110682,6 +111138,14 @@
   "last_checked": "2026-11-27",
   "name": "PS7",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:382606": {
@@ -116958,6 +117422,7 @@
   "source": "discogs"
  },
  "dg:4184911": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4184911,
@@ -116971,6 +117436,14 @@
   "last_checked": "2026-11-27",
   "name": "Wondrous Shrine Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4190851": {
@@ -118165,6 +118638,7 @@
   "source": "discogs"
  },
  "dg:4267822": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4267822,
@@ -118182,9 +118656,18 @@
   "last_checked": "2026-11-27",
   "name": "Peak Hill Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/216-iQPRf7Swv1TaG3IQcGcEaBGyE_QmviLyzWUs4Qo/rs:fit/g:sm/q:90/h:394/w:421/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyNjc4/MjItMTc1OTE3OTEy/MC02NDA3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4268260": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4268260,
@@ -118199,6 +118682,14 @@
   "last_checked": "2026-11-27",
   "name": "Mysterybox Records",
   "parents": [],
+  "profile": {
+   "bio": "Record label based in Vancouver, B.C. Canada run by Potatohead People",
+   "image": "https://i.discogs.com/YWd_2efzPji_zUQxg3-JEMaVsQdcnczflq_oSQWmD7Y/rs:fit/g:sm/q:90/h:296/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyNjgy/NjAtMTc2MDUxMDI3/OC00ODM4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:42720": {
@@ -118399,6 +118890,7 @@
   "source": "discogs"
  },
  "dg:4279039": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4279039,
@@ -118410,6 +118902,14 @@
   "last_checked": "2026-11-27",
   "name": "UNIDAD PAPI BUSINESS",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4279180": {
@@ -122885,6 +123385,7 @@
   "source": "discogs"
  },
  "dg:455657": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 455657,
@@ -122934,6 +123435,14 @@
   "last_checked": "2026-11-27",
   "name": "Soundweight Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/WqNManD2uOTiwZj0Vim1iwZLephHCtQxwX58MN9U_ZU/rs:fit/g:sm/q:90/h:416/w:440/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ1NTY1/Ny0xMzg0NDUyNjY5/LTY5MTYuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4558068": {
@@ -123373,6 +123882,7 @@
   "source": "discogs"
  },
  "dg:459974": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 459974,
@@ -123416,6 +123926,35 @@
   "last_checked": "2026-11-27",
   "name": "Felte",
   "parents": [],
+  "profile": {
+   "bio": "Felte was started in Brooklyn by Jeff Owens with help from the initial art director Philistine DSGN (also Felte recording artist ()). The label relocated to Los Angeles in January of 2014. The label gravitates towards moody, atmospheric, and texturally dynamic sounds and imagery.",
+   "image": "https://i.discogs.com/4wy2Utk0fPkLOuRlKJdqYz-up4Za3iNOHHw44Y7Wnuc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ1OTk3/NC0xNzg3MzQ2MjM2/LTcyOTcuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "felte.net",
+     "url": "http://www.felte.net"
+    },
+    {
+     "text": "felte.bandcamp.com",
+     "url": "https://felte.bandcamp.com"
+    },
+    {
+     "text": "instagram.com/felte_label",
+     "url": "https://www.instagram.com/felte_label"
+    },
+    {
+     "text": "youtube.com/felte",
+     "url": "https://www.youtube.com/felte"
+    }
+   ],
+   "wiki": {
+    "extract": "felte is an American independent record label based in Los Angeles, California. Founded in 2012 by Jeff Owens, known for its curation of the post-punk revival and darkwave genres the label has gained a reputation for its focus on atmospheric and \"moody\" genres, including post-punk, shoegaze, and industrial music.",
+    "title": "Felte Records",
+    "url": "https://en.wikipedia.org/wiki/Felte_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:4600233": {
@@ -128610,6 +129149,7 @@
   "source": "discogs"
  },
  "dg:4791081": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4791081,
@@ -128633,6 +129173,14 @@
   "parents": [
    "Nurelic Records"
   ],
+  "profile": {
+   "bio": "Sub-label of Nurelic Records handling limited edition lathe cut dub plate DJ Promo's inspired by the 1970's Soul & Motown artists.",
+   "image": "https://i.discogs.com/LJ44kOLWUzmsQRF61byi_xLwqh1Lh7LP3cRlDTxsHKY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3OTEw/ODEtMTc5NTIwNjU5/MC01MDE4LnBuZw.jpeg",
+   "location": null,
+   "parent": "Nurelic Records",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4791243": {
@@ -128650,6 +129198,7 @@
   "source": "discogs"
  },
  "dg:4791867": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4791867,
@@ -128662,6 +129211,19 @@
   "last_checked": "2026-11-27",
   "name": "Utility Pole",
   "parents": [],
+  "profile": {
+   "bio": "Cassette/CD label and promoter based in Manchester, UK. Focused mainly on experimental and ambient music.",
+   "image": "https://i.discogs.com/dabWygoBzbtSxP_hAZ0ljoYEVtCdAw3v1RA21GU5gdI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3OTE4/NjctMTc5NTI2ODU5/NC01NDY4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "utilitypole.bandcamp.com",
+     "url": "https://utilitypole.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4792095": {
@@ -128824,6 +129386,7 @@
   "source": "discogs"
  },
  "dg:4795503": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4795503,
@@ -128835,6 +129398,14 @@
   "last_checked": "2026-11-27",
   "name": "RNK",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4796190": {
@@ -128875,6 +129446,7 @@
   "source": "discogs"
  },
  "dg:4797162": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4797162,
@@ -128886,6 +129458,14 @@
   "last_checked": "2026-11-27",
   "name": "Publika Amorale",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4797321": {
@@ -132099,6 +132679,7 @@
   "source": "discogs"
  },
  "dg:527683": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 527683,
@@ -132144,6 +132725,39 @@
   "last_checked": "2026-11-27",
   "name": "Food Music",
   "parents": [],
+  "profile": {
+   "bio": "Record label originally started in 2012 by  and  in Portsmouth, UK.\nThe label has moved in different directions over the years, embracing House, Bass and Techno artists such as , , , ,  and . Still curated by , Food Music has also worked on officially remastering and remixing pivotal records from the likes of ,  and most of the original  catalogue, whilst also presenting previously unreleased sought-after material from the seminal band.",
+   "image": "https://i.discogs.com/qef1gRW3RmFlAFaH2HQSeunthF6VmlbkH1EF1XkTGI4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUyNzY4/My0xNzE0MzIyNTM3/LTM3MDguanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "foodmusic.co.uk",
+     "url": "http://foodmusic.co.uk/"
+    },
+    {
+     "text": "foodmusic.bandcamp.com",
+     "url": "http://foodmusic.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/foodmusicuk",
+     "url": "http://www.facebook.com/foodmusicuk/"
+    },
+    {
+     "text": "soundcloud.com/foodmusicuk",
+     "url": "http://soundcloud.com/foodmusicuk"
+    },
+    {
+     "text": "twitter.com/FoodMusicUk",
+     "url": "http://twitter.com/FoodMusicUk"
+    },
+    {
+     "text": "youtube.com/FoodMusicUk",
+     "url": "https://youtube.com/FoodMusicUk"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:530606": {
@@ -134060,6 +134674,7 @@
   "source": "discogs"
  },
  "dg:564079": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 564079,
@@ -134083,6 +134698,14 @@
   "last_checked": "2026-12-04",
   "name": "Robot 84",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/s1AEKzD8Z9Ks19oU9GklDwlhNOSs3azyC54dNdnPQfU/rs:fit/g:sm/q:90/h:93/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2NDA3/OS0xMzg0NzY0NTE4/LTU0ODEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:56408": {
@@ -139495,6 +140118,7 @@
   "source": "discogs"
  },
  "dg:683425": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 683425,
@@ -139538,6 +140162,19 @@
   "last_checked": "2026-11-27",
   "name": "303 Alliance",
   "parents": [],
+  "profile": {
+   "bio": "UK acid techno label run by .\nDistributed and published by [L=Flatlife Records Labelgroup].",
+   "image": "https://i.discogs.com/KCpxtH4u3PqFMDRgnD5LsXH3KTH-eHszOfHTW-yT-_I/rs:fit/g:sm/q:90/h:424/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MzQy/NS0xNDY1MzA3MDIw/LTY3MjkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "303alliance.bandcamp.com",
+     "url": "https://303alliance.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:684719": {
@@ -140657,6 +141294,7 @@
   "source": "discogs"
  },
  "dg:708980": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 708980,
@@ -140712,9 +141350,27 @@
   "last_checked": "2026-11-27",
   "name": "Born On Road Records",
   "parents": [],
+  "profile": {
+   "bio": "Drum and Bass label, established in 2013.",
+   "image": "https://i.discogs.com/KNfX-3csjo_UwO3iY0OrrKBH57oZJIdJzDpAMJp8dtM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwODk4/MC0xNDA0NDI3MTg3/LTQ1MzMuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/bornonroadrecords",
+     "url": "https://www.facebook.com/bornonroadrecords/"
+    },
+    {
+     "text": "soundcloud.com/born-on-road",
+     "url": "http://www.soundcloud.com/born-on-road"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:709132": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 709132,
@@ -140750,6 +141406,23 @@
   "last_checked": "2026-11-27",
   "name": "MemeTune",
   "parents": [],
+  "profile": {
+   "bio": "MemeTune is a recording studio () and record label",
+   "image": "https://i.discogs.com/eDg9YezPz7wj7kJrkFD_OyglbXNv5Xq95O8fWQ6tYa8/rs:fit/g:sm/q:90/h:135/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwOTEz/Mi0xNTc0NTIyMjE3/LTM1MTYuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "memetune.net",
+     "url": "http://memetune.net/"
+    },
+    {
+     "text": "memetune.bandcamp.com",
+     "url": "https://memetune.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:71095": {
@@ -141225,6 +141898,7 @@
   "source": "discogs"
  },
  "dg:723389": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 723389,
@@ -141265,6 +141939,27 @@
   "last_checked": "2026-11-27",
   "name": "The Conglomerate Entertainment",
   "parents": [],
+  "profile": {
+   "bio": "The Conglomerate Entertainment is a record label founded by Busta Rhymes.",
+   "image": "https://i.discogs.com/BT6UgYxsySgLZ6g8dwHqptNEi87HXDhJ8gs2tu_Tv-0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcyMzM4/OS0xNTQxMjMyMjcy/LTcwODkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "en.wikipedia.org/wiki/Conglomerate_(record_label)",
+     "url": "https://en.wikipedia.org/wiki/Conglomerate_(record_label)"
+    },
+    {
+     "text": "soundcloud.com/theconglomerateent",
+     "url": "https://soundcloud.com/theconglomerateent"
+    }
+   ],
+   "wiki": {
+    "extract": "The Conglomerate Entertainment is a record label founded by Busta Rhymes. The label was established in 1994 as Flipmode Records, and the name Conglomerate was later adopted in 2010.",
+    "title": "The Conglomerate Entertainment",
+    "url": "https://en.wikipedia.org/wiki/The_Conglomerate_Entertainment"
+   }
+  },
   "source": "discogs"
  },
  "dg:724756": {
@@ -144126,6 +144821,7 @@
   "source": "discogs"
  },
  "dg:79161": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 79161,
@@ -144178,6 +144874,27 @@
   "last_checked": "2026-11-27",
   "name": "AE Productions",
   "parents": [],
+  "profile": {
+   "bio": "Bristol, UK, based independent Hip-Hop label established in 1999 by , , and IDS.\n\nAE had a hiatus after 2004 as each artist was involved in other projects. In 2011 AE helped to manufacture Mr Fantastic's Harvey's Bristol Cream album for Ruztik Records. It was this album that restored the interest in the AE label and in 2012 AE returned with the Truck Able To Stable single produced by Rola (of Numskullz/Rukztik Records).",
+   "image": "https://i.discogs.com/SUASjyRk2Te4Re-1aNyjkYrTmzU4FiIIC-l8uWzAcqc/rs:fit/g:sm/q:90/h:509/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc5MTYx/LTE1MDAwMjUwMjEt/OTA5NS5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "ae-productions.co.uk",
+     "url": "http://www.ae-productions.co.uk/"
+    },
+    {
+     "text": "twitter.com/aeproductionsUK",
+     "url": "https://twitter.com/aeproductionsUK"
+    },
+    {
+     "text": "aeproductions.bandcamp.com",
+     "url": "https://aeproductions.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:793476": {
@@ -146395,6 +147112,7 @@
   "source": "discogs"
  },
  "dg:853905": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 853905,
@@ -146421,6 +147139,23 @@
   "last_checked": "2026-11-27",
   "name": "Straight Lines Are Fine",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/PYa-AYDrsj_jXzCENyXx_-IhMuAyi35IhskLho3ISEc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg1Mzkw/NS0xNDMzNTE0OTA4/LTkwMzkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "straightlinesarefine.tumblr.com",
+     "url": "http://straightlinesarefine.tumblr.com/"
+    },
+    {
+     "text": "facebook.com/straightlinesarefinerecords",
+     "url": "https://www.facebook.com/straightlinesarefinerecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:8543": {
@@ -149584,6 +150319,7 @@
   "source": "discogs"
  },
  "dg:9449": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 9449,
@@ -149644,6 +150380,31 @@
   "last_checked": "2026-11-27",
   "name": "Evasive Records",
   "parents": [],
+  "profile": {
+   "bio": "UK South London-based Tech-House record label.\nRun by DJ & producer Rob Pearson since 1999.",
+   "image": "https://i.discogs.com/VBrMSzp2Gmbmto4MsgFxfloiZHdYo9D2nOGdFSbdci8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk0NDkt/MTMzNTM2Mzc5Ni5q/cGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "evasive.co.uk",
+     "url": "http://www.evasive.co.uk/"
+    },
+    {
+     "text": "myspace.com/evasiverecords",
+     "url": "http://www.myspace.com/evasiverecords"
+    },
+    {
+     "text": "facebook.com/evasiverecords",
+     "url": "http://www.facebook.com/evasiverecords"
+    },
+    {
+     "text": "residentadvisor.net/record-label.aspx?id=2908",
+     "url": "http://www.residentadvisor.net/record-label.aspx?id=2908"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:94729": {
