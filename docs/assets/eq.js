@@ -378,6 +378,7 @@ window.keyName = (cam) => {
         const d = await r.json().catch(() => ({}));
         localStorage.setItem("vote-pin", value);
         localStorage.setItem("vote-user", d.user || "owner");
+        localStorage.removeItem("styles-done");
         pinBox.value = "";
         paintPin();
         say(d.user && d.user !== "owner" ? "Signed in as " + d.user + "." : "Signed in.");

@@ -224,7 +224,7 @@
     try {
       const who = await call("/check");
       store(false, pin);
-      try { localStorage.setItem("vote-user", (who && who.user) || "owner"); } catch (e) { /* private mode */ }
+      try { localStorage.setItem("vote-user", (who && who.user) || "owner"); localStorage.removeItem("styles-done"); } catch (e) { /* private mode */ }
       say("PIN saved on this device.");
       onPin(); // fetch your votes now, so ones you've already voted on drop out
       return true;
@@ -235,18 +235,61 @@
     }
   }
 
-  // Signed in as someone other than the owner: Liked, My taste and Radio are still the owner's (made by
-  // the hourly update), so say so at the top.
+  // Welcome, for someone new (not the site owner): a few lines on how the site works and style ticks, which
+  // start their taste off until their own likes take over. Shown until done or skipped; redone from Settings.
+  const STYLES = [["house & disco", "House & disco"], ["techno & electro", "Techno & electro"], ["drum & bass", "Drum & bass"],
+    ["garage & bass", "Garage, dubstep & bass"], ["breaks", "Breaks"], ["trance & hardcore", "Trance & hardcore"],
+    ["ambient & downtempo", "Ambient & downtempo"], ["electronic", "Other electronic"], ["reggae", "Reggae & dub"],
+    ["hip-hop/rap", "Hip-hop & rap"], ["r&b/soul", "Soul & R&B"], ["funk", "Funk"], ["jazz", "Jazz"], ["world", "World"],
+    ["rock", "Rock"], ["alternative", "Alternative & indie"], ["punk", "Punk"], ["metal", "Metal"], ["pop", "Pop"],
+    ["folk", "Folk"], ["experimental", "Experimental"], ["classical", "Classical"], ["soundtrack", "Soundtracks"]];
+  function welcome(who, ticked, again) {
+    if (document.querySelector(".welcome")) return;
+    const box = document.createElement("div");
+    box.className = "welcome";
+    box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-labelledby", "welcome-h");
+    box.innerHTML = `<div class="welcome-card">
+      <h2 id="welcome-h">${again ? "Styles you like" : "Welcome, " + String(who).replace(/[&<>"]/g, "")}</h2>
+      ${again ? "" : `<p>New underground releases every week, picked to suit you. Tap 👍 or 👎 on what you hear and it learns
+      your taste: <strong>For you</strong> and <strong>Still to listen</strong> get better with every vote. Your 👍 go in
+      <strong>Liked</strong>, and <strong>Radio</strong> plays them non-stop.</p>`}
+      <p>To get you started, tick the styles you like (as many as you want). Your own likes take over after a dozen or so.</p>
+      <div class="welcome-styles">${STYLES.map(([v, t]) => `<button type="button" class="chip" data-style="${v}" aria-pressed="${ticked.includes(v)}">${t}</button>`).join("")}</div>
+      <p class="sub">Your pages pick them up at the next hourly update.</p>
+      <div class="welcome-go"><button type="button" class="btn" data-go="skip">${again ? "Cancel" : "Skip"}</button>
+      <button type="button" class="btn play" data-go="save">Done</button></div></div>`;
+    document.body.appendChild(box);
+    box.querySelectorAll("[data-style]").forEach((b) => b.addEventListener("click", () =>
+      b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"))));
+    const close = () => { box.remove(); try { localStorage.setItem("styles-done", "1"); } catch (e) { /* private mode */ } };
+    box.querySelector('[data-go="skip"]').addEventListener("click", () => {
+      if (again) { box.remove(); return; }
+      call("/styles", { method: "POST", body: JSON.stringify({ styles: [] }) }).catch(() => {}).finally(close);
+    });
+    box.querySelector('[data-go="save"]').addEventListener("click", () => {
+      const styles = Array.from(box.querySelectorAll('[data-style][aria-pressed="true"]')).map((b) => b.dataset.style);
+      call("/styles", { method: "POST", body: JSON.stringify({ styles }) }).then(close)
+        .catch(() => alert("Couldn't reach the vote server: try again in a moment."));
+    });
+  }
   (function () {
-    let who = null;
-    try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
-    const main = null;   // Liked, This week, Still to listen, My taste and Radio are all made for them now (below)
-    if (!who || who === "owner" || !main) return;
-    const note = document.createElement("p");
-    note.className = "guest-note";
-    note.textContent = "Hi " + who + ": this page still shows the site owner's likes. Your own version is coming; " +
-      "your 👍 and 👎, saved labels and sets are already yours.";
-    main.parentNode.insertBefore(note, main);
+    let who = null, done = false;
+    try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); done = localStorage.getItem("styles-done"); } catch (e) { /* private mode */ }
+    if (!who || who === "owner" || !worker) return;
+    const gen = document.querySelector("#settings .gen-row");
+    if (gen) {   // Settings: change them later
+      const row = document.createElement("div");
+      row.className = "gen-row";
+      row.innerHTML = '<span>Styles you like</span><span class="sub">the start for your taste</span><button type="button" class="btn">Change…</button>';
+      row.querySelector("button").addEventListener("click", () =>
+        call("/styles").then((d) => welcome(who, (d && d.styles) || [], true)).catch(() => welcome(who, [], true)));
+      gen.parentNode.insertBefore(row, gen.nextSibling);
+    }
+    if (done) return;
+    call("/styles").then((d) => {
+      if (d && d.at) { try { localStorage.setItem("styles-done", "1"); } catch (e) { /* private mode */ } return; }
+      welcome(who, [], false);
+    }).catch(() => { /* try again on the next page */ });
   })();
 
   // On the Liked page a 👎 (or clearing the 👍) fades the record out, with a few seconds to undo it.
