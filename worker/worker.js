@@ -249,7 +249,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 15, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 16, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -369,6 +369,24 @@ export default {
       return reply(data ? { zip: data } : {});
     }
 
+    // The styles someone ticked on the welcome screen (a start for their taste until their likes take over).
+    if (path === "/styles" && request.method === "GET") return reply(owner ? {} : (await env.VOTES.get(P + "x:styles", "json")) || {});
+    if (path === "/styles" && request.method === "POST") {
+      if (owner) return reply({ error: "only for people" }, 400);
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const styles = Array.isArray(body && body.styles) ? body.styles.filter((s) => typeof s === "string" && s.length <= 40).slice(0, 30) : null;
+      if (!styles) return reply({ error: "bad styles" }, 400);
+      await env.VOTES.put(P + "x:styles", JSON.stringify({ styles, at: new Date().toISOString() }));
+      return reply({ ok: true });
+    }
+    if (path === "/all" && request.method === "GET" && url.searchParams.get("what") === "styles") {
+      if (!owner) return reply({ error: "owner only" }, 403);
+      const out = { people: {} };
+      const people = await env.VOTES.list({ prefix: "u:" });
+      for (const k of people.keys) out.people[k.name.slice(2)] = ((await env.VOTES.get("p:" + k.name.slice(2) + ":x:styles", "json")) || {}).styles || [];
+      return reply(out);
+    }
     if (path === "/all" && request.method === "GET" && url.searchParams.get("what") === "dj") {
       if (!owner) return reply({ error: "owner only" }, 403);
       const out = { owner: (await env.VOTES.get("x:dj", "json")) || {}, people: {} };

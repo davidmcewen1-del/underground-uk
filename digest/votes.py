@@ -63,6 +63,11 @@ def people(worker_url, vote_key, digests):
         out[name] = {"votes": mine, "saved": (every_saved.get("people") or {}).get(name) or {}}
     for name, saved in (every_saved.get("people") or {}).items():
         out.setdefault(name, {"votes": {}, "saved": saved or {}})
+    try:   # the styles each ticked on the welcome screen
+        for name, styles in (get("styles").get("people") or {}).items():
+            out.setdefault(name, {"votes": {}, "saved": {}})["styles"] = styles or []
+    except Exception as exc:
+        log.warning("People: no ticked styles (%s)", exc)
     log.info("People: %s", ", ".join(f"{n} ({len(d['votes'])} votes)" for n, d in out.items()) or "none")
     return out
 
@@ -234,8 +239,9 @@ class Taste:
             side = self.up if v.get("vote", 0) > 0 else self.down
             for f in features(v, self.names):
                 side[f] += 1
-        ups = sum(1 for v in votes.values() if v.get("vote", 0) > 0)
-        self.usual = (ups + 1) / (len(votes) + 4)  # your overall like rate (a quarter before any votes)
+        real = [v for v in votes.values() if not v.get("seed")]   # styles ticked on the welcome screen don't count here
+        ups = sum(1 for v in real if v.get("vote", 0) > 0)
+        self.usual = (ups + 1) / (len(real) + 4)  # your overall like rate (a quarter before any votes)
         self.lifts = {f: self._lift(f) for f in set(self.up) | set(self.down)}
 
     def _lift(self, f):

@@ -1167,6 +1167,34 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
 
 
+SEED_TAGS = {}
+
+
+def style_seeds(digests, styles, ups):
+    """Starter likes from the styles someone ticked on the welcome screen: each style counts as 3 likes of its
+    usual tags (worked out from the site's records), one fewer for every 4 real likes, gone by 12."""
+    per = max(0, 3 - ups // 4)
+    if not styles or not per:
+        return {}
+    if not SEED_TAGS:
+        from collections import Counter
+        from .votes import NOT_STYLES
+        by_section, total = {}, Counter()
+        for rs in digests.values():
+            for r in rs:
+                g = _genre(dict(r, radio=None, shop=None, crate=None))
+                for t in r.get("tags") or []:
+                    by_section.setdefault(g, Counter())[t] += 1
+                    total[t] += 1
+        for g, c in by_section.items():   # the tags mostly found in this style, most common first
+            SEED_TAGS[g] = [t for t, n in c.most_common() if n >= 3 and n >= total[t] / 2 and t not in NOT_STYLES and t != "electronic"][:8] or [g]
+    out = {}
+    for s in styles:
+        for i in range(per):
+            out[f"seed:{s}:{i}"] = {"vote": 1, "seed": True, "tags": SEED_TAGS.get(s) or [s]}
+    return out
+
+
 def personal_docs(cfg, week, releases, digests, people):
     """Each person's own This week, Still to listen and My taste, made with the same code as yours from their
     votes and saved labels: {name: {"week": {...}, "backlog": {...}, "taste": {...}}}. Their pages swap these in."""
@@ -1175,27 +1203,34 @@ def personal_docs(cfg, week, releases, digests, people):
     order = {"followed": 0, "for-you": 1}
     for name, d in people.items():
         votes_, saved = d.get("votes") or {}, d.get("saved") or {}
-        taste = Taste(votes_)
+        styles = d.get("styles") or []
+        seeds = style_seeds(digests, styles, sum(1 for v in votes_.values() if v.get("vote", 0) > 0))
+        seeded = dict(votes_, **seeds)
+        taste = Taste(seeded)
         tag = person_tag(name)
         mine = [dict(r) for r in releases if (not r.get("for") or tag in r["for"])]
         if cfg["digest"].get("only_playable", True):
             mine = [r for r in mine if _player_ref(r)]
-        n_for_you = sum(1 for r in mine if r.get("pick") == "for-you")
         for r in mine:
             theirs = bool(r.get("for"))
-            if not theirs and r.get("pick") in ("for-you", "followed"):
-                r["pick"] = ""          # yours, not theirs
+            if not theirs and r.get("pick") in ("for-you", "followed", "because", "artist"):
+                r["pick"] = "random"    # picked for your taste, not theirs
             if (r.get("label_key") or "") in saved:
                 r["pick"] = "followed"  # a label they saved
-        plain = [r for r in mine if not r.get("pick") and not r.get("found") and _genre(r) not in (CRATE, RADIO, SHOPS)]
+        plain = [r for r in mine if r.get("pick") in ("", "random") and not r.get("found") and _genre(r) not in (CRATE, RADIO, SHOPS)]
+        n_for_you = round(len(plain) * (1 - cfg["digest"].get("random_share", 0.2)))   # the same rule as the weekly pick
         for r in sorted(plain, key=lambda r: -taste.score(r))[:n_for_you]:
-            r["pick"] = "for-you"
+            if taste.score(r) > 0.05:
+                r["pick"] = "for-you"
         ranked = {r["key"]: taste.score(r) for r in mine if _genre(r) in (CRATE, RADIO, SHOPS)}
         mine.sort(key=lambda r: (order.get(r.get("pick"), 2), -ranked.get(r["key"], 0)))
         jump, sections = _category_sections(mine, "")
         theirs_digests = {w: [r for r in rs if not r.get("for") or tag in r["for"]] for w, rs in digests.items()}
-        chips, main, cities, total, n_weeks = backlog_parts(cfg, week, theirs_digests, votes_)
+        chips, main, cities, total, n_weeks = backlog_parts(cfg, week, theirs_digests, seeded)
         sub, tables = taste_parts(votes_, saved)
+        if styles:
+            sub += (" Styles you ticked when you joined: " + escape(", ".join(styles)) + (
+                ": they get you started until your own likes take over." if seeds else ": your own likes have taken over from them now."))
         l_jump, l_sections, l_cities, l_subs = liked_parts(theirs_digests, votes_)
         out[name] = {"week": {"jump": jump, "main": sections, "cities": _options(r.get("city") for r in mine), "count": count_line(mine)},
                      "backlog": {"jump": chips, "main": main, "cities": cities, "total": total, "weeks": n_weeks},
