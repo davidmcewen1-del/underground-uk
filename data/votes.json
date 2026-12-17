@@ -416,6 +416,22 @@
   "url": null,
   "vote": -1
  },
+ "bc:1179035674": {
+  "artist": "sparklmami",
+  "at": "2026-12-17T13:39:24.242Z",
+  "kind": "radio",
+  "label": "sparklmami",
+  "radio": [
+   "Alexander Nut"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "neo-soul"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:1182960144": {
   "artist": "Idle Means",
   "at": "2026-12-13T15:26:51.178Z",
@@ -537,6 +553,22 @@
    "drum & bass",
    "drum and bass",
    "drum n bass"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:1263216149": {
+  "artist": "DJ Alone Again",
+  "at": "2026-12-17T13:41:15.950Z",
+  "kind": "radio",
+  "label": "DJ Alone Again",
+  "radio": [
+   "Moxie"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house"
   ],
   "url": null,
   "vote": -1
@@ -1388,6 +1420,23 @@
   "url": null,
   "vote": 1
  },
+ "bc:1640463230": {
+  "artist": "Foobar",
+  "at": "2026-12-17T13:50:35.447Z",
+  "kind": "shop",
+  "label": "Foobar",
+  "radio": [],
+  "section": "in the shops",
+  "tags": [
+   "deep house",
+   "electro",
+   "electronic",
+   "house",
+   "techno"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:1651537798": {
   "artist": "Reloader",
   "at": "2026-12-13T15:32:10.002Z",
@@ -1474,6 +1523,24 @@
    "nudisco",
    "soul",
    "soulful house"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:167332587": {
+  "artist": "Dahi",
+  "at": "2026-12-17T13:40:33.224Z",
+  "kind": "radio",
+  "label": "Dahi",
+  "radio": [
+   "Alexander Nut"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "alternative",
+   "alternative hip-hop",
+   "alternative r&b",
+   "alternative rap"
   ],
   "url": null,
   "vote": -1
@@ -1949,6 +2016,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:1875990480": {
+  "artist": "DFS",
+  "at": "2026-12-17T13:38:30.841Z",
+  "kind": "radio",
+  "label": "DFS",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "soul",
+   "boogie",
+   "disco",
+   "rhythm and blues"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:1879357074": {
   "artist": "Klinical",
   "at": "2026-12-13T15:31:18.424Z",
@@ -2397,6 +2484,22 @@
    "leftfield",
    "soundtracks",
    "sunshine pop"
+  ],
+  "url": null,
+  "vote": 1
+ },
+ "bc:2070081088": {
+  "artist": "Far Out Monster Disco Orchestra",
+  "at": "2026-12-17T13:39:49.066Z",
+  "kind": "radio",
+  "label": "Far Out Monster Disco Orchestra",
+  "radio": [
+   "Alexander Nut"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "pop",
+   "disco"
   ],
   "url": null,
   "vote": 1
@@ -3230,6 +3333,41 @@
   "url": null,
   "vote": -1
  },
+ "bc:2441946226": {
+  "artist": "Mikel The Energy",
+  "at": "2026-12-17T13:36:24.227Z",
+  "kind": "radio",
+  "label": "Mikel The Energy",
+  "radio": [
+   "Heartless Crew"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "hip-hop/rap",
+   "amapiano",
+   "grime",
+   "hiphop"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2443157241": {
+  "artist": "Oldboy & DJ Cosworth",
+  "at": "2026-12-17T13:48:54.318Z",
+  "kind": "because",
+  "label": "Swingers",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:244323493": {
   "artist": "The Womack Sisters",
   "at": "2026-12-16T08:56:31.303Z",
@@ -3909,6 +4047,21 @@
   "url": null,
   "vote": 1
  },
+ "bc:2747469831": {
+  "artist": "Spiritual Jazz",
+  "at": "2026-12-17T13:50:52.772Z",
+  "kind": "artists",
+  "label": "Spiritual Jazz",
+  "radio": [],
+  "section": "jazz",
+  "tags": [
+   "jazz",
+   "modal jazz",
+   "spiritual jazz"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:2763332227": {
   "artist": "BANGERZ & SMASH",
   "at": "2026-12-13T15:24:57.185Z",
@@ -4076,6 +4229,30 @@
   "url": null,
   "vote": 1
  },
+ "bc:282512895": {
+  "artist": "Midland",
+  "at": "2026-12-17T13:41:02.096Z",
+  "kind": "radio",
+  "label": "Midland",
+  "radio": [
+   "Moxie"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "progressive house",
+   "berlin",
+   "bleeps",
+   "electro",
+   "electronic",
+   "electronica",
+   "house",
+   "techno",
+   "vocoder"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2825216943": {
   "artist": "Riff Kitten",
   "at": "2026-12-16T00:21:00.758Z",
@@ -4092,6 +4269,25 @@
    "vintage",
    "instrumental",
    "jazzy"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:282761804": {
+  "artist": "MF Robots",
+  "at": "2026-12-17T13:36:37.108Z",
+  "kind": "radio",
+  "label": "MF Robots",
+  "radio": [
+   "Mi-Soul"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "acid jazz",
+   "disco",
+   "r&b",
+   "soul"
   ],
   "url": null,
   "vote": -1
@@ -4467,6 +4663,19 @@
   "url": null,
   "vote": -1
  },
+ "bc:300058846": {
+  "artist": "Makin' Moves",
+  "at": "2026-12-17T13:36:41.865Z",
+  "kind": "radio",
+  "label": "Makin' Moves",
+  "radio": [
+   "Mi-Soul"
+  ],
+  "section": "on the radio",
+  "tags": [],
+  "url": null,
+  "vote": -1
+ },
  "bc:3036734425": {
   "artist": "Dju",
   "at": "2026-12-13T15:29:53.196Z",
@@ -4571,6 +4780,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:3096554613": {
+  "artist": "GIDEÖN",
+  "at": "2026-12-17T13:41:20.077Z",
+  "kind": "radio",
+  "label": "GIDEÖN",
+  "radio": [
+   "Moxie"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "ballroom house",
+   "deep house",
+   "electronic",
+   "house",
+   "northern soul",
+   "queer"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:310096768": {
   "artist": "Datkid",
   "at": "2026-12-13T15:36:23.217Z",
@@ -4655,6 +4884,26 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:3149089081": {
+  "artist": "Floating Points, Pharoah Sanders & The London Symphony Orchestra",
+  "at": "2026-12-17T13:51:51.574Z",
+  "kind": "because",
+  "label": "Floating Points",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "jazz",
+   "united kingdom",
+   "downtempo",
+   "house",
+   "jazz",
+   "modern classical",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:315740527": {
   "artist": "Renegade Soundwave x Dreadzone",
@@ -4803,6 +5052,26 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "bc:321775796": {
+  "artist": "Norman Connors",
+  "at": "2026-12-17T13:36:16.139Z",
+  "kind": "radio",
+  "label": "Kid.W.I.K.",
+  "radio": [
+   "Heartless Crew"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "blends",
+   "edits",
+   "flips",
+   "hip-hop/rap",
+   "mash ups",
+   "remix"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:3228220727": {
   "artist": "Tenderlonious",
@@ -4983,6 +5252,26 @@
    "alternative",
    "grunge",
    "indie rock"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3324643378": {
+  "artist": "DFS",
+  "at": "2026-12-17T13:38:41.741Z",
+  "kind": "radio",
+  "label": "DFS",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "soul",
+   "boogie",
+   "disco",
+   "rhythm and blues"
   ],
   "url": null,
   "vote": -1
@@ -5672,6 +5961,29 @@
   "url": null,
   "vote": -1
  },
+ "bc:3620665732": {
+  "artist": "DJ Sprinter",
+  "at": "2026-12-17T13:47:44.141Z",
+  "kind": "because",
+  "label": "DJ Sprinter",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "uk bass",
+   "bass",
+   "breakbeats",
+   "breaks",
+   "electro",
+   "garage",
+   "grime",
+   "jungle",
+   "rave",
+   "techno"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:3625609792": {
   "artist": "The Noisy Line",
   "at": "2026-12-13T15:29:15.598Z",
@@ -5688,6 +6000,22 @@
    "electronic",
    "folk",
    "freshly squeezed music"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3630827469": {
+  "artist": "Big Trouble Records",
+  "at": "2026-12-17T13:41:08.798Z",
+  "kind": "radio",
+  "label": "Big Trouble Records",
+  "radio": [
+   "Moxie"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house"
   ],
   "url": null,
   "vote": -1
@@ -5885,6 +6213,24 @@
    "electronic",
    "electro",
    "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3732584933": {
+  "artist": "Don Glori",
+  "at": "2026-12-17T13:50:43.639Z",
+  "kind": "artists",
+  "label": "Don Glori",
+  "radio": [],
+  "section": "jazz",
+  "tags": [
+   "house",
+   "jazz",
+   "soul",
+   "cosmic jazz",
+   "funk",
+   "mr bongo"
   ],
   "url": null,
   "vote": -1
@@ -6263,6 +6609,26 @@
   "url": null,
   "vote": 1
  },
+ "bc:3868473365": {
+  "artist": "Warren G ft. Nate Dogg",
+  "at": "2026-12-17T13:37:49.751Z",
+  "kind": "radio",
+  "label": "NUKG 24/7",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "2-step",
+   "electronic",
+   "garage house",
+   "nukg",
+   "uk garage",
+   "speed garage"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:3869355746": {
   "artist": "slavestudios",
   "at": "2026-12-13T15:28:13.108Z",
@@ -6343,6 +6709,23 @@
   "section": "on the radio",
   "tags": [
    "world"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3943188561": {
+  "artist": "Annie Hall",
+  "at": "2026-12-17T13:51:39.181Z",
+  "kind": "because",
+  "label": "Annie Hall",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "idm",
+   "braindance",
+   "breaks",
+   "electro"
   ],
   "url": null,
   "vote": -1
@@ -6583,6 +6966,21 @@
   "radio": [],
   "section": "other",
   "tags": [],
+  "url": null,
+  "vote": -1
+ },
+ "bc:4045987440": {
+  "artist": "Tomoki Sanders",
+  "at": "2026-12-17T13:39:31.065Z",
+  "kind": "radio",
+  "label": "Tomoki Sanders",
+  "radio": [
+   "Alexander Nut"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "jazz"
+  ],
   "url": null,
   "vote": -1
  },
@@ -7172,6 +7570,23 @@
   "url": null,
   "vote": -1
  },
+ "bc:480528334": {
+  "artist": "Fabio Santos",
+  "at": "2026-12-17T13:49:53.259Z",
+  "kind": "because",
+  "label": "Swingers",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:485073297": {
   "artist": "Ghost Funk Orchestra",
   "at": "2026-12-13T16:08:17.632Z",
@@ -7346,6 +7761,24 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:550616848": {
+  "artist": "Madlib",
+  "at": "2026-12-17T13:48:19.420Z",
+  "kind": "because",
+  "label": "Madlib",
+  "radio": [],
+  "section": "hip-hop/rap",
+  "tags": [
+   "four tet",
+   "hip-hop",
+   "hip-hop/rap",
+   "instrumental",
+   "madlib",
+   "quasimoto"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:550858333": {
   "artist": "FENIM0RE",
@@ -7576,6 +8009,26 @@
    "new age",
    "punk",
    "shoegaze"
+  ],
+  "url": null,
+  "vote": 1
+ },
+ "bc:603382105": {
+  "artist": "Steve Spacek",
+  "at": "2026-12-17T13:40:40.026Z",
+  "kind": "radio",
+  "label": "Steve Spacek",
+  "radio": [
+   "Alexander Nut"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "future soul",
+   "hip hop",
+   "footwork",
+   "new wave",
+   "uk bass"
   ],
   "url": null,
   "vote": 1
@@ -7931,6 +8384,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:764262090": {
+  "artist": "DFS",
+  "at": "2026-12-17T13:38:17.099Z",
+  "kind": "radio",
+  "label": "DFS",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "soul",
+   "boogie",
+   "disco",
+   "rhythm and blues"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:765177481": {
   "artist": "CRYME",
   "at": "2026-12-13T15:24:22.520Z",
@@ -8271,6 +8744,30 @@
   "url": null,
   "vote": 1
  },
+ "bc:874349464": {
+  "artist": "Stones Taro",
+  "at": "2026-12-17T13:47:37.701Z",
+  "kind": "because",
+  "label": "Stones Taro",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "garage",
+   "house",
+   "japan",
+   "jungle",
+   "tech house",
+   "techno",
+   "uk bass",
+   "uk garage",
+   "ukg",
+   "breakbeats",
+   "japanese"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:884389543": {
   "artist": "Fokuz Recordings",
   "at": "2026-12-16T09:00:37.767Z",
@@ -8288,6 +8785,27 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:927614342": {
+  "artist": "Telemakus",
+  "at": "2026-12-17T13:51:22.247Z",
+  "kind": "because",
+  "label": "Radio Juicy",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "electronica",
+   "hip hop",
+   "jazz",
+   "modern jazz",
+   "nu jazz",
+   "radio juicy",
+   "beats",
+   "jazzy hip hop"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:936040423": {
   "artist": "Markus Suckut",
@@ -8396,6 +8914,26 @@
   ],
   "section": "on the radio",
   "tags": [],
+  "url": null,
+  "vote": -1
+ },
+ "bc:990720455": {
+  "artist": "INVT",
+  "at": "2026-12-17T13:41:01.149Z",
+  "kind": "radio",
+  "label": "INVT",
+  "radio": [
+   "Moxie"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "dubstep",
+   "latin bass",
+   "tribal house",
+   "tribal techno",
+   "ukg"
+  ],
   "url": null,
   "vote": -1
  },
@@ -11151,6 +11689,22 @@
   "url": null,
   "vote": 1
  },
+ "dg:39275376": {
+  "artist": "Alistair Zaldua",
+  "at": "2026-12-17T13:47:02.272Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "contemporary",
+   "experimental",
+   "electronic",
+   "classical"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "dg:39276174": {
   "artist": "Alpha Steppa, Pasnbesa",
   "at": "2026-12-13T14:29:53.787Z",
@@ -11256,6 +11810,23 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "dg:39278619": {
+  "artist": "Gez Varley",
+  "at": "2026-12-17T13:47:17.148Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "dark ambient",
+   "drum n bass",
+   "techno",
+   "electronic"
+  ],
+  "url": null,
+  "vote": 1
  },
  "dg:39279384": {
   "artist": "Alain Reverb",

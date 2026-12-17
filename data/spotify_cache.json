@@ -499,6 +499,14 @@
   "checked": "2026-10-15",
   "tracks": []
  },
+ "bc:1179035674": {
+  "album": "https://open.spotify.com/album/0QM3hfF4N83iUaiWcAfo22",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:5nwMTvSdLRXfj9mOXPNP7h"
+  ],
+  "v": 2
+ },
  "bc:1180819918": {
   "album": "https://open.spotify.com/album/0ugia29R5TBn11SFoq2TGC",
   "checked": "2026-10-16",
@@ -1782,6 +1790,17 @@
   "checked": "2026-11-06",
   "tracks": []
  },
+ "bc:1640463230": {
+  "album": "https://open.spotify.com/album/195KuTnNKQdtZ2o9FzlvEN",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:0AlMN9YrxHFgDZXY2LTaPC",
+   "spotify:track:1Hc7BuudLXFXzEFMz4Iymp",
+   "spotify:track:4LZKv8wxDjtpJIBByd4fpj",
+   "spotify:track:7nsWNcijFYqkB3sjKYgInI"
+  ],
+  "v": 2
+ },
  "bc:164723448": {
   "album": "https://open.spotify.com/album/1FP9ixCxtce2M8K21JLXJ9",
   "checked": "2026-11-14",
@@ -2366,6 +2385,12 @@
    "spotify:track:7JbSl5gwpmoibb5jWE77bH"
   ]
  },
+ "bc:1875990480": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
+ },
  "bc:1876641394": {
   "album": null,
   "checked": "2026-10-15",
@@ -2759,6 +2784,15 @@
    "spotify:track:5nw6dEtFAeB4iwbtc4JKv4",
    "spotify:track:7jkmOlPoK7WPoIYETk2n42"
   ]
+ },
+ "bc:2070081088": {
+  "album": "https://open.spotify.com/album/0m9SODaCu0CCxW5PizzlKI",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:77EeAswlhgBYCloE9FX8wJ",
+   "spotify:track:0CcD5KG966DzWblfKcRukV"
+  ],
+  "v": 2
  },
  "bc:2070430138": {
   "album": null,
@@ -3567,6 +3601,12 @@
   "checked": "2026-10-17",
   "tracks": []
  },
+ "bc:2443157241": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
+ },
  "bc:2446366258": {
   "album": null,
   "checked": "2026-11-20",
@@ -4212,6 +4252,12 @@
   "tracks": [
    "spotify:track:0V4dQaajusFqP9kL6l1UEA"
   ]
+ },
+ "bc:2747469831": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
  },
  "bc:2748837431": {
   "album": null,
@@ -5075,6 +5121,22 @@
    "spotify:track:6IuXb0NrmvQQf4IjmdvK2V",
    "spotify:track:6napLXx30Vw8FkfxLOxgMU"
   ]
+ },
+ "bc:3149089081": {
+  "album": "https://open.spotify.com/album/4pDYkOvRt8GA6PxpVaHnLC",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:5mVNAL01dr6qjEWqwIMmmo",
+   "spotify:track:7Dz3hFXlpXZQ1BRoxAnQtP",
+   "spotify:track:749LHWHnLgeb2AWAAdolnK",
+   "spotify:track:4NiOo1SBW7LiZ2DMssD0SD",
+   "spotify:track:3NXtrTvffBr14K4qMHp55q",
+   "spotify:track:15JPLvzw97Nmf54scG5tqH",
+   "spotify:track:0roqQPvhcyDAs8qPIVN3Jn",
+   "spotify:track:3vp9H7zMM29vXM6jyd7sJc",
+   "spotify:track:2PGBGqkjFsAHErswPgszgT"
+  ],
+  "v": 2
  },
  "bc:3151346050": {
   "album": "https://open.spotify.com/album/7AaWBWQtiHLvPP6z8GzEIG",
@@ -6158,6 +6220,12 @@
   "checked": "2026-11-13",
   "tracks": []
  },
+ "bc:3620665732": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
+ },
  "bc:3622401925": {
   "album": "https://open.spotify.com/album/4C1xWCSxr09B9EiBnKl0sU",
   "checked": "2026-10-24",
@@ -6744,6 +6812,14 @@
   "tracks": [
    "spotify:track:2T94yZx8tWADtU3eIoGMrm"
   ]
+ },
+ "bc:3868473365": {
+  "album": "https://open.spotify.com/track/7nYvUtkQMx1v80S2FH2s9J",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:7nYvUtkQMx1v80S2FH2s9J"
+  ],
+  "v": 2
  },
  "bc:3869355746": {
   "album": null,
@@ -7694,6 +7770,12 @@
   "checked": "2026-10-31",
   "tracks": []
  },
+ "bc:480528334": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
+ },
  "bc:485905202": {
   "album": null,
   "checked": "2026-10-17",
@@ -7799,6 +7881,29 @@
   "album": null,
   "checked": "2026-10-15",
   "tracks": []
+ },
+ "bc:550616848": {
+  "album": "https://open.spotify.com/album/5ftKZ7X2vjjJ1HFQYQn1UF",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:75UDuZSnltCcdK5RIKEPvO",
+   "spotify:track:6ihRQT4eNRbvDS4V9oNoZE",
+   "spotify:track:41eWu1fcTG3jqjMthBvaja",
+   "spotify:track:026pfPaB52WIGawu0PzN5j",
+   "spotify:track:4DJ6Aw9QtUTY16FGSxgl94",
+   "spotify:track:0YDKs79BKbglQu8DNZA5KQ",
+   "spotify:track:2AfuPiYn8Ua5RsztuVOjgP",
+   "spotify:track:3HsInsCvtn0HojfzXkIfDr",
+   "spotify:track:4WFIJMRi7DQrQ35jmaov9s",
+   "spotify:track:4sjMb1ZnDsUV1CZkbb6FGb",
+   "spotify:track:7ujpvaMlfeIYssu8mxPqB3",
+   "spotify:track:0QNC3y9arOsMX5STsC1EJ9",
+   "spotify:track:3dh7qPjDq4q8QGD1s2obeC",
+   "spotify:track:7llj3CelJOkh7DXt1fXCo7",
+   "spotify:track:6CiNspIQrtm4KMPVQNy5IH",
+   "spotify:track:0tx0K8WxQPYPVuT2iPGOWC"
+  ],
+  "v": 2
  },
  "bc:555905069": {
   "album": null,
@@ -7976,6 +8081,12 @@
   "album": null,
   "checked": "2026-10-23",
   "tracks": []
+ },
+ "bc:603382105": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
  },
  "bc:60428320": {
   "album": null,
@@ -8389,6 +8500,12 @@
   "checked": "2026-10-16",
   "tracks": []
  },
+ "bc:764262090": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
+ },
  "bc:765177481": {
   "album": null,
   "checked": "2026-11-27",
@@ -8719,6 +8836,17 @@
   "tracks": [],
   "v": 2
  },
+ "bc:874349464": {
+  "album": "https://open.spotify.com/album/4p3JZQyFP9OeiUsfT4AlfA",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:1TSb79srXJ8U2OlHmcFhIA",
+   "spotify:track:6VfCOE3UQsTJguzfYKpwqJ",
+   "spotify:track:4uDMdAPRzi1YXOXuefZ3St",
+   "spotify:track:2ofautLczh3RAmizvi2DiA"
+  ],
+  "v": 2
+ },
  "bc:875395359": {
   "album": null,
   "checked": "2026-10-24",
@@ -8884,6 +9012,27 @@
   "album": null,
   "checked": "2026-11-13",
   "tracks": []
+ },
+ "bc:927614342": {
+  "album": "https://open.spotify.com/album/2wybYLaccS7y16e0bqr1zK",
+  "checked": "2026-12-17",
+  "tracks": [
+   "spotify:track:1tyv9IxwkQ96QnmI6AkoXD",
+   "spotify:track:2za5XDKEFe8kTOi0w2kPIf",
+   "spotify:track:1x3N5iLt63TTke9YILHkWP",
+   "spotify:track:3Vw6jxsmxkwMgYwNSyGO0v",
+   "spotify:track:5AWUYd6Hy1zS1wyUSOyDN1",
+   "spotify:track:58Hjh0cpp5V5cFTcQ15Wcr",
+   "spotify:track:1fFmd1dNthme62J8Kvmkhb",
+   "spotify:track:7EkcI6nlz0ct7RTYzEsVo6",
+   "spotify:track:3OpDRMwEaxG0fxiHWokkNz",
+   "spotify:track:3kQyMOmUetQoYrnNFy2nuE",
+   "spotify:track:2D1ZG3CPXzHG6RVHyjeqtq",
+   "spotify:track:2Mxzp883gtztbTkvldt8nu",
+   "spotify:track:4TCuAOOkAlGfIQeKn7pVXc",
+   "spotify:track:6BOaLdc674gpXuKXOIsaCu"
+  ],
+  "v": 2
  },
  "bc:928829611": {
   "album": "https://open.spotify.com/album/0t9JFWDMBbDGBkY0ak8yXH",
@@ -34166,6 +34315,12 @@
    "spotify:track:2X4ikTyVMbGeXmpt4krlpE"
   ]
  },
+ "dg:39275376": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
+ },
  "dg:39275424": {
   "album": "https://open.spotify.com/album/7rvR157tIRETHxFKjxetjc",
   "checked": "2026-12-15",
@@ -34377,6 +34532,12 @@
    "spotify:track:7JjRD0svC9pnBaG5f7LJ33",
    "spotify:track:62bbPscDuxQ9lgSVR2Tlvq"
   ]
+ },
+ "dg:39278619": {
+  "album": null,
+  "checked": "2026-12-17",
+  "tracks": [],
+  "v": 2
  },
  "dg:39278922": {
   "album": "https://open.spotify.com/album/3ZdM54j3zMl5UkeJvG7rVW",

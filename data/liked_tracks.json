@@ -224,6 +224,19 @@
    }
   ]
  },
+ "bc:1179035674": {
+  "ref": "bc:track:1179035674",
+  "tracks": [
+   {
+    "bpm": 128.51,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 0,
+    "seconds": 184,
+    "title": "Fajas"
+   }
+  ]
+ },
  "bc:1214607233": {
   "ref": "bc:album:1214607233",
   "tracks": [
@@ -901,6 +914,19 @@
    }
   ]
  },
+ "bc:1640463230": {
+  "ref": "bc:track:1640463230",
+  "tracks": [
+   {
+    "bpm": 123.13,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 295,
+    "title": "Shifting Phases"
+   }
+  ]
+ },
  "bc:1659234730": {
   "ref": "bc:track:1659234730",
   "tracks": [
@@ -1085,6 +1111,19 @@
     "n": 0,
     "seconds": 342,
     "title": "Go Berry"
+   }
+  ]
+ },
+ "bc:1875990480": {
+  "ref": "bc:track:1875990480",
+  "tracks": [
+   {
+    "bpm": 113.63,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 0,
+    "seconds": 331,
+    "title": "Don't Push It Don't Force It"
    }
   ]
  },
@@ -1416,6 +1455,19 @@
    }
   ]
  },
+ "bc:2070081088": {
+  "ref": "bc:track:2070081088",
+  "tracks": [
+   {
+    "bpm": 115.98,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 634,
+    "title": "Vendetta (Mark Pritchard Remix)"
+   }
+  ]
+ },
  "bc:2109722423": {
   "ref": "bc:album:2109722423",
   "tracks": [
@@ -1735,6 +1787,27 @@
     "n": 0,
     "seconds": 364,
     "title": "Love Me For Real (Nik Weston Edit)"
+   }
+  ]
+ },
+ "bc:2443157241": {
+  "ref": "bc:album:2443157241",
+  "tracks": [
+   {
+    "bpm": 130.01,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 305,
+    "title": "Mastaz At Work"
+   },
+   {
+    "bpm": 128.0,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 1,
+    "seconds": 292,
+    "title": "Mastaplanz"
    }
   ]
  },
@@ -2087,6 +2160,123 @@
     "n": 0,
     "seconds": 228,
     "title": "Just My Imagination (Running Away With Me)"
+   }
+  ]
+ },
+ "bc:2747469831": {
+  "ref": "bc:album:2747469831",
+  "tracks": [
+   {
+    "bpm": 99.9,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 395,
+    "title": "Chico Hamilton Quintet - Blue Sands"
+   },
+   {
+    "bpm": 115.25,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 1,
+    "seconds": 149,
+    "title": "Victor Feldman  - New Delhi"
+   },
+   {
+    "bpm": 151.93,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 343,
+    "title": "Hank Bagby\tIborian"
+   },
+   {
+    "bpm": 174.92,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 3,
+    "seconds": 253,
+    "title": "Les McCann - Damascus"
+   },
+   {
+    "bpm": 100.96,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 148,
+    "title": "Ken Jensen Quartet - Cheap Blue"
+   },
+   {
+    "bpm": 152.73,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 5,
+    "seconds": 243,
+    "title": "Buddy Collette\t- Jungle Pipe"
+   },
+   {
+    "bpm": 86.93,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 6,
+    "seconds": 317,
+    "title": "Earl Anderza - Outa Sight"
+   },
+   {
+    "bpm": 105.89,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 7,
+    "seconds": 712,
+    "title": "Curtis Amy - Shaker Heights"
+   },
+   {
+    "bpm": 103.22,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 8,
+    "seconds": 151,
+    "title": "Roy Haynes -\tWives And Lovers"
+   },
+   {
+    "bpm": 115.96,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 9,
+    "seconds": 624,
+    "title": "Curtis Amy & Dupree Bolton -\tNative Land"
+   },
+   {
+    "bpm": 78.72,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 10,
+    "seconds": 137,
+    "title": "Mills Monarchs Of Jazz\t- My! Oh! My!"
+   },
+   {
+    "bpm": 142.7,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 11,
+    "seconds": 252,
+    "title": "Harold Land -\tTimetable"
+   },
+   {
+    "bpm": 90.95,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 12,
+    "seconds": 508,
+    "title": "Now Creative Arts Ensemble\tPretty Good"
+   },
+   {
+    "bpm": 153.49,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 13,
+    "seconds": 513,
+    "title": "Charles Lloyd\t- Dervish Dance"
    }
   ]
  },
@@ -2534,6 +2724,83 @@
     "n": 1,
     "seconds": 1127,
     "title": "IV"
+   }
+  ]
+ },
+ "bc:3149089081": {
+  "ref": "bc:album:3149089081",
+  "tracks": [
+   {
+    "bpm": 128.86,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 384,
+    "title": "Movement 1"
+   },
+   {
+    "bpm": 117.59,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 1,
+    "seconds": 151,
+    "title": "Movement 2"
+   },
+   {
+    "bpm": 135.09,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 2,
+    "seconds": 152,
+    "title": "Movement 3"
+   },
+   {
+    "bpm": 136.91,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 3,
+    "seconds": 152,
+    "title": "Movement 4"
+   },
+   {
+    "bpm": 152.64,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 265,
+    "title": "Movement 5"
+   },
+   {
+    "bpm": 136.73,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 5,
+    "seconds": 531,
+    "title": "Movement 6"
+   },
+   {
+    "bpm": 92.7,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 6,
+    "seconds": 569,
+    "title": "Movement 7"
+   },
+   {
+    "bpm": 128.07,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 7,
+    "seconds": 443,
+    "title": "Movement 8"
+   },
+   {
+    "bpm": 124.85,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 8,
+    "seconds": 150,
+    "title": "Movement 9"
    }
   ]
  },
@@ -3228,6 +3495,43 @@
    }
   ]
  },
+ "bc:3620665732": {
+  "ref": "bc:album:3620665732",
+  "tracks": [
+   {
+    "bpm": 93.13,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 250,
+    "title": "A1 (Seq)"
+   },
+   {
+    "bpm": 160.0,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 1,
+    "seconds": 206,
+    "title": "A2"
+   },
+   {
+    "bpm": 109.96,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 2,
+    "seconds": 332,
+    "title": "B1"
+   },
+   {
+    "bpm": 140.99,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 3,
+    "seconds": 279,
+    "title": "B2"
+   }
+  ]
+ },
  "bc:3663868170": {
   "ref": "bc:track:3663868170",
   "tracks": [
@@ -3340,6 +3644,19 @@
     "n": 0,
     "seconds": 185,
     "title": "I Second That Emotion"
+   }
+  ]
+ },
+ "bc:3868473365": {
+  "ref": "bc:track:3868473365",
+  "tracks": [
+   {
+    "bpm": 134.65,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 249,
+    "title": "Regulate (Robbie T Remix)"
    }
   ]
  },
@@ -3642,6 +3959,27 @@
    }
   ]
  },
+ "bc:480528334": {
+  "ref": "bc:album:480528334",
+  "tracks": [
+   {
+    "bpm": 128.34,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 0,
+    "seconds": 322,
+    "title": "Love Nation"
+   },
+   {
+    "bpm": 131.0,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 315,
+    "title": "Love Machine"
+   }
+  ]
+ },
  "bc:523246600": {
   "ref": "bc:album:523246600",
   "tracks": [
@@ -3764,6 +4102,139 @@
    }
   ]
  },
+ "bc:550616848": {
+  "ref": "bc:album:550616848",
+  "tracks": [
+   {
+    "bpm": 98.21,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 76,
+    "title": "There Is No Time (Prelude)"
+   },
+   {
+    "bpm": 91.42,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 1,
+    "seconds": 125,
+    "title": "The Call"
+   },
+   {
+    "bpm": 136.33,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 2,
+    "seconds": 137,
+    "title": "Theme De Crabtree"
+   },
+   {
+    "bpm": 95.77,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 3,
+    "seconds": 218,
+    "title": "Road Of The Lonely Ones"
+   },
+   {
+    "bpm": 145.28,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 4,
+    "seconds": 141,
+    "title": "Loose Goose"
+   },
+   {
+    "bpm": 88.78,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 5,
+    "seconds": 135,
+    "title": "Dirtknock"
+   },
+   {
+    "bpm": 171.74,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 6,
+    "seconds": 207,
+    "title": "Hopprock"
+   },
+   {
+    "bpm": 90.96,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 7,
+    "seconds": 119,
+    "title": "Riddim Chant"
+   },
+   {
+    "bpm": 125.13,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 8,
+    "seconds": 171,
+    "title": "Sound Ancestors"
+   },
+   {
+    "bpm": 102.42,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 9,
+    "seconds": 162,
+    "title": "One For Quartabê / Right Now"
+   },
+   {
+    "bpm": 90.21,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 10,
+    "seconds": 136,
+    "title": "Hang Out (Phone Off)"
+   },
+   {
+    "bpm": 154.42,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 11,
+    "seconds": 172,
+    "title": "Two for 2 - For Dilla"
+   },
+   {
+    "bpm": 130.53,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 12,
+    "seconds": 217,
+    "title": "Latino Negro"
+   },
+   {
+    "bpm": 91.26,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 13,
+    "seconds": 148,
+    "title": "The New Normal"
+   },
+   {
+    "bpm": 116.73,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 14,
+    "seconds": 118,
+    "title": "Chino"
+   },
+   {
+    "bpm": 141.83,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 15,
+    "seconds": 193,
+    "title": "Duumbiyay"
+   }
+  ]
+ },
  "bc:563042151": {
   "ref": "bc:track:563042151",
   "tracks": [
@@ -3862,6 +4333,19 @@
    }
   ]
  },
+ "bc:603382105": {
+  "ref": "bc:track:603382105",
+  "tracks": [
+   {
+    "bpm": 122.99,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 438,
+    "title": "Still Waiting"
+   }
+  ]
+ },
  "bc:642707213": {
   "ref": "bc:album:642707213",
   "tracks": [
@@ -3906,6 +4390,19 @@
     "n": 0,
     "seconds": 170,
     "title": "SUPERNOVA"
+   }
+  ]
+ },
+ "bc:764262090": {
+  "ref": "bc:track:764262090",
+  "tracks": [
+   {
+    "bpm": 118.11,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 235,
+    "title": "My Old Piano"
    }
   ]
  },
@@ -4171,6 +4668,160 @@
     "n": 5,
     "seconds": 284,
     "title": "EYEZ (Sir Hiss Remix)"
+   }
+  ]
+ },
+ "bc:874349464": {
+  "ref": "bc:album:874349464",
+  "tracks": [
+   {
+    "bpm": 137.01,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 313,
+    "title": "Silhouette"
+   },
+   {
+    "bpm": 140.0,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 1,
+    "seconds": 258,
+    "title": "Doorkeeper"
+   },
+   {
+    "bpm": 91.61,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 2,
+    "seconds": 337,
+    "title": "Physics"
+   },
+   {
+    "bpm": 92.21,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 3,
+    "seconds": 309,
+    "title": "Hold On, Math"
+   }
+  ]
+ },
+ "bc:927614342": {
+  "ref": "bc:album:927614342",
+  "tracks": [
+   {
+    "bpm": 152.21,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 64,
+    "title": "Awaken - Intro"
+   },
+   {
+    "bpm": 89.5,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 184,
+    "title": "You Ready (feat. Marcelo Soler, Tane)"
+   },
+   {
+    "bpm": 129.94,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 132,
+    "title": "Jacochi (Phrases) (feat. Chino Corvalán)"
+   },
+   {
+    "bpm": 94.62,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 3,
+    "seconds": 231,
+    "title": "Mars Blues (feat. Chino Corvalán, Ted Taforo, Corydrums)"
+   },
+   {
+    "bpm": 112.34,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 4,
+    "seconds": 238,
+    "title": "All of This (feat. Ted Taforo, CARRTOONS, Tamuz, David James, Phøn, Gavin Grant)"
+   },
+   {
+    "bpm": 93.94,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 5,
+    "seconds": 146,
+    "title": "The New Heritage (feat. Kosie, Chino Corvalán, David James)"
+   },
+   {
+    "bpm": 106.11,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 6,
+    "seconds": 298,
+    "title": "City Dreams (feat. Phøn, Javier Santiago, Tamuz)"
+   },
+   {
+    "bpm": 94.0,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 7,
+    "seconds": 124,
+    "title": "Stoplight (feat. bastrd)"
+   },
+   {
+    "bpm": 128.98,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 8,
+    "seconds": 76,
+    "title": "Spirit C (Interlude)"
+   },
+   {
+    "bpm": 144.64,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 9,
+    "seconds": 173,
+    "title": "Awaken - Sunrise (feat. Alissa Johnson, Chino Corvalán)"
+   },
+   {
+    "bpm": 91.91,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 10,
+    "seconds": 112,
+    "title": "Moondrive"
+   },
+   {
+    "bpm": 119.78,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 11,
+    "seconds": 170,
+    "title": "You Ready Reprise (feat. CARRTOONS, David James, Ted Taforo)"
+   },
+   {
+    "bpm": 146.48,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 12,
+    "seconds": 102,
+    "title": "Third Sun (feat. Thomas Pridgen, Joey Garcia)"
+   },
+   {
+    "bpm": 97.5,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 13,
+    "seconds": 89,
+    "title": "After Hours - Outro"
    }
   ]
  },
@@ -6316,6 +6967,72 @@
     "n": 9,
     "seconds": 210,
     "title": "Bauble Dawdle"
+   }
+  ]
+ },
+ "dg:39275376": {
+  "ref": "bc:album:244741608",
+  "tracks": [
+   {
+    "bpm": 108.93,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 449,
+    "title": "choirs"
+   },
+   {
+    "bpm": 113.52,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 282,
+    "title": "sands"
+   },
+   {
+    "bpm": 122.6,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 2,
+    "seconds": 617,
+    "title": "ochre, red"
+   },
+   {
+    "bpm": 107.74,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 3,
+    "seconds": 383,
+    "title": "interlude"
+   },
+   {
+    "bpm": 114.82,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 317,
+    "title": "bulrushes"
+   },
+   {
+    "bpm": 117.36,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 5,
+    "seconds": 629,
+    "title": "la gran salina"
+   }
+  ]
+ },
+ "dg:39278619": {
+  "ref": "bc:track:603571275",
+  "tracks": [
+   {
+    "bpm": 95.66,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 245,
+    "title": "Paragon"
    }
   ]
  },
