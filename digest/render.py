@@ -613,6 +613,35 @@ def backlog_page(cfg, week, digests, all_votes):
     """Still to listen: records you haven't voted on. First "Best for you" (a playlist per style
     you like, from the last few weeks, this one included), then everything else from the weeks
     before this one, by genre. The page script also hides any voted on since the page was made."""
+    chips, main, cities, total, n_weeks = backlog_parts(cfg, week, digests, all_votes)
+    body = f"""<header class="top">
+ <div>
+  <h1>Still to listen</h1>
+  <p class="sub"><span class="n-live">{total}</span> records you haven't voted on. <strong>Best for you</strong> first: a
+  playlist for each style you like (on 3 or more of your 👍), picked from the last few weeks to match your taste,
+  with ▶ Play all. Then everything else from the {n_weeks} weeks before this one, by genre. Vote and they drop off.</p>
+ </div>
+</header>
+<nav class="jump" aria-label="Groups">{chips}</nav>
+<section class="filters" aria-label="Filters">
+ <label>City <select id="f-city"><option value="">All</option>{cities}</select></label>
+ <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
+  <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
+ <div class="view" role="group" aria-label="View">
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
+ </div>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres">
+{main}
+</main>
+<p class="empty" hidden>Nothing left to listen to — all caught up.</p>
+{PLAYER}"""
+    return _page("Still to listen", body, "", cfg["votes"]["worker_url"])
+
+
+def backlog_parts(cfg, week, digests, all_votes):
+    """Still to listen's insides for one person's votes: (jump chips, sections, city options, total, weeks)."""
     best = best_for_you(cfg, digests, all_votes)
     used = {r["key"] for rs in best.values() for r in rs}
     weeks = sorted((w for w in digests if w < week), reverse=True)[:cfg["digest"].get("backlog_weeks", 3)]
@@ -630,30 +659,7 @@ def backlog_page(cfg, week, digests, all_votes):
     chip2, part2 = _group("rest", "Everything else", {g: by_genre[g] for g in
                           sorted(by_genre, key=lambda g: (first.get(g, 3), g == "other", g))})
     total = len(used) + len(rest)
-    body = f"""<header class="top">
- <div>
-  <h1>Still to listen</h1>
-  <p class="sub"><span class="n-live">{total}</span> records you haven't voted on. <strong>Best for you</strong> first: a
-  playlist for each style you like (on 3 or more of your 👍), picked from the last few weeks to match your taste,
-  with ▶ Play all. Then everything else from the {len(weeks)} weeks before this one, by genre. Vote and they drop off.</p>
- </div>
-</header>
-<nav class="jump" aria-label="Groups">{chip1}{chip2}</nav>
-<section class="filters" aria-label="Filters">
- <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in rest)}</select></label>
- <label>Show <select id="f-show"><option value="unvoted" selected>Not voted yet</option><option value="">Everything</option><option value="liked">👍 Liked</option>
-  <option value="followed">Following</option><option value="for-you">For you</option><option value="random">Random picks</option></select></label>
- <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
- </div>
- <span id="vote-status" class="status" role="status"></span>
-</section>
-<main class="genres">
-{part1}{part2}
-</main>
-<p class="empty" hidden>Nothing left to listen to — all caught up.</p>
-{PLAYER}"""
-    return _page("Still to listen", body, "", cfg["votes"]["worker_url"])
+    return chip1 + chip2, part1 + part2, _options(r.get('city') for r in rest), total, len(weeks)
 
 
 # Playlists by the style tags on each record. Tags that mean the same sound are merged under one
@@ -1043,6 +1049,17 @@ SOURCE_NAMES = {c: n for c, n, _ in CATEGORIES}
 def taste_page(cfg, all_votes, saved, digests):
     """What your votes say: for sources, radio DJs, styles, labels and artists, how often you like
     what they bring compared with your usual rate, as the picks use it."""
+    sub, main = taste_parts(all_votes, saved)
+    body = f"""<header class="top"><div><h1>My taste</h1>
+<p class="sub">{sub}</p></div></header>
+<main class="archive taste-page">
+{main}
+</main>"""
+    return _page("My taste", body, "", cfg["votes"]["worker_url"])
+
+
+def taste_parts(all_votes, saved):
+    """My taste's insides for one person's votes: (the line at the top, the tables)."""
     from .votes import Taste
     taste = Taste(all_votes)
     ups = sum(1 for v in all_votes.values() if v.get("vote", 0) > 0)
@@ -1063,23 +1080,21 @@ def taste_page(cfg, all_votes, saved, digests):
                 f'<table class="taste">{body}</table></section>')
 
     usual = round(100 * ups / len(all_votes)) if all_votes else 0
-    body = f"""<header class="top"><div><h1>My taste</h1>
-<p class="sub">From {len(all_votes)} votes: you liked {ups}, about {usual}% (your usual rate). Each list shows how often you like
+    sub = f"""From {len(all_votes)} votes: you liked {ups}, about {usual}% (your usual rate). Each list shows how often you like
 what something brings against that usual rate. Names with only a few votes are pulled towards usual until there's more to go on,
 so 3 likes out of 3 counts for less than 120 out of 200. The picks on This week and Best for you use exactly this.
-{len(saved)} saved labels and artists. Updated every hour from 8am to midnight.</p></div></header>
-<main class="archive taste-page">
-{table("Where it came from", "source", min_votes=1, name=lambda n: SOURCE_NAMES.get(n, n))}
+{len(saved)} saved labels and artists. Updated every hour from 8am to midnight."""
+    main = f"""{table("Where it came from", "source", min_votes=1, name=lambda n: SOURCE_NAMES.get(n, n))}
 {table("Radio DJs", "radio", "Who played it, for records found on the radio.", min_votes=1)}
 {table("Styles", "tag", "The style tags on the records. Most for you first, least at the bottom.", top=20, bottom=12, min_votes=4)}
 {table("Labels", "label", min_votes=2)}
-{table("Artists", "artist", "Artists you've voted on at least twice.", min_votes=2)}
-</main>"""
-    return _page("My taste", body, "", cfg["votes"]["worker_url"])
+{table("Artists", "artist", "Artists you've voted on at least twice.", min_votes=2)}"""
+    return sub, main
 
 
 def write_week_pages(cfg, week, label, releases, playlists):
     """An older week's pages in the archive, remade (so records found on Bandcamp since play there)."""
+    releases = [r for r in releases if not r.get("for")]   # someone else's finds stay on their pages
     if cfg["digest"].get("only_playable", True):
         releases = [r for r in releases if _player_ref(r)]
     (DOCS / "digests" / f"{week}.html").write_text(digest_page(cfg, week, label, releases, playlists, "../"), encoding="utf-8")
@@ -1095,6 +1110,11 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "digests").mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "static", DOCS / "assets", dirs_exist_ok=True)
     shutil.copy(ROOT / "static" / "sw.js", DOCS / "sw.js")  # gig mode: must sit at the top to cover dj.html
+    # Records brought in only for someone else (found with their Search, or from a label they saved) stay off
+    # your pages; they're in the record data and search, for their own pages.
+    all_digests = digests
+    releases = [r for r in releases if not r.get("for")]
+    digests = {w: [r for r in rs if not r.get("for")] for w, rs in digests.items()}
     if cfg["digest"].get("only_playable", True):
         # Leave off releases with nothing to play. They stay in the digest's data, so one found on
         # Bandcamp or Spotify later (the Friday/Saturday lookups) appears when the page is next made.
@@ -1124,7 +1144,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     # Record data in 100 small files by the key's last two characters, so a record page
     # loads about 35 KB instead of everything.
     shards = {}
-    for key, rec in release_data(digests).items():
+    for key, rec in release_data(all_digests).items():
         shards.setdefault(key[-2:], {})[key] = rec
     folder = DOCS / "data" / "r"
     folder.mkdir(parents=True, exist_ok=True)
@@ -1134,10 +1154,45 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "recent.html").write_text(recent_page(cfg), encoding="utf-8")
     (DOCS / "search.html").write_text(search_page(cfg), encoding="utf-8")
     (DOCS / "inbox.html").write_text(inbox_page(cfg), encoding="utf-8")
-    (DOCS / "data" / "search.json").write_text(json.dumps(search_index(digests), separators=(",", ":")), encoding="utf-8")
+    (DOCS / "data" / "search.json").write_text(json.dumps(search_index(all_digests), separators=(",", ":")), encoding="utf-8")
     (DOCS / "taste.html").write_text(taste_page(cfg, all_votes or {}, saved or {}, digests), encoding="utf-8")
     write_labels(cfg, load_json("labels.json", {}) if labels is None else labels, digests, saved or {}, all_votes or {})
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+
+
+def personal_docs(cfg, week, releases, digests, people):
+    """Each person's own This week, Still to listen and My taste, made with the same code as yours from their
+    votes and saved labels: {name: {"week": {...}, "backlog": {...}, "taste": {...}}}. Their pages swap these in."""
+    from .votes import Taste, person_tag
+    out = {}
+    order = {"followed": 0, "for-you": 1}
+    for name, d in people.items():
+        votes_, saved = d.get("votes") or {}, d.get("saved") or {}
+        taste = Taste(votes_)
+        tag = person_tag(name)
+        mine = [dict(r) for r in releases if (not r.get("for") or tag in r["for"])]
+        if cfg["digest"].get("only_playable", True):
+            mine = [r for r in mine if _player_ref(r)]
+        n_for_you = sum(1 for r in mine if r.get("pick") == "for-you")
+        for r in mine:
+            theirs = bool(r.get("for"))
+            if not theirs and r.get("pick") in ("for-you", "followed"):
+                r["pick"] = ""          # yours, not theirs
+            if (r.get("label_key") or "") in saved:
+                r["pick"] = "followed"  # a label they saved
+        plain = [r for r in mine if not r.get("pick") and not r.get("found") and _genre(r) not in (CRATE, RADIO, SHOPS)]
+        for r in sorted(plain, key=lambda r: -taste.score(r))[:n_for_you]:
+            r["pick"] = "for-you"
+        ranked = {r["key"]: taste.score(r) for r in mine if _genre(r) in (CRATE, RADIO, SHOPS)}
+        mine.sort(key=lambda r: (order.get(r.get("pick"), 2), -ranked.get(r["key"], 0)))
+        jump, sections = _category_sections(mine, "")
+        theirs_digests = {w: [r for r in rs if not r.get("for") or tag in r["for"]] for w, rs in digests.items()}
+        chips, main, cities, total, n_weeks = backlog_parts(cfg, week, theirs_digests, votes_)
+        sub, tables = taste_parts(votes_, saved)
+        out[name] = {"week": {"jump": jump, "main": sections, "cities": _options(r.get("city") for r in mine), "count": count_line(mine)},
+                     "backlog": {"jump": chips, "main": main, "cities": cities, "total": total, "weeks": n_weeks},
+                     "taste": {"sub": sub, "main": tables}}
+    return out
 
 
 # --- Label pages ---------------------------------------------------------

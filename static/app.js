@@ -208,6 +208,15 @@
     return res.json();
   }
 
+  // One part of a signed-in person's own pages (week, backlog, taste, radio), unzipped; null if not made yet.
+  async function personal(part) {
+    const d = await call("/personal?part=" + part);
+    if (!d || !d.zip) return null;
+    const bytes = Uint8Array.from(atob(d.zip), (c) => c.charCodeAt(0));
+    const text = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+    return JSON.parse(text);
+  }
+
   async function askPin() {
     const entered = window.prompt("Enter your PIN (you only need to do this once on this device):");
     if (!entered) return false;
@@ -231,7 +240,7 @@
   (function () {
     let who = null;
     try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
-    const main = document.querySelector("main.taste-page, main.radio");   // Liked is made for them (below)
+    const main = null;   // Liked, This week, Still to listen, My taste and Radio are all made for them now (below)
     if (!who || who === "owner" || !main) return;
     const note = document.createElement("p");
     note.className = "guest-note";
@@ -731,8 +740,12 @@
   let radioData = null;
   const siteRoot = (() => { const l = document.querySelector('link[rel="stylesheet"]'); return l ? l.href.replace(/assets\/[^/]*$/, "") : ""; })();
   function loadRadioData() {
-    if (!radioData) radioData = fetch(siteRoot + "radio-data.json?v=" + Math.floor(Date.now() / 3.6e6))
-      .then((r) => (r.ok ? r.json() : { releases: [] })).then((d) => {
+    let guest = null;
+    try { guest = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
+    const source = guest && guest !== "owner" && worker
+      ? personal("radio").then((d) => d || { releases: [] }).catch(() => ({ releases: [] }))   // their own likes
+      : fetch(siteRoot + "radio-data.json?v=" + Math.floor(Date.now() / 3.6e6)).then((r) => (r.ok ? r.json() : { releases: [] }));
+    if (!radioData) radioData = source.then((d) => {
         // One entry per track worth playing (at least a minute long); a release not read yet is one entry (a random track).
         const items = [];
         d.releases.forEach((r) => {
@@ -1472,6 +1485,73 @@
     }).catch((e) => {
       main.innerHTML = '<p class="none">' + (e.message === "pin" ? "Sign in again in Settings to see your likes." : "Couldn't load your likes: try again in a moment.") + "</p>";
     });
+  })();
+  // This week, Still to listen and My taste, for someone signed in who isn't the site owner: their own
+  // versions (made each hour from their votes and saved labels, kept on the vote server) swapped in.
+  (function () {
+    let who = null;
+    try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
+    if (!who || who === "owner" || !worker) return;
+    const page = (location.pathname.split("/").pop() || "index.html");
+    const kind = { "index.html": "week", "": "week", "backlog.html": "backlog", "taste.html": "taste" }[page];
+    const main = document.querySelector("main");
+    if (!kind || !main || /\/digests\//.test(location.pathname)) return;
+    main.style.visibility = "hidden";                         // not a flash of the owner's page first
+    const show = () => { main.style.visibility = ""; };
+    const giveUp = setTimeout(show, 8000);
+    personal(kind).then((part) => {
+      if (!part) {
+        const note = document.createElement("p");
+        note.className = "guest-note";
+        note.textContent = "Hi " + who + ": your own version of this page is made by the next hourly update. Until then it's the site owner's.";
+        main.parentNode.insertBefore(note, main);
+        return;
+      }
+      document.querySelectorAll(".guest-note").forEach((n) => n.remove());
+      if (kind === "taste") {
+        const sub = document.querySelector("header.top p.sub");
+        if (sub) sub.innerHTML = part.sub;
+        main.innerHTML = part.main;
+        return;
+      }
+      cards.filter((c) => main.contains(c)).forEach((c) => {
+        cards.splice(cards.indexOf(c), 1);
+        const i = playable.indexOf(c); if (i >= 0) playable.splice(i, 1);
+      });
+      main.innerHTML = part.main;
+      const jump = document.querySelector("nav.jump");
+      if (jump) {
+        jump.innerHTML = part.jump;
+        jump.querySelectorAll(".chip").forEach((chip) => chip.addEventListener("click", (e) => {
+          const section = document.getElementById(chip.dataset.target);
+          if (!section) return;
+          e.preventDefault(); section.open = true; section.scrollIntoView({ behavior: "smooth", block: "start" });
+        }));
+      }
+      const citySel = document.getElementById("f-city");
+      if (citySel && part.cities !== undefined) citySel.innerHTML = '<option value="">All</option>' + part.cities;
+      const line = document.querySelector(".count-line");
+      if (line && part.count) line.textContent = part.count;
+      const made = Array.from(main.querySelectorAll(".card"));
+      made.forEach((c) => {
+        cards.push(c); paint(c);
+        c.querySelectorAll(".vote button").forEach((b) => b.addEventListener("click", () => vote(c, Number(b.dataset.vote)).then((v) => votedOn(c, v))));
+      });
+      registerCards(made.filter((c) => c.querySelector("button.play")));
+      main.querySelectorAll("button.save").forEach((b) => { saveButtons.push(b); b.addEventListener("click", () => toggleSave(b)); });
+      paintSaves();
+      main.querySelectorAll("button.play-all").forEach((b) => b.addEventListener("click", (e) => {
+        e.preventDefault(); e.stopPropagation();
+        const section = b.closest("details"), first = playable.find((c) => section.contains(c) && !c.hidden);
+        if (!first) return;
+        scope = section; section.open = true; play(first);
+      }));
+      return call("/votes").then((all) => {
+        Object.keys(all).forEach((k) => (votes[k] = all[k].vote));
+        made.forEach(paint);
+        applyFilters();
+      });
+    }).catch(() => { /* keep the owner's page */ }).finally(() => { clearTimeout(giveUp); show(); });
   })();
   if (bar) {
     document.getElementById("pl-prev").addEventListener("click", () => step(-1));

@@ -125,7 +125,48 @@ class Run:
         for key, entry in self.labels.items():
             if entry.get("followed") and key not in keys:
                 entry["followed"] = False
+            entry.pop("people", None)   # (an earlier version kept this in the file)
         self.follow_count = len(keys)
+        self.label_people = {}       # label key -> people's tags; in memory only, labels.json is public
+        # Labels other people saved: checked every run like yours, their new records kept for their pages only.
+        for name, d in (getattr(self, "people", None) or {}).items():
+            for k, v in (d.get("saved") or {}).items():
+                url = v.get("url") or ""
+                if not url or url.endswith("#unfollow"):
+                    continue
+                m = re.search(r"discogs\.com/(?:[a-z]{2}/)?label/(\d+)(?:-([^/?#]+))?", url)
+                if m:
+                    key = f"dg:{m.group(1)}"
+                    entry = self.labels.setdefault(key, {
+                        "name": v.get("name") or key, "source": "discogs", "discogs_id": int(m.group(1)),
+                        "first_seen": self.today, "last_checked": None, "known": None})
+                else:
+                    root = site_root(url if "://" in url else "https://" + url)
+                    key = label_key(root)
+                    entry = self.labels.setdefault(key, {
+                        "name": v.get("name") or key[3:], "source": "bandcamp", "url": root, "first_seen": self.today,
+                        "last_checked": None, "known": None})
+                entry.setdefault("kind", v.get("kind", "label"))
+                entry["excluded"] = None
+                tags = self.label_people.setdefault(key, [])
+                if votes.person_tag(name) not in tags:
+                    tags.append(votes.person_tag(name))
+
+    def watched(self, entry):
+        """Checked every run: you follow it, or someone else saved it."""
+        return bool(entry.get("followed") or any(self.labels.get(k) is entry for k in getattr(self, "label_people", {})))
+
+    def people_for(self, rel):
+        """Who else follows this record's label (their tags, not names)."""
+        keys = [rel.get("label_key") or ""]
+        if rel.get("self_released") and rel.get("bandcamp_url"):
+            keys.append(label_key(site_root(rel["bandcamp_url"])))
+        names = []
+        for k in keys:
+            for n in getattr(self, "label_people", {}).get(k) or []:
+                if n not in names:
+                    names.append(n)
+        return names
 
     def crate_labels(self):
         """The reissue labels in config.toml, less any you've stopped following on the Labels page."""
@@ -176,7 +217,7 @@ class Run:
         return key
 
     def excluded(self, rel):
-        if self.is_followed(rel):
+        if self.is_followed(rel) or self.people_for(rel):
             return False
         lc = self.cfg["labels"]
         name = rel.get("label")
@@ -240,7 +281,7 @@ class Run:
         found = 0
         for key in todo:
             entry = self.labels[key]
-            if not entry.get("followed") and self.out_of_time("Bandcamp label checks"):
+            if not self.watched(entry) and self.out_of_time("Bandcamp label checks"):
                 break
             try:
                 page = bc.label_music(entry["url"])
@@ -255,7 +296,7 @@ class Run:
             if entry["known"] is not None:
                 known = set(entry["known"])
                 to_read = [u for u in urls if u not in known and u not in listed]
-            elif entry.get("followed"):
+            elif self.watched(entry):
                 to_read = [u for u in urls[:6] if u not in listed]  # newly followed: its latest releases
             else:
                 to_read = []
@@ -293,7 +334,7 @@ class Run:
         fresh_count = 0
         for key in todo:
             entry = self.labels[key]
-            if not entry.get("followed") and self.out_of_time("Discogs label checks"):
+            if not self.watched(entry) and self.out_of_time("Discogs label checks"):
                 break
             try:
                 self.classify_discogs_label(dg, entry)
@@ -301,12 +342,12 @@ class Run:
                     continue
                 # First look at a label: just record its catalogue (or its 10 latest, if you follow it).
                 first_look = entry["known"] is None
-                limit = (10 if entry.get("followed") else 0) if first_look else 30
+                limit = (10 if self.watched(entry) else 0) if first_look else 30
                 fresh, ids = dg.label_new_releases(entry["discogs_id"], set(entry["known"] or []), year, limit)
             except Exception as exc:
                 log.warning("Discogs label %s failed: %s", entry["name"], exc)
                 continue
-            if entry["known"] is not None or entry.get("followed"):
+            if entry["known"] is not None or self.watched(entry):
                 for rel in fresh:
                     if entry["known"] is None and rel["added"] < self.since:
                         continue  # newly followed: only releases added since the last digest
@@ -354,13 +395,13 @@ class Run:
     def label_todo(self, source, cap):
         """Followed labels every run; the rest oldest-checked first, up to `cap`."""
         mine = [k for k, v in self.labels.items() if v["source"] == source]
-        followed = [k for k in mine if self.labels[k].get("followed")]
-        others = sorted((k for k in mine if not self.labels[k].get("followed") and not self.labels[k].get("excluded")),
+        followed = [k for k in mine if self.watched(self.labels[k])]
+        others = sorted((k for k in mine if not self.watched(self.labels[k]) and not self.labels[k].get("excluded")),
                         key=lambda k: self.labels[k]["last_checked"] or "")
         return followed + others[:cap]
 
     def classify_discogs_label(self, dg, entry):
-        if entry.get("followed"):
+        if self.watched(entry):
             if entry.pop("name_from_url", False):
                 entry["name"] = dg.label_info(entry["discogs_id"])["name"]
             entry["excluded"] = None
@@ -407,6 +448,7 @@ class Run:
         all_votes = votes.sync(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
         self.digests, self.all_votes = digests, all_votes
         self.saved = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
+        self.people = votes.people(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
         self.load_follows()
         self.featured = self.featured_labels()
 
@@ -450,7 +492,11 @@ class Run:
         followed = [r for r in pool if self.is_followed(r)]
         for rel in followed:
             rel["pick"] = "followed"
-        others = [r for r in pool if not self.is_followed(r)]
+        # New records from labels only other people saved: on their pages, not yours (and not counted in the size).
+        theirs = [r for r in pool if not self.is_followed(r) and self.people_for(r)]
+        for rel in theirs:
+            rel.update(pick="followed", **{"for": self.people_for(rel)})
+        others = [r for r in pool if not self.is_followed(r) and not self.people_for(r)]
         # Pick extra: some turn out to have nothing to play, and are swapped for playable ones below.
         wanted = round(size * cfg["digest"].get("pick_extra", 1.6))
         # A share of the page is kept for the style feeds (your styles), chosen by your taste;
@@ -481,7 +527,13 @@ class Run:
         self.mark_crate(releases + extras)
         self.match_on_bandcamp(bc, releases + extras)
         playlists = self.spotify(releases + extras)
-        releases = self.trim_to_playable(releases, size) + extras
+        for rel in theirs:
+            if rel["source"] == "bandcamp":
+                bc.enrich(rel)
+        if theirs:
+            self.match_on_bandcamp(bc, theirs)
+            self.note(f"Other people's labels: {len(theirs)} new releases, on their pages")
+        releases = self.trim_to_playable(releases, size) + extras + theirs
         order = {"followed": 0, "for-you": 1}
         releases.sort(key=lambda r: (order.get(r["pick"], 2), r.get("genre") or "", r["artist"].lower()))
         d = date.today()
@@ -489,6 +541,8 @@ class Run:
         clean = [{k: v for k, v in r.items() if k not in ("enriched", "upcoming", "added")} for r in releases]
         digests[self.week] = clean
         render.write_site(cfg, self.week, label, clean, playlists, digests, self.saved, all_votes)
+        if not self.dry_run:
+            send_personal(cfg, self.week, clean, digests, self.people)
         self.note(f"Digest {self.week}: {len(clean)} releases")
 
         if not self.dry_run:
@@ -965,7 +1019,7 @@ def analyse_set(cfg):
     (render.DOCS / "set-data.json").write_text(json.dumps({i: done[i] for i in crate if i in done}), encoding="utf-8")
 
 
-def analyse_liked(cfg, all_votes, digests):
+def analyse_liked(cfg, all_votes, digests, people=None):
     """Radio: the tracks of every liked Bandcamp release, with tempo and key, worked through a few
     minutes per run (newest likes first). Kept in data/liked_tracks.json; the page reads
     docs/radio-data.json (one entry per liked release, analysed or not)."""
@@ -974,6 +1028,11 @@ def analyse_liked(cfg, all_votes, digests):
     liked = sorted((k for k, v in all_votes.items() if v.get("vote", 0) > 0 and k in meta),
                    key=lambda k: all_votes[k].get("at") or "", reverse=True)
     liked = [k for k in liked if (render._player_ref(meta[k]) or "").startswith("bc:")]
+    mine = list(liked)
+    for d in (people or {}).values():   # everyone else's likes are worked through too, after yours
+        theirs = sorted((k for k, v in (d.get("votes") or {}).items() if v.get("vote", 0) > 0 and k in meta),
+                        key=lambda k: d["votes"][k].get("at") or "", reverse=True)
+        liked += [k for k in theirs if k not in liked and (render._player_ref(meta[k]) or "").startswith("bc:")]
     store = load_json("liked_tracks.json", {})
     minutes = cfg.get("liked_radio", {}).get("analyse_minutes", 10)
     min_seconds = cfg.get("liked_radio", {}).get("min_track_seconds", 60)
@@ -1017,6 +1076,12 @@ def analyse_liked(cfg, all_votes, digests):
             1 for k in liked if k in store for t in store[k]["tracks"]
             if t.get("bpm") is None and t.get("seconds", 0) >= min_seconds and t.get("failed", 0) < 3)
         log.info("Radio: analysed %d tracks; about %d tracks or releases still to do", done_tracks, left)
+    out = radio_releases(mine, meta, store)
+    (render.DOCS / "radio-data.json").write_text(json.dumps({"releases": out}, ensure_ascii=False), encoding="utf-8")
+
+
+def radio_releases(liked, meta, store):
+    """The Radio page's records: one entry per liked release (newest like first), with its tracks' tempo and key."""
     out = []
     for k in liked:
         r = meta[k]
@@ -1026,14 +1091,45 @@ def analyse_liked(cfg, all_votes, digests):
                     "s": render.playlist_tags(r) or [render._genre({x: y for x, y in r.items() if x not in ("radio", "shop", "crate")})],
                     "tr": [[t["n"], t["title"], t.get("seconds", 0), t.get("bpm"), t.get("camelot")]
                            for t in (store.get(k) or {}).get("tracks", [])]})
-    (render.DOCS / "radio-data.json").write_text(json.dumps({"releases": out}, ensure_ascii=False), encoding="utf-8")
+    return out
 
 
-def add_found(cfg, run, week, saved, digests, all_votes, most=25):
+def send_personal(cfg, week, releases, digests, people):
+    """Everyone else's own This week, Still to listen, My taste and Radio, sent to the vote server."""
+    if not people:
+        return
+    try:
+        docs = render.personal_docs(cfg, week, releases, digests, people)
+        meta = {r["key"]: r for w in digests.values() for r in w}
+        store = load_json("liked_tracks.json", {})
+        for name, d in people.items():
+            v = d.get("votes") or {}
+            liked = sorted((k for k, x in v.items() if x.get("vote", 0) > 0 and k in meta), key=lambda k: v[k].get("at") or "", reverse=True)
+            liked = [k for k in liked if (render._player_ref(meta[k]) or "").startswith("bc:")]
+            docs.setdefault(name, {})["radio"] = {"releases": radio_releases(liked, meta, store)}
+        # Each page zipped on its own (a phone fetches only the one it's on); mtime=0 so an unchanged page zips the same.
+        import base64
+        import gzip
+        packed = {name: {part: base64.b64encode(gzip.compress(json.dumps(v, ensure_ascii=False, separators=(",", ":")).encode("utf-8"), mtime=0)).decode()
+                         for part, v in d.items()} for name, d in docs.items()}
+        votes.push_personal(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), packed)
+    except Exception as exc:
+        log.warning("People's pages failed: %s", exc)
+
+
+def add_found(cfg, run, week, saved, digests, all_votes, most=25, people=None):
     """Liked records with a Bandcamp link that no weekly page has: added to `week` with found=True.
+    Other people's finds are added too, marked "for" them (on their pages, not yours).
     Returns how many were added. One that can't be read is tried again after a week."""
     known = {r["key"] for w in digests.values() for r in w}
     todo = [(k, v["url"]) for k, v in all_votes.items() if v.get("vote", 0) > 0 and v.get("url") and k not in known]
+    finders = {}
+    for name, d in (people or {}).items():
+        for k, v in (d.get("votes") or {}).items():
+            if v.get("vote", 0) > 0 and v.get("url") and k not in known:
+                finders.setdefault(k, []).append(votes.person_tag(name))
+                if k not in all_votes and all(k != t[0] for t in todo):
+                    todo.append((k, v["url"]))
     if not todo:
         return 0
     failed = run.state.setdefault("found_failed", {})
@@ -1051,8 +1147,11 @@ def add_found(cfg, run, week, saved, digests, all_votes, most=25):
             failed[key] = date.today().isoformat()
             continue
         rel.update(key=key, found=True, pick="", label_url=rel.get("label_url") or site_root(url))
+        if key not in all_votes or all_votes[key].get("vote", 0) <= 0:
+            rel["for"] = finders.get(key, [])
         added.append(rel)
-        all_votes[key].update(label=rel.get("label"), tags=rel.get("tags") or [], artist=rel.get("artist"), kind="found")
+        if key in all_votes:
+            all_votes[key].update(label=rel.get("label"), tags=rel.get("tags") or [], artist=rel.get("artist"), kind="found")
     if added:
         saved["releases"] = saved["releases"] + added
         digests[week] = saved["releases"]
@@ -1074,6 +1173,7 @@ def rebuild(cfg):
     # Fetch the latest votes and saved labels, so the Liked page and suggestions are up to date.
     all_votes = votes.sync(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
     saved_labels = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
+    people = votes.people(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
     votes.backup(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), os.environ.get("BACKUP_KEY"))
     # Look up any new likes on Spotify (a few each time, within the daily search allowance).
     run = Run(cfg)
@@ -1088,7 +1188,7 @@ def rebuild(cfg):
     # Records you liked that were never on a weekly page (found with Search, or in a label's back
     # catalogue): read their Bandcamp page and add them to this week, under You found.
     try:
-        if add_found(cfg, run, week, saved, digests, all_votes):
+        if add_found(cfg, run, week, saved, digests, all_votes, people=people):
             meta = {r["key"]: r for w in digests.values() for r in w}
     except Exception as exc:
         log.warning("Adding records you found failed: %s", exc)
@@ -1126,9 +1226,10 @@ def rebuild(cfg):
     except Exception as exc:
         log.warning("Set crate analysis failed: %s", exc)
     try:
-        analyse_liked(cfg, all_votes or {}, digests)
+        analyse_liked(cfg, all_votes or {}, digests, people)
     except Exception as exc:
         log.warning("Radio analysis failed: %s", exc)
+    send_personal(cfg, week, saved["releases"], digests, people)
     log.info("Rebuilt page for %s", week)
 
 

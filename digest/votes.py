@@ -38,6 +38,55 @@ def sync(worker_url, vote_key, digests):
     return votes
 
 
+def people(worker_url, vote_key, digests):
+    """Everyone else signed up on the site: {name: {"votes": {...}, "saved": {...}}}, their votes filled in
+    with label, tags and style from the digests the same way as yours (so their taste works the same)."""
+    if not worker_url or not vote_key:
+        return {}
+    get = lambda what: PoliteSession(0).get(worker_url.rstrip("/") + "/all?what=" + what,
+                                           headers={"Authorization": f"Bearer {vote_key}"}).json()
+    try:
+        every_vote, every_saved = get("votes"), get("saved")
+    except Exception as exc:
+        log.warning("People: could not reach the Worker (%s)", exc)
+        return {}
+    from .render import _category, _genre
+    meta = {r["key"]: r for releases in digests.values() for r in releases}
+    out = {}
+    for name, remote in (every_vote.get("people") or {}).items():
+        mine = {}
+        for key, v in (remote or {}).items():
+            rel = meta.get(key, {})
+            mine[key] = {"vote": v.get("vote", 0), "at": v.get("at"), "label": rel.get("label"), "tags": rel.get("tags") or [],
+                         "section": _genre(rel) if rel else None, "artist": rel.get("artist"), "radio": rel.get("radio") or [],
+                         "kind": _category(rel) if rel else None, "url": v.get("url")}
+        out[name] = {"votes": mine, "saved": (every_saved.get("people") or {}).get(name) or {}}
+    for name, saved in (every_saved.get("people") or {}).items():
+        out.setdefault(name, {"votes": {}, "saved": saved or {}})
+    log.info("People: %s", ", ".join(f"{n} ({len(d['votes'])} votes)" for n, d in out.items()) or "none")
+    return out
+
+
+def person_tag(name):
+    """A stand-in for a person's name in files that go on the public repo (records found for them, labels they
+    saved): a hash keyed with the secret VOTE_KEY, so it can't be traced back to them."""
+    import hashlib
+    import os
+    return hashlib.sha256((os.environ.get("VOTE_KEY", "") + "|person|" + name).encode("utf-8")).hexdigest()[:12]
+
+
+def push_personal(worker_url, vote_key, docs):
+    """Send each person's own pages to the Worker (kept there, read back only by them)."""
+    if not worker_url or not vote_key or not docs:
+        return
+    try:
+        got = PoliteSession(0).post(worker_url.rstrip("/") + "/personal", json=docs,
+                                    headers={"Authorization": f"Bearer {vote_key}"}).json()
+        log.info("People: %d page parts saved, %d unchanged", got.get("saved", 0), got.get("same", 0))
+    except Exception as exc:
+        log.warning("People: sending their pages failed (%s)", exc)
+
+
 def sync_set(worker_url, vote_key):
     """Your set crate (single tracks) from the Worker, kept in data/set.json."""
     crate = load_json("set.json", {})
