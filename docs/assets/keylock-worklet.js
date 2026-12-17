@@ -111,3 +111,38 @@ class RecTap extends AudioWorkletProcessor {
   }
 }
 registerProcessor("rec-tap", RecTap);
+
+// The mic's frequency shifter (anti-feedback): moves everything up by a few hertz, so sound that goes round the
+// speaker and back into the mic never lands on itself. Two allpass chains 90° apart across the audio band
+// (Olli Niemitalo's coefficients) make the signal's two halves; mixing them with a slowly turning phase shifts it.
+class FreqShift extends AudioWorkletProcessor {
+  static get parameterDescriptors() { return [{ name: "shift", defaultValue: 5, minValue: -50, maxValue: 50 }]; }
+  constructor() {
+    super();
+    this.a = [0.6923878, 0.9360654322959, 0.9882295226860, 0.9987488452737].map((x) => x * x);
+    this.b = [0.4021921162426, 0.8561710882420, 0.9722909545651, 0.9952884791278].map((x) => x * x);
+    this.sa = this.a.map(() => [0, 0, 0, 0]); this.sb = this.b.map(() => [0, 0, 0, 0]);
+    this.prev = 0; this.ph = 0;
+  }
+  chain(c, st, x) {
+    for (let k = 0; k < c.length; k++) {
+      const s = st[k], y = c[k] * (x + s[3]) - s[1];
+      s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y; x = y;
+    }
+    return x;
+  }
+  process(inputs, outputs, params) {
+    const inp = inputs[0][0], out = outputs[0][0];
+    if (!out) return true;
+    const step = 2 * Math.PI * params.shift[0] / sampleRate;
+    for (let i = 0; i < out.length; i++) {
+      const x = inp ? inp[i] : 0;
+      const re = this.prev; this.prev = this.chain(this.a, this.sa, x);   // one chain a sample late, as designed
+      const im = this.chain(this.b, this.sb, x);
+      out[i] = re * Math.cos(this.ph) + im * Math.sin(this.ph);   // + : shifts up
+      this.ph += step; if (this.ph > 2 * Math.PI) this.ph -= 2 * Math.PI;
+    }
+    return true;
+  }
+}
+registerProcessor("freq-shift", FreqShift);
