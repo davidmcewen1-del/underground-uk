@@ -20797,6 +20797,7 @@
   "url": "https://eartoground.bandcamp.com"
  },
  "bc:echoplexrecords": {
+  "about_checked": "2026-12-17",
   "city": "Bristol, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -20818,7 +20819,8 @@
    "bio": "Bristol record label curated by Inner Echo.",
    "image": "https://f4.bcbits.com/img/0041553513_10.jpg",
    "location": "Bristol, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://echoplexrecords.bandcamp.com"
@@ -25327,6 +25329,7 @@
   "url": "https://intersticerecords.bandcamp.com"
  },
  "bc:intriguemusic": {
+  "about_checked": "2026-12-17",
   "city": "Bristol, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -25453,7 +25456,8 @@
      "text": "YouTube",
      "url": "http://www.youtube.com/intriguemusic"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://intriguemusic.bandcamp.com"
@@ -38361,6 +38365,7 @@
     "art": "https://f4.bcbits.com/img/a1505052754_2.jpg",
     "artist": "Delia \"Dee Dee\" Gartrell",
     "player": "bc:album:2214464634",
+    "streams": 2,
     "title": "\"I Must Be Doing Something Right\" b/w \"Fight Fire With Fire\"",
     "url": "https://rocafortrecords.bandcamp.com/album/i-must-be-doing-something-right-b-w-fight-fire-with-fire"
    },
@@ -38368,6 +38373,7 @@
     "art": "https://f4.bcbits.com/img/a1306987018_2.jpg",
     "artist": "Hank Carbo",
     "player": "bc:album:1572296890",
+    "streams": 2,
     "title": "\"Fox In A Mini Skirt\" b/w \"Bad Luck\"",
     "url": "https://rocafortrecords.bandcamp.com/album/fox-in-a-mini-skirt-b-w-bad-luck"
    },
@@ -38375,6 +38381,7 @@
     "art": "https://f4.bcbits.com/img/a3459378608_2.jpg",
     "artist": "Phat Fred",
     "player": "bc:album:1489675936",
+    "streams": 2,
     "title": "\"Apple Pie\" b/w \"Chocolate Cake\"",
     "url": "https://rocafortrecords.bandcamp.com/album/apple-pie-b-w-chocolate-cake"
    },
@@ -38382,6 +38389,7 @@
     "art": "https://f4.bcbits.com/img/a1811696305_2.jpg",
     "artist": "DJ Format & Abdominal",
     "player": "bc:album:2934741189",
+    "streams": 2,
     "title": "\"We're Back\" b/w \"Diamond Hammer\"",
     "url": "https://rocafortrecords.bandcamp.com/album/were-back-b-w-diamond-hammer"
    },
@@ -38389,6 +38397,7 @@
     "art": "https://f4.bcbits.com/img/a4103393747_2.jpg",
     "artist": "Papas' Got",
     "player": "bc:album:3117100764",
+    "streams": 2,
     "title": "“I Wanna Love (LP Version)” b/w “I Wanna Love (Al Kent Edit)”",
     "url": "https://rocafortrecords.bandcamp.com/album/i-wanna-love-lp-version-b-w-i-wanna-love-al-kent-edit"
    },
@@ -38396,6 +38405,7 @@
     "art": "https://f4.bcbits.com/img/a3718342836_2.jpg",
     "artist": "Melvin Sparks",
     "player": "bc:album:2726570235",
+    "streams": 2,
     "title": "\"If You Want My Love\" b/w \"Get Down With The Get Down\"",
     "url": "https://rocafortrecords.bandcamp.com/album/if-you-want-my-love-b-w-get-down-with-the-get-down"
    },
@@ -38403,6 +38413,7 @@
     "art": "https://f4.bcbits.com/img/a1509744573_2.jpg",
     "artist": "Kind & Kinky Zoo",
     "player": "bc:album:1634508911",
+    "streams": 2,
     "title": "\"Wonder Zebra\" b/w \"V.L.A.M. (Lack Of Afro Remix)",
     "url": "https://rocafortrecords.bandcamp.com/album/wonder-zebra-b-w-v-l-a-m-lack-of-afro-remix"
    },
@@ -38410,6 +38421,7 @@
     "art": "https://f4.bcbits.com/img/a0333526833_2.jpg",
     "artist": "Cross Bronx Expressway",
     "player": "bc:album:3207457483",
+    "streams": 2,
     "title": "\"Cross Bronx Expressway\" b/w \"Help Your Brothers\"",
     "url": "https://rocafortrecords.bandcamp.com/album/cross-bronx-expressway-b-w-help-your-brothers"
    },
@@ -38417,6 +38429,7 @@
     "art": "https://f4.bcbits.com/img/a4112697719_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:2159486013",
+    "streams": 6,
     "title": "Africa Gone Funkee",
     "url": "https://rocafortrecords.bandcamp.com/album/africa-gone-funkee"
    },
@@ -38424,6 +38437,7 @@
     "art": "https://f4.bcbits.com/img/a2944731389_2.jpg",
     "artist": "Sylvin Marc",
     "player": "bc:album:1564957354",
+    "streams": 2,
     "title": "\"Listen to Something About Soul, Pt. 1\" b/w \"Listen To Something About Soul, Pt. 2\"",
     "url": "https://rocafortrecords.bandcamp.com/album/listen-to-something-about-soul-pt-1-b-w-listen-to-something-about-soul-pt-2"
    },
@@ -38431,6 +38445,7 @@
     "art": "https://f4.bcbits.com/img/a1889230996_2.jpg",
     "artist": "Orchestre Poly-Rythmo de l'Atlantique Cotonou de Dahomey (A Side) & Nkwitchoua (B Side)",
     "player": "bc:album:3634750069",
+    "streams": 2,
     "title": "\"Y Apas Moyen\" b/w \"Po Lusi\"",
     "url": "https://rocafortrecords.bandcamp.com/album/y-apas-moyen-b-w-po-lusi"
    },
@@ -38438,6 +38453,7 @@
     "art": "https://f4.bcbits.com/img/a0157878209_2.jpg",
     "artist": "Cissé Abdoulaye",
     "player": "bc:album:3220315728",
+    "streams": 2,
     "title": "\"Aw' Ye Douba Ke (45 Edit)\" b/w \"A Son Magni (Voodoocuts Re-Edit)\"",
     "url": "https://rocafortrecords.bandcamp.com/album/aw-ye-douba-ke-45-edit-b-w-a-son-magni-voodoocuts-re-edit"
    },
@@ -38445,6 +38461,7 @@
     "art": "https://f4.bcbits.com/img/a3287531164_2.jpg",
     "artist": "Camille Bob",
     "player": "bc:album:2125321172",
+    "streams": 2,
     "title": "\"Stop\" b​/​w \"I Got Loaded\"",
     "url": "https://rocafortrecords.bandcamp.com/album/stop-b-w-i-got-loaded"
    },
@@ -38452,6 +38469,7 @@
     "art": "https://f4.bcbits.com/img/a0392243032_2.jpg",
     "artist": "The Nitty Gritty Sextet",
     "player": "bc:album:2844027448",
+    "streams": 10,
     "title": "The Nitty Gritty Sextet",
     "url": "https://rocafortrecords.bandcamp.com/album/the-nitty-gritty-sextet"
    },
@@ -38459,6 +38477,7 @@
     "art": "https://f4.bcbits.com/img/a1366329240_2.jpg",
     "artist": "The Two",
     "player": "bc:album:2465494206",
+    "streams": 2,
     "title": "\"Blues In My Bones\" b/w \"On & On\"",
     "url": "https://rocafortrecords.bandcamp.com/album/blues-in-my-bones-b-w-on-on"
    },
@@ -38466,6 +38485,7 @@
     "art": "https://f4.bcbits.com/img/a1674844712_2.jpg",
     "artist": "Banny Price",
     "player": "bc:album:46860429",
+    "streams": 2,
     "title": "\"You Love Me Pretty Baby\" b/w \"Monkey See - Monkey Do\"",
     "url": "https://rocafortrecords.bandcamp.com/album/you-love-me-pretty-baby-b-w-monkey-see-monkey-do"
    },
@@ -38473,6 +38493,7 @@
     "art": "https://f4.bcbits.com/img/a1745858908_2.jpg",
     "artist": "The Slingshots",
     "player": "bc:album:1800261256",
+    "streams": 11,
     "title": "Is This Soul?",
     "url": "https://rocafortrecords.bandcamp.com/album/is-this-soul-2"
    },
@@ -38480,6 +38501,7 @@
     "art": "https://f4.bcbits.com/img/a2250892589_2.jpg",
     "artist": "Rail Band",
     "player": "bc:album:3099359651",
+    "streams": 2,
     "title": "\"Sex Machine\" b/w \"Massaré Mousso\"",
     "url": "https://rocafortrecords.bandcamp.com/album/sex-machine-b-w-massar-mousso"
    },
@@ -38487,6 +38509,7 @@
     "art": "https://f4.bcbits.com/img/a3425622627_2.jpg",
     "artist": "The Slingshots",
     "player": "bc:album:1125213147",
+    "streams": 2,
     "title": "\"Coffee Cold\" b/w \"She Ain't Got No Soul\"",
     "url": "https://rocafortrecords.bandcamp.com/album/coffee-cold-b-w-she-aint-got-no-soul"
    },
@@ -38494,6 +38517,7 @@
     "art": "https://f4.bcbits.com/img/a2203033615_2.jpg",
     "artist": "The Nitty Gritty Sextet",
     "player": "bc:album:1419706276",
+    "streams": 2,
     "title": "\"Something New\" b/w \"Nitty Boo Boo\"",
     "url": "https://rocafortrecords.bandcamp.com/album/something-new-b-w-nitty-boo-boo"
    },
@@ -38501,6 +38525,7 @@
     "art": "https://f4.bcbits.com/img/a2724630214_2.jpg",
     "artist": "Les Ambassadeurs Du Motel De Bamako",
     "player": "bc:album:1679244618",
+    "streams": 2,
     "title": "\"Get Up James\" b/w \"Make It Funky\"",
     "url": "https://rocafortrecords.bandcamp.com/album/get-up-james-b-w-make-it-funky"
    },
@@ -38508,6 +38533,7 @@
     "art": "https://f4.bcbits.com/img/a1584515346_2.jpg",
     "artist": "Bobby Marin",
     "player": "bc:album:2378820188",
+    "streams": 2,
     "title": "\"Movin' Much Too Fast\" b/w \"Mr. Skyjacker\"",
     "url": "https://rocafortrecords.bandcamp.com/album/movin-much-too-fast-b-w-mr-skyjacker"
    },
@@ -38515,6 +38541,7 @@
     "art": "https://f4.bcbits.com/img/a3954834338_2.jpg",
     "artist": "Johnny Zamot",
     "player": "bc:album:2199944969",
+    "streams": 2,
     "title": "\"Are You Ready\" b/w \"Hey Mama\"",
     "url": "https://rocafortrecords.bandcamp.com/album/are-you-ready-b-w-hey-mama"
    }
@@ -41224,6 +41251,7 @@
     "art": "https://f4.bcbits.com/img/a2232182135_2.jpg",
     "artist": "Ramachandra Borcar",
     "player": "bc:album:3506495627",
+    "streams": 1,
     "title": "The Melt Goes On Forever: The Art And Times of David Hammons",
     "url": "https://ramachandraborcar.bandcamp.com/album/the-melt-goes-on-forever-the-art-and-times-of-david-hammons"
    },
@@ -41231,6 +41259,7 @@
     "art": "https://f4.bcbits.com/img/a2197509138_2.jpg",
     "artist": "The Lafayette Afro-Rock Band",
     "player": "bc:album:3296341395",
+    "streams": 2,
     "title": "Darkest Light / Hihache",
     "url": "https://lafayetteafrorockband.bandcamp.com/album/darkest-light-hihache"
    },
@@ -41238,6 +41267,7 @@
     "art": "https://f4.bcbits.com/img/a1930468989_2.jpg",
     "artist": "Nubiyan Twist",
     "player": "bc:album:1425280620",
+    "streams": 17,
     "title": "Chasing Shadows (Deluxe Edition)",
     "url": "https://nubiyantwist.bandcamp.com/album/chasing-shadows-deluxe-edition"
    },
@@ -41245,6 +41275,7 @@
     "art": "https://f4.bcbits.com/img/a2802602602_2.jpg",
     "artist": "Momoko Gill",
     "player": "bc:album:3321020871",
+    "streams": 17,
     "title": "Momoko (Deluxe Edition)",
     "url": "https://momokogill.bandcamp.com/album/momoko-deluxe-edition"
    },
@@ -41252,6 +41283,7 @@
     "art": "https://f4.bcbits.com/img/a1844477578_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:312295313",
+    "streams": 14,
     "title": "Krismasi: Christmas Songs From Africa 1968-1982",
     "url": "https://strut.bandcamp.com/album/krismasi-christmas-songs-from-africa-1968-1982"
    },
@@ -41259,6 +41291,7 @@
     "art": "https://f4.bcbits.com/img/a2310490894_2.jpg",
     "artist": "Orchestra Baobab",
     "player": "bc:album:110661766",
+    "streams": 12,
     "title": "Made In Senegal",
     "url": "https://strut.bandcamp.com/album/made-in-senegal"
    },
@@ -41266,6 +41299,7 @@
     "art": "https://f4.bcbits.com/img/a0996526479_2.jpg",
     "artist": "Momoko Gill",
     "player": "bc:album:697972156",
+    "streams": 2,
     "title": "Rewind/Remind (Ben LaMar Gay Remix)",
     "url": "https://momokogill.bandcamp.com/album/rewind-remind-ben-lamar-gay-remix"
    },
@@ -41273,6 +41307,7 @@
     "art": "https://f4.bcbits.com/img/a1512396140_2.jpg",
     "artist": "Marla Kether",
     "player": "bc:album:504521610",
+    "streams": 5,
     "title": "Luso",
     "url": "https://marlakether.bandcamp.com/album/luso"
    },
@@ -41280,6 +41315,7 @@
     "art": "https://f4.bcbits.com/img/a1598375606_2.jpg",
     "artist": "Nubiyan Twist",
     "player": "bc:album:3411856066",
+    "streams": 1,
     "title": "Homecoming",
     "url": "https://nubiyantwist.bandcamp.com/album/homecoming"
    },
@@ -41287,6 +41323,7 @@
     "art": "https://f4.bcbits.com/img/a0087252521_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:4047958192",
+    "streams": 6,
     "title": "Befour (Remastered)",
     "url": "https://brianauger.bandcamp.com/album/befour-remastered"
    },
@@ -41294,6 +41331,7 @@
     "art": "https://f4.bcbits.com/img/a2523349028_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:3896494109",
+    "streams": 14,
     "title": "Malcolm Catto Presents: Quatermass Sound Lab",
     "url": "https://strut.bandcamp.com/album/malcolm-catto-presents-quatermass-sound-lab"
    },
@@ -41301,6 +41339,7 @@
     "art": "https://f4.bcbits.com/img/a0823144735_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:2929444652",
+    "streams": 13,
     "title": "Nigeria 80",
     "url": "https://strut.bandcamp.com/album/nigeria-80"
    },
@@ -41308,6 +41347,7 @@
     "art": "https://f4.bcbits.com/img/a1866947915_2.jpg",
     "artist": "Afterz, Troy, Três Chill, Haroldo Bontempo & Ebo Taylor",
     "player": "bc:album:228994161",
+    "streams": 2,
     "title": "Victory",
     "url": "https://strut.bandcamp.com/album/victory"
    },
@@ -41315,6 +41355,7 @@
     "art": "https://f4.bcbits.com/img/a2867088235_2.jpg",
     "artist": "Sun Ra Arkestra",
     "player": "bc:album:1325440892",
+    "streams": 26,
     "title": "Somewhere Over The Rainbow",
     "url": "https://sunrastrut.bandcamp.com/album/somewhere-over-the-rainbow"
    },
@@ -41322,6 +41363,7 @@
     "art": "https://f4.bcbits.com/img/a3114249482_2.jpg",
     "artist": "Lekan Animashaun",
     "player": "bc:album:2954080443",
+    "streams": 2,
     "title": "Low Profile",
     "url": "https://strut.bandcamp.com/album/low-profile"
    },
@@ -41329,6 +41371,7 @@
     "art": "https://f4.bcbits.com/img/a0525755897_2.jpg",
     "artist": "Matthew Herbert & Momoko Gill",
     "player": "bc:album:1627250843",
+    "streams": 16,
     "title": "Clay (Bonus Edition)",
     "url": "https://matthewherbert.bandcamp.com/album/clay-bonus-edition"
    },
@@ -41336,6 +41379,7 @@
     "art": "https://f4.bcbits.com/img/a1725654529_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:4112147473",
+    "streams": 9,
     "title": "A Better Land",
     "url": "https://brianauger.bandcamp.com/album/a-better-land"
    },
@@ -41343,6 +41387,7 @@
     "art": "https://f4.bcbits.com/img/a1980904723_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:1888891262",
+    "streams": 7,
     "title": "Reinforcements",
     "url": "https://brianauger.bandcamp.com/album/reinforcements"
    },
@@ -41350,6 +41395,7 @@
     "art": "https://f4.bcbits.com/img/a3180769563_2.jpg",
     "artist": "Marla Kether",
     "player": "bc:album:2502409253",
+    "streams": 3,
     "title": "Blessing",
     "url": "https://marlakether.bandcamp.com/album/blessing"
    },
@@ -41357,6 +41403,7 @@
     "art": "https://f4.bcbits.com/img/a2408570934_2.jpg",
     "artist": "Dr. K. Gyasi & His Noble Kings",
     "player": "bc:album:2219613606",
+    "streams": 2,
     "title": "Sikyi Highlife",
     "url": "https://strut.bandcamp.com/album/sikyi-highlife"
    },
@@ -41364,6 +41411,7 @@
     "art": "https://f4.bcbits.com/img/a0662223537_2.jpg",
     "artist": "Momoko Gill",
     "player": "bc:album:3970146872",
+    "streams": 2,
     "title": "BBC Maida Vale Session",
     "url": "https://momokogill.bandcamp.com/album/bbc-maida-vale-session"
    },
@@ -41371,6 +41419,7 @@
     "art": "https://f4.bcbits.com/img/a1611352970_2.jpg",
     "artist": "The Heliocentrics",
     "player": "bc:album:3722735866",
+    "streams": 4,
     "title": "Nuclear War",
     "url": "https://theheliocentrics.bandcamp.com/album/nuclear-war"
    },
@@ -41378,6 +41427,7 @@
     "art": "https://f4.bcbits.com/img/a2078107808_2.jpg",
     "artist": "Nubiyan Twist",
     "player": "bc:album:1014241524",
+    "streams": 11,
     "title": "Chasing Shadows",
     "url": "https://nubiyantwist.bandcamp.com/album/chasing-shadows"
    },
@@ -41385,6 +41435,7 @@
     "art": "https://f4.bcbits.com/img/a3209188559_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:385216215",
+    "streams": 6,
     "title": "Oblivion Express",
     "url": "https://brianauger.bandcamp.com/album/oblivion-express"
    },
@@ -41392,6 +41443,7 @@
     "art": "https://f4.bcbits.com/img/a2179842768_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:1987970286",
+    "streams": 6,
     "title": "Second Wind",
     "url": "https://brianauger.bandcamp.com/album/second-wind"
    },
@@ -41399,6 +41451,7 @@
     "art": "https://f4.bcbits.com/img/a3258795048_2.jpg",
     "artist": "Momoko Gill",
     "player": "bc:album:2224556901",
+    "streams": 11,
     "title": "Momoko",
     "url": "https://momokogill.bandcamp.com/album/momoko"
    },
@@ -41406,6 +41459,7 @@
     "art": "https://f4.bcbits.com/img/a3150667667_2.jpg",
     "artist": "Matthew Herbert & Momoko Gill",
     "player": "bc:album:2406418264",
+    "streams": 1,
     "title": "Babystar (Herbert's Anything Dub)",
     "url": "https://matthewherbert.bandcamp.com/album/babystar-herberts-anything-dub"
    },
@@ -41413,6 +41467,7 @@
     "art": "https://f4.bcbits.com/img/a1280341499_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:218393037",
+    "streams": 0,
     "title": "Definitely What",
     "url": "https://brianauger.bandcamp.com/album/definitely-what-2"
    },
@@ -41420,6 +41475,7 @@
     "art": "https://f4.bcbits.com/img/a0433333751_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:4291796410",
+    "streams": 0,
     "title": "Straight Ahead",
     "url": "https://brianauger.bandcamp.com/album/straight-ahead"
    },
@@ -41427,6 +41483,7 @@
     "art": "https://f4.bcbits.com/img/a3579483284_2.jpg",
     "artist": "Nubiyan Twist, Fatoumata Diawara",
     "player": "bc:track:2474224338",
+    "streams": 1,
     "title": "Chasing Shadows",
     "url": "https://nubiyantwist.bandcamp.com/track/chasing-shadows"
    },
@@ -41434,6 +41491,7 @@
     "art": "https://f4.bcbits.com/img/a3279441874_2.jpg",
     "artist": "Gasper Lawal",
     "player": "bc:album:2798995400",
+    "streams": 7,
     "title": "Ajomasé",
     "url": "https://strut.bandcamp.com/album/ajomas"
    },
@@ -41441,6 +41499,7 @@
     "art": "https://f4.bcbits.com/img/a0392442425_2.jpg",
     "artist": "Lafayette Afro Rock Band",
     "player": "bc:album:2491346262",
+    "streams": 10,
     "title": "Disco Frankenstein",
     "url": "https://lafayetteafrorockband.bandcamp.com/album/disco-frankenstein"
    },
@@ -41448,6 +41507,7 @@
     "art": "https://f4.bcbits.com/img/a0395977268_2.jpg",
     "artist": "Momoko Gill",
     "player": "bc:album:1902815234",
+    "streams": 2,
     "title": "No Others / When Palestine Is Free",
     "url": "https://momokogill.bandcamp.com/album/no-others-when-palestine-is-free"
    },
@@ -41455,6 +41515,7 @@
     "art": "https://f4.bcbits.com/img/a3604273000_2.jpg",
     "artist": "Herbert & Momoko",
     "player": "bc:track:3151290225",
+    "streams": 1,
     "title": "Babystar (Momoko Gill Remix)",
     "url": "https://matthewherbert.bandcamp.com/track/babystar-momoko-gill-remix"
    },
@@ -41462,6 +41523,7 @@
     "art": "https://f4.bcbits.com/img/a3974387887_2.jpg",
     "artist": "The Pyramids",
     "player": "bc:album:1540940216",
+    "streams": 15,
     "title": "Otherworldly",
     "url": "https://strut.bandcamp.com/album/otherworldly"
    },
@@ -41469,6 +41531,7 @@
     "art": "https://f4.bcbits.com/img/a0857039495_2.jpg",
     "artist": "Mulatu Astatke",
     "player": "bc:album:1944200381",
+    "streams": 11,
     "title": "Mulatu Plays Mulatu",
     "url": "https://mulatuastatke.bandcamp.com/album/mulatu-plays-mulatu"
    },
@@ -41476,6 +41539,7 @@
     "art": "https://f4.bcbits.com/img/a1467822550_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:777898537",
+    "streams": 0,
     "title": "Auger Incorporated",
     "url": "https://brianauger.bandcamp.com/album/auger-incorporated-2"
    },
@@ -41483,6 +41547,7 @@
     "art": "https://f4.bcbits.com/img/a1676438608_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:2123536548",
+    "streams": 0,
     "title": "Complete Oblivion - The Oblivion Express Box Set",
     "url": "https://brianauger.bandcamp.com/album/complete-oblivion-the-oblivion-express-box-set-2"
    },
@@ -41490,6 +41555,7 @@
     "art": "https://f4.bcbits.com/img/a2888697766_2.jpg",
     "artist": "Brian Auger",
     "player": "bc:album:1491325381",
+    "streams": 0,
     "title": "Far Horizons",
     "url": "https://brianauger.bandcamp.com/album/far-horizons"
    },
@@ -41497,6 +41563,7 @@
     "art": "https://f4.bcbits.com/img/a1196036460_2.jpg",
     "artist": "Sun Ra Arkestra",
     "player": "bc:album:2552309568",
+    "streams": 6,
     "title": "Hidden Fire",
     "url": "https://sunrastrut.bandcamp.com/album/hidden-fire"
    },
@@ -41504,6 +41571,7 @@
     "art": "https://f4.bcbits.com/img/a2220281621_2.jpg",
     "artist": "Mal Waldron",
     "player": "bc:album:95927927",
+    "streams": 9,
     "title": "Candy Girl",
     "url": "https://strut.bandcamp.com/album/candy-girl"
    },
@@ -41511,6 +41579,7 @@
     "art": "https://f4.bcbits.com/img/a3309185907_2.jpg",
     "artist": "Lori Vambe",
     "player": "bc:album:1203929921",
+    "streams": 0,
     "title": "Drumgita Solo",
     "url": "https://strut.bandcamp.com/album/drumgita-solo"
    },
@@ -41518,6 +41587,7 @@
     "art": "https://f4.bcbits.com/img/a0444841960_2.jpg",
     "artist": "Lori Vambe",
     "player": "bc:album:3236022746",
+    "streams": 0,
     "title": "Drumland Dreamland",
     "url": "https://strut.bandcamp.com/album/drumland-dreamland"
    },
@@ -41525,6 +41595,7 @@
     "art": "https://f4.bcbits.com/img/a1067073791_2.jpg",
     "artist": "Sun Ra Arkestra",
     "player": "bc:album:2857871567",
+    "streams": 3,
     "title": "Sleeping Beauty",
     "url": "https://sunrastrut.bandcamp.com/album/sleeping-beauty"
    },
@@ -41532,6 +41603,7 @@
     "art": "https://f4.bcbits.com/img/a4040535836_2.jpg",
     "artist": "Plunky & Oneness of Juju",
     "player": "bc:album:3214494842",
+    "streams": 9,
     "title": "Made Through Ritual",
     "url": "https://onenessofjuju.bandcamp.com/album/made-through-ritual"
    },
@@ -41539,6 +41611,7 @@
     "art": "https://f4.bcbits.com/img/a0223030718_2.jpg",
     "artist": "Herbert & Momoko",
     "player": "bc:album:436025515",
+    "streams": 11,
     "title": "Clay",
     "url": "https://momokogill.bandcamp.com/album/clay"
    },
@@ -41546,6 +41619,7 @@
     "art": "https://f4.bcbits.com/img/a1448804488_2.jpg",
     "artist": "Herbert & Momoko",
     "player": "bc:album:2738544554",
+    "streams": 11,
     "title": "Clay",
     "url": "https://matthewherbert.bandcamp.com/album/clay"
    },
@@ -41553,6 +41627,7 @@
     "art": "https://f4.bcbits.com/img/a1909549873_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:410565105",
+    "streams": 16,
     "title": "Edna Martinez Presents Picó: Sound System Culture From The Colombian Caribbean",
     "url": "https://ednamartinez.bandcamp.com/album/edna-martinez-presents-pic-sound-system-culture-from-the-colombian-caribbean-2"
    },
@@ -41560,6 +41635,7 @@
     "art": "https://f4.bcbits.com/img/a1278476239_2.jpg",
     "artist": "Nubiyan Twist",
     "player": "bc:album:332662742",
+    "streams": 9,
     "title": "NT Soundsystem",
     "url": "https://nubiyantwist.bandcamp.com/album/nt-soundsystem"
    },
@@ -41567,6 +41643,7 @@
     "art": "https://f4.bcbits.com/img/a3140504364_2.jpg",
     "artist": "Sun Ra Arkestra",
     "player": "bc:album:3185188306",
+    "streams": 3,
     "title": "On Jupiter",
     "url": "https://sunrastrut.bandcamp.com/album/on-jupiter"
    },
@@ -41574,6 +41651,7 @@
     "art": "https://f4.bcbits.com/img/a1439548865_2.jpg",
     "artist": "Beckie Bell",
     "player": "bc:album:3063167658",
+    "streams": 7,
     "title": "In Need Of...",
     "url": "https://strut.bandcamp.com/album/in-need-of"
    },
@@ -41581,6 +41659,7 @@
     "art": "https://f4.bcbits.com/img/a3866819993_2.jpg",
     "artist": "Idris Ackamoor, Rhodessa Jones, Danny Glover",
     "player": "bc:album:457185318",
+    "streams": 9,
     "title": "Artistic Being",
     "url": "https://idrisackamoor.bandcamp.com/album/artistic-being"
    },
@@ -41588,6 +41667,7 @@
     "art": "https://f4.bcbits.com/img/a2734748856_2.jpg",
     "artist": "Sun Ra Arkestra",
     "player": "bc:album:3751825836",
+    "streams": 47,
     "title": "Nuits de la Fondation Maeght",
     "url": "https://sunrastrut.bandcamp.com/album/nuits-de-la-fondation-maeght"
    },
@@ -41595,6 +41675,7 @@
     "art": "https://f4.bcbits.com/img/a4030242114_2.jpg",
     "artist": "Gyedu-Blay Ambolley",
     "player": "bc:album:453638736",
+    "streams": 6,
     "title": "Simigwa",
     "url": "https://strut.bandcamp.com/album/simigwa"
    },
@@ -41602,6 +41683,7 @@
     "art": "https://f4.bcbits.com/img/a2437598297_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:545531154",
+    "streams": 14,
     "title": "Mizik Maladi: Disques Debs International Vol. 3",
     "url": "https://disques-debs-international-strut.bandcamp.com/album/mizik-maladi-disques-debs-international-vol-3"
    },
@@ -41609,6 +41691,7 @@
     "art": "https://f4.bcbits.com/img/a1376256985_2.jpg",
     "artist": "Momoko Gill",
     "player": "bc:track:2675697595",
+    "streams": 1,
     "title": "Rewind/Remind",
     "url": "https://momokogill.bandcamp.com/track/rewind-remind-3"
    },
@@ -41616,6 +41699,7 @@
     "art": "https://f4.bcbits.com/img/a3309890774_2.jpg",
     "artist": "Francois Nyombo",
     "player": "bc:album:473348602",
+    "streams": 7,
     "title": "I'm Cool",
     "url": "https://strut.bandcamp.com/album/im-cool"
    },
@@ -41623,6 +41707,7 @@
     "art": "https://f4.bcbits.com/img/a0832409537_2.jpg",
     "artist": "Ice (Lafayette Afro-Rock Band)",
     "player": "bc:album:4266578814",
+    "streams": 8,
     "title": "Ice - Each Man Makes His Destiny",
     "url": "https://strut.bandcamp.com/album/ice-each-man-makes-his-destiny"
    },
@@ -41630,6 +41715,7 @@
     "art": "https://f4.bcbits.com/img/a4135801803_2.jpg",
     "artist": "The Qualities, Sun Ra",
     "player": "bc:album:2376753084",
+    "streams": 2,
     "title": "It's Christmas Time",
     "url": "https://strut.bandcamp.com/album/its-christmas-time"
    },
@@ -41637,6 +41723,7 @@
     "art": "https://f4.bcbits.com/img/a3399449390_2.jpg",
     "artist": "Chantal Curtis",
     "player": "bc:album:2904263430",
+    "streams": 6,
     "title": "Get Another Love",
     "url": "https://strut.bandcamp.com/album/get-another-love"
    },
@@ -41644,6 +41731,7 @@
     "art": "https://f4.bcbits.com/img/a4093813538_2.jpg",
     "artist": "Flock",
     "player": "bc:album:2739052537",
+    "streams": 10,
     "title": "Flock II",
     "url": "https://flock.bandcamp.com/album/flock-ii"
    },
@@ -41651,6 +41739,7 @@
     "art": "https://f4.bcbits.com/img/a3924472337_2.jpg",
     "artist": "Nubiyan Twist",
     "player": "bc:album:989113405",
+    "streams": 17,
     "title": "Find Your Flame (Deluxe Edition)",
     "url": "https://nubiyantwist.bandcamp.com/album/find-your-flame-deluxe-edition"
    },
@@ -41658,6 +41747,7 @@
     "art": "https://f4.bcbits.com/img/a0158261932_2.jpg",
     "artist": "The Malombo Jazz Men",
     "player": "bc:album:1329821044",
+    "streams": 6,
     "title": "Castle Lager Jazz Festival, 1964",
     "url": "https://strut.bandcamp.com/album/castle-lager-jazz-festival-1964"
    },
@@ -41665,6 +41755,7 @@
     "art": "https://f4.bcbits.com/img/a2323464892_2.jpg",
     "artist": "Nubiyan Twist",
     "player": "bc:track:1304462451",
+    "streams": 1,
     "title": "Breeze",
     "url": "https://nubiyantwist.bandcamp.com/track/breeze"
    },
@@ -41672,6 +41763,7 @@
     "art": "https://f4.bcbits.com/img/a1678619372_2.jpg",
     "artist": "Jabula",
     "player": "bc:album:153886936",
+    "streams": 7,
     "title": "Jabula With Me",
     "url": "https://strut.bandcamp.com/album/jabula-with-me"
    },
@@ -41679,6 +41771,7 @@
     "art": "https://f4.bcbits.com/img/a0802819556_2.jpg",
     "artist": "Julian Bahula's Jazz Afrika",
     "player": "bc:album:4122909657",
+    "streams": 6,
     "title": "Son Of The Soil",
     "url": "https://strut.bandcamp.com/album/son-of-the-soil"
    },
@@ -41686,6 +41779,7 @@
     "art": "https://f4.bcbits.com/img/a1031529771_2.jpg",
     "artist": "Ice, Lafayette Afro Rock Band",
     "player": "bc:album:2814158897",
+    "streams": 7,
     "title": "Afro Agban",
     "url": "https://strut.bandcamp.com/album/afro-agban"
    },
@@ -41693,6 +41787,7 @@
     "art": "https://f4.bcbits.com/img/a2783478922_2.jpg",
     "artist": "Crispy & Co., Lafayette Afro Rock Band",
     "player": "bc:album:2912272657",
+    "streams": 9,
     "title": "Funky Flavored",
     "url": "https://strut.bandcamp.com/album/funky-flavored"
    },
@@ -49046,6 +49141,7 @@
   "url": "https://windingroadrecords.bandcamp.com"
  },
  "bc:withbellsrecords": {
+  "about_checked": "2026-12-17",
   "city": "Sheffield, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -49077,7 +49173,8 @@
    "bio": "Independent record label based in Sheffield devoted to all sounds electronic.\n\nRun by Jay aka Laze (WBR0018)",
    "image": "https://f4.bcbits.com/img/0016913162_10.jpg",
    "location": "Sheffield, UK",
-   "websites": []
+   "websites": [],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://withbellsrecords.bandcamp.com"
@@ -51550,6 +51647,7 @@
   "source": "discogs"
  },
  "dg:10804": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 10804,
@@ -51594,6 +51692,39 @@
   "parents": [
    "Mondo Records Limited"
   ],
+  "profile": {
+   "bio": "House, trance, hard house and progressive house label started in 2000 by DJ and record producer Darren Tate.",
+   "image": "https://i.discogs.com/t_re_tUfFTYxnGyY3hlSgOSKpHPD7SEZAZmYpUw9TxE/rs:fit/g:sm/q:90/h:294/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwODA0/LTExMTkyNzY4NDcu/anBn.jpeg",
+   "location": null,
+   "parent": "Mondo Records Limited",
+   "websites": [
+    {
+     "text": "mondorecords.com",
+     "url": "http://www.mondorecords.com/"
+    },
+    {
+     "text": "myspace.com/mondorecordsuk",
+     "url": "http://www.myspace.com/mondorecordsuk"
+    },
+    {
+     "text": "facebook.com/mondorecords",
+     "url": "http://www.facebook.com/mondorecords"
+    },
+    {
+     "text": "twitter.com/mondorecords",
+     "url": "http://twitter.com/mondorecords"
+    },
+    {
+     "text": "soundcloud.com/mondorecords",
+     "url": "http://www.soundcloud.com/mondorecords"
+    },
+    {
+     "text": "youtube.com/MondoRecords",
+     "url": "http://www.youtube.com/MondoRecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:108219": {
@@ -64444,6 +64575,7 @@
   "source": "discogs"
  },
  "dg:14678": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 14678,
@@ -64504,6 +64636,39 @@
   "last_checked": "2026-11-13",
   "name": "Disco Gecko",
   "parents": [],
+  "profile": {
+   "bio": "Label set-up by Toby Marks in 1998 to release his Banco de Gaia recordings and to reissue some of his BDG work previously available on the Planet Dog labels.\nNow expanded to release other artists.",
+   "image": "https://i.discogs.com/8z0FCZc4fY8f2ujDHZzDb6y7H3ryas_uHcj0f8B9RTE/rs:fit/g:sm/q:90/h:100/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0Njc4/LTAwMS5naWY.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "discogecko.com",
+     "url": "http://www.discogecko.com/"
+    },
+    {
+     "text": "discogecko.bandcamp.com",
+     "url": "https://discogecko.bandcamp.com/"
+    },
+    {
+     "text": "twitter.com/disco_gecko",
+     "url": "https://twitter.com/disco_gecko"
+    },
+    {
+     "text": "facebook.com/discogeckorecordings",
+     "url": "https://www.facebook.com/discogeckorecordings"
+    },
+    {
+     "text": "instagram.com/discogeckorecordings",
+     "url": "https://www.instagram.com/discogeckorecordings/"
+    },
+    {
+     "text": "soundcloud.com/discogeckorecordings",
+     "url": "https://soundcloud.com/discogeckorecordings"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1473719": {
@@ -65910,6 +66075,7 @@
   "source": "discogs"
  },
  "dg:1529442": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1529442,
@@ -65970,6 +66136,31 @@
   "last_checked": "2026-11-13",
   "name": "Techne",
   "parents": [],
+  "profile": {
+   "bio": "Record label founded by .",
+   "image": "https://i.discogs.com/Pv3Ya2mdlNiYpVnw2vcL4a00rWN1chriX8mL7qrh48s/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1Mjk0/NDItMTU1MDE3MDU3/OS0zMTgwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/technerecords",
+     "url": "https://soundcloud.com/technerecords"
+    },
+    {
+     "text": "twitter.com/TechneRecords",
+     "url": "https://twitter.com/TechneRecords"
+    },
+    {
+     "text": "facebook.com/technerecordsLA",
+     "url": "https://www.facebook.com/technerecordsLA/"
+    },
+    {
+     "text": "instagram.com/technerecords",
+     "url": "https://www.instagram.com/technerecords/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1529832": {
@@ -73079,6 +73270,7 @@
   "source": "discogs"
  },
  "dg:1748700": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1748700,
@@ -73092,6 +73284,14 @@
   "last_checked": "2026-11-20",
   "name": "Helliwell Industries",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1749194": {
@@ -73379,6 +73579,7 @@
   "source": "discogs"
  },
  "dg:1757841": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1757841,
@@ -73421,6 +73622,19 @@
    "Black Hole Recordings",
    "Black Hole Recordings B.V."
   ],
+  "profile": {
+   "bio": "Previously named as Pure Trance Progressive.\n\nName appearances as found on this profile:\n- Pure Progressive \n- Pure Progressive Recordings",
+   "image": "https://i.discogs.com/XVzIobU2YWM_RlClZYjLirc8NJkzRmyghZXIIaToXYk/rs:fit/g:sm/q:90/h:474/w:474/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NTc4/NDEtMTU4MDAyOTg1/Mi02NzUxLmpwZWc.jpeg",
+   "location": null,
+   "parent": "Pure Trance Recordings",
+   "websites": [
+    {
+     "text": "puretrance.com/pure-progressive",
+     "url": "https://puretrance.com/pure-progressive"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1758024": {
@@ -73448,6 +73662,7 @@
   "source": "discogs"
  },
  "dg:1758243": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1758243,
@@ -73471,6 +73686,14 @@
   "last_checked": "2026-10-23",
   "name": "Paragon Productions",
   "parents": [],
+  "profile": {
+   "bio": "Drum & Bass label owned by Paragon (24)",
+   "image": "https://i.discogs.com/QEHnToQ_YWebcIP04wdr5X6yVKSrHtza5i9DNTOKm88/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NTgy/NDMtMTU4MDA2NDkw/MS00NjE0LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:17585": {
@@ -73995,6 +74218,7 @@
   "source": "discogs"
  },
  "dg:1772016": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1772016,
@@ -74040,6 +74264,14 @@
   "last_checked": "2026-11-20",
   "name": "Unheard Of Hope",
   "parents": [],
+  "profile": {
+   "bio": "Indie label from Coventry, UK",
+   "image": "https://i.discogs.com/kw1JJlvmZab-wfu7HXlBWSFFU72rRN4VM9-ufAnk0d4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NzIw/MTYtMTYwOTkzNDYy/NC0zODE4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1774116": {
@@ -75192,6 +75424,7 @@
   "source": "discogs"
  },
  "dg:1804772": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1804772,
@@ -75219,6 +75452,14 @@
   "parents": [
    "Moxy Muzik"
   ],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": "Moxy Muzik",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1804957": {
@@ -75301,6 +75542,7 @@
   "source": "discogs"
  },
  "dg:18108": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 18108,
@@ -75359,6 +75601,19 @@
   "last_checked": "2026-10-30",
   "name": "Research Records",
   "parents": [],
+  "profile": {
+   "bio": "Research is a Melbourne based, independently run record label.\n\nDistributed through Kudos.",
+   "image": "https://i.discogs.com/OkNklqncEZsA87-PZYPTXdiz6btzWUQ5iqSXq10YA_Y/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4MTA4/LTE2MjIyNTQ3MjIt/MTM5OC5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "researchrecords.bandcamp.com",
+     "url": "https://researchrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1813710": {
@@ -76850,6 +77105,7 @@
   "source": "discogs"
  },
  "dg:18594": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 18594,
@@ -76906,6 +77162,19 @@
   "last_checked": "2026-11-20",
   "name": "Earthrid",
   "parents": [],
+  "profile": {
+   "bio": "Earthrid releases unusual electronic music, without pursuing any genre. It was established in 2001 to promote the work of selected artists and therefore has an infrequent release schedule.",
+   "image": "https://i.discogs.com/5Z5G93QnomC4f1wXyMGwaj9B9KkW60My_Ubk7pwDW_M/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NTk0/LTE3ODYxMDM1NTIt/Mjc0MC5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "earthrid.com",
+     "url": "http://www.earthrid.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1859581": {
@@ -79774,6 +80043,7 @@
   "source": "discogs"
  },
  "dg:1929967": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1929967,
@@ -79820,6 +80090,23 @@
   "last_checked": "2026-11-20",
   "name": "Inu",
   "parents": [],
+  "profile": {
+   "bio": "UK",
+   "image": "https://i.discogs.com/xiauDsjs-KTa-GEI172yDM0aRECfslzOhecfX3ssGkE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5Mjk5/NjctMTc1NjA1Njc4/My0xNDE5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/inu_music",
+     "url": "https://soundcloud.com/inu_music"
+    },
+    {
+     "text": "inumusic.org",
+     "url": "https://www.inumusic.org/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:193028": {
@@ -81291,6 +81578,7 @@
   "source": "discogs"
  },
  "dg:1978524": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1978524,
@@ -81328,6 +81616,19 @@
   "last_checked": "2026-11-06",
   "name": "Specchio Uomo",
   "parents": [],
+  "profile": {
+   "bio": "Independent label based in the UK & Germany working the electronic genre including Nu Disco, Italo, Synthpop. Releasing music digitally, via CD, and vinyl/cassette.",
+   "image": "https://i.discogs.com/4sATIVVuxfQlGvWUzyfc6VxdQi2xrWrvDe-6TZgdRcU/rs:fit/g:sm/q:90/h:505/w:549/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5Nzg1/MjQtMTYwODc0MDA5/My0zMTAzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "specchiouomo.bandcamp.com",
+     "url": "https://specchiouomo.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:197898": {
@@ -83570,6 +83871,7 @@
   "source": "discogs"
  },
  "dg:2163": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2163,
@@ -83624,6 +83926,23 @@
   "last_checked": "2026-11-13",
   "name": "Trelik",
   "parents": [],
+  "profile": {
+   "bio": "Trelik is the second record label of Peter Ford, based in London, UK. The label was named after a building call Trellick Tower, near to where Baby Ford & Eon lived. While Ifach covers most of the work done together with Mark Broom, the basis for founding Trelik was the collaboration of Peter Ford and Ian \"Eon\" Loveday that started in 1992 with the Baby Ford single \"Fetish\" and was developed further on several 12\" singles / EPs on Guerilla and Vinyl Solution under the moniker Minimal Man. \n\nCompared to the Ifach sound, which shows techno music from a more subtle, melancholic side, the releases on Trelik are more danceable and \"progressive\", though they too have a warm, clear and emotional sound.",
+   "image": "https://i.discogs.com/mvBBfuyhHVeXw9AmuJsPNemKxa8FDzC4L-snsmHB-VE/rs:fit/g:sm/q:90/h:262/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNjMt/MTM2Mzg3NDIwMi0y/NjgwLmdpZg.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "music.hyperreal.org/bford/trelik",
+     "url": "http://music.hyperreal.org/bford/trelik/"
+    },
+    {
+     "text": "babyford.bandcamp.com/music",
+     "url": "https://babyford.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2163553": {
@@ -93299,6 +93618,7 @@
   "source": "discogs"
  },
  "dg:2858213": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2858213,
@@ -93359,6 +93679,23 @@
   "last_checked": "2026-11-06",
   "name": "Faculty One",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/1OX70lkrvjF22qw6uYw7yo01wXhU3C8M9H2mIYklOFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTgy/MTMtMTY1OTE2OTkz/OC0yOTM3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/facultyonerecords",
+     "url": "https://www.facebook.com/facultyonerecords/"
+    },
+    {
+     "text": "soundcloud.com/faculty-one",
+     "url": "https://soundcloud.com/faculty-one"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2859": {
@@ -94534,6 +94871,7 @@
   "source": "discogs"
  },
  "dg:2936675": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2936675,
@@ -94584,6 +94922,18 @@
   "last_checked": "2026-11-20",
   "name": "True Panther Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "True Panther Records (TP) is an independent record label founded by Dean Bein in San Francisco in 2008. The label eventually moved to New York, and was acquired by Matador Records of Beggars Group in 2009, remaining under that umbrella until 2017. After leaving Beggars Group, the label now goes by True Panther Records.",
+    "title": "True Panther",
+    "url": "https://en.wikipedia.org/wiki/True_Panther"
+   }
+  },
   "source": "discogs"
  },
  "dg:2938553": {
@@ -95697,6 +96047,7 @@
   "source": "discogs"
  },
  "dg:3036421": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3036421,
@@ -95720,6 +96071,14 @@
   "parents": [
    "Dub Junction"
   ],
+  "profile": {
+   "bio": "Chiptune dub label.",
+   "image": "https://i.discogs.com/5A0glK4XhZiTYA95nQTZgEXevCjkBq-StCl2pyb7eTI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwMzY0/MjEtMTcwNjM2OTE5/My04NDg3LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Dub Junction",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3042964": {
@@ -96377,6 +96736,7 @@
   "source": "discogs"
  },
  "dg:3122671": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3122671,
@@ -96434,6 +96794,23 @@
   "last_checked": "2026-11-13",
   "name": "Amigo Dubs",
   "parents": [],
+  "profile": {
+   "bio": "Independent UK Garage label.",
+   "image": "https://i.discogs.com/yT1uKrkGBAsYoj-JW4iLtD6yFaENmg8zu0VDSYh2928/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMjI2/NzEtMTc2OTg1MzEx/Ni0xOTE3LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "amigodubs.bandcamp.com",
+     "url": "https://amigodubs.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/amigodubs",
+     "url": "https://instagram.com/amigodubs"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3125524": {
@@ -96666,6 +97043,7 @@
   "source": "discogs"
  },
  "dg:3134585": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3134585,
@@ -96690,6 +97068,19 @@
   "last_checked": "2026-11-20",
   "name": "Doyenne",
   "parents": [],
+  "profile": {
+   "bio": "Doyenne is a London based DIY publisher and label focusing on new forms, objects and the divine feminine",
+   "image": "https://i.discogs.com/4wHgSJ8bIFK9fEvznpWuyb5zdtyLQi5RgTdgd4Ral2c/rs:fit/g:sm/q:90/h:567/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMzQ1/ODUtMTY3NjcyMjU2/MS05NTk5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "doyenne-books.bandcamp.com",
+     "url": "https://doyenne-books.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:31362": {
@@ -97091,6 +97482,7 @@
   "source": "discogs"
  },
  "dg:3163907": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3163907,
@@ -97108,6 +97500,19 @@
   "parents": [
    "GLBDOM"
   ],
+  "profile": {
+   "bio": "Underground Garage label by GLBDOM",
+   "image": "https://i.discogs.com/qX53BWBYuz-5TuiQzuW9ul29m8R3OR_VuzevmFOQhSQ/rs:fit/g:sm/q:90/h:503/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxNjM5/MDctMTY3ODM0Njk4/MC0xMDcxLmpwZWc.jpeg",
+   "location": null,
+   "parent": "GLBDOM",
+   "websites": [
+    {
+     "text": "soundcloud.com/reptile-mob    https://www.instagram.com/reptile_mobz",
+     "url": "https://soundcloud.com/reptile-mob    https://www.instagram.com/reptile_mobz/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:316486": {
@@ -101894,6 +102299,7 @@
   "source": "discogs"
  },
  "dg:3481954": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3481954,
@@ -101938,6 +102344,39 @@
   "last_checked": "2026-11-13",
   "name": "Creux La Nuit",
   "parents": [],
+  "profile": {
+   "bio": "Based in Montevideo, Uruguay, also operating in Liverpool and Portsmouth, England.\nCreux La Nuit (Often abbreviated to CLN) is a French House and electronic music adjacent record label founded originally as a musical collective by  (Patrick Capece) on September 6th 2023.\nThe collective transitioned into operating as a record label in early June of 2026.\nCo-owned by ,  (Lee Smith) (since December 25 2025) &  (Rico Canadinhas) (since August 29 2025). \nThe label has gained notoriety from fellow labels and artists such as , ,  & more.\n\nFor a brief period while operating as a collective, the label had a lo-fi house dedicated sub-collective.  was managed by  from late April to August of 2025, home to a small amount of releases by aliases of ,  and . It is now defunct.",
+   "image": "https://i.discogs.com/22ySGvtY8n6hl7IE8ByLE5-rojNwMTei_fiPW-wjkBo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0ODE5/NTQtMTc5MDYzNzgz/NC00ODU5LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "creuxlanuit.com",
+     "url": "https://creuxlanuit.com"
+    },
+    {
+     "text": "beatport.com/label/creux-la-nuit/396231",
+     "url": "https://www.beatport.com/label/creux-la-nuit/396231"
+    },
+    {
+     "text": "traxsource.com/label/79799/creux-la-nuit",
+     "url": "https://www.traxsource.com/label/79799/creux-la-nuit"
+    },
+    {
+     "text": "creuxlanuit.bandcamp.com",
+     "url": "https://creuxlanuit.bandcamp.com"
+    },
+    {
+     "text": "soundcloud.com/creuxlanuit",
+     "url": "https://soundcloud.com/creuxlanuit"
+    },
+    {
+     "text": "youtube.com/@creuxlanuit",
+     "url": "https://youtube.com/@creuxlanuit"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3482290": {
@@ -103684,6 +104123,7 @@
   "source": "discogs"
  },
  "dg:3609988": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3609988,
@@ -103712,6 +104152,23 @@
   "last_checked": "2026-11-20",
   "name": "GIIDUP Music",
   "parents": [],
+  "profile": {
+   "bio": "London based Drum & Bass label.",
+   "image": "https://i.discogs.com/e38mIFRzfrCfuavET4r6HEsTiOTv2i-gtSNVjypRenE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2MDk5/ODgtMTcwOTM3MTY4/NC03NjEwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "giidupmusic.bandcamp.com/music",
+     "url": "https://giidupmusic.bandcamp.com/music"
+    },
+    {
+     "text": "soundcloud.com/g-i-i-d-u-p-music",
+     "url": "https://soundcloud.com/g-i-i-d-u-p-music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3610033": {
@@ -107643,6 +108100,7 @@
   "source": "discogs"
  },
  "dg:3848999": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3848999,
@@ -107666,6 +108124,14 @@
   "parents": [
    "Conspiracy Dubz"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/WMzCfISeIk01iN3pWxRRElb2efB4M9D-HLQBq1Dbtho/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NDg5/OTktMTc2NTAyNjI3/Mi0yMzYxLnBuZw.jpeg",
+   "location": null,
+   "parent": "Conspiracy Dubz",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3850": {
@@ -108187,6 +108653,7 @@
   "source": "discogs"
  },
  "dg:3872202": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3872202,
@@ -108199,6 +108666,14 @@
   "last_checked": "2026-11-20",
   "name": "Wick Hollow Recordings",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/_PCLGqcIpsOfLOHGaEbokCbWhpSh7_43p_s7SUTGDYI/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NzIy/MDItMTcyOTYyMTA4/My05MDQ0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:38732": {
@@ -110620,6 +111095,7 @@
   "source": "discogs"
  },
  "dg:4028856": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4028856,
@@ -110647,6 +111123,27 @@
   "last_checked": "2026-11-20",
   "name": "Wilderness",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/OcVP7aNHrCmcTPFgNrAXQEGTRv5Fv9_KVYQExTqRAKo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwMjg4/NTYtMTc5MTE0ODg5/Ny0xMzE4LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "wildernesscomms.bandcamp.com",
+     "url": "https://wildernesscomms.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/wildernesscomms",
+     "url": "https://soundcloud.com/wildernesscomms"
+    },
+    {
+     "text": "instagram.com/wilderness.comms",
+     "url": "https://www.instagram.com/wilderness.comms"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:40294": {
@@ -111089,6 +111586,7 @@
   "source": "discogs"
  },
  "dg:4056191": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4056191,
@@ -111115,6 +111613,14 @@
   "last_checked": "2026-11-13",
   "name": "Arcane Dynamics",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4058441": {
@@ -111732,6 +112238,7 @@
   "source": "discogs"
  },
  "dg:409440": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 409440,
@@ -111757,6 +112264,19 @@
   "last_checked": "2026-11-13",
   "name": "OWL",
   "parents": [],
+  "profile": {
+   "bio": "UK label run by The Owl (4).",
+   "image": "https://i.discogs.com/eofZTXjM5V4QCidbUBL3UbrcQV5obVmCT1dFcvitBJw/rs:fit/g:sm/q:90/h:493/w:492/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwOTQ0/MC0xNTAyMDI1NTE2/LTcyMjkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/owl_the",
+     "url": "https://soundcloud.com/owl_the"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4095975": {
@@ -113761,6 +114281,7 @@
   "source": "discogs"
  },
  "dg:4254080": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4254080,
@@ -113775,6 +114296,27 @@
   "last_checked": "2026-11-13",
   "name": "Friday Island",
   "parents": [],
+  "profile": {
+   "bio": "Electronic music label run by Ben Edwards, aka thebassmonkey",
+   "image": "https://i.discogs.com/kAXzrxaJF4I6zi2sTHtvNupzfwbie_B0QFe-Fllo8yQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyNTQw/ODAtMTc1NzQ0OTAx/Ni03NTgzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "fridayisland.club",
+     "url": "https://fridayisland.club"
+    },
+    {
+     "text": "soundcloud.com/friday-island-music",
+     "url": "https://soundcloud.com/friday-island-music"
+    },
+    {
+     "text": "instagram.com/fridayisland.music",
+     "url": "https://www.instagram.com/fridayisland.music/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4256024": {
@@ -115234,6 +115776,7 @@
   "source": "discogs"
  },
  "dg:4331287": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4331287,
@@ -115250,6 +115793,14 @@
   "parents": [
    "Palace Trax"
   ],
+  "profile": {
+   "bio": "Sub-label of Palace Trax and ran by Palace Vinyl, London.",
+   "image": "https://i.discogs.com/fPztVqHZYdJke8rD58Vic6761JSH7avbIags5oOIEUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMzEy/ODctMTc2MzY1MjE0/My02ODE5LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Palace Trax",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4336432": {
@@ -115332,6 +115883,7 @@
   "source": "discogs"
  },
  "dg:4343689": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4343689,
@@ -115344,6 +115896,14 @@
   "last_checked": "2026-11-13",
   "name": "ULTRALOW",
   "parents": [],
+  "profile": {
+   "bio": "Ultra fresh label by DJ-HOTLINE 333, in support of the underground.\nFeeling low?",
+   "image": "https://i.discogs.com/h3t8LWTY6bKXM-fn45IbTENq6L30IVWm58EiNVo203c/rs:fit/g:sm/q:90/h:420/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzNDM2/ODktMTc2MzgzOTQ4/NS04NzkxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4346290": {
@@ -118839,6 +119399,7 @@
   "source": "discogs"
  },
  "dg:458764": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 458764,
@@ -118874,6 +119435,14 @@
   "last_checked": "2026-11-13",
   "name": "Hawklords",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:45909": {
@@ -119166,6 +119735,7 @@
   "source": "discogs"
  },
  "dg:4609704": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4609704,
@@ -119178,6 +119748,31 @@
   "last_checked": "2026-11-13",
   "name": "interiør",
   "parents": [],
+  "profile": {
+   "bio": "London based based label curated by Protocol (23).",
+   "image": "https://i.discogs.com/euErg5so9z9aPJ3K6wHyUFS1EwpBRjhbaBkAfzN3Ox0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ2MDk3/MDQtMTc4MjE0NDM2/MS05MDIxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "interiorr.bandcamp.com",
+     "url": "https://interiorr.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/protocol.intr",
+     "url": "https://www.instagram.com/protocol.intr/"
+    },
+    {
+     "text": "interiorlabel.com",
+     "url": "https://interiorlabel.com/"
+    },
+    {
+     "text": "on.soundcloud.com/fYm6ZHvmcJ9GUuSEIA",
+     "url": "https://on.soundcloud.com/fYm6ZHvmcJ9GUuSEIA"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4610406": {
@@ -120023,6 +120618,7 @@
   "source": "discogs"
  },
  "dg:4686288": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4686288,
@@ -120039,6 +120635,27 @@
   "last_checked": "2026-10-16",
   "name": "Gyaru Hate Records",
   "parents": [],
+  "profile": {
+   "bio": "Brazilian netlabel owned by dj pypershitfun dedicated to extreme music genres and otaku culture.\nThe label originated from an anonymous compilation organized by plug1707; however dj pypershitfun decided to start his own label to release music by friends and others interested in lolicore culture and otaku-related themes. The label was also moderated by the artists plug1707, Rat Loli Bukkake, and this person likes getting fisted by wUB.Man69.",
+   "image": "https://i.discogs.com/k0rBLA5FbpMQAAdP3aPxXPNa6pq8eVIaqM3Z4-KHX-o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ2ODYy/ODgtMTc5MTIyNjI1/NS05NDk1LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "youtube.com/@gyaruhaterecords",
+     "url": "https://www.youtube.com/@gyaruhaterecords"
+    },
+    {
+     "text": "archive.org/details/gyaruhaterecordsdiscography",
+     "url": "https://archive.org/details/gyaruhaterecordsdiscography"
+    },
+    {
+     "text": "gyaruhaterecords.bandcamp.com",
+     "url": "https://gyaruhaterecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4695381": {
@@ -120057,6 +120674,7 @@
   "source": "discogs"
  },
  "dg:470198": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 470198,
@@ -120099,6 +120717,27 @@
   "last_checked": "2026-11-13",
   "name": "Institution Of Rot",
   "parents": [],
+  "profile": {
+   "bio": "In history as in nature, the rotten is the laboratory of life. Karl Marx\n\nThe wonderful Schreber...ought to have been made a professor of psychiatry and director of a mental hospital. Sigmund Freud\n\nOnly that which can destroy itself is truly alive. C G Jung\n\nPlease Note: There are many 'histories/herstories' of the IOR, you may not recognise/Identify yourself with what is written below. \n\nSpeak according to the madness that seduces you. \n\nThe Institution of Rot (IOR) was founded by artist Richard Crow and writer Nick Couldry in 1992 as part of London’s Secret Spaces. Situated in a Victorian House in Islington, North London, Richard Crow's working and living space (since 1983), the IOR has been from 1992 - 1996 an active artist-run space dedicated to performance, audio works and site-specific installations. Rooted in a mindset of do-it-yourself production and collaboration, the IOR significantly contributed to the extraordinary dynamism of London’s artist-run spaces phenomenon of the 90's documented in the \"Life/Live\" anthology edited by Laurence Bossé and Hans-Ulrich Obrist (Musee d’Art Moderne de la Ville de Paris, 1996). IOR’s specific concerns (and obsessions) were the privacy of the human body and its public transformations (ingestion, expulsion, cleansing, confession, rituals and taboos).\n\nAt present the IOR remains a ‘living archive’ - a kind of hauntology of recordings, objects, texts and images. From 2002 (until July 2009) the space of the IOR remained 'open' as a po",
+   "image": "https://i.discogs.com/gS-NSc4w9Q3YAxttGDuKkHeNv86fMkpAYHipWROSKeA/rs:fit/g:sm/q:90/h:436/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3MDE5/OC0xNTI2NzY5OTc2/LTg5MTcuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "richardcrow.bandcamp.com",
+     "url": "https://richardcrow.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/groups/16026825239",
+     "url": "https://www.facebook.com/groups/16026825239/"
+    },
+    {
+     "text": "institution-of-rot.org",
+     "url": "https://institution-of-rot.org/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4707315": {
@@ -120314,6 +120953,7 @@
   "source": "discogs"
  },
  "dg:4714809": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4714809,
@@ -120326,6 +120966,18 @@
   "last_checked": "2026-11-20",
   "name": "NGL Music",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "NGL is the fourth extended play (EP) by American singer-songwriter JoJo. It was released on January 24, 2025, through her own imprint label Clover Music. Following her 2021 project Trying Not to Think About It, the EP spawned two singles, \"Porcelain\" and \"Too Much to Say\".",
+    "title": "NGL (EP)",
+    "url": "https://en.wikipedia.org/wiki/NGL_(EP)"
+   }
+  },
   "source": "discogs"
  },
  "dg:4716417": {
@@ -123186,6 +123838,7 @@
   "source": "discogs"
  },
  "dg:4778219": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4778219,
@@ -123197,6 +123850,14 @@
   "last_checked": "2026-11-13",
   "name": "Altas Forge Records Limited",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4778279": {
@@ -123214,6 +123875,7 @@
   "source": "discogs"
  },
  "dg:4778579": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4778579,
@@ -123225,6 +123887,14 @@
   "last_checked": "2026-11-13",
   "name": "Time Flies",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4780148": {
@@ -127293,6 +127963,7 @@
   "source": "discogs"
  },
  "dg:532572": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 532572,
@@ -127353,6 +128024,39 @@
   "last_checked": "2026-11-13",
   "name": "Selador Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Record label founded in 2013 by UK based Progressive House DJ's & producers Dave Seaman & Steve Parry (3).",
+   "image": "https://i.discogs.com/jLXQaXpRnBaDgvtObsc8bjauovIOWK7YvISKOlvtd28/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzMjU3/Mi0xMzY4NzI0Nzg2/LTk5ODUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "seladorrecordings.com",
+     "url": "https://www.seladorrecordings.com/"
+    },
+    {
+     "text": "facebook.com/SeladorRecordings",
+     "url": "https://www.facebook.com/SeladorRecordings"
+    },
+    {
+     "text": "instagram.com/selador_recordings",
+     "url": "https://www.instagram.com/selador_recordings/"
+    },
+    {
+     "text": "selador-recordings.bandcamp.com",
+     "url": "https://selador-recordings.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/selador-recordings",
+     "url": "https://soundcloud.com/selador-recordings"
+    },
+    {
+     "text": "youtube.com/SeladorRecordings",
+     "url": "https://www.youtube.com/SeladorRecordings"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:53262": {
@@ -128502,6 +129206,7 @@
   "source": "discogs"
  },
  "dg:556531": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 556531,
@@ -128521,6 +129226,14 @@
   "last_checked": "2026-11-13",
   "name": "Imprint Of Quality",
   "parents": [],
+  "profile": {
+   "bio": "Label run by",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:5577": {
@@ -128791,6 +129504,7 @@
   "source": "discogs"
  },
  "dg:562428": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 562428,
@@ -128840,6 +129554,31 @@
   "last_checked": "2026-11-13",
   "name": "Titan Audio",
   "parents": [],
+  "profile": {
+   "bio": "Trance label founded in early 2013 by UK DJ's & producers Akira Kayosa & Hugh Tolland.",
+   "image": "https://i.discogs.com/LWD-NVFwdeITkmRpQq492hutlQ1qOMaWFKzC459me-E/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2MjQy/OC0xMzczMjE2MTkx/LTc2NjcuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "titan-audio.co.uk",
+     "url": "http://www.titan-audio.co.uk"
+    },
+    {
+     "text": "facebook.com/Titan-Audio-153276548030395",
+     "url": "https://www.facebook.com/Titan-Audio-153276548030395"
+    },
+    {
+     "text": "twitter.com/Titan_Audio",
+     "url": "https://twitter.com/Titan_Audio"
+    },
+    {
+     "text": "soundcloud.com/titan-audio",
+     "url": "https://soundcloud.com/titan-audio"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:5634": {
@@ -138210,6 +138949,7 @@
   "source": "discogs"
  },
  "dg:78703": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 78703,
@@ -138252,6 +138992,14 @@
   "last_checked": "2026-11-13",
   "name": "Music To Die For",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/LQFD1PvZz3keoXLo2F-fCEt6wuhcna70e48yzk2QtZE/rs:fit/g:sm/q:90/h:322/w:369/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc4NzAz/LTEzMjEzNzE2ODcu/anBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:78710": {
@@ -139863,6 +140611,7 @@
   "source": "discogs"
  },
  "dg:8324": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 8324,
@@ -139923,6 +140672,39 @@
   "last_checked": "2026-11-13",
   "name": "2tuf 4u Records",
   "parents": [],
+  "profile": {
+   "bio": "Karl \"Tuff Enuff\" Brown started on the music scene playing Reggae, Rare Groove, Hip Hop, Techno & House. He then was invited into the group Double Trouble which produced the track \"Street Tuff\" which became a chart topping hit as Double Trouble & the Rebel Mc back in the 80's which went on to become a hit at No.3 in the National charts and around the world acclaim. He then moved on to form the production team Tuff Jam with his former Dj Partner Matt \"Jam\" Lamont with such hits as Rosie Gaines - Tina Moore - Lighthouse Family - En'vogue - Kristine Blond & Usher, just to name a few. Now no longer Djing in the club scene due to his new spiritual role as a Minister, now pursues his own Music Productions school (GROOVE SKOOL) helping budding producers to learn the Art of Music Production Creation & DJ Skills. \n\n2TUF-4U RECORDS was started by Karl \"Tuff Enuff\" Brown in 2002 as an outlet for his own productions soon after moving on from Tuff Jam but also for inspiring young and creative producers who didnt have an outlet for their material. The label now releases a mixture of Underground Garage, Funky House/Broken Beat/ and R&B by various new and more established artists. It was co-run by Broken Wax manager Edward Melconian from release 2T4U-004 until 2T4U-018. Edward now concentrates on other projects, but continues to have an involvement.",
+   "image": "https://i.discogs.com/29FKeKX6TDf0BYnbNQFvR1Vr5NgydEo1pwkCv1l7nD0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzMjQt/MTc5MTgyOTUxNy0z/NzYyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "2tuf4u.com",
+     "url": "http://www.2tuf4u.com"
+    },
+    {
+     "text": "2tuf4u.bandcamp.com",
+     "url": "http://www.2tuf4u.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/official2tuf4u",
+     "url": "http://www.facebook.com/official2tuf4u"
+    },
+    {
+     "text": "myspace.com/tuffjamproductions",
+     "url": "http://www.myspace.com/tuffjamproductions"
+    },
+    {
+     "text": "soundcloud.com/2tuf4u",
+     "url": "http://soundcloud.com/2tuf4u"
+    },
+    {
+     "text": "youtube.com/channel/UCxEP7mh--3CB2uMcwxGG_XQ",
+     "url": "http://www.youtube.com/channel/UCxEP7mh--3CB2uMcwxGG_XQ"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:833": {
@@ -142154,6 +142936,7 @@
   "source": "discogs"
  },
  "dg:897386": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 897386,
@@ -142214,6 +142997,23 @@
   "last_checked": "2026-11-13",
   "name": "Superordinate Music",
   "parents": [],
+  "profile": {
+   "bio": "UK electronic music label focused on the deeper side of techno and progressive.",
+   "image": "https://i.discogs.com/qtb8Q8vrjns7aDhGHyjN44sn6bkgh6kN34R0olCDH_0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NzM4/Ni0xNDUwMDcxNzY1/LTk3MDQuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/superordinate-music",
+     "url": "https://soundcloud.com/superordinate-music"
+    },
+    {
+     "text": "facebook.com/Superordinate-Music-855367861168747",
+     "url": "https://www.facebook.com/Superordinate-Music-855367861168747"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:89761": {
@@ -142376,6 +143176,7 @@
   "source": "discogs"
  },
  "dg:90035": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 90035,
@@ -142397,6 +143198,39 @@
   "last_checked": "2026-11-20",
   "name": "Sonet",
   "parents": [],
+  "profile": {
+   "bio": "Sonet Music is a new vinyl only label which sets out with the goal of putting forward captivating underground music from the deeper end of the electronic music spectrum.",
+   "image": "https://i.discogs.com/3DXadFtYWOChjG2cEJnDbDm7aGKp1bugO-WVg63Nt_E/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwMDM1/LTE2MjAyMDgyODYt/MzQ2Ny5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "sonetmusic.co.uk",
+     "url": "https://www.sonetmusic.co.uk"
+    },
+    {
+     "text": "facebook.com/sonetmusichq",
+     "url": "https://www.facebook.com/sonetmusichq"
+    },
+    {
+     "text": "instagram.com/sonetmusic",
+     "url": "https://www.instagram.com/sonetmusic/"
+    },
+    {
+     "text": "soundcloud.com/sonet44",
+     "url": "https://soundcloud.com/sonet44"
+    },
+    {
+     "text": "deejay.de/Sonet__L289557",
+     "url": "https://www.deejay.de/Sonet__L289557"
+    }
+   ],
+   "wiki": {
+    "extract": "Sonet Records was a jazz, pop and rock record label operating as an imprint of Universal Music Sweden. It was founded in Sweden in 1956.",
+    "title": "Sonet Records",
+    "url": "https://en.wikipedia.org/wiki/Sonet_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:905737": {
@@ -142631,6 +143465,7 @@
   "source": "discogs"
  },
  "dg:917667": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 917667,
@@ -142660,6 +143495,23 @@
   "last_checked": "2026-10-30",
   "name": "Underlying Form",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label run by Darren Allen",
+   "image": "https://i.discogs.com/w_yrKAoBLCyf09BoVgXUplf3vN8FHbldPXEuXBH7zu4/rs:fit/g:sm/q:90/h:281/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkxNzY2/Ny0xNjc3MzM4OTQ5/LTg4NDkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/underlyingform",
+     "url": "https://soundcloud.com/underlyingform"
+    },
+    {
+     "text": "underlyingform.bandcamp.com",
+     "url": "https://underlyingform.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:918190": {
@@ -143110,6 +143962,7 @@
   "source": "discogs"
  },
  "dg:932768": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 932768,
@@ -143168,6 +144021,39 @@
   "last_checked": "2026-11-20",
   "name": "Infernal Sounds",
   "parents": [],
+  "profile": {
+   "bio": "‘Infernal Sounds’ is a YouTube channel which prides itself on providing lovers of bass music (mainly dubstep) with the freshest uploads, both promotional and exclusive. \n\nHaving branched out into a label in 2016, they've seen a succession of bass fuelled, sound system orientated releases. In attempt to continue breathing life and spreading the positive vibrations of the scene, their main objective is to shed light on unknown, under-rated artists and help the scene flourish in any way possible.",
+   "image": "https://i.discogs.com/0YdiOeey1B6T9l6_IMHlfuMHXFkLNSu0NT_XKbvOcj0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkzMjc2/OC0xNDUwODg0Mjkx/LTQwNDYuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "youtube.com/user/MrDrewy93",
+     "url": "http://www.youtube.com/user/MrDrewy93"
+    },
+    {
+     "text": "twitter.com/InfernalSounds",
+     "url": "http://twitter.com/InfernalSounds"
+    },
+    {
+     "text": "soundcloud.com/infernal_sounds",
+     "url": "http://soundcloud.com/infernal_sounds"
+    },
+    {
+     "text": "instagram.com/infernal_sounds",
+     "url": "http://instagram.com/infernal_sounds/"
+    },
+    {
+     "text": "infernalsounds.bigcartel.com",
+     "url": "https://infernalsounds.bigcartel.com"
+    },
+    {
+     "text": "infernalsounds.bandcamp.com",
+     "url": "https://infernalsounds.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:93330": {
