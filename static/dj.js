@@ -619,7 +619,7 @@
         <label class="btn d-file" title="Play a file from this iPad (FLAC, WAV, AIFF, MP3…)">📁 FILE
           <input type="file" accept="audio/*,.flac,.wav,.aif,.aiff,.m4a,.alac,.mp3" hidden></label>
       </div>
-      <div class="d-pads">${CUE_COLOURS.map((c, i) => `<button type="button" class="pad" data-cue="${i}" style="--pad:${c}" aria-label="Hot cue ${CUE_NAMES[i]}">${CUE_NAMES[i]}</button>`).join("")}</div>
+      <div class="d-pads" data-bank="0">${CUE_COLOURS.map((c, i) => `<button type="button" class="pad" data-cue="${i}" style="--pad:${c}" aria-label="Hot cue ${CUE_NAMES[i]}" data-bank="${i < 4 ? 0 : 1}">${CUE_NAMES[i]}</button>`).join("")}<button type="button" class="d-bank" aria-label="Show hot cues E to H">E–H</button></div>
       <div class="d-loops">
         <span class="row-label">LOOP</span>
         ${[1, 2, 4, 8, 16].map((n) => `<button type="button" class="btn loop" data-beats="${n}">${n}</button>`).join("")}
@@ -1145,6 +1145,8 @@
     function saveCues() { djData.save("cues", id, hot); }
     function paintPads() {
       box.querySelectorAll(".pad").forEach((p) => p.classList.toggle("set", hot[Number(p.dataset.cue)] !== null));
+      const bank = Number($(".d-pads").dataset.bank), other = bank ? hot.slice(0, 4) : hot.slice(4);
+      $(".d-bank").classList.toggle("has", other.some((x) => x !== null));   // cues waiting in the other bank
     }
     function hotCue(i, clear) {
       if (!media.src) return;
@@ -1156,6 +1158,14 @@
         if (loop && (hot[i] < loop.start || hot[i] >= loop.end)) { loop = null; paintLoop(); }
       }
     }
+    // One row of four on show: A-D, or E-H with the bank button.
+    $(".d-bank").addEventListener("click", () => {
+      const pads = $(".d-pads"), bank = pads.dataset.bank === "0" ? 1 : 0;
+      pads.dataset.bank = String(bank);
+      $(".d-bank").textContent = bank ? "A–D" : "E–H";
+      $(".d-bank").setAttribute("aria-label", bank ? "Show hot cues A to D" : "Show hot cues E to H");
+      paintPads();
+    });
     box.querySelectorAll(".pad").forEach((p) => {
       let timer = null, held = false;
       p.addEventListener("pointerdown", () => { held = false; timer = setTimeout(() => { held = true; hotCue(Number(p.dataset.cue), true); }, 550); });
@@ -1968,7 +1978,7 @@
   root.addEventListener("click", (e) => {
     if (sessRole !== "guest" || sess.applying) return;
     const b = e.target.closest && e.target.closest(".dj-row button");
-    if (!b || b.closest(".phones") || b.matches(".d-range")) return;
+    if (!b || b.closest(".phones") || b.matches(".d-range, .d-bank")) return;
     e.preventDefault(); e.stopImmediatePropagation();
     if (b.matches(".d-cue") && e.detail > 0) return;   // a held CUE went as down/up
     sessSend({ t: "tap", i: buttons().indexOf(b) });
