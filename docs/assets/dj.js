@@ -1909,6 +1909,7 @@
         if (m.inf && !info[m.id]) info[m.id] = m.inf;
         if (crate[m.id]) { loadedBy[d.letter] = m.name; d.load(m.id).then(hostDecks); say(m.name + " loaded deck " + d.letter + ": " + crate[m.id].title); }
       } else if (m.t === "auto") autoBtn.click();
+      else if (m.t === "siren") sirenSet(m);
       return;
     }
     if (sessRole === "guest") {
@@ -1980,6 +1981,10 @@
     mixer.classList.remove("in-session");
     document.body.classList.remove("sess-guest", "in-sess");
     showCall(null);
+    sirenStop();
+    if (siren.held) { siren.held = false; clearInterval(siren.keep); sirenBox.querySelectorAll(".siren-pad").forEach((p) => p.classList.remove("down")); }
+    const tabs = document.querySelector(".dj-parts [data-part=a]");
+    if (role === "guest" && root.dataset.part === "siren" && tabs) tabs.click();
     if (role === "guest") decks.forEach((d) => { d.force(0); if (d.playing()) d.stop(); });
     if (sess.wake) { try { sess.wake.release(); } catch (e) { /* gone */ } sess.wake = null; }
     route();
@@ -2033,6 +2038,108 @@
     const link = location.origin + location.pathname + "?join=" + sess.code;
     if (navigator.share) { navigator.share({ title: "Decks session", text: "Join my Decks session (code " + sess.code + ")", url: link }).catch(() => {}); return; }
     (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => sessNote("Link copied: " + link), () => sessNote(link));
+  }
+
+  // Dub siren. A phone in the session is the remote; the speaker device makes the sound into its master
+  // (so it's heard on the speaker and in the recording). Hold a pad to play; echo tails ring on after.
+  const sirenBox = root.querySelector(".dj-siren");
+  const siren = { mode: "wail", shape: "square", beats: 0.375, held: false, keep: null, eng: null, off: null };
+  const sk = (id) => document.getElementById("siren-" + id);
+  const sirenParams = () => ({ mode: siren.mode, shape: siren.shape, beats: siren.beats,
+    pitch: Number(sk("pitch").value), rate: Number(sk("rate").value), fb: Number(sk("fb").value), tone: Number(sk("tone").value), level: Number(sk("level").value) });
+  if (sirenBox) {
+    ["pitch", "rate", "fb", "tone", "level"].forEach((k) => {
+      const x = sk(k);
+      rotary(x, "small");
+      x.addEventListener("dblclick", () => { x.value = x.dataset.def; x.dispatchEvent(new Event("input", { bubbles: true })); });
+    });
+    let lastSent = 0, pending = null;
+    const sendParams = () => {   // at most 20 a second while turning
+      const now = Date.now();
+      clearTimeout(pending);
+      if (now - lastSent < 50) { pending = setTimeout(sendParams, 50); return; }
+      lastSent = now;
+      sessSend(Object.assign({ t: "siren", on: siren.held }, sirenParams()));
+    };
+    sirenBox.addEventListener("input", sendParams);
+    const pick = (sel, key, attr, conv) => sirenBox.querySelectorAll(sel).forEach((b) => b.addEventListener("click", () => {
+      sirenBox.querySelectorAll(sel).forEach((x) => x.classList.toggle("on", x === b));
+      siren[key] = conv(b.dataset[attr]); sendParams();
+    }));
+    pick(".siren-shape", "shape", "shape", String);
+    pick(".siren-time", "beats", "beats", Number);
+    const release = (pad) => {
+      if (!siren.held) return;
+      siren.held = false; clearInterval(siren.keep);
+      pad.classList.remove("down");
+      sessSend(Object.assign({ t: "siren", on: false }, sirenParams()));
+    };
+    sirenBox.querySelectorAll(".siren-pad").forEach((pad) => {
+      pad.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        try { pad.setPointerCapture(e.pointerId); } catch (err) { /* fine */ }
+        siren.mode = pad.dataset.mode; siren.held = true;
+        pad.classList.add("down");
+        sessSend(Object.assign({ t: "siren", on: true }, sirenParams()));
+        clearInterval(siren.keep);
+        siren.keep = setInterval(() => sessSend(Object.assign({ t: "siren", on: true }, sirenParams())), 1000); // still holding
+      });
+      ["pointerup", "pointercancel", "lostpointercapture"].forEach((t) => pad.addEventListener(t, () => release(pad)));
+      pad.addEventListener("contextmenu", (e) => e.preventDefault());
+    });
+    // The phone locked or switched app mid-hold: let go.
+    document.addEventListener("visibilitychange", () => { const p = sirenBox.querySelector(".siren-pad.down"); if (p && document.hidden) release(p); });
+  }
+  // The speaker device: the siren's sound. Oscillator (swept by an LFO) -> gate -> dub echo (delay with a
+  // tone filter and soft clipping in its feedback loop) -> level -> limiter -> master.
+  function sirenEngine() {
+    if (siren.eng) return siren.eng;
+    audio();
+    const o = ctx.createOscillator(), lfo = ctx.createOscillator(), depth = ctx.createGain(), gate = ctx.createGain();
+    const dly = ctx.createDelay(3), fbk = ctx.createGain(), tone = ctx.createBiquadFilter(), clip = ctx.createWaveShaper();
+    const level = ctx.createGain(), lim = ctx.createDynamicsCompressor();
+    const curve = new Float32Array(1025);
+    for (let i = 0; i < curve.length; i++) { const x = (i / 512) - 1; curve[i] = Math.tanh(1.5 * x) / Math.tanh(1.5); }
+    clip.curve = curve;
+    tone.type = "lowpass"; tone.Q.value = 0.7;
+    lim.threshold.value = -9; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.15;
+    gate.gain.value = 0;
+    lfo.connect(depth); depth.connect(o.frequency);
+    o.connect(gate); gate.connect(level); gate.connect(dly);
+    dly.connect(tone); tone.connect(clip); clip.connect(fbk); fbk.connect(dly);
+    clip.connect(level);
+    level.connect(lim); lim.connect(master);
+    o.start(); lfo.start();
+    siren.eng = { o, lfo, depth, gate, dly, fbk, tone, level };
+    return siren.eng;
+  }
+  const SIREN_MODES = {           // LFO shape, base sweep rate (Hz), sweep depth (share of the pitch)
+    wail: ["triangle", 0.8, 0.45], yelp: ["triangle", 7, 0.3], laser: ["sawtooth", 5, -0.7], horn: ["sine", 0.5, 0] };
+  function sirenSet(m) {
+    const e = sirenEngine(), now = ctx.currentTime, mode = SIREN_MODES[m.mode] || SIREN_MODES.wail;
+    const num = (x, d) => (Number.isFinite(Number(x)) ? Math.max(0, Math.min(1, Number(x))) : d);
+    const f = 110 * Math.pow(2, num(m.pitch, 0.5) * 4.5);              // about 110 Hz to 2.5 kHz
+    const shapes = ["sine", "triangle", "square", "sawtooth"];
+    e.o.type = shapes.includes(m.shape) ? m.shape : "square";
+    e.lfo.type = mode[0];
+    e.o.frequency.setTargetAtTime(f, now, 0.01);
+    e.lfo.frequency.setTargetAtTime(mode[1] * Math.pow(4, num(m.rate, 0.5) * 2 - 1), now, 0.01);  // a quarter to 4 times
+    e.depth.gain.setTargetAtTime(f * mode[2], now, 0.01);
+    const playing = decks.find((d) => d.playing() && d.beatLen()), beat = playing ? playing.beatLen() / playing.speed() : 0.5;
+    const beats = [0.25, 0.375, 0.5, 0.75, 1].includes(Number(m.beats)) ? Number(m.beats) : 0.375;
+    e.dly.delayTime.setTargetAtTime(Math.min(2.9, beat * beats), now, 0.05);
+    e.fbk.gain.setTargetAtTime(num(m.fb, 0.55) * 1.1, now, 0.02);       // past about 0.9 it runs away (the clipper holds it)
+    e.tone.frequency.setTargetAtTime(300 * Math.pow(2, num(m.tone, 0.55) * 5), now, 0.02);
+    e.level.gain.setTargetAtTime(num(m.level, 0.5) * 0.6, now, 0.02);
+    clearTimeout(siren.off);
+    if (m.on) {
+      e.gate.gain.setTargetAtTime(1, now, 0.004);
+      siren.off = setTimeout(() => e.gate.gain.setTargetAtTime(0, ctx.currentTime, 0.02), 2500); // the phone went quiet
+    } else e.gate.gain.setTargetAtTime(0, now, 0.02);
+  }
+  function sirenStop() {
+    clearTimeout(siren.off);
+    if (siren.eng) { siren.eng.gate.gain.setTargetAtTime(0, ctx.currentTime, 0.02); siren.eng.fbk.gain.setTargetAtTime(0, ctx.currentTime, 0.3); }
   }
 
   // The panel (👥 Session in the header).
@@ -2237,15 +2344,16 @@
     let sx = null, sy = 0;
     main.addEventListener("touchstart", (e) => {
       const t = e.target;
-      sx = narrow() && !(t.closest && t.closest("input, select, canvas, .rk, .xf, .d-tempo, .dj-track, .d-pads, .dj-out")) ? e.touches[0].clientX : null;
+      sx = narrow() && !(t.closest && t.closest("input, select, canvas, .rk, .xf, .d-tempo, .dj-track, .d-pads, .dj-out, .siren-pad")) ? e.touches[0].clientX : null;
       sy = e.touches[0].clientY;
     }, { passive: true });
     main.addEventListener("touchend", (e) => {
       if (sx === null) return;
       const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
       if (Math.abs(dx) < 60 || Math.abs(dx) < 2 * Math.abs(dy)) return;
-      const i = ORDER.indexOf(main.dataset.part) + (dx < 0 ? 1 : -1);
-      if (i >= 0 && i < ORDER.length) show(ORDER[i]);
+      const order = body.classList.contains("sess-guest") ? ORDER.concat("siren") : ORDER;
+      const i = order.indexOf(main.dataset.part) + (dx < 0 ? 1 : -1);
+      if (i >= 0 && i < order.length) show(order[i]);
     }, { passive: true });
     // Loading a track from the bag shows the deck it went on.
     lib.addEventListener("click", (e) => {
