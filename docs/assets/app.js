@@ -1439,6 +1439,171 @@
     else if (shell && audio.ended && radioState()) radioAdvance();
   }
 
+  // --- Sending to friends: 📨 in the player (a record or one track), 📨 Share on a set; 📬 Inbox ----
+  const escH = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  let whoCache = null;
+  const who = () => whoCache || (whoCache = call("/who").catch((e) => { whoCache = null; throw e; }));
+  let sendMenu = null;
+  // Copies tracks into the set crate quietly, then makes a set of them with one tempo-and-key update.
+  async function copyTracksToSet(name, items, button) {
+    if (!pin && !(await askPin())) return false;
+    const setName = (name || "Shared set").slice(0, 60);
+    const lid = (setName.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "set") +
+      "-" + Math.random().toString(36).slice(2, 5);
+    if (button) button.disabled = true;
+    const ids = [];
+    try {
+      for (const t of items) {
+        if (button) button.textContent = "Adding " + (ids.length + 1) + " of " + items.length + "…";
+        if (!setItems[t.id]) {
+          await call("/set", { method: "POST", body: JSON.stringify(Object.assign({}, t, { quiet: true })) });
+          setItems[t.id] = { title: t.title, artist: t.artist, release: t.release, rkey: t.rkey, url: t.url, n: t.n };
+        }
+        ids.push(t.id);
+      }
+      const res = await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, name: setName, tracks: ids, run: true }) });
+      setLists[lid] = res.list;
+      if (button) button.textContent = "✓ In your sets as “" + setName + "”";
+      say("Set made: " + setName + " (" + ids.length + " tracks). Tempo and key come with the next update.");
+      return true;
+    } catch (e) {
+      if (button) { button.disabled = false; button.textContent = "Try again (" + ids.length + " added so far)"; }
+      say(e.message === "pin" ? "Your PIN wasn't accepted." : "Couldn't finish: try again.");
+      return false;
+    }
+  }
+  // The pop-up: who to send to (any number), what (this track or the whole record), and a note.
+  async function openSend(makeItem, anchorBottom, label) {
+    if (!worker) return;
+    if (!pin && !(await askPin())) return;
+    if (!sendMenu) {
+      sendMenu = document.createElement("div");
+      sendMenu.className = "set-menu send-menu";
+      sendMenu.setAttribute("role", "dialog");
+      sendMenu.hidden = true;
+      sendMenu.addEventListener("click", (ev) => ev.stopPropagation());
+      document.body.appendChild(sendMenu);
+      document.addEventListener("click", () => { sendMenu.hidden = true; });
+    }
+    if (!sendMenu.hidden) { sendMenu.hidden = true; return; }
+    sendMenu.setAttribute("aria-label", label);
+    sendMenu.innerHTML = '<p class="set-menu-head">' + escH(label) + '</p><p class="sub">Loading friends…</p>';
+    sendMenu.style.bottom = anchorBottom + "px";
+    sendMenu.hidden = false;
+    let list;
+    try { list = await who(); } catch (e) {
+      sendMenu.innerHTML = '<p class="sub">Sending needs the vote server updated (version 9).</p>'; return;
+    }
+    const choices = makeItem.choices || [];
+    sendMenu.innerHTML = '<p class="set-menu-head">' + escH(label) + "</p>" +
+      (choices.length > 1 ? '<div class="send-what">' + choices.map((c, i) =>
+        `<label class="set-menu-row"><input type="radio" name="send-what" value="${i}"${i === 0 ? " checked" : ""}> ${escH(c.label)}</label>`).join("") + "</div>" : "") +
+      (list.people.length ? list.people.map((p) =>
+        `<label class="set-menu-row"><input type="checkbox" value="${escH(p.id)}"> ${escH(p.name)}</label>`).join("")
+        : '<p class="sub">No one else is on the site yet: add friends in Settings → People.</p>') +
+      '<input type="text" class="set-menu-find send-note" maxlength="200" placeholder="Add a note (optional)" aria-label="Note">' +
+      '<div class="set-menu-foot"><button type="button" class="btn send-go">📨 Send</button></div>';
+    sendMenu.querySelector(".send-go").addEventListener("click", async () => {
+      const to = Array.from(sendMenu.querySelectorAll('input[type="checkbox"]:checked')).map((x) => x.value);
+      if (!to.length) { say("Tick who to send it to."); return; }
+      const pickWhat = sendMenu.querySelector('input[name="send-what"]:checked');
+      const item = choices.length ? choices[pickWhat ? Number(pickWhat.value) : 0].item : makeItem.item;
+      const note = sendMenu.querySelector(".send-note").value.trim();
+      const names = to.map((id) => (list.people.find((p) => p.id === id) || {}).name || id);
+      try {
+        for (const t of to) await call("/send", { method: "POST", body: JSON.stringify({ to: t, item, note }) });
+        sendMenu.hidden = true;
+        say("Sent to " + names.join(", ") + ".");
+      } catch (e) { say("Couldn't send that: " + (e.message === "pin" ? "your PIN wasn't accepted." : "try again.")); }
+    });
+  }
+  // 📨 in the player: the record playing, or just the track playing on it.
+  const sendBtn = document.getElementById("pl-send");
+  function paintSend() { if (sendBtn) sendBtn.hidden = !worker || !current || !currentRef; }
+  if (sendBtn) {
+    setInterval(paintSend, 1000);
+    sendBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!current) return;
+      const link = current.querySelector("a.btn.bc");
+      const img = current.querySelector(".art img");
+      const base = { ref: currentRef, key: current.dataset.key || "", title: document.getElementById("pl-title").textContent,
+        artist: document.getElementById("pl-artist").textContent, art: img ? img.src : "", url: link ? link.href : (current.dataset.url || "") };
+      const rec = Object.assign({ kind: "release" }, base);
+      const choices = [];
+      if (tracks.length > 1 && tracks[trackNo]) {
+        choices.push({ label: "This track: " + tracks[trackNo].title, item: Object.assign({ kind: "track", n: trackNo, track: tracks[trackNo].title }, base) });
+        choices.push({ label: "The whole record", item: rec });
+      }
+      openSend({ item: rec, choices }, (bar ? bar.offsetHeight + 8 : 80), "Send “" + base.title + "” to…");
+    });
+  }
+  // 📬 on the menu: how many new things are waiting.
+  function paintInboxCount(box) {
+    const n = (box.items || []).filter((x) => !box.seen || x.at > box.seen).length;
+    document.querySelectorAll(".nav-inbox .nav-count").forEach((c) => { c.hidden = !n; c.textContent = String(n); });
+  }
+  if (worker && pin && !document.querySelector("main.inbox")) call("/inbox").then(paintInboxCount).catch(() => {});
+  // The Inbox page.
+  const inboxList = document.getElementById("inbox-list");
+  if (inboxList) {
+    const ago = (at) => {
+      const m = (Date.now() - Date.parse(at)) / 60000;
+      return m < 2 ? "just now" : m < 60 ? Math.round(m) + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " days ago";
+    };
+    const from = (x) => `<p class="sent-from">From <strong>${escH(x.from)}</strong> · ${ago(x.at)}${x.note ? ` · “${escH(x.note)}”` : ""}</p>`;
+    function renderInbox(box) {
+      paintInboxCount({ items: [], seen: "" });
+      const items = box.items || [];
+      if (!items.length) { inboxList.innerHTML = '<p class="none">Nothing yet. When a friend sends you a record, track or set, it shows here.</p>'; return; }
+      inboxList.innerHTML = "";
+      const made = [];
+      items.forEach((x) => {
+        const it = x.item, isNew = !box.seen || x.at > box.seen;
+        const el = document.createElement("article");
+        if (it.kind === "set") {
+          el.className = "card sent-set" + (isNew ? " new" : "");
+          el.innerHTML = `<div class="body"><h3>🎛 ${escH(it.name)}</h3><p class="meta">A set of ${it.tracks.length} tracks</p>${from(x)}
+            <ol class="sent-tracks">${it.tracks.slice(0, 8).map((t) => `<li>${escH(t.title)} · ${escH(t.artist)}</li>`).join("")}${it.tracks.length > 8 ? `<li class="sub">and ${it.tracks.length - 8} more</li>` : ""}</ol>
+            <div class="links"><button type="button" class="btn sent-copy">+ Copy to my sets</button><button type="button" class="btn sent-remove">Remove</button></div></div>`;
+          el.querySelector(".sent-copy").addEventListener("click", (e) => copyTracksToSet(it.name, it.tracks, e.currentTarget));
+        } else {
+          el.className = "card" + (isNew ? " new" : "");
+          el.dataset.key = it.key || "";
+          if (/^https:\/\/[^/]+\/(album|track)\//.test(it.url || "")) el.dataset.found = it.url;
+          el.dataset.url = it.url || "";
+          el.dataset.release = it.title || "";
+          if (it.kind === "track") { el.dataset.track = String(it.n || 0); el.dataset.single = "1"; }
+          el.innerHTML = `<div class="art">${it.art ? `<img src="${escH(it.art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<div class="noart" aria-hidden="true">♪</div>'}</div>
+            <div class="body"><h3>${escH(it.kind === "track" ? it.track : it.title)}</h3><p class="artist">${escH(it.artist)}</p>
+            <p class="meta">${it.kind === "track" ? "Track from " + escH(it.title) : "Record"}</p>${from(x)}
+            <div class="links"><button type="button" class="btn play" data-player="${escH(it.ref)}" aria-label="Play">▶ Play</button>
+            ${it.url ? `<a class="btn bc" href="${escH(it.url)}" target="_blank" rel="noopener">Bandcamp</a>` : ""}
+            <button type="button" class="btn sent-remove">Remove</button></div>
+            ${it.key ? '<div class="vote" role="group" aria-label="Rate this release"><button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button><button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button></div>' : ""}</div>`;
+          paint(el);
+          el.querySelectorAll(".vote button").forEach((b) =>
+            b.addEventListener("click", () => vote(el, Number(b.dataset.vote)).then((v) => votedOn(el, v))));
+          made.push(el);
+        }
+        el.querySelector(".sent-remove").addEventListener("click", () => {
+          call("/inbox", { method: "POST", body: JSON.stringify({ remove: x.id }) }).then((b) => { box.items = b.items; renderInbox(box); }).catch(() => say("Couldn't remove that."));
+        });
+        inboxList.appendChild(el);
+      });
+      registerCards(made);
+    }
+    if (!worker || !pin) {
+      inboxList.innerHTML = '<p class="none">Sign in first: tap here to enter your PIN.</p>';
+      inboxList.firstChild.addEventListener("click", () => askPin().then((ok) => { if (ok) location.reload(); }));
+    } else {
+      call("/inbox").then((box) => {
+        renderInbox(box);
+        call("/inbox", { method: "POST", body: JSON.stringify({ seen: true }) }).catch(() => {}); // they're read now
+      }).catch(() => { inboxList.innerHTML = '<p class="none">The Inbox needs the vote server updated (version 9).</p>'; });
+    }
+  }
+
   // --- Set crate page ----------------------------------------------------
   // "All saved tracks" is the crate; named sets are ordered lists picked from it.
   const setList = document.getElementById("set-list");
@@ -1535,9 +1700,23 @@
         .forEach(([id, l]) => pick.appendChild(new Option(l.name + " (" + l.tracks.filter((t) => setItems[t]).length + ")", id)));
       pick.value = setLists[keep] ? keep : "";
       const inList = Boolean(pick.value);
-      ["set-rename", "set-delete"].forEach((x) => (document.getElementById(x).hidden = !inList));
+      ["set-rename", "set-delete", "set-share"].forEach((x) => { const b = document.getElementById(x); if (b) b.hidden = !inList; });
       sortBox.hidden = inList;
     }
+
+    // 📨 Share: send a copy of the chosen set to friends (they can copy it into their own sets).
+    const shareBtn = document.getElementById("set-share");
+    if (shareBtn) shareBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const lid = pick.value, l = setLists[lid];
+      if (!l) return;
+      const tracks = l.tracks.filter((t) => setItems[t]).map((t) => {
+        const x = setItems[t];
+        return { id: t, title: x.title || "", artist: x.artist || "", release: x.release || "", rkey: x.rkey || "", url: x.url || "", n: x.n || 0 };
+      });
+      if (!tracks.length) { say("This set is empty."); return; }
+      openSend({ item: { kind: "set", name: l.name, tracks } }, 24, "Share “" + l.name + "” with…");
+    });
 
     function saveList(id, fields) {
       return call("/lists", { method: "POST", body: JSON.stringify(Object.assign({ id: id }, fields)) })
