@@ -379,6 +379,7 @@ def _page(title, body, prefix, worker_url):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#141412">
+<meta name="robots" content="noindex, nofollow">
 <title>{escape(title)}</title>
 <link rel="stylesheet" href="{prefix}assets/style.css?v={v}">
 </head>
@@ -458,7 +459,7 @@ def digest_page(cfg, week, label, releases, playlists, prefix):
 
 def _moved(target):
     """A page that has moved (the old Self-released pages): straight on to its new place."""
-    return (f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved</title>'
+    return (f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex">'
             f'<meta http-equiv="refresh" content="0; url={escape(target)}"></head>'
             f'<body><p><a href="{escape(target)}">This page has moved.</a></p>'
             f'<script>location.replace({json.dumps(target)})</script></body></html>')
@@ -1045,7 +1046,7 @@ def _saved_parts(saved, suggestions, pages=()):
 def saved_page(cfg, saved, suggestions=()):
     """Old address of the saved labels: now part of the Labels page."""
     return """<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=labels.html"><title>Labels</title></head>
+<meta http-equiv="refresh" content="0; url=labels.html"><title>Labels</title><meta name="robots" content="noindex"></head>
 <body><p><a href="labels.html">My labels are now on the Labels page.</a></p></body></html>
 """
 
