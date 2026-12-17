@@ -51263,6 +51263,7 @@
   "source": "discogs"
  },
  "dg:1043938": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1043938,
@@ -51323,6 +51324,19 @@
   "last_checked": "2026-12-12",
   "name": "Bloxham Tapes",
   "parents": [],
+  "profile": {
+   "bio": "Bloxham Tapes. Experimental sounds for an unsound world. Riding the London-Bergen ley line.",
+   "image": "https://i.discogs.com/4v1597SbfvRqfX_qEvbZe6GLMZTwsNPPD6dbttUGHeE/rs:fit/g:sm/q:90/h:622/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNDM5/MzgtMTQ3MDM4OTEy/NS0xMTY5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "bloxhamtapes.bandcamp.com/music",
+     "url": "https://bloxhamtapes.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:104732": {
@@ -52074,6 +52088,7 @@
   "source": "discogs"
  },
  "dg:106971": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 106971,
@@ -52130,6 +52145,27 @@
   "last_checked": "2026-12-12",
   "name": "Solardub Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/Bqat2RhG-6uo0rJNCDCid2qcbUGr6ZHyrBzh3HwnKfc/rs:fit/g:sm/q:90/h:170/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNjk3/MS0xMjQ0NDA0NjMw/LmdpZg.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "solardub-records.com",
+     "url": "http://www.solardub-records.com/"
+    },
+    {
+     "text": "myspace.com/1davidjudah",
+     "url": "http://www.myspace.com/1davidjudah"
+    },
+    {
+     "text": "solardubrecords.bandcamp.com",
+     "url": "https://solardubrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1071897": {
@@ -54806,6 +54842,7 @@
   "source": "discogs"
  },
  "dg:116373": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 116373,
@@ -54849,6 +54886,39 @@
   "last_checked": "2026-10-30",
   "name": "Gondwana Records",
   "parents": [],
+  "profile": {
+   "bio": "Gondwana Records is an Independent record label based in Manchester, UK. Founded by Matthew Halsall in 2008 the label has gone on to release music by Dwight Trible, GoGo Penguin, John Ellis, Mammal Hands, Matthew Halsall, Nat Birchall, Noya Rao, Phil France and Portico Quartet.",
+   "image": "https://i.discogs.com/6nogban0VnAhiGzEPlSWVnd1GfXOxTYfNT57nZlVvS0/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNjM3/My0xNzk1NzEzNjQz/LTMzNDAuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "gondwanarecords.com",
+     "url": "https://www.gondwanarecords.com/"
+    },
+    {
+     "text": "facebook.com/GondwanaRecords",
+     "url": "https://www.facebook.com/GondwanaRecords/"
+    },
+    {
+     "text": "twitter.com/gondwanarecords",
+     "url": "https://twitter.com/gondwanarecords"
+    },
+    {
+     "text": "youtube.com/user/gondwanarecords",
+     "url": "https://www.youtube.com/user/gondwanarecords"
+    },
+    {
+     "text": "instagram.com/gondwanarecords",
+     "url": "http://www.instagram.com/gondwanarecords"
+    },
+    {
+     "text": "gondwanarecords.bandcamp.com",
+     "url": "https://gondwanarecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1165048": {
@@ -59765,6 +59835,7 @@
   "source": "discogs"
  },
  "dg:1310954": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1310954,
@@ -59806,6 +59877,14 @@
   "last_checked": "2026-12-12",
   "name": "Lxrd Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1314775": {
@@ -64572,6 +64651,7 @@
   "source": "discogs"
  },
  "dg:143126": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 143126,
@@ -64627,6 +64707,39 @@
   "last_checked": "2026-12-12",
   "name": "First Word Records",
   "parents": [],
+  "profile": {
+   "bio": "London-based label established in 2003.\nA&R: Aly Gillani.\nLabel manager: Bobby Bignell.\nPromo: Neil Bopperson.",
+   "image": "https://i.discogs.com/sgu-_CT3C1gAfmCMl4Xbs15ISXoMwx7O8SJRqYufCdQ/rs:fit/g:sm/q:90/h:852/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MzEy/Ni0xNzI2NjE4NDg1/LTM5NDMuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "firstwordrecords.com",
+     "url": "http://www.firstwordrecords.com/"
+    },
+    {
+     "text": "facebook.com/firstwordrecords",
+     "url": "http://www.facebook.com/firstwordrecords"
+    },
+    {
+     "text": "twitter.com/FirstWordHQ",
+     "url": "http://twitter.com/FirstWordHQ"
+    },
+    {
+     "text": "instagram.com/firstwordrecords",
+     "url": "https://www.instagram.com/firstwordrecords/"
+    },
+    {
+     "text": "shop.firstwordrecords.com",
+     "url": "http://shop.firstwordrecords.com/"
+    },
+    {
+     "text": "firstwordrecords.bandcamp.com",
+     "url": "https://firstwordrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1432881": {
@@ -67562,6 +67675,7 @@
   "source": "discogs"
  },
  "dg:1500831": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1500831,
@@ -67574,6 +67688,14 @@
   "last_checked": "2026-12-12",
   "name": "Hand Of Glory Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:150693": {
@@ -68519,6 +68641,7 @@
   "source": "discogs"
  },
  "dg:1533116": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1533116,
@@ -68579,6 +68702,14 @@
   "last_checked": "2026-12-12",
   "name": "Ska Club Essex!",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/HXZTOC-NPxcajCP58TkwNGEDqZW9tfSfIeIDyyt1Ovw/rs:fit/g:sm/q:90/h:134/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MzMx/MTYtMTY5NzQ3Mjg1/OS01OTMzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1533775": {
@@ -73385,6 +73516,7 @@
   "source": "discogs"
  },
  "dg:1665381": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1665381,
@@ -73405,6 +73537,14 @@
   "last_checked": "2026-12-12",
   "name": "Look Up Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1668348": {
@@ -74528,6 +74668,7 @@
   "source": "discogs"
  },
  "dg:1697461": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1697461,
@@ -74558,6 +74699,19 @@
   "last_checked": "2026-12-12",
   "name": "Trash Queen Records",
   "parents": [],
+  "profile": {
+   "bio": "Trash Queen Records is a 2019 founded record label based in South Yorkshire, UK.",
+   "image": "https://i.discogs.com/tj7G8WWofyP6en6IkEK97ay7xr0yGvFKVvtui3gCQpk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTc0/NjEtMTYxMDUzNDE2/Mi03OTM1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/trashqueenrecords",
+     "url": "https://www.facebook.com/trashqueenrecords/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1698796": {
@@ -80615,6 +80769,7 @@
   "source": "discogs"
  },
  "dg:1864134": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1864134,
@@ -80651,6 +80806,23 @@
   "last_checked": "2026-12-12",
   "name": "Corduroy Punk Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/vxCtOAiXFWVaFPk2euigXAUObqydfu8-RFz85aQ2_aw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjQx/MzQtMTYzNzA4MjA3/OS00ODkyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "corduroypunk.com",
+     "url": "https://corduroypunk.com/"
+    },
+    {
+     "text": "josienneclarke.com",
+     "url": "https://josienneclarke.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:186446": {
@@ -91986,6 +92158,7 @@
   "source": "discogs"
  },
  "dg:2357761": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2357761,
@@ -92015,6 +92188,19 @@
   "last_checked": "2026-12-12",
   "name": "Bastion Music Group",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/PPmD-lGBEtN9aVZqG8CweCP7hZ0A_cCv-DON2wSSm04/rs:fit/g:sm/q:90/h:180/w:464/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzNTc3/NjEtMTcxMjMzOTI2/MC00MTE5LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "bastionmusicgroup.com",
+     "url": "http://www.bastionmusicgroup.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:23694": {
@@ -94065,6 +94251,7 @@
   "source": "discogs"
  },
  "dg:25159": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 25159,
@@ -94109,6 +94296,43 @@
   "last_checked": "2026-12-12",
   "name": "Boot",
   "parents": [],
+  "profile": {
+   "bio": "Boot records was formed in 1999. a hip hop record label based in the UK.",
+   "image": "https://i.discogs.com/LLdUyiDdjAW4FbV4xSLgDZv8xeEyKTypvH3JTKk-o4U/rs:fit/g:sm/q:90/h:161/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1MTU5/LTE0ODQ2OTMxNzEt/NjY2OS5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "bootrecords.co.uk",
+     "url": "http://www.bootrecords.co.uk/"
+    },
+    {
+     "text": "facebook.com/BootRecords",
+     "url": "http://www.facebook.com/BootRecords"
+    },
+    {
+     "text": "twitter.com/bootrecordsuk",
+     "url": "http://twitter.com/bootrecordsuk"
+    },
+    {
+     "text": "plus.google.com/105092692722575061954",
+     "url": "http://plus.google.com/105092692722575061954"
+    },
+    {
+     "text": "soundcloud.com/bootrecordsuk",
+     "url": "http://soundcloud.com/bootrecordsuk"
+    },
+    {
+     "text": "bootrecords.bandcamp.com",
+     "url": "http://bootrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Boot Records was a Canadian country, bluegrass, and contemporary folk label formed in 1971 in Toronto by Stompin' Tom Connors and his manager, Jury Krytiuk.",
+    "title": "Boot Records",
+    "url": "https://en.wikipedia.org/wiki/Boot_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:2520688": {
@@ -97255,6 +97479,7 @@
   "source": "discogs"
  },
  "dg:2774258": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2774258,
@@ -97267,6 +97492,14 @@
   "last_checked": "2026-12-12",
   "name": "Mirage Music Management Ltd.",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2775737": {
@@ -99166,6 +99399,7 @@
   "source": "discogs"
  },
  "dg:2889467": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2889467,
@@ -99180,6 +99414,19 @@
   "last_checked": "2026-12-12",
   "name": "KookyToo",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/OwPuyV4HYI0EGbhytheMIZUF79D5yPhvtLAN2WSh3d0/rs:fit/g:sm/q:90/h:506/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4ODk0/NjctMTY2MTE4MjA0/MC01MzI0LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "kookytoo.bandcamp.com",
+     "url": "http://www.kookytoo.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2904545": {
@@ -99662,6 +99909,7 @@
   "source": "discogs"
  },
  "dg:2924192": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2924192,
@@ -99722,6 +99970,19 @@
   "last_checked": "2026-12-12",
   "name": "Adhyâropa Records",
   "parents": [],
+  "profile": {
+   "bio": "100% artist-owned record label & PR firm founded in 2021 by Joe Brent of 9 Horses.",
+   "image": "https://i.discogs.com/3JRMSbLKL4VYOh-M3X8lwkeYrsp5FKxzSQ9KbFLDP_Y/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5MjQx/OTItMTc5NDg0MzQ5/Mi02MDk1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "adhyaroparecords.com",
+     "url": "https://www.adhyaroparecords.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:29287": {
@@ -103322,6 +103583,7 @@
   "source": "discogs"
  },
  "dg:321663": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 321663,
@@ -103353,6 +103615,14 @@
   "last_checked": "2026-12-12",
   "name": "Black Rose Studio",
   "parents": [],
+  "profile": {
+   "bio": "German recording studio located in Homburg, Saarland.\nRelated to .",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3217": {
@@ -106172,6 +106442,7 @@
   "source": "discogs"
  },
  "dg:337554": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 337554,
@@ -106199,6 +106470,14 @@
   "last_checked": "2026-12-12",
   "name": "MOD Music",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3375606": {
@@ -107449,6 +107728,7 @@
   "source": "discogs"
  },
  "dg:3422740": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3422740,
@@ -107472,6 +107752,18 @@
   "parents": [
    "Hot Biscuit Recordings"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/t78QPfv73LcEbVC96x53vPVNempv60F3-AQaW5RCIqs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0MjI3/NDAtMTcxNDA1NDc3/Mi05NTQ1LnBuZw.jpeg",
+   "location": null,
+   "parent": "Hot Biscuit Recordings",
+   "websites": [],
+   "wiki": {
+    "extract": "Smoke + Mirrors is the second studio album by American pop rock band Imagine Dragons. The album was recorded during 2014 at the band's home studio in Las Vegas, Nevada. Self-produced by members of the band along with English hip-hop producer Alex da Kid, the album was released by Interscope Records and Grant's Kidinakorner label on February 17, 2015, in the United States.",
+    "title": "Smoke + Mirrors",
+    "url": "https://en.wikipedia.org/wiki/Smoke_%2B_Mirrors"
+   }
+  },
   "source": "discogs"
  },
  "dg:3424516": {
@@ -108005,6 +108297,7 @@
   "source": "discogs"
  },
  "dg:348317": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 348317,
@@ -108068,6 +108361,14 @@
    "Kent Records",
    "Ace Records Ltd."
   ],
+  "profile": {
+   "bio": "Please note Kent Soul is a label, not a series",
+   "image": "https://i.discogs.com/DitovdTSNeeZNaj_rQMxI0LJ5dzjQhXvwGpoybQ8zrI/rs:fit/g:sm/q:90/h:71/w:167/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0ODMx/Ny0xMzMyMjI2MTc3/LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Kent Records",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:348453": {
@@ -108652,6 +108953,7 @@
   "source": "discogs"
  },
  "dg:3497434": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3497434,
@@ -108666,6 +108968,14 @@
   "last_checked": "2026-12-12",
   "name": "Bass Ritual",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3498907": {
@@ -111447,6 +111757,7 @@
   "source": "discogs"
  },
  "dg:3700777": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3700777,
@@ -111464,6 +111775,23 @@
   "last_checked": "2026-12-12",
   "name": "Ma Ze Music",
   "parents": [],
+  "profile": {
+   "bio": "Genre-fluid audio reflections for the curious \nInstagram: @ma.ze.music",
+   "image": "https://i.discogs.com/0tuSXH_M6MzENvA-SDG8WwUCIgQCmt4UefmpmEyosCs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3MDA3/NzctMTcxOTA3OTg1/MC00MDM1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "ma-ze.bandcamp.com",
+     "url": "https://ma-ze.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/ma.ze.music",
+     "url": "https://www.instagram.com/ma.ze.music/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3701542": {
@@ -118223,6 +118551,7 @@
   "source": "discogs"
  },
  "dg:4058441": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4058441,
@@ -118252,6 +118581,19 @@
   "last_checked": "2026-12-12",
   "name": "Facility5",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facility5.bandcamp.com/artists",
+     "url": "https://facility5.bandcamp.com/artists"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4059455": {
@@ -120105,6 +120447,7 @@
   "source": "discogs"
  },
  "dg:4169080": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4169080,
@@ -120118,6 +120461,14 @@
   "last_checked": "2026-12-12",
   "name": "Wnway Limited",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4173388": {
@@ -120843,6 +121194,7 @@
   "source": "discogs"
  },
  "dg:42388": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 42388,
@@ -120903,6 +121255,27 @@
   "last_checked": "2026-12-12",
   "name": "Bones Brigade",
   "parents": [],
+  "profile": {
+   "bio": "French grindcore, metal label and distribution owned by Nicolas Foubert. Active since 1998.\n\nAlso mentioned on releases as:\nBones Brigade Dist. & Prod. LTD\nBones Brigade Records",
+   "image": "https://i.discogs.com/1-8G-w-mhY3urdvoRr2P77njnxzAWSEtX3LJqP-5wwY/rs:fit/g:sm/q:90/h:157/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyMzg4/LTEyMDExODI0MjEu/anBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "bonesbrigaderecords.bandcamp.com",
+     "url": "https://bonesbrigaderecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/bonesbrigaderecords",
+     "url": "https://www.facebook.com/bonesbrigaderecords"
+    },
+    {
+     "text": "myspace.com/bonesrecords",
+     "url": "http://www.myspace.com/bonesrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:42417": {
@@ -123690,6 +124063,7 @@
   "source": "discogs"
  },
  "dg:43758": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 43758,
@@ -123738,6 +124112,43 @@
   "last_checked": "2026-12-12",
   "name": "Full Time Hobby",
   "parents": [],
+  "profile": {
+   "bio": "Independent label formed in London, England in 2004 by Nigel Adams and Wez Westley.  company.\nLabel Code: LC 14591",
+   "image": "https://i.discogs.com/jWs1MjNZ7sDwHKTeflVspwK-CmJQ_umGMj8rIUEouW4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzNzU4/LTE1MDc4MzEwNTAt/NDIwNC5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "fulltimehobby.co.uk",
+     "url": "http://www.fulltimehobby.co.uk"
+    },
+    {
+     "text": "fulltimehobby.bandcamp.com",
+     "url": "https://fulltimehobby.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/FullTimeHobby",
+     "url": "https://www.facebook.com/FullTimeHobby"
+    },
+    {
+     "text": "instagram.com/fulltimehobbyrecords",
+     "url": "https://www.instagram.com/fulltimehobbyrecords/"
+    },
+    {
+     "text": "soundcloud.com/fulltimehobby",
+     "url": "https://soundcloud.com/fulltimehobby"
+    },
+    {
+     "text": "open.spotify.com/user/fulltimehobby",
+     "url": "https://open.spotify.com/user/fulltimehobby"
+    }
+   ],
+   "wiki": {
+    "extract": "Full Time Hobby is an independent record label formed in London in January 2004. Since its inception it has released records by artists such as Dana Gavanski, Squirrel Flower, Timber Timbre, Tunng, Micah P. Hinson, Michael Nau, Katie Von Schleicher, White Denim, Pale Blue Eyes and GHOSTWOMAN.",
+    "title": "Full Time Hobby",
+    "url": "https://en.wikipedia.org/wiki/Full_Time_Hobby"
+   }
+  },
   "source": "discogs"
  },
  "dg:4376215": {
@@ -132392,6 +132803,7 @@
   "source": "discogs"
  },
  "dg:4785722": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4785722,
@@ -132407,6 +132819,19 @@
   "last_checked": "2026-12-12",
   "name": "LEM REC",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/GuJ9lio2iHMIB12MsumW_qkVpCYCPQv81MhnwhqkDE4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3ODU3/MjItMTc5NDg0Njg3/OC02ODg3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "lemrec.co.uk",
+     "url": "https://lemrec.co.uk/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4788056": {
@@ -133680,6 +134105,7 @@
   "source": "discogs"
  },
  "dg:4809981": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4809981,
@@ -133691,6 +134117,14 @@
   "last_checked": "2026-12-12",
   "name": "Screen Tales",
   "parents": [],
+  "profile": {
+   "bio": "Based in South Wales. Over the past two decades Sylvia and Jonathan have scored numerous TV-series, drama-shorts and documentaries. In December 2019, Sylvia and Jonathan signed a non-exclusive deal with Viacom/CBS and they continue to work with production companies worldwide both on drama and factual.",
+   "image": "https://i.discogs.com/77ZgHs3uU3iXlQSS_cX1UwszlmXjUTGux7JWlQqIrO4/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MDk5/ODEtMTc5NjQyMTIy/Mi0xMjY5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4810098": {
@@ -133787,6 +134221,7 @@
   "source": "discogs"
  },
  "dg:4813788": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4813788,
@@ -133798,6 +134233,18 @@
   "last_checked": "2026-12-12",
   "name": "Intense Records",
   "parents": [],
+  "profile": {
+   "bio": "UK D&B record label coming out of Chelmsford, Essex.\nRun by record shop Intense Records",
+   "image": "https://i.discogs.com/TKfx8SIM4sQ-waCvnGThciG32n8V6SOvwqJYlrPryfY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MTM3/ODgtMTc5NjY1NDc4/NC03ODU0LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "Intense Records was an independent record label whose releases were mostly in the metal genre. Intense was bought out in 1989 by Frontline Records and became an imprint of that company. The bands in their roster were some of the premiere Christian metal bands of the 1990s.",
+    "title": "Intense Records",
+    "url": "https://en.wikipedia.org/wiki/Intense_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:4815498": {
@@ -133871,6 +134318,7 @@
   "source": "discogs"
  },
  "dg:4817539": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4817539,
@@ -133882,6 +134330,14 @@
   "last_checked": "2026-12-12",
   "name": "Million Dollar Habits",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4817797": {
@@ -133908,6 +134364,7 @@
   "source": "discogs"
  },
  "dg:4817827": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4817827,
@@ -133919,6 +134376,14 @@
   "last_checked": "2026-12-12",
   "name": "Sebliminal Productions",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4818262": {
@@ -133989,6 +134454,7 @@
   "source": "discogs"
  },
  "dg:4819321": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4819321,
@@ -134000,9 +134466,31 @@
   "last_checked": "2026-12-12",
   "name": "Shading Theory",
   "parents": [],
+  "profile": {
+   "bio": "Shading Theory is a collaborative record label founded by Yant and FJNocturne. The ethos is to provide a variety of shades through collaborative works, drawing inspiration through its concept of combining light and dark elements.",
+   "image": "https://i.discogs.com/qrDTtcsEegeLM7NzDEHMsxT3pclsaZeP-AGVCLnzHWo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MTkz/MjEtMTc5NzAwMzUx/NC01MDc1LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "shadingtheory.bandcamp.com",
+     "url": "https://shadingtheory.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/shadingtheory",
+     "url": "https://www.instagram.com/shadingtheory"
+    },
+    {
+     "text": "soundcloud.com/shadingtheory",
+     "url": "https://soundcloud.com/shadingtheory"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4819507": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4819507,
@@ -134014,6 +134502,14 @@
   "last_checked": "2026-12-12",
   "name": "Badsoquiet",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4822003": {
@@ -137657,6 +138153,7 @@
   "source": "discogs"
  },
  "dg:53839": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 53839,
@@ -137715,6 +138212,18 @@
   "last_checked": "2026-12-12",
   "name": "Revue Records",
   "parents": [],
+  "profile": {
+   "bio": "Appears also as \"Revue\" only.\nJamaican label and record company.",
+   "image": "https://i.discogs.com/3OzZ-fiQwO3yFWNBNONywfMYOKQlf-8f-zA32Zj5Soo/rs:fit/g:sm/q:90/h:162/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzODM5/LTE1MzUyNzY3MjMt/OTM3MC5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "Revue Records was an American subsidiary record label of MCA. Revue was operated by the same management team that ran Universal City (UNI) Records. Revue was created in 1967 to exclusively cater to the R&B market. The label primarily released singles, but from 1968 until its dissolution, albums were released. In 1971, MCA merged Uni Records and other subsidiaries to become MCA Records.",
+    "title": "Revue Records",
+    "url": "https://en.wikipedia.org/wiki/Revue_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:541445": {
@@ -143378,6 +143887,7 @@
   "source": "discogs"
  },
  "dg:667820": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 667820,
@@ -143425,6 +143935,14 @@
   "parents": [
    "Monty Music Ltd."
   ],
+  "profile": {
+   "bio": "Record label, Candelion is the trading name of the legal entity .",
+   "image": null,
+   "location": null,
+   "parent": "Monty Music Ltd.",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:66818": {
@@ -143463,6 +143981,7 @@
   "source": "discogs"
  },
  "dg:668497": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 668497,
@@ -143484,6 +144003,14 @@
   "last_checked": "2026-12-12",
   "name": "Little Girl Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:669539": {
@@ -143574,6 +144101,7 @@
   "source": "discogs"
  },
  "dg:670408": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 670408,
@@ -143634,6 +144162,14 @@
   "last_checked": "2026-12-12",
   "name": "Daptone Recording Co.",
   "parents": [],
+  "profile": {
+   "bio": "Legal entity for  and other Daptone Recording Co. subsidiaries. Please use for ©, Ⓟ and other company credit roles.",
+   "image": "https://i.discogs.com/0NOIb-M--zd5UGDrxuXY-SfAO4iGRf4U2sIa7k1IlIk/rs:fit/g:sm/q:90/h:158/w:279/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY3MDQw/OC0xNzU2NTU2ODEy/LTk3MTIuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:67153": {
@@ -149268,6 +149804,7 @@
   "source": "discogs"
  },
  "dg:793476": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 793476,
@@ -149320,6 +149857,14 @@
    "Hear No Evil Recordings",
    "Cherry Red Records Ltd."
   ],
+  "profile": {
+   "bio": "Should only be used when credited this way",
+   "image": "https://i.discogs.com/R1OXSWoublOHIomYajtAYO-A5iZpzDY1xHrkBQwRZdY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc5MzQ3/Ni0xNTUzNjQ0MDQz/LTY1ODYuanBlZw.jpeg",
+   "location": null,
+   "parent": "Hear No Evil Recordings",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:793538": {
@@ -150619,6 +151164,7 @@
   "source": "discogs"
  },
  "dg:8306": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 8306,
@@ -150675,6 +151221,23 @@
   "parents": [
    "Kemet Music House Ltd"
   ],
+  "profile": {
+   "bio": "UK-based Jungle label from Tottenham, London. Kemet's first release was at the end of 1992 and they had several classic releases between 1993-95 before closing the label in 1997. The label reopened in 2000 with a series of reissues, moved into ragga-tinged new school D&B, and closed once again, with the final release being four old school ragga-jungle tracks from the Kemet vaults which were previously unreleased outside of Japan. The label relaunched in 2016. Also meaning of Kemet means A number of names were used for Egypt in ancient times. A popular ancient name for Egypt was \"Kemet,\" which means the \"black land.\" Scholars generally believe that this name derives from the fertile soil that is left over when the Nile flood recedes in August.",
+   "image": "https://i.discogs.com/SiwddDKCmmYdXYL11pY5-gIyhF7JKOxKzneQUTZzFy4/rs:fit/g:sm/q:90/h:468/w:468/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzMDYt/MTQ2MzI5MDk5NC0x/NDc1LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Kemet Music House Ltd",
+   "websites": [
+    {
+     "text": "kemetmusic.co.uk",
+     "url": "https://www.kemetmusic.co.uk"
+    },
+    {
+     "text": "kemetmusic.bandcamp.com",
+     "url": "https://kemetmusic.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:832383": {
@@ -150990,6 +151553,7 @@
   "source": "discogs"
  },
  "dg:838364": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 838364,
@@ -151045,6 +151609,31 @@
   "last_checked": "2026-12-12",
   "name": "Tribe 84 Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label and record shop started in 2015 promoting roots & culture dubwise reggae music! \nExecutive Producers: Jaszol Roots Revival, Mamba Di Lion\nLondon,UK / Odense,DK / Warsaw,PL",
+   "image": "https://i.discogs.com/L-NK3P_h5rIyEXM_R9I5uCEp_xGuDfSxK6bKYc9P8l4/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzODM2/NC0xNDM0MDQwODQx/LTk0OTAuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "tribe84records.com",
+     "url": "https://www.tribe84records.com"
+    },
+    {
+     "text": "soundcloud.com/tribe84records",
+     "url": "https://soundcloud.com/tribe84records"
+    },
+    {
+     "text": "facebook.com/tribe84records",
+     "url": "https://www.facebook.com/tribe84records"
+    },
+    {
+     "text": "tribe84records.bandcamp.com",
+     "url": "https://tribe84records.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:841900": {
@@ -153872,6 +154461,7 @@
   "source": "discogs"
  },
  "dg:918588": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 918588,
@@ -153914,6 +154504,19 @@
    "Jet Star Phonographics Ltd.",
    "Phoenix Music International Ltd."
   ],
+  "profile": {
+   "bio": "Series of compilations from Jet Star's Charm label.",
+   "image": "https://i.discogs.com/Z2GjLYo25i5w-i-Tz7rCRhycca1Zbyl8-RFDHp9dDds/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkxODU4/OC0xNjk2OTYxOTAw/LTUwMzYuanBlZw.jpeg",
+   "location": null,
+   "parent": "Charm",
+   "websites": [
+    {
+     "text": "jetstar.co.uk/the-story",
+     "url": "https://www.jetstar.co.uk/the-story"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:923845": {
@@ -156791,6 +157394,7 @@
   "source": "discogs"
  },
  "dg:99234": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 99234,
@@ -156841,6 +157445,39 @@
   "last_checked": "2026-12-12",
   "name": "Black Acre",
   "parents": [],
+  "profile": {
+   "bio": "Bristol based music company/label. \nFounded in 2007 by Ian Merchant.",
+   "image": "https://i.discogs.com/pAu6oPEZoy_ZS9T1CqjLgUn9P-_wXlvbEcLREXx-p2Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk5MjM0/LTE1MTY0MDI4MTEt/MTA5Ni5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "theblackacre.co.uk",
+     "url": "http://theblackacre.co.uk/"
+    },
+    {
+     "text": "facebook.com/blackacrerecords",
+     "url": "http://www.facebook.com/blackacrerecords"
+    },
+    {
+     "text": "twitter.com/The_Black_Acre",
+     "url": "http://twitter.com/The_Black_Acre"
+    },
+    {
+     "text": "instagram.com/the_black_acre",
+     "url": "http://instagram.com/the_black_acre"
+    },
+    {
+     "text": "blackacrerecords.tumblr.com",
+     "url": "http://blackacrerecords.tumblr.com/"
+    },
+    {
+     "text": "soundcloud.com/black-acre-records",
+     "url": "http://soundcloud.com/black-acre-records"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:99676": {

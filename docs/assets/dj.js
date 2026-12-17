@@ -2324,7 +2324,7 @@
     const dly = ctx.createDelay(3), fbk = ctx.createGain(), tone = ctx.createBiquadFilter(), clip = ctx.createWaveShaper();
     const level = ctx.createGain(), lim = ctx.createDynamicsCompressor();
     const curve = new Float32Array(1025);
-    for (let i = 0; i < curve.length; i++) { const x = (i / 512) - 1; curve[i] = Math.tanh(1.5 * x) / Math.tanh(1.5); }
+    for (let i = 0; i < curve.length; i++) { const x = (i / 512) - 1; curve[i] = Math.tanh(1.5 * x) / 1.5; }   // gain 1 for quiet repeats, rounding off loud ones
     clip.curve = curve;
     // Bubble: 16 random steps a second, looped (its speed set by playbackRate)
     const buf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate), d = buf.getChannelData(0), per = Math.floor(ctx.sampleRate / 16);
@@ -2393,7 +2393,7 @@
     const playing = decks.find((d) => d.playing() && d.beatLen()), beat = playing ? playing.beatLen() / playing.speed() : 0.5;
     const beats = [0.25, 0.375, 0.5, 0.75, 1].includes(Number(m.beats)) ? Number(m.beats) : 0.375;
     e.dly.delayTime.setTargetAtTime(Math.min(2.9, beat * beats), now, 0.05);
-    e.fbk.gain.setTargetAtTime(num(m.fb, 0.55) * 1.1, now, 0.02);       // past about 0.9 it runs away (the clipper holds it)
+    e.fbk.gain.setTargetAtTime(num(m.fb, 0.4) * 1.1, now, 0.02);   // each repeat: 0.4 -> -7 dB; past about 0.9 it builds (the clipper holds it)
     e.tone.frequency.setTargetAtTime(300 * Math.pow(2, num(m.tone, 0.55) * 5), now, 0.02);
   }
   function sirenStop() {
@@ -2415,7 +2415,9 @@
     if (sessRole !== "guest") return;
     try {
       micNote("Asking for the mic…");
-      mic.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+      // No automatic gain: it turns the mic back up between words, which is what tips a PA into feedback.
+      // (No echo cancelling either: on phones it brings its own gain riding, and you hear the mix in headphones.)
+      mic.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: false } });
     } catch (e) { micNote("No mic: " + (e.name === "NotAllowedError" ? "allow the microphone for this site in the browser's settings." : e.name || e)); return; }
     const track = mic.stream.getAudioTracks()[0];
     track.enabled = false;
@@ -2492,39 +2494,52 @@
     echo.connect(sirenEngine().dly); verb.connect(micVerb());
     const c = { gate, level, echo, verb, bp, drive, notches, off: null, duck: 1, vol: 0.9,
       stop() { clearInterval(watch); try { src.disconnect(); level.disconnect(); } catch (e) { /* gone */ } el.srcObject = null; } };
-    // Watch the open mic ~15 times a second. One narrow frequency standing 30 dB above the rest for a third
-    // of a second is feedback, not a voice: notch it (-20 dB). With all six notches used, pull the mic down 6 dB.
+    // The feedback catcher. Watch the open mic 30 times a second for:
+    //  - a ring: one narrow, pure frequency (no harmonics above or below it, so not a voice) standing 20 dB
+    //    over its surroundings for 0.2 s -> a -20 dB notch there (six of them); once they're used, or it rings
+    //    again through one, the mic goes down 6 dB;
+    //  - a runaway: the mic sitting near full level for 0.4 s, whatever the sound -> down 6 dB.
     const an = ctx.createAnalyser(); an.fftSize = 4096; an.smoothingTimeConstant = 0;
     gate.connect(an);
-    const spec = new Float32Array(an.frequencyBinCount), binHz = ctx.sampleRate / an.fftSize;
+    const spec = new Float32Array(an.frequencyBinCount), wave = new Float32Array(an.fftSize), binHz = ctx.sampleRate / an.fftSize;
     const lo = Math.floor(150 / binHz), hi = Math.floor(8000 / binHz);
-    let cand = null, used = 0;
+    const maxIn = (i0, i1) => { let m = -Infinity; for (let i = Math.max(0, i0); i <= Math.min(spec.length - 1, i1); i++) m = Math.max(m, spec[i]); return m; };
+    let cand = null, used = 0, loud = 0;
+    const tell = (said) => {
+      sessSend({ t: "micinfo", to: from, text: said });
+      say(((sess.people.find((p) => p.id === from) || {}).name || "Mic") + ": " + said);
+    };
+    const duck = (said) => {
+      c.duck = Math.max(0.0625, c.duck * 0.5);
+      c.level.gain.setTargetAtTime(c.vol * c.duck, ctx.currentTime, 0.01);
+      tell(said + " Mic turned down 6 dB: move away from the speaker, or hold the phone closer to your mouth.");
+    };
     const watch = setInterval(() => {
-      if (c.gate.gain.value < 0.5) { cand = null; return; }
+      if (c.gate.gain.value < 0.5) { cand = null; loud = 0; return; }
+      an.getFloatTimeDomainData(wave);
+      let pk = 0; for (let i = 0; i < wave.length; i += 2) pk = Math.max(pk, Math.abs(wave[i]));
+      loud = pk > 0.7 ? loud + 1 : Math.max(0, loud - 1);
+      if (loud >= 12) { loud = 0; cand = null; duck("Mic running away."); return; }
       an.getFloatFrequencyData(spec);
       let top = lo;
       for (let i = lo; i <= hi; i++) if (spec[i] > spec[top]) top = i;
       const band = Array.from(spec.subarray(lo, hi + 1)).sort((p, q) => p - q), median = band[band.length >> 1];
-      if (spec[top] > -55 && spec[top] - median > 30) cand = cand && Math.abs(cand.i - top) <= 2 ? { i: top, n: cand.n + 1 } : { i: top, n: 1 };
+      const p = spec[top];
+      const narrow = p - Math.max(maxIn(top - 24, top - 8), maxIn(top + 8, top + 24)) > 20;
+      const pure = p - maxIn(2 * top - 4, 2 * top + 4) > 20 && p - maxIn(Math.round(top / 2) - 3, Math.round(top / 2) + 3) > 20;
+      if (p > -50 && p - median > 20 && narrow && pure) cand = cand && Math.abs(cand.i - top) <= 2 ? { i: top, n: cand.n + 1 } : { i: top, n: 1 };
       else cand = null;
-      if (!cand || cand.n < 5) return;
+      if (!cand || cand.n < 6) return;
       cand = null;
       const a = spec[top - 1], b = spec[top], g = spec[top + 1], shift = (a - g) / (2 * (a - 2 * b + g)) || 0;   // the peak between bins
       const hz = (top + Math.max(-0.5, Math.min(0.5, shift))) * binHz;
+      const name = hz >= 1000 ? (hz / 1000).toFixed(1) + " kHz" : Math.round(hz) + " Hz";
       const near = notches.find((n) => n.gain.value < -1 && Math.abs(n.frequency.value - hz) / hz < 0.03);
-      let said;
-      if (near || used >= notches.length) {
-        c.duck = Math.max(0.125, c.duck * 0.5);
-        c.level.gain.setTargetAtTime(c.vol * c.duck, ctx.currentTime, 0.02);
-        said = "Feedback at " + (hz / 1000).toFixed(1) + " kHz: mic turned down. Move away from the speaker, or hold the mic closer to your mouth.";
-      } else {
-        const n = notches[used++];
-        n.frequency.value = hz; n.gain.setTargetAtTime(-20, ctx.currentTime, 0.005);
-        said = "Feedback caught at " + (hz >= 1000 ? (hz / 1000).toFixed(1) + " kHz" : Math.round(hz) + " Hz") + " (" + used + " of 6 notches).";
-      }
-      sessSend({ t: "micinfo", to: from, text: said });
-      say(((sess.people.find((p) => p.id === from) || {}).name || "Mic") + ": " + said);
-    }, 66);
+      if (near || used >= notches.length) { duck("Feedback at " + name + "."); return; }
+      const n = notches[used++];
+      n.frequency.value = hz; n.gain.setTargetAtTime(-20, ctx.currentTime, 0.005);
+      tell("Feedback caught at " + name + " (" + used + " of 6 notches).");
+    }, 33);
     mic.chains.set(from, c);
   }
   function micSet(m) {
