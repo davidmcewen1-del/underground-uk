@@ -1378,18 +1378,18 @@
 
   // This week, Still to listen, Liked and My taste, for someone signed in who isn't the site owner: their own
   // versions (made each hour from their votes and saved labels, kept on the vote server) swapped in.
-  (function () {
+  const personalReady = (function () {
     let who = null;
     try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
-    if (!who || who === "owner" || !worker) return;
+    if (!who || who === "owner" || !worker) return Promise.resolve();
     const page = (location.pathname.split("/").pop() || "index.html");
     const kind = { "index.html": "week", "": "week", "backlog.html": "backlog", "taste.html": "taste", "liked.html": "liked" }[page];
     const main = document.querySelector("main");
-    if (!kind || !main || /\/digests\//.test(location.pathname)) return;
+    if (!kind || !main || /\/digests\//.test(location.pathname)) return Promise.resolve();
     main.style.visibility = "hidden";                         // not a flash of the owner's page first
     const show = () => { main.style.visibility = ""; };
     const giveUp = setTimeout(show, 8000);
-    personal(kind).then((part) => {
+    return personal(kind).then((part) => {
       if (!part) {
         const note = document.createElement("p");
         note.className = "guest-note";
@@ -1444,6 +1444,49 @@
       });
     }).catch(() => { /* keep the owner's page */ }).finally(() => { clearTimeout(giveUp); show(); });
   })();
+
+  // Liked: anything liked since the page was last built (it's made each hour) goes at the top straight away,
+  // in a "just liked" row, playable, with + Set in the player. The next hourly update files it in its playlists.
+  personalReady.then(() => {
+    const main = document.querySelector("main.liked");
+    if (!main || !worker || !pin) return;
+    const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const onPage = new Set(Array.from(main.querySelectorAll(".card")).map((c) => c.dataset.key));
+    call("/votes").then((mine) => {
+      Object.keys(mine).forEach((k) => (votes[k] = mine[k].vote));
+      const fresh = Object.keys(mine).filter((k) => mine[k].vote > 0 && !onPage.has(k))
+        .sort((a, b) => String(mine[b].at || "").localeCompare(String(mine[a].at || "")));
+      if (!fresh.length) return;
+      const files = Array.from(new Set(fresh.map((k) => k.slice(-2))));
+      return Promise.all(files.map((f) => fetch("data/r/" + encodeURIComponent(f) + ".json").then((r) => r.json()).catch(() => ({}))))
+        .then((parts) => {
+          const all = Object.assign({}, ...parts), found = fresh.filter((k) => all[k] && all[k].player);
+          if (!found.length) return;
+          const row = (k) => { const r = all[k]; return `<article class="card just" data-key="${esc(k)}" data-city="${esc(r.city || "")}"><div class="art">${r.art ? `<img src="${esc(r.art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<div class="noart" aria-hidden="true">♪</div>'}</div>
+            <div class="body"><h3><a class="more" href="release.html?k=${encodeURIComponent(k)}">${esc(r.title)}</a></h3><p class="artist">${esc(r.artist)}</p>
+            <p class="meta">${esc(r.label || "Self-released")}</p>
+            <div class="links"><button type="button" class="btn play" data-player="${esc(r.player)}" aria-label="Play ${esc(r.title)}">▶ Play</button></div>
+            <div class="vote" role="group" aria-label="Rate this release"><button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button><button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button></div></div></article>`; };
+          const box = document.createElement("details");
+          box.className = "genre just-liked"; box.id = "g-just-liked"; box.open = true;
+          box.innerHTML = `<summary><h2>just liked</h2><span class="count">${found.length}</span><button type="button" class="btn play play-all">▶ Play all</button></summary>` +
+            `<p class="sub">Liked since this page was made: they join their playlists below at the next hourly update.</p>` +
+            `<div class="grid">${found.map(row).join("")}</div>`;
+          main.insertBefore(box, main.firstChild);
+          const made = Array.from(box.querySelectorAll(".card"));
+          made.forEach((c) => {
+            cards.push(c); paint(c);
+            c.querySelectorAll(".vote button").forEach((b) => b.addEventListener("click", () => vote(c, Number(b.dataset.vote)).then((v) => votedOn(c, v))));
+          });
+          registerCards(made);
+          box.querySelector("button.play-all").addEventListener("click", (e) => {
+            e.preventDefault(); e.stopPropagation();
+            const first = playable.find((c) => box.contains(c) && !c.hidden);
+            if (first) { scope = box; play(first); }
+          });
+        });
+    }).catch(() => { /* the built page still stands */ });
+  });
   if (bar) {
     document.getElementById("pl-prev").addEventListener("click", () => step(-1));
     document.getElementById("pl-next").addEventListener("click", () => step(1));

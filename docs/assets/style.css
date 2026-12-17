@@ -850,3 +850,7 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
 .d-nudges .btn { flex: 1; min-width: 0; }
 .deck-head .d-file { flex: none; min-height: 36px; padding: 0 10px; }
 .d-tempo .d-lock { width: 100%; min-height: 40px; padding: 2px; font-size: 0.6rem; line-height: 1.1; justify-content: center; text-align: center; border-radius: 8px; }
+
+/* Liked: records liked since the page was built, at the top */
+.just-liked { border-left: 3px solid var(--accent); padding-left: 8px; }
+.just-liked .card.just .body .meta { margin-bottom: 4px; }
