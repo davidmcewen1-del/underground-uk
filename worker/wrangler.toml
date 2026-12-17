@@ -13,3 +13,12 @@ ALLOWED_ORIGIN = "https://davidmcewen1-del.github.io"
 [[kv_namespaces]]
 binding = "VOTES"
 id = "5312ea17ce8743d9ba3e2465d22822f6"
+
+# Deck sessions: one live room per session code (free plan: SQLite-backed Durable Objects).
+[[durable_objects.bindings]]
+name = "SESSIONS"
+class_name = "Session"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Session"]

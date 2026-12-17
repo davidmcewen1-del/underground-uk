@@ -821,12 +821,14 @@ def dj_page(cfg):
   order and mixes each track into the next, for when you just want to listen.</p>
  </div>
  <nav class="tabs-in" id="dj-tools"><button type="button" class="btn" id="dj-fullbtn">⛶ Full screen</button>
+  <button type="button" class="btn" id="dj-sessbtn" aria-expanded="false" aria-controls="dj-sess">👥 Session</button>
   <button type="button" class="btn" id="dj-outbtn" aria-expanded="false" aria-controls="dj-out">🎧 Outputs</button>
   <button type="button" class="btn" id="dj-auto" aria-pressed="false">▶ Auto mix</button>
   <button type="button" class="btn" id="dj-rec">● Record mix</button><span id="dj-recout"></span>
   <span id="dj-autonote" class="status" role="status"></span></nav>
 </header>
 <section class="dj-out" id="dj-out" aria-label="Outputs" hidden></section>
+<section class="dj-out dj-sess" id="dj-sess" aria-label="Session" hidden></section>
 <main class="dj">
  <div class="dj-row">
   <section class="deck" data-deck="a" aria-label="Deck A"></section>

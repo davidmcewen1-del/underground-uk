@@ -108,7 +108,9 @@ export default {
 
     // Who is asking: the owner (VOTE_KEY) or a person the owner added (found by their PIN).
     const auth = request.headers.get("Authorization") || "";
-    const given = auth.startsWith("Bearer ") ? auth.slice(7) : "";
+    // A browser can't add headers to a live (WebSocket) connection, so a session sends its PIN in the address.
+    const given = auth.startsWith("Bearer ") ? auth.slice(7)
+      : url.pathname === "/session" ? (url.searchParams.get("auth") || "") : "";
     let user = null, P = "";
     // Wrong PINs: after 10 different ones from one address in 15 minutes, stop checking for a while, so
     // a PIN can't be found by trying them all. Only different PINs count: a device still holding an old
@@ -138,6 +140,21 @@ export default {
     const path = new URL(request.url).pathname;
 
     if (path === "/check" && request.method === "GET") return reply({ ok: true, user });
+
+    // A deck session (version 11): every device in it joins one live room (a Durable Object named by the
+    // session's code). The device that plays the speaker starts it ("host"); the others join ("guest").
+    if (path === "/session") {
+      if (request.headers.get("Upgrade") !== "websocket") return reply({ error: "needs a live connection" }, 426);
+      if (!env.SESSIONS) return reply({ error: "sessions aren't set up" }, 501);
+      const code = String(url.searchParams.get("code") || "").toUpperCase();
+      const role = url.searchParams.get("role") === "host" ? "host" : "guest";
+      if (!/^[A-Z0-9]{4,6}$/.test(code)) return reply({ error: "bad code" }, 400);
+      const name = user === "owner" ? ((await env.VOTES.get("x:owner-name")) || "Site owner") : user;
+      const inner = new URL("https://session/");
+      inner.searchParams.set("role", role); inner.searchParams.set("name", name); inner.searchParams.set("user", user);
+      const stub = env.SESSIONS.get(env.SESSIONS.idFromName(code));
+      return stub.fetch(new Request(inner, { headers: request.headers }));
+    }
 
     // --- Sending to each other (version 9): each person's inbox is one key, "x:inbox" under their prefix.
     const prefixOf = (who) => (who === "owner" ? "" : "p:" + who + ":");
@@ -232,7 +249,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 10, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 11, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -618,4 +635,61 @@ function unescapeHtml(text) {
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
     .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
     .replace(/&amp;/g, "&");
+}
+
+// The live room for one deck session. It passes each message on to everyone else in the room, answers
+// clock pings (so devices can agree on the time to a few milliseconds), keeps the host's last full
+// state for anyone joining, and keeps a list of who's in. Uses hibernating WebSockets, so it costs
+// nothing between messages.
+export class Session {
+  constructor(state, env) { this.state = state; this.env = env; this.full = null; }
+
+  people() {
+    return this.state.getWebSockets().filter((w) => w.readyState === 1).map((w) => w.deserializeAttachment() || {})
+      .map((a) => ({ id: a.id, name: a.name, role: a.role }));
+  }
+  tell(msg, except) {
+    const text = typeof msg === "string" ? msg : JSON.stringify(msg);
+    for (const w of this.state.getWebSockets()) if (w !== except && w.readyState === 1) { try { w.send(text); } catch (e) { /* gone */ } }
+  }
+
+  async fetch(request) {
+    const u = new URL(request.url);
+    const role = u.searchParams.get("role");
+    const hostIn = this.people().some((p) => p.role === "host");
+    if (role === "guest" && !hostIn) return new Response("no session with that code", { status: 404 });
+    if (role === "host" && hostIn) return new Response("that code is in use", { status: 409 });
+    const [client, server] = Object.values(new WebSocketPair());
+    this.state.acceptWebSocket(server);
+    const me = { id: Math.random().toString(36).slice(2, 8), role, name: u.searchParams.get("name") || "Someone", user: u.searchParams.get("user") || "" };
+    server.serializeAttachment(me);
+    server.send(JSON.stringify({ t: "hello", you: me.id, s: Date.now() }));
+    if (role === "guest" && this.full) server.send(this.full);
+    this.tell({ t: "people", people: this.people() });
+    return new Response(null, { status: 101, webSocket: client });
+  }
+
+  webSocketMessage(ws, data) {
+    let m;
+    try { m = JSON.parse(data); } catch (e) { return; }
+    if (!m || typeof m !== "object") return;
+    if (m.t === "ping") { ws.send(JSON.stringify({ t: "pong", c: m.c, s: Date.now() })); return; }
+    const me = ws.deserializeAttachment() || {};
+    m.from = me.id; m.name = me.name; m.role = me.role;
+    const text = JSON.stringify(m);
+    if (m.t === "full" && me.role === "host") this.full = text;
+    this.tell(text, ws);
+  }
+
+  webSocketClose(ws) { this.gone(ws); }
+  webSocketError(ws) { this.gone(ws); }
+  gone(ws) {
+    const me = ws.deserializeAttachment() || {};
+    try { ws.close(1000, "bye"); } catch (e) { /* already closed */ }
+    if (me.role === "host") {  // no speaker, no session: everyone's told, and the room empties
+      this.full = null;
+      this.tell({ t: "end" }, ws);
+      for (const w of this.state.getWebSockets()) if (w !== ws) { try { w.close(1000, "session ended"); } catch (e) { /* gone */ } }
+    } else this.tell({ t: "people", people: this.people().filter((p) => p.id !== me.id) }, ws);
+  }
 }

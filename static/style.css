@@ -724,3 +724,16 @@ button.set-pos { background: none; border: 0; padding: 0; font-family: inherit; 
 .sent-tracks { margin: 6px 0 10px; padding-left: 22px; font-size: 0.85rem; line-height: 1.5; }
 .nav-inbox + .nav-gear { margin-left: 0; }
 .set-who { flex-basis: 100%; font-weight: 700; }
+
+/* Deck session (B2B) */
+#dj-sessbtn.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.dj-sess h2 { margin: 0; font-size: 1.1rem; }
+.sess-code { font-family: ui-monospace, monospace; letter-spacing: 0.15em; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; }
+.sess-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+#sess-code { font: inherit; font-family: ui-monospace, monospace; text-transform: uppercase; letter-spacing: 0.15em; width: 8em; min-height: 40px;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); padding: 0 10px; }
+.sess-who { font-weight: 700; }
+.sess-lineup { display: flex; align-items: center; gap: 8px; font-weight: 700; flex-wrap: wrap; }
+.sess-lineup input { flex: 1; min-width: 160px; }
+.mixer.no-cue.in-session .ch-cue { display: block; }
+body.sess-guest .d-file, body.sess-guest .d-nudge { display: none; }

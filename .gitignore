@@ -5,3 +5,4 @@ keys.txt
 
 # wrangler's own working files (not code)
 worker/.wrangler/
+worker/.dev.vars
