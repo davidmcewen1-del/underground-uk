@@ -1460,7 +1460,7 @@
     const opt = (v, t, on) => `<label class="out-mode"><input type="radio" name="dj-mode" value="${v}"${outs.mode === v ? " checked" : ""}${on ? "" : " disabled"}> ${t}</label>`;
     const pick = (which, label) => `<label>${label} <select data-dev="${which}"><option value="">This computer's normal output</option>${
       (devices || []).map((dv) => `<option value="${dv.deviceId}"${outs[which] === dv.deviceId ? " selected" : ""}>${(dv.label || "Output").replace(/</g, "&lt;")}</option>`).join("")}</select></label>`;
-    outBox.innerHTML = `
+    outBox.innerHTML = `<button type="button" class="pop-x" aria-label="Close">✕</button>
       <div class="out-modes">
         ${opt("one", "<b>One output</b>: speakers only, no cue", true)}
         ${opt("split", "<b>Split cue</b>: headphones only. Cue in the left ear, master in the right", true)}
@@ -1474,8 +1474,8 @@
         ${pick("cue", "Headphones to")}
         <label class="out-delay">Headphone delay <input type="range" id="dj-delay" min="-250" max="500" step="5" value="${outs.delay}">
           <output id="dj-delay-n">${outs.delay} ms</output></label>
-        <p class="out-help">Bluetooth arrives late, about 150–250 ms. To line it up: CUE the deck that's playing, turn the
-          headphone knob to CUE, and raise the delay until the headphones and the speaker sound as one. Negative values delay the speaker instead.</p>
+        <details class="howto"><summary>How?</summary><p class="out-help">Bluetooth arrives late, about 150–250 ms. To line it up: CUE the deck that's playing, turn the
+          headphone knob to CUE, and raise the delay until the headphones and the speaker sound as one. Negative values delay the speaker instead.</p></details>
       </div>
       <p class="out-note status" role="status"></p>
       <p><button type="button" class="btn" id="dj-out-done">Done</button></p>`;
@@ -2623,9 +2623,9 @@
     if (sessBox.hidden) return;
     const names = sess.people.map((p) => (p.role === "host" ? "🔊 " : "🎧 ") + p.name).join(", ");
     if (!sessRole) {
-      sessBox.innerHTML = `<h2>👥 Back to back</h2>
-        <p class="sub">One device plays the speaker and starts the session; everyone else joins with its code, on their own
-          phone or tablet with headphones in. Everyone sees both decks and the mixer and can play them; each loads from their own record bag.</p>
+      sessBox.innerHTML = `<button type="button" class="pop-x" aria-label="Close">✕</button><h2>👥 Back to back</h2>
+        <details class="howto"><summary>How?</summary><p class="sub">One device plays the speaker and starts the session; everyone else joins with its code, on their own
+          phone or tablet with headphones in. Everyone sees both decks and the mixer and can play them; each loads from their own record bag.</p></details>
         <div class="sess-row"><button type="button" class="btn" id="sess-start">🔊 Start a session on this device</button></div>
         <div class="sess-row"><input type="text" id="sess-code" maxlength="6" placeholder="Code" autocomplete="off" autocapitalize="characters" aria-label="Session code">
           <button type="button" class="btn" id="sess-join">🎧 Join</button></div>
@@ -2636,7 +2636,7 @@
         if (c) startSession("guest", c);
       });
     } else if (sessRole === "host") {
-      sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
+      sessBox.innerHTML = `<button type="button" class="pop-x" aria-label="Close">✕</button><h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
         <p class="sub">This device plays the speaker. Friends open Decks, tap 👥 Session and type <b>${sess.code}</b>, or open the link.</p>
         <p class="sess-who">${names || "Just you so far"}</p>
         <p><canvas class="sess-qr" aria-label="QR code to join"></canvas><br><small>Point a phone's camera at this to join.</small></p>
@@ -2654,14 +2654,14 @@
       sessBox.querySelector("#sess-copy").addEventListener("click", () => shareLink());
       drawQr(sessBox.querySelector(".sess-qr"), joinLink());
     } else {
-      sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
+      sessBox.innerHTML = `<button type="button" class="pop-x" aria-label="Close">✕</button><h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
         <p class="sess-who">${names}</p>
         <label class="sess-lineup">Line up with the speaker <input type="range" id="sess-lineup" min="-100" max="600" step="5" value="${sess.lineup}">
           <output id="sess-lineup-n">${sess.lineup} ms</output></label>
         <p class="sess-row"><button type="button" class="btn" id="sess-measure">🎯 Line up automatically</button></p>
-        <p class="sub">Measuring: headphones out, the phone near you, the room not too loud. You'll hear three pairs of clicks
+        <details class="howto"><summary>How?</summary><p class="sub">Measuring: headphones out, the phone near you, the room not too loud. You'll hear three pairs of clicks
           (the speaker, then this phone). Then plug wired headphones in. To fine-tune by ear: CUE the deck that's playing, turn the
-          headphone knob to CUE, and slide until your headphones and the speaker sound as one.</p>
+          headphone knob to CUE, and slide until your headphones and the speaker sound as one.</p></details>
         <p class="sess-note status" role="status"></p>
         <p><button type="button" class="btn" id="sess-leave">Leave</button> <button type="button" class="btn" id="sess-close">Done</button></p>`;
       const r = sessBox.querySelector("#sess-lineup");
@@ -2805,6 +2805,23 @@
     const b = e.target.closest(".dj-load, .dj-next-tile");  // not on a first "Replace?" tap
     if (body.classList.contains("dj-full") && b && !b.classList.contains("arm")) setTimeout(() => openBag(false), 150);
   });
+  // The Session and Outputs pop-ups: close with ✕, a tap outside, or Esc.
+  const pops = () => Array.from(document.querySelectorAll(".dj-out:not([hidden])"));
+  const closePop = (box) => {
+    box.hidden = true;
+    const btn = document.querySelector('[aria-controls="' + box.id + '"]');
+    if (btn) btn.setAttribute("aria-expanded", "false");
+  };
+  document.addEventListener("click", (e) => { const x = e.target.closest && e.target.closest(".pop-x"); if (x) closePop(x.closest(".dj-out")); });
+  document.addEventListener("pointerdown", (e) => {
+    pops().forEach((box) => {
+      if (box.contains(e.target)) return;
+      const btn = document.querySelector('[aria-controls="' + box.id + '"]');
+      if (btn && btn.contains(e.target)) return;
+      closePop(box);
+    });
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") pops().forEach(closePop); });
   // On a phone: one part at a time. Tabs, or swipe left and right across the decks and mixer.
   const main = document.querySelector("main.dj"), parts = document.querySelector(".dj-parts");
   const ORDER = ["a", "mix", "b", "bag"];
