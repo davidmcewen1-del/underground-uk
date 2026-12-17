@@ -1201,11 +1201,11 @@
       $(".loop-out").classList.toggle("on", Boolean(loop));
       $(".reloop").classList.toggle("on", Boolean(loop));
     }
-    // IN / OUT / RELOOP-EXIT, as on a CDJ (on the nearest beat when the beats are known).
+    // IN / OUT / RELOOP-EXIT, as on a CDJ (IN drops the cue point there too, without stopping) (on the nearest beat when the beats are known).
     const here = () => (hasGrid() ? snap(media.currentTime, "round") : media.currentTime);
     $(".loop-in").addEventListener("click", () => {
       if (!media.src) return;
-      loopIn = here(); loop = null; paintLoop();
+      loopIn = here(); cue = loopIn; loop = null; paintLoop();   // as on a CDJ, IN also sets the cue point (real-time cue)
     });
     $(".loop-out").addEventListener("click", () => {
       if (!media.src) return;
