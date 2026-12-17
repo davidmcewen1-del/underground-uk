@@ -249,7 +249,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 11, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 12, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -309,6 +309,44 @@ export default {
     if (path === "/saved" && request.method === "GET") return reply(await readAll(P + "s:"));
 
     // Everyone's data for the hourly update (owner only).
+    // Decks data (version 12): each person's hot cues and beat-grid fixes, so they survive clearing the
+    // browser and follow you between devices. One record a person; a POST merges track by track, the
+    // newest change winning.
+    if (path === "/dj" && request.method === "GET") return reply((await env.VOTES.get(P + "x:dj", "json")) || { cues: {}, grid: {} });
+    if (path === "/dj" && request.method === "POST") {
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const doc = (await env.VOTES.get(P + "x:dj", "json")) || { cues: {}, grid: {} };
+      const okId = (id) => typeof id === "string" && id.length <= 200 && /^(bc:[a-z]+:\d+:\d+|file:.+)$/.test(id);
+      const okCues = (v) => Array.isArray(v) && v.length === 4 && v.every((x) => x === null || (typeof x === "number" && x >= 0 && x < 36000));
+      const okGrid = (v) => v && typeof v === "object" && [0.5, 1, 2].includes(v.mult) && typeof v.shift === "number" && Math.abs(v.shift) < 5 &&
+        (v.bar === null || v.bar === undefined || [0, 1, 2, 3].includes(v.bar));
+      let changed = 0;
+      for (const [kind, ok] of [["cues", okCues], ["grid", okGrid]]) {
+        const got = body && typeof body[kind] === "object" ? body[kind] : {};
+        doc[kind] = doc[kind] || {};
+        for (const [id, e] of Object.entries(got).slice(0, 500)) {
+          if (!okId(id) || !e || typeof e.at !== "number" || !ok(e.v)) continue;
+          const have = doc[kind][id];
+          if (have && have.at >= e.at) continue;
+          doc[kind][id] = { v: kind === "grid" ? { mult: e.v.mult, shift: e.v.shift, bar: e.v.bar ?? null } : e.v, at: e.at };
+          changed++;
+        }
+        const ids = Object.keys(doc[kind]);  // keep the newest 5000 a kind
+        if (ids.length > 5000) ids.sort((a, b) => doc[kind][a].at - doc[kind][b].at).slice(0, ids.length - 5000).forEach((id) => delete doc[kind][id]);
+      }
+      if (changed) await env.VOTES.put(P + "x:dj", JSON.stringify(doc));
+      return reply({ ok: true, changed });
+    }
+
+    if (path === "/all" && request.method === "GET" && url.searchParams.get("what") === "dj") {
+      if (!owner) return reply({ error: "owner only" }, 403);
+      const out = { owner: (await env.VOTES.get("x:dj", "json")) || {}, people: {} };
+      const people = await env.VOTES.list({ prefix: "u:" });
+      for (const k of people.keys) out.people[k.name.slice(2)] = (await env.VOTES.get("p:" + k.name.slice(2) + ":x:dj", "json")) || {};
+      return reply(out);
+    }
+
     if (path === "/all" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
       const what = { votes: "v:", saved: "s:", set: "t:", lists: "l:" }[url.searchParams.get("what")];

@@ -94,7 +94,7 @@ def open_backup(path, backup_key):
 
 
 def backup(worker_url, vote_key, backup_key=None):
-    """Everyone's votes, saved labels, set crate and named sets, person by person, locked (AES-256-GCM)
+    """Everyone's votes, saved labels, set crate, named sets and Decks cues/grid fixes, person by person, locked (AES-256-GCM)
     with BACKUP_KEY into data/backup.enc.json (committed every hour, so GitHub keeps each version; the
     repo is public, so it's never written unlocked). Open it with tools/open_backup.py. Needs vote server 6."""
     if not worker_url or not vote_key:
@@ -105,7 +105,7 @@ def backup(worker_url, vote_key, backup_key=None):
         return
     out = {}
     try:
-        for what in ("votes", "saved", "set", "lists"):
+        for what in ("votes", "saved", "set", "lists", "dj"):
             got = PoliteSession(0).get(worker_url.rstrip("/") + "/all?what=" + what,
                                        headers={"Authorization": f"Bearer {vote_key}"}).json()
             if not isinstance(got, dict) or "owner" not in got:
