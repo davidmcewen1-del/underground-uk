@@ -84,6 +84,53 @@
 
   // --- Library: the set crate, its sets and the tempo/key analysis ---------------------
   let crate = {}, lists = {}, info = {};
+  // Hot cues and grid fixes: kept on this device (localStorage) and on the vote server, so clearing the
+  // browser or changing device loses nothing. Each change is stamped; the newest wins, track by track.
+  const djData = (() => {
+    const KINDS = { cues: "dj-cues:", grid: "dj-grid:" };
+    let pending = { cues: {}, grid: {} }, timer = null;
+    const stampOf = (kind, id) => Number(localStorage.getItem("dj-at:" + kind + ":" + id) || 0);
+    function flush(keepalive) {
+      clearTimeout(timer); timer = null;
+      if (!worker || !pin || (!Object.keys(pending.cues).length && !Object.keys(pending.grid).length)) return;
+      const body = JSON.stringify(pending);
+      pending = { cues: {}, grid: {} };
+      fetch(worker + "/dj", { method: "POST", keepalive: Boolean(keepalive) && body.length < 60000,
+        headers: { Authorization: "Bearer " + pin, "Content-Type": "application/json" }, body }).catch(() => {
+        try { const back = JSON.parse(body); ["cues", "grid"].forEach((k) => Object.assign(pending[k], back[k], pending[k])); } catch (e) { /* drop */ }
+      });
+    }
+    document.addEventListener("visibilitychange", () => { if (document.hidden) flush(true); });
+    return {
+      save(kind, id, value) {
+        if (!id) return;
+        const at = Date.now();
+        try { localStorage.setItem(KINDS[kind] + id, JSON.stringify(value)); localStorage.setItem("dj-at:" + kind + ":" + id, String(at)); } catch (e) { /* full */ }
+        pending[kind][id] = { v: value, at };
+        if (!timer) timer = setTimeout(flush, 10000);  // a burst of changes goes as one save
+      },
+      // On opening: take what's newer online; send up what's only here (cues set before this existed count as old).
+      merge(doc) {
+        doc = doc || {};
+        for (const kind of Object.keys(KINDS)) {
+          const online = doc[kind] || {};
+          for (const [id, e] of Object.entries(online)) {
+            if (e && e.at > stampOf(kind, id)) {
+              try { localStorage.setItem(KINDS[kind] + id, JSON.stringify(e.v)); localStorage.setItem("dj-at:" + kind + ":" + id, String(e.at)); } catch (err) { /* full */ }
+            }
+          }
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (!k || !k.startsWith(KINDS[kind])) continue;
+            const id = k.slice(KINDS[kind].length), at = stampOf(kind, id) || 1;
+            if (online[id] && online[id].at >= at) continue;
+            try { pending[kind][id] = { v: JSON.parse(localStorage.getItem(k)), at }; } catch (e) { /* bad */ }
+          }
+        }
+        flush();
+      },
+    };
+  })();
   const libBox = document.getElementById("dj-tracks");
   const source = document.getElementById("dj-source");
   const find = document.getElementById("dj-find");
@@ -1042,7 +1089,7 @@
 
     // Hot cues: tap an empty pad to set one on the nearest beat; tap a set pad to jump to it;
     // hold a pad (half a second) to clear it. Kept for each track on this device.
-    function saveCues() { if (id) localStorage.setItem("dj-cues:" + id, JSON.stringify(hot)); }
+    function saveCues() { djData.save("cues", id, hot); }
     function paintPads() {
       box.querySelectorAll(".pad").forEach((p) => p.classList.toggle("set", hot[Number(p.dataset.cue)] !== null));
     }
@@ -1146,7 +1193,7 @@
       if (f === "half" || f === "double") fix.bar = null;
       buildBeats();
       if (f === "bar") { fix.bar = ((Math.round(idxAt(media.currentTime || 0)) % 4) + 4) % 4; buildBeats(); }
-      try { localStorage.setItem("dj-grid:" + id, JSON.stringify(fix)); } catch (e) { /* ignore */ }
+      djData.save("grid", id, fix);
       if (loop) { loop = null; paintLoop(); }
       say("Deck " + letter + " grid: " + (fix.mult !== 1 ? (fix.mult === 2 ? "double time" : "half time") + ", " : "") +
         (fix.shift ? (fix.shift > 0 ? "+" : "") + Math.round(fix.shift * 1000) + " ms, " : "") + localBpm().toFixed(2) + " BPM");
@@ -2607,6 +2654,7 @@
     libBox.innerHTML = '<p class="none">Enter your PIN first: open <a href="set.html">Set crate</a> and tap it to enter your PIN, then come back.</p>';
     return;
   }
+  call("/dj").then((doc) => djData.merge(doc)).catch(() => {});
   Promise.all([call("/set"), call("/lists").catch(() => ({})),
     fetch("set-data.json?v=" + Date.now()).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))])
     .then(([c, l, a]) => {

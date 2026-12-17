@@ -16860,6 +16860,7 @@
   "url": "https://clandestinerecords.bandcamp.com"
  },
  "bc:claremont56": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -16985,7 +16986,8 @@
      "text": "claremont56.com",
      "url": "http://www.claremont56.com"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://claremont56.bandcamp.com"
@@ -38697,6 +38699,7 @@
   "url": "https://rocafortrecords.bandcamp.com"
  },
  "bc:safesuburbanhomerecords": {
+  "about_checked": "2026-12-17",
   "city": "York, UK",
   "first_seen": "2026-10-23",
   "known": [
@@ -38786,7 +38789,8 @@
      "text": "Facebook",
      "url": "https://www.facebook.com/safesuburbanhome/"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://safesuburbanhomerecords.bandcamp.com"
@@ -62968,6 +62972,7 @@
   "source": "discogs"
  },
  "dg:1403907": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1403907,
@@ -63013,6 +63018,39 @@
   "last_checked": "2026-12-04",
   "name": "Burning Witches Records",
   "parents": [],
+  "profile": {
+   "bio": "Kent-based (UK) independent record label specialising in electronic music and imagined soundtracks. Founded in late 2016 by  and  a.k.a . The label was shut down between March and June 2023 and transitioned to  as of March 2023.",
+   "image": "https://i.discogs.com/vFhi0kFokF-IqHVQRnpoZolx7YaENlaGCT4G9WSfA4g/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MDM5/MDctMTU2NjU4NDU2/Ni04ODczLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "burningwitchesrecords.bandcamp.com",
+     "url": "https://burningwitchesrecords.bandcamp.com"
+    },
+    {
+     "text": "burningwitchesrecords.com",
+     "url": "https://burningwitchesrecords.com"
+    },
+    {
+     "text": "instagram.com/burningwitchesrecords",
+     "url": "https://www.instagram.com/burningwitchesrecords"
+    },
+    {
+     "text": "youtube.com/channel/UCMVks8l4W3qEK2JxPPlrCWA",
+     "url": "https://www.youtube.com/channel/UCMVks8l4W3qEK2JxPPlrCWA"
+    },
+    {
+     "text": "twitter.com/BurningAWitch",
+     "url": "https://twitter.com/BurningAWitch"
+    },
+    {
+     "text": "facebook.com/burningwitchesrecords",
+     "url": "https://www.facebook.com/burningwitchesrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:140545": {
@@ -64230,6 +64268,7 @@
   "source": "discogs"
  },
  "dg:1441849": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1441849,
@@ -64288,6 +64327,14 @@
   "parents": [
    "Reaper Entertainment Europe"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/0nAmVWssUend9tGRtbptLZHmm44ccZkBhAuIMTMoL_0/rs:fit/g:sm/q:90/h:334/w:562/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NDE4/NDktMTY3NjkxNzEx/MC0xMTAxLmpwZWc.jpeg",
+   "location": null,
+   "parent": "Reaper Entertainment Europe",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1441907": {
@@ -64696,6 +64743,7 @@
   "source": "discogs"
  },
  "dg:1447566": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1447566,
@@ -64719,6 +64767,14 @@
   "last_checked": "2026-12-04",
   "name": "CMG",
   "parents": [],
+  "profile": {
+   "bio": "UK",
+   "image": "https://i.discogs.com/ZRcjIHsO-y8323oyfAIyDG-nhZx0ySiabvQ25KRXMr0/rs:fit/g:sm/q:90/h:120/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NDc1/NjYtMTY2MjQwNDM2/My03NDk1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:144849": {
@@ -70730,6 +70786,7 @@
   "source": "discogs"
  },
  "dg:160877": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 160877,
@@ -70787,6 +70844,23 @@
   "last_checked": "2026-11-27",
   "name": "Heist Or Hit Records",
   "parents": [],
+  "profile": {
+   "bio": "Manchester-based indie label\n\nCompany roles are sometimes credited as Heist Or Hit.",
+   "image": "https://i.discogs.com/dSIB6nTvDxC79bcmQx-EfWfOsTT4XZTRi-yLWW9uMZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MDg3/Ny0xNDQwNzc0NzQ4/LTE1NTUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "heistorhit.com",
+     "url": "https://www.heistorhit.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Heist or Hit is a multi genre independent record label and music publisher located in Manchester, founded in 2007.",
+    "title": "Heist or Hit Records",
+    "url": "https://en.wikipedia.org/wiki/Heist_or_Hit_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1609001": {
@@ -70887,6 +70961,7 @@
   "source": "discogs"
  },
  "dg:1612205": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1612205,
@@ -70910,6 +70985,19 @@
   "last_checked": "2026-11-27",
   "name": "Cosa Nostra Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/51SsmK3BJWxW3VRdC6ZjxzjL1tU3MAnqrkjhTIJGTxs/rs:fit/g:sm/q:90/h:621/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTIy/MDUtMTU1Mjg0ODYz/OC05NDQyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/Cosa-Nostra-Records-687114424963582",
+     "url": "https://www.facebook.com/Cosa-Nostra-Records-687114424963582/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1612941": {
@@ -77990,6 +78078,7 @@
   "source": "discogs"
  },
  "dg:1822450": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1822450,
@@ -78049,6 +78138,19 @@
   "last_checked": "2026-12-04",
   "name": "Retrac Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Experimental label founded by  in 2019. Closed in late 2025 and then opened mid 2026 for a short period of time before rebranding in 2026 to .",
+   "image": "https://i.discogs.com/0Mfktj7pavd92wcWCnpBFFiL1sWrWpksCR7kNT1IjqM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4MjI0/NTAtMTc0NjU3NzY5/OS0yMjU5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "retracrecordings.bandcamp.com",
+     "url": "https://retracrecordings.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1823683": {
@@ -79323,6 +79425,7 @@
   "source": "discogs"
  },
  "dg:185615": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 185615,
@@ -79383,6 +79486,43 @@
   "last_checked": "2026-11-27",
   "name": "Run For Cover Records",
   "parents": [],
+  "profile": {
+   "bio": "Run For Cover Records is a Boston, MA-based independent record label started in 2004 by .\nLabel manager: Tom Chiari",
+   "image": "https://i.discogs.com/3wFYkDRSzWg1mJWWRXpDRCpGzmMgQ5mtbNEWdiHvSRU/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NTYx/NS0xNzk1NzEzODc5/LTYzNTkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "runforcoverrecords.com",
+     "url": "http://www.runforcoverrecords.com/"
+    },
+    {
+     "text": "runforcoverrecords.bandcamp.com",
+     "url": "https://runforcoverrecords.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/runforcover",
+     "url": "https://www.instagram.com/runforcover/"
+    },
+    {
+     "text": "twitter.com/rfcrecords",
+     "url": "http://twitter.com/rfcrecords"
+    },
+    {
+     "text": "youtube.com/user/runforcovertube",
+     "url": "http://www.youtube.com/user/runforcovertube"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Run_for_Cover_Records",
+     "url": "https://en.wikipedia.org/wiki/Run_for_Cover_Records"
+    }
+   ],
+   "wiki": {
+    "extract": "Run for Cover Records is an American independent record label based in Boston, Massachusetts. Founded in 2004 by Jeff Casazza at the age of 17 with a $1,000 loan, the label functioned as a small one-person bedroom operation in Brighton, until Casazza graduated from Suffolk University in 2010. From there, the label slowly grew to an internationally staffed 10 person operation.",
+    "title": "Run for Cover Records",
+    "url": "https://en.wikipedia.org/wiki/Run_for_Cover_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:185798": {
@@ -87837,6 +87977,7 @@
   "source": "discogs"
  },
  "dg:2209783": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2209783,
@@ -87853,6 +87994,27 @@
   "parents": [
    "ART OF DARK"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/4Ewz7RhXWPE7gj82kwjL_Vyac4iC18kWcbOWyEcoeBQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyMDk3/ODMtMTYyMDU1NDY5/Mi00OTMxLnBuZw.jpeg",
+   "location": null,
+   "parent": "ART OF DARK",
+   "websites": [
+    {
+     "text": "instagram.com/dhutt.uk",
+     "url": "https://www.instagram.com/dhutt.uk/"
+    },
+    {
+     "text": "facebook.com/DHUTT.UK",
+     "url": "https://www.facebook.com/DHUTT.UK"
+    },
+    {
+     "text": "soundcloud.com/art-of-dark",
+     "url": "https://soundcloud.com/art-of-dark"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:221101": {
@@ -89106,6 +89268,7 @@
   "source": "discogs"
  },
  "dg:228474": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 228474,
@@ -89156,6 +89319,27 @@
   "parents": [
    "Gonzo Distribution Ltd."
   ],
+  "profile": {
+   "bio": "UK label.\nLabel Code: LC 62653.",
+   "image": "https://i.discogs.com/l7rsPTPpY-LXLoGdj-Pauc3o9fgT9vImmrMWeB7PSNI/rs:fit/g:sm/q:90/h:104/w:202/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyODQ3/NC0xMzg4Nzk3MzA4/LTU2MTEuanBlZw.jpeg",
+   "location": null,
+   "parent": "Gonzo Distribution Ltd.",
+   "websites": [
+    {
+     "text": "gonzomultimedia.co.uk",
+     "url": "https://www.gonzomultimedia.co.uk/"
+    },
+    {
+     "text": "facebook.com/gonzomediagroup",
+     "url": "https://www.facebook.com/gonzomediagroup/"
+    },
+    {
+     "text": "youtube.com/user/GonzoMusicTV",
+     "url": "https://www.youtube.com/user/GonzoMusicTV"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:22857": {
@@ -92784,6 +92968,7 @@
   "source": "discogs"
  },
  "dg:2531965": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2531965,
@@ -92797,6 +92982,14 @@
   "last_checked": "2026-12-04",
   "name": "Split Lip Records",
   "parents": [],
+  "profile": {
+   "bio": "Ireland",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:253632": {
@@ -93524,6 +93717,7 @@
   "source": "discogs"
  },
  "dg:2592967": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2592967,
@@ -93537,6 +93731,14 @@
   "last_checked": "2026-12-04",
   "name": "Cheeky Chops",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2594479": {
@@ -97241,6 +97443,7 @@
   "source": "discogs"
  },
  "dg:2867726": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2867726,
@@ -97272,6 +97475,14 @@
   "parents": [
    "Mecha Dream Records"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/XUHdRr8y5AbyOJQ_6Ppxo6bRbfSRCbUKgqrirmuVjvg/rs:fit/g:sm/q:90/h:110/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4Njc3/MjYtMTY1OTc4OTE1/OC0yMDg5LnBuZw.jpeg",
+   "location": null,
+   "parent": "Mecha Dream Records",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2867885": {
@@ -99218,6 +99429,7 @@
   "source": "discogs"
  },
  "dg:3027907": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3027907,
@@ -99246,9 +99458,18 @@
   "last_checked": "2026-12-04",
   "name": "Modwerks",
   "parents": [],
+  "profile": {
+   "bio": "Production / mastering studio of , eponymous to his record label Modwerks.\nBased in London, UK.",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3029452": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3029452,
@@ -99291,6 +99512,19 @@
   "last_checked": "2026-12-04",
   "name": "WEB13 Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent UK based record label who specialises in the release of House and Garage music on a Vinyl only format.",
+   "image": "https://i.discogs.com/GnNXvBbTl9GECAbEHbdX8sytvZ1OUSRej6lrAXQUqJM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwMjk0/NTItMTY3MDA5NTM0/MS01MzE3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/web13_records",
+     "url": "https://www.instagram.com/web13_records"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:30310": {
@@ -105523,6 +105757,7 @@
   "source": "discogs"
  },
  "dg:3424516": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3424516,
@@ -105557,6 +105792,14 @@
   "last_checked": "2026-12-04",
   "name": "Deep Space | Music",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:34268": {
@@ -105629,6 +105872,7 @@
   "source": "discogs"
  },
  "dg:34434": {
+  "about_checked": "2026-12-17",
   "city": "Liverpool, UK",
   "city_checked": true,
   "discogs_id": 34434,
@@ -105680,6 +105924,27 @@
    "Sony BMG Music Entertainment (UK) Ltd.",
    "Sony BMG Music Entertainment"
   ],
+  "profile": {
+   "bio": "Related to:- Deltasonic Records Ltd. / Note that many of the links for download are offline and not active anymore.",
+   "image": "https://i.discogs.com/vcaUwgBYpSg6ST7aq7aMfWRzGkvIUnFlKsT5yU4gzC0/rs:fit/g:sm/q:90/h:94/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0NDM0/LTExOTQxMjA2MTYu/anBlZw.jpeg",
+   "location": null,
+   "parent": "Sony BMG Music Entertainment (UK) Ltd.",
+   "websites": [
+    {
+     "text": "myspace.com/deltasonicrecords",
+     "url": "http://www.myspace.com/deltasonicrecords"
+    },
+    {
+     "text": "deltavinyldownloads.co.uk",
+     "url": "http://www.deltavinyldownloads.co.uk/"
+    }
+   ],
+   "wiki": {
+    "extract": "Deltasonic is a British record label based in Liverpool, England. Previously joint ventured with Sony Music, it is now independent. It was formed by Alan Wills, the former drummer with Liverpool bands Shack and Top, and associated with the 'cosmic Scouse' and 'scallydelica' music scenes.",
+    "title": "Deltasonic",
+    "url": "https://en.wikipedia.org/wiki/Deltasonic"
+   }
+  },
   "source": "discogs"
  },
  "dg:3444661": {
@@ -108443,6 +108708,7 @@
   "source": "discogs"
  },
  "dg:3641069": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3641069,
@@ -108460,6 +108726,23 @@
   "last_checked": "2026-12-04",
   "name": "Hellbent Records",
   "parents": [],
+  "profile": {
+   "bio": "Label project founded in March 2022 by Cloonee.",
+   "image": "https://i.discogs.com/tC-DNvRVD0lDd2TAEci0UUrkT27jF766QlAJcKC1m64/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2NDEw/NjktMTc4NTY5MTU3/My04OTYzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/hellbentrecords",
+     "url": "https://soundcloud.com/hellbentrecords"
+    },
+    {
+     "text": "instagram.com/hellbentrecs",
+     "url": "https://www.instagram.com/hellbentrecs"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:36432": {
@@ -110255,6 +110538,7 @@
   "source": "discogs"
  },
  "dg:3731077": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3731077,
@@ -110275,6 +110559,14 @@
   "last_checked": "2026-12-04",
   "name": "Made by Mutant",
   "parents": [],
+  "profile": {
+   "bio": "Correct label page:",
+   "image": "https://i.discogs.com/9anFbBuwpludk07zp7dgLfhGz6qDTU-Lf6lMijT7Vh4/rs:fit/g:sm/q:90/h:80/w:286/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3MzEw/NzctMTc0MTQzNzAy/NC03Mjk2LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3732037": {
@@ -120281,6 +120573,7 @@
   "source": "discogs"
  },
  "dg:431831": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 431831,
@@ -120328,6 +120621,14 @@
   "last_checked": "2026-11-27",
   "name": "Art Star",
   "parents": [],
+  "profile": {
+   "bio": "UK label, owned by The Blue Aeroplanes for their own releases.",
+   "image": "https://i.discogs.com/Djh3gjab5JnPDIIJuGgQORQTMBd5Of-0PJt5JNedW58/rs:fit/g:sm/q:90/h:237/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMTgz/MS0xNzk1Mzk1Nzkx/LTQ4MzUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:432538": {
@@ -122758,6 +123059,7 @@
   "source": "discogs"
  },
  "dg:4475398": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4475398,
@@ -122775,6 +123077,23 @@
   "last_checked": "2026-12-04",
   "name": "Ojas Music",
   "parents": [],
+  "profile": {
+   "bio": "OJAS Music (official capitalization) is a music label from Brooklyn, New York, USA. Founded in 2026 by Devon Turnbull (aka OJAS) and Michael Muller.",
+   "image": "https://i.discogs.com/V8pL4HFB9TcqzjI-hKb_YzjqNwU1WJSXv80SfoeiTnM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0NzUz/OTgtMTc3Mjk4NTAw/Mi05NjgyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "ojas.nyc/ojas-music",
+     "url": "https://ojas.nyc/ojas-music"
+    },
+    {
+     "text": "ojasmusic.bandcamp.com",
+     "url": "https://ojasmusic.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4485916": {
@@ -126292,6 +126611,7 @@
   "source": "discogs"
  },
  "dg:4731240": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4731240,
@@ -126305,6 +126625,14 @@
   "last_checked": "2026-12-04",
   "name": "LDN Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4732662": {
@@ -129898,6 +130226,7 @@
   "source": "discogs"
  },
  "dg:4794567": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4794567,
@@ -129909,6 +130238,14 @@
   "last_checked": "2026-11-27",
   "name": "Tied Down TV",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4794588": {
@@ -130019,6 +130356,7 @@
   "source": "discogs"
  },
  "dg:4796484": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4796484,
@@ -130030,6 +130368,14 @@
   "last_checked": "2026-11-27",
   "name": "Resevoir Media",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4797162": {
@@ -130395,6 +130741,7 @@
   "source": "discogs"
  },
  "dg:4804278": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4804278,
@@ -130406,6 +130753,14 @@
   "last_checked": "2026-12-04",
   "name": "Tin Town Records",
   "parents": [],
+  "profile": {
+   "bio": "Tin Town Records is an independent UK label built around Grime, Garage and forward-thinking underground music.\n\nFounded in 2026, Tin Town was created to champion distinctive artists and authentic sounds, bringing together established names and emerging talent from across the UK underground. Rooted in the energy of Grime and UK Garage, the label focuses on releases that respect the foundations of the culture while pushing the sound in new directions.",
+   "image": "https://i.discogs.com/hrmFa2xfhsv7dpRTE5esV3mbLE1bYrPTLZWX7bSWU1M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MDQy/NzgtMTc5NjA1Mzk0/OC0zNzE0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4804527": {
@@ -130956,6 +131311,7 @@
   "source": "discogs"
  },
  "dg:486755": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 486755,
@@ -131011,6 +131367,39 @@
   "last_checked": "2026-11-27",
   "name": "Stolen Body Records",
   "parents": [],
+  "profile": {
+   "bio": "Stolen Body Records is an independent record label for garage n psych based in Bristol, UK.\nIt is run by Alex Studer (4).",
+   "image": "https://i.discogs.com/b-444uxn8xhpOFoX3GZrRSiNR5Om9wbAZWL7ziynGjY/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4Njc1/NS0xNTY1ODYwMTAx/LTQ4NTYuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "stolenbodyrecords.co.uk",
+     "url": "https://www.stolenbodyrecords.co.uk"
+    },
+    {
+     "text": "facebook.com/stolenbodyrecords",
+     "url": "https://www.facebook.com/stolenbodyrecords"
+    },
+    {
+     "text": "twitter.com/Stolenbodyrecs",
+     "url": "https://twitter.com/Stolenbodyrecs"
+    },
+    {
+     "text": "soundcloud.com/stolenbodyrecords",
+     "url": "https://soundcloud.com/stolenbodyrecords"
+    },
+    {
+     "text": "youtube.com/user/thebadjokethatended",
+     "url": "https://www.youtube.com/user/thebadjokethatended"
+    },
+    {
+     "text": "instagram.com/stolenbodyrecords",
+     "url": "https://www.instagram.com/stolenbodyrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:487557": {
@@ -131368,6 +131757,7 @@
   "source": "discogs"
  },
  "dg:489799": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 489799,
@@ -131402,6 +131792,14 @@
   "last_checked": "2026-12-04",
   "name": "Dangervisit",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:490351": {
@@ -133802,6 +134200,7 @@
   "source": "discogs"
  },
  "dg:532736": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 532736,
@@ -133844,6 +134243,19 @@
   "parents": [
    "We Are Busy Bodies"
   ],
+  "profile": {
+   "bio": "Having Fun Records is the latest imprint from Toronto’s renowned We Are Busy Bodies, celebrating over 20 years of operation in 2025. While its parent label has built a reputation for a genre-agnostic ethos, Having Fun narrows the focus to rock, pop, indie rock, and overlapping sub-genres and continues its commitment to discovering and championing new (and old) interesting music.",
+   "image": "https://i.discogs.com/mWdur9qhFrorlAGgaVQ-jxwc5Sj7uRn9vGl_dunVlRY/rs:fit/g:sm/q:90/h:190/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzMjcz/Ni0xNzY3NzA2MTg5/LTUwMjkucG5n.jpeg",
+   "location": null,
+   "parent": "We Are Busy Bodies",
+   "websites": [
+    {
+     "text": "havingfunrecords.com",
+     "url": "http://www.havingfunrecords.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:534543": {
@@ -143693,6 +144105,7 @@
   "source": "discogs"
  },
  "dg:75832": {
+  "about_checked": "2026-12-17",
   "city": "York, UK",
   "city_checked": true,
   "discogs_id": 75832,
@@ -143749,6 +144162,39 @@
   "parents": [
    "Invada Records"
   ],
+  "profile": {
+   "bio": "Invada Records was formed in the start of 2002 in Australia, by Geoff Barrow, Ashley Anderson and Fraser Stuart.\n\nGeoff met Ashley in 1998. Since then they have worked together on various projects including the formation of Invada Records in 2002.\nInvada Records UK was started by Geoff in 2003. The label has been busy developing a UK roster, which will also be released in Australia. Invada is also developing its distribution in other territories around the world.",
+   "image": "https://i.discogs.com/x281NcmeReVsa7Chewa-6s77_DbGGxgfoDXL87gxz4I/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1ODMy/LTE0Mzg1NDA5OTkt/MjczMy5qcGVn.jpeg",
+   "location": null,
+   "parent": "Invada Records",
+   "websites": [
+    {
+     "text": "invada.co.uk",
+     "url": "https://www.invada.co.uk/"
+    },
+    {
+     "text": "invada-records.blogspot.com",
+     "url": "https://invada-records.blogspot.com/"
+    },
+    {
+     "text": "facebook.com/InvadaRecordsUK",
+     "url": "https://www.facebook.com/InvadaRecordsUK/"
+    },
+    {
+     "text": "instagram.com/invadarecords",
+     "url": "https://www.instagram.com/invadarecords/"
+    },
+    {
+     "text": "x.com/invadarecordsUK",
+     "url": "https://x.com/invadarecordsUK/"
+    },
+    {
+     "text": "youtube.com/@invadaofficial2792",
+     "url": "https://www.youtube.com/@invadaofficial2792"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:7607": {
@@ -144505,6 +144951,7 @@
   "source": "discogs"
  },
  "dg:77079": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 77079,
@@ -144565,6 +145012,35 @@
   "last_checked": "2026-11-27",
   "name": "Phobia Records",
   "parents": [],
+  "profile": {
+   "bio": "Czech hardcore/punk/grind label and distribution. Operated by Miroslav Vokál alias Mrkev (2).",
+   "image": "https://i.discogs.com/SNnZvHfHG_JMylRATt-Div7BPFEcNkOcjW8dc9MMTNw/rs:fit/g:sm/q:90/h:684/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc3MDc5/LTE0MzUwNDIxOTMt/NzQ4OS5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "phobiarecords.net",
+     "url": "http://www.phobiarecords.net"
+    },
+    {
+     "text": "myspace.com/mirekphobia",
+     "url": "http://www.myspace.com/mirekphobia"
+    },
+    {
+     "text": "phobiarecords.blogspot.com",
+     "url": "http://www.phobiarecords.blogspot.com"
+    },
+    {
+     "text": "phobiarecords.bandcamp.com",
+     "url": "http://phobiarecords.bandcamp.com"
+    }
+   ],
+   "wiki": {
+    "extract": "Phobia is the third studio album by American rock band Breaking Benjamin. It was recorded at The Barbershop Studios in Hopatcong, New Jersey, and released on August 8, 2006, through Hollywood Records. The album was the first to feature drummer Chad Szeliga following the departure of Jeremy Hummel in late 2005. The album was a commercial success, peaking at number 2 on the Billboard 200 chart and number 1 on the Top Rock Albums chart, and was certified platinum by the RIAA in May 2009. The album's lead single, \"The Diary of Jane\", has widely been regarded as one of the band's most notable tracks. Two other songs from the album were released as singles: \"Breath\" and \"Until the End\", with all three singles receiving certifications and performing well in the charts.",
+    "title": "Phobia (Breaking Benjamin album)",
+    "url": "https://en.wikipedia.org/wiki/Phobia_(Breaking_Benjamin_album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:771523": {
@@ -149129,6 +149605,7 @@
   "source": "discogs"
  },
  "dg:8935": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 8935,
@@ -149144,6 +149621,19 @@
   "last_checked": "2026-12-04",
   "name": "FREQ",
   "parents": [],
+  "profile": {
+   "bio": "A New Zealand Funky House label releasing small runs.",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "freqrecords.co.nz",
+     "url": "http://www.freqrecords.co.nz"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:8943": {
@@ -150712,6 +151202,7 @@
   "source": "discogs"
  },
  "dg:942289": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 942289,
@@ -150767,6 +151258,35 @@
   "last_checked": "2026-11-27",
   "name": "Sunday Drive Records",
   "parents": [],
+  "profile": {
+   "bio": "Texas-based independent label founded in 2015 by",
+   "image": "https://i.discogs.com/54vflhgHkqLOsOkIoeYXETBqJs34kZIEYHZRRlF8RKQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk0MjI4/OS0xNjU4NDU5Mjcy/LTM5MjQuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "sundaydrive-records.com",
+     "url": "https://www.sundaydrive-records.com"
+    },
+    {
+     "text": "sundaydriverecords.bandcamp.com",
+     "url": "https://sundaydriverecords.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/sundaydriverecords",
+     "url": "https://www.instagram.com/sundaydriverecords/"
+    },
+    {
+     "text": "facebook.com/sundaydriverecords",
+     "url": "https://www.facebook.com/sundaydriverecords"
+    },
+    {
+     "text": "twitter.com/sundaydriverecs",
+     "url": "https://twitter.com/sundaydriverecs"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:942576": {
@@ -151913,6 +152433,7 @@
   "source": "discogs"
  },
  "dg:971634": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 971634,
@@ -151973,6 +152494,19 @@
   "last_checked": "2026-12-04",
   "name": "Immortal Noise Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Hard Dance & UK Hard Trance label based in London & Cape Town.",
+   "image": "https://i.discogs.com/lNLtGVUF5i5-p5IKrRCi36F43sCIwTKprAQed7LyzN4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk3MTYz/NC0xNDU3MDU3OTMw/LTQxMjAuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/Immortal-Noise-Recordings-191014727909007",
+     "url": "https://www.facebook.com/Immortal-Noise-Recordings-191014727909007/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:97317": {
