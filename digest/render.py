@@ -569,7 +569,7 @@ def radio_page(cfg):
 
 
 def search_index(digests):
-    """[key, title, artist, label, art, player, week] for every playable record, newest week first."""
+    """[key, title, artist, label, art, player, week, style section] for every playable record, newest week first."""
     out, seen = [], set()
     for week in sorted(digests, reverse=True):
         for r in digests[week]:
@@ -577,7 +577,8 @@ def search_index(digests):
             if player and r["key"] not in seen:
                 seen.add(r["key"])
                 out.append([r["key"], r.get("title") or "", r.get("artist") or "", clean_name(r.get("label")) or "",
-                            r.get("artwork") or "", player, week])
+                            r.get("artwork") or "", player, week,
+                            _genre({k: v for k, v in r.items() if k not in ("radio", "shop", "crate")})])
     return out
 
 
