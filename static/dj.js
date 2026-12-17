@@ -608,7 +608,9 @@
     box.innerHTML = `
       <div class="deck-head"><span class="deck-letter">${letter}</span><div class="d-art noart" aria-hidden="true">♪</div>
         <div class="deck-names"><strong class="d-title">Load a track below</strong><span class="d-artist"></span></div>
-        <div class="d-bpm"><span class="d-bpm-n">—</span><small>BPM</small><span class="d-key"></span></div></div>
+        <div class="d-bpm"><span class="d-bpm-n">—</span><small>BPM</small><span class="d-key"></span></div>
+        <label class="btn d-file" title="Play a file from this device (FLAC, WAV, AIFF, MP3…)" aria-label="Play a file from this device">📁
+          <input type="file" accept="audio/*,.flac,.wav,.aif,.aiff,.m4a,.alac,.mp3" hidden></label></div>
       <canvas class="d-zoom" height="96"></canvas>
       <div class="d-phase" title="Beat phase against the other deck"><i></i></div>
       <canvas class="d-wave" height="44"></canvas>
@@ -617,12 +619,10 @@
       <div class="d-controls">
         <button type="button" class="btn d-cue" aria-label="CUE (hold to play from the cue)">CUE</button>
         <button type="button" class="btn d-play" aria-label="Play">▶</button>
-        <button type="button" class="btn d-sync">SYNC</button>
-        <button type="button" class="btn d-nudge" data-n="-1" aria-label="Nudge back (hold)">◀◀</button>
-        <button type="button" class="btn d-nudge" data-n="1" aria-label="Nudge forward (hold)">▶▶</button>
-        <button type="button" class="btn d-lock" aria-pressed="true" title="Keylock: the key stays put when the tempo moves">MASTER TEMPO</button>
-        <label class="btn d-file" title="Play a file from this iPad (FLAC, WAV, AIFF, MP3…)">📁 FILE
-          <input type="file" accept="audio/*,.flac,.wav,.aif,.aiff,.m4a,.alac,.mp3" hidden></label>
+        <div class="d-side">
+          <button type="button" class="btn d-sync">SYNC</button>
+          <div class="d-nudges"><button type="button" class="btn d-nudge" data-n="-1" aria-label="Nudge back (hold)">◀◀</button><button type="button" class="btn d-nudge" data-n="1" aria-label="Nudge forward (hold)">▶▶</button></div>
+        </div>
       </div>
       <div class="d-pads" data-bank="0">${CUE_COLOURS.map((c, i) => `<button type="button" class="pad" data-cue="${i}" style="--pad:${c}" aria-label="Hot cue ${CUE_NAMES[i]}" data-bank="${i < 4 ? 0 : 1}">${CUE_NAMES[i]}</button>`).join("")}<button type="button" class="d-bank" aria-label="Show hot cues E to H">E–H</button></div>
       <div class="d-loops">
@@ -652,6 +652,7 @@
       </div>
       </div>
       <div class="d-tempo">
+        <button type="button" class="btn d-lock" aria-pressed="true" title="Keylock: the key stays put when the tempo moves">MASTER<br>TEMPO</button>
         <button type="button" class="d-range" aria-label="Tempo range: tap to change">±10</button>
         <div class="d-fader"><input type="range" min="-10" max="10" step="0.05" value="0" aria-label="Tempo (minus at the top)"></div>
         <button type="button" class="d-pct" aria-label="Tempo: tap to reset">0.00%</button>
@@ -710,6 +711,17 @@
         fix.bar !== null ? "bar 1 set" : ""].filter(Boolean).join(" · ") || gridKind;
       $(".d-gridbtn").classList.toggle("has", Boolean(fixed));   // a dot: this track's grid has been fixed
       paintBpm();
+    }
+    // Where the music starts: the first moment either channel passes -40 dBFS (in 5 ms steps), less 5 ms.
+    function firstSound(buf) {
+      const step = Math.max(1, Math.round(buf.sampleRate * 0.005)), lim = Math.min(buf.length, buf.sampleRate * 60);
+      const chans = []; for (let c = 0; c < Math.min(2, buf.numberOfChannels); c++) chans.push(buf.getChannelData(c));
+      for (let i = 0; i < lim; i += step) {
+        for (const ch of chans) {
+          for (let j = i; j < Math.min(i + step, lim); j++) if (Math.abs(ch[j]) > 0.01) return Math.max(0, i / buf.sampleRate - 0.005);
+        }
+      }
+      return 0;
     }
     function straightGrid(anchor, b, until) {               // from the hourly analysis, until our own is ready
       const p = 60 / b, out = [];
@@ -839,7 +851,9 @@
           if (id !== newId) return;
           media.setBuffer(buf);
           media.playbackRate = d.rate();
-          if (hasGrid()) cue = snap(0.05, "round"); // first beat
+          // AUTO CUE, as on a CDJ: the cue point (and the deck) waits at the first sound, not at 0:00.
+          cue = firstSound(buf);
+          if (media.paused && (media.currentTime || 0) < 0.01) media.currentTime = cue;
           analyse(buf);
           $(".d-artist").textContent = t.artist + " · finding the beats…";
           await new Promise((r) => setTimeout(r, 30)); // let the page show that first
