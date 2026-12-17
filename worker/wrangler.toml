@@ -1,0 +1,15 @@
+# The vote server, deployed with `npx wrangler deploy` from this folder (since 2026-12-17; before that
+# the code was pasted into the Cloudflare dashboard). Secrets VOTE_KEY and GH_TOKEN live in Cloudflare
+# and are kept across deploys; keep_vars keeps anything set in the dashboard too.
+name = "underground-votes"
+main = "worker.js"
+compatibility_date = "2026-10-13"
+keep_vars = true
+preview_urls = false
+
+[vars]
+ALLOWED_ORIGIN = "https://davidmcewen1-del.github.io"
+
+[[kv_namespaces]]
+binding = "VOTES"
+id = "5312ea17ce8743d9ba3e2465d22822f6"

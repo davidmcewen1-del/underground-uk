@@ -2,3 +2,6 @@
 __pycache__/
 .venv/
 keys.txt
+
+# wrangler's own working files (not code)
+worker/.wrangler/
