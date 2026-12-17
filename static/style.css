@@ -769,10 +769,9 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
   .dj-parts button { font-size: 0.8rem; padding: 0 2px; }
 }
 .dj-siren h2 { margin: 0; font-size: 1.1rem; }
-.siren-pads { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
-.siren-pad { min-height: 84px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--text); font: inherit;
+.mic-talk { min-height: 84px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--text); font: inherit;
   font-weight: 800; font-size: 1.1rem; letter-spacing: 0.08em; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
-.siren-pad.down { background: #e11d48; border-color: #e11d48; color: #fff; }
+.mic-talk.down { background: #e11d48; border-color: #e11d48; color: #fff; }
 .siren-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0; }
 .siren-row .btn.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
 .siren-note { font-size: 0.8rem; color: var(--muted); }
@@ -785,3 +784,17 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
 .mic-talk.down { background: #16a34a; border-color: #16a34a; }
 
 .sess-qr { width: 170px; height: 170px; image-rendering: pixelated; border-radius: 6px; }
+
+/* Siren touch pad: left to right pitch, bottom to top sweep speed */
+.siren-xy { position: relative; width: 100%; max-width: 420px; aspect-ratio: 1; margin: 8px auto; border-radius: 14px; border: 2px solid var(--line);
+  background: radial-gradient(circle at 50% 50%, rgb(225 29 72 / 0.10), transparent 70%), var(--bg);
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 25% 25%; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; overflow: hidden; }
+.siren-xy.down { border-color: #e11d48; box-shadow: inset 0 0 0 2px #e11d48; }
+.siren-dot { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: #e11d48; opacity: 0;
+  pointer-events: none; left: 50%; top: 50%; }
+.siren-xy.down .siren-dot { opacity: 0.85; }
+.xy-x, .xy-y { position: absolute; font-size: 0.7rem; font-weight: 700; color: var(--muted); pointer-events: none; }
+.xy-x { right: 8px; bottom: 6px; }
+.xy-y { left: 6px; top: 10px; writing-mode: vertical-rl; transform: rotate(180deg); }
+.siren-dive[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }

@@ -840,15 +840,17 @@ def dj_page(cfg):
  </div>
  <section class="dj-siren" aria-label="Siren and mic">
   <h2>🚨 Dub siren</h2>
-  <p class="sub">Hold a pad: the siren plays out of the speaker device, into the mix.</p>
-  <div class="siren-pads">
-   <button type="button" class="siren-pad" data-mode="wail">WAIL</button><button type="button" class="siren-pad" data-mode="yelp">YELP</button><button type="button" class="siren-pad" data-mode="laser">LASER</button><button type="button" class="siren-pad" data-mode="horn">HORN</button>
+  <div class="siren-row siren-modes">
+   <button type="button" class="btn siren-mode on" data-mode="wail">Wail</button><button type="button" class="btn siren-mode" data-mode="yelp">Yelp</button><button type="button" class="btn siren-mode" data-mode="neenaw">Nee-naw</button><button type="button" class="btn siren-mode" data-mode="laser">Laser</button><button type="button" class="btn siren-mode" data-mode="bubble">Bubble</button>
+   <button type="button" class="btn siren-dive" aria-pressed="false">↘ DIVE</button>
   </div>
+  <div class="siren-xy" role="application" aria-label="Siren pad: touch to play; left to right is pitch, bottom to top is sweep speed"><i class="siren-dot"></i>
+   <span class="xy-x">PITCH →</span><span class="xy-y">SPEED →</span></div>
   <div class="siren-row"><span class="row-label">SOUND</span>
    <button type="button" class="btn siren-shape" data-shape="sine">Sine</button><button type="button" class="btn siren-shape" data-shape="triangle">Tri</button><button type="button" class="btn siren-shape on" data-shape="square">Square</button><button type="button" class="btn siren-shape" data-shape="sawtooth">Saw</button>
   </div>
   <div class="siren-knobs">
-   <label class="siren-knob"><span class="knob-name">PITCH</span><input type="range" id="siren-pitch" min="0" max="1" step="0.01" value="0.5" data-def="0.5" aria-label="Pitch"></label><label class="siren-knob"><span class="knob-name">RATE</span><input type="range" id="siren-rate" min="0" max="1" step="0.01" value="0.5" data-def="0.5" aria-label="Sweep rate"></label><label class="siren-knob"><span class="knob-name">FEEDBACK</span><input type="range" id="siren-fb" min="0" max="1" step="0.01" value="0.55" data-def="0.55" aria-label="Echo feedback"></label><label class="siren-knob"><span class="knob-name">TONE</span><input type="range" id="siren-tone" min="0" max="1" step="0.01" value="0.55" data-def="0.55" aria-label="Echo tone"></label><label class="siren-knob"><span class="knob-name">LEVEL</span><input type="range" id="siren-level" min="0" max="1" step="0.01" value="0.5" data-def="0.5" aria-label="Siren level"></label>
+   <label class="siren-knob"><span class="knob-name">FEEDBACK</span><input type="range" id="siren-fb" min="0" max="1" step="0.01" value="0.55" data-def="0.55" aria-label="Echo feedback"></label><label class="siren-knob"><span class="knob-name">TONE</span><input type="range" id="siren-tone" min="0" max="1" step="0.01" value="0.55" data-def="0.55" aria-label="Echo tone"></label><label class="siren-knob"><span class="knob-name">LEVEL</span><input type="range" id="siren-level" min="0" max="1" step="0.01" value="0.5" data-def="0.5" aria-label="Siren level"></label>
   </div>
   <div class="siren-row"><span class="row-label">ECHO</span>
    <button type="button" class="btn siren-time" data-beats="0.25">¼</button><button type="button" class="btn siren-time on" data-beats="0.375">⅜</button><button type="button" class="btn siren-time" data-beats="0.5">½</button><button type="button" class="btn siren-time" data-beats="0.75">¾</button><button type="button" class="btn siren-time" data-beats="1">1</button>
@@ -857,7 +859,7 @@ def dj_page(cfg):
   <h2 class="mic-head">🎤 Mic</h2>
   <p class="sub">Talk over the mix: your voice comes out of the speaker device, about half a second late, so it suits shouts more than toasting on the beat. A headset mic (headphones with a mic) works best.</p>
   <p><button type="button" class="btn" id="mic-on">🎤 Turn on the mic</button> <span class="mic-note status" role="status"></span></p>
-  <button type="button" class="siren-pad mic-talk" id="mic-talk" disabled>HOLD TO TALK</button>
+  <button type="button" class="mic-talk" id="mic-talk" disabled>HOLD TO TALK</button>
   <div class="siren-row"><span class="row-label">VOICE</span>
    <button type="button" class="btn mic-voice on" data-voice="clean">Clean</button><button type="button" class="btn mic-voice" data-voice="radio">Radio</button><button type="button" class="btn mic-voice" data-voice="mega">Megaphone</button>
   </div>

@@ -1945,6 +1945,7 @@
     if (m.t === "hello") { sess.me = m.you; sess.offset = m.s - localNow(); return; }
     if (m.t === "people") { sess.people = m.people; m.people.forEach((p) => p.user && sess.everyone.set(p.user, p.name)); micPeople(); paintSess(); return; }
     if (m.t === "rtc") { if (m.to === sess.me) micSignal(m); return; }
+    if (m.t === "micinfo") { if (m.to === sess.me) micNote(m.text); return; }
     if (m.t === "call") { showCall(m); return; }
     if (m.t === "end") { endSession("The session ended: the speaker device left."); return; }
     if (sessRole === "host") {
@@ -2042,7 +2043,7 @@
     showCall(null);
     sirenStop();
     micClose();
-    if (siren.held) { siren.held = false; clearInterval(siren.keep); sirenBox.querySelectorAll(".siren-pad[data-mode]").forEach((p) => p.classList.remove("down")); }
+    if (siren.held && siren.release) siren.release();
     const tabs = document.querySelector(".dj-parts [data-part=a]");
     if (role === "guest" && root.dataset.part === "siren" && tabs) tabs.click();
     if (role === "guest") decks.forEach((d) => { d.force(0); if (d.playing()) d.stop(); });
@@ -2100,98 +2101,144 @@
     (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => sessNote("Link copied: " + link), () => sessNote(link));
   }
 
-  // Dub siren. A phone in the session is the remote; the speaker device makes the sound into its master
-  // (so it's heard on the speaker and in the recording). Hold a pad to play; echo tails ring on after.
+  // Dub siren, played like a Kaoss pad. A phone in the session is the remote; the speaker device makes the
+  // sound into its master (so it's on the speaker and in the recording). Touch the pad to play: left to right
+  // is pitch, bottom to top the sweep speed; slide to bend it; lift off and the echo rings on (with DIVE, the
+  // pitch dives down into it).
   const sirenBox = root.querySelector(".dj-siren");
-  const siren = { mode: "wail", shape: "square", beats: 0.375, held: false, keep: null, eng: null, off: null };
+  const siren = { mode: "wail", shape: "square", beats: 0.375, dive: false, x: 0.5, y: 0.5, held: false, keep: null, eng: null, off: null };
   const sk = (id) => document.getElementById("siren-" + id);
-  const sirenParams = () => ({ mode: siren.mode, shape: siren.shape, beats: siren.beats,
-    pitch: Number(sk("pitch").value), rate: Number(sk("rate").value), fb: Number(sk("fb").value), tone: Number(sk("tone").value), level: Number(sk("level").value) });
+  const sirenParams = () => ({ mode: siren.mode, shape: siren.shape, beats: siren.beats, dive: siren.dive, x: siren.x, y: siren.y,
+    fb: Number(sk("fb").value), tone: Number(sk("tone").value), level: Number(sk("level").value) });
   if (sirenBox) {
-    ["pitch", "rate", "fb", "tone", "level"].forEach((k) => {
+    ["fb", "tone", "level"].forEach((k) => {
       const x = sk(k);
       rotary(x, "small");
       x.addEventListener("dblclick", () => { x.value = x.dataset.def; x.dispatchEvent(new Event("input", { bubbles: true })); });
     });
     let lastSent = 0, pending = null;
-    const sendParams = () => {   // at most 20 a second while turning
+    const sendParams = () => {   // at most 30 a second while sliding or turning
       const now = Date.now();
       clearTimeout(pending);
-      if (now - lastSent < 50) { pending = setTimeout(sendParams, 50); return; }
+      if (now - lastSent < 33) { pending = setTimeout(sendParams, 33); return; }
       lastSent = now;
       sessSend(Object.assign({ t: "siren", on: siren.held }, sirenParams()));
     };
-    sirenBox.addEventListener("input", sendParams);
+    sirenBox.querySelectorAll(".siren-knob input").forEach((x) => x.addEventListener("input", sendParams));
     const pick = (sel, key, attr, conv) => sirenBox.querySelectorAll(sel).forEach((b) => b.addEventListener("click", () => {
       sirenBox.querySelectorAll(sel).forEach((x) => x.classList.toggle("on", x === b));
       siren[key] = conv(b.dataset[attr]); sendParams();
     }));
     pick(".siren-shape", "shape", "shape", String);
     pick(".siren-time", "beats", "beats", Number);
-    const release = (pad) => {
+    pick(".siren-mode", "mode", "mode", String);
+    const dive = sirenBox.querySelector(".siren-dive");
+    dive.addEventListener("click", () => { siren.dive = !siren.dive; dive.setAttribute("aria-pressed", String(siren.dive)); });
+    const pad = sirenBox.querySelector(".siren-xy"), dot = pad.querySelector(".siren-dot");
+    const place = (e) => {
+      const r = pad.getBoundingClientRect();
+      siren.x = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+      siren.y = Math.max(0, Math.min(1, 1 - (e.clientY - r.top) / r.height));
+      dot.style.left = siren.x * 100 + "%"; dot.style.top = (1 - siren.y) * 100 + "%";
+    };
+    const release = () => {
       if (!siren.held) return;
       siren.held = false; clearInterval(siren.keep);
       pad.classList.remove("down");
+      clearTimeout(pending); lastSent = Date.now();
       sessSend(Object.assign({ t: "siren", on: false }, sirenParams()));
     };
-    sirenBox.querySelectorAll(".siren-pad[data-mode]").forEach((pad) => {
-      pad.addEventListener("pointerdown", (e) => {
-        e.preventDefault();
-        try { pad.setPointerCapture(e.pointerId); } catch (err) { /* fine */ }
-        siren.mode = pad.dataset.mode; siren.held = true;
-        pad.classList.add("down");
-        sessSend(Object.assign({ t: "siren", on: true }, sirenParams()));
-        clearInterval(siren.keep);
-        siren.keep = setInterval(() => sessSend(Object.assign({ t: "siren", on: true }, sirenParams())), 1000); // still holding
-      });
-      ["pointerup", "pointercancel", "lostpointercapture"].forEach((t) => pad.addEventListener(t, () => release(pad)));
-      pad.addEventListener("contextmenu", (e) => e.preventDefault());
+    pad.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      try { pad.setPointerCapture(e.pointerId); } catch (err) { /* fine */ }
+      place(e); siren.held = true;
+      pad.classList.add("down");
+      lastSent = Date.now();
+      sessSend(Object.assign({ t: "siren", on: true }, sirenParams()));
+      clearInterval(siren.keep);
+      siren.keep = setInterval(() => sessSend(Object.assign({ t: "siren", on: true }, sirenParams())), 1000); // still holding
     });
+    pad.addEventListener("pointermove", (e) => { if (siren.held) { place(e); sendParams(); } });
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach((t) => pad.addEventListener(t, release));
+    pad.addEventListener("contextmenu", (e) => e.preventDefault());
     // The phone locked or switched app mid-hold: let go.
-    document.addEventListener("visibilitychange", () => { const p = sirenBox.querySelector(".siren-pad[data-mode].down"); if (p && document.hidden) release(p); });
+    document.addEventListener("visibilitychange", () => { if (document.hidden) release(); });
+    siren.release = release;
   }
-  // The speaker device: the siren's sound. Oscillator (swept by an LFO) -> gate -> dub echo (delay with a
-  // tone filter and soft clipping in its feedback loop) -> level -> limiter -> master.
+  // The speaker device: the siren's sound. Oscillator, its pitch swept by an LFO (or a random step source for
+  // Bubble) -> gate -> level -> dub echo (delay with a tone filter and soft clipping in its feedback loop)
+  // -> limiter -> master.
   function sirenEngine() {
     if (siren.eng) return siren.eng;
     audio();
     const o = ctx.createOscillator(), lfo = ctx.createOscillator(), depth = ctx.createGain(), gate = ctx.createGain();
+    const steps = ctx.createBufferSource(), stepDepth = ctx.createGain();
     const dly = ctx.createDelay(3), fbk = ctx.createGain(), tone = ctx.createBiquadFilter(), clip = ctx.createWaveShaper();
     const level = ctx.createGain(), lim = ctx.createDynamicsCompressor();
     const curve = new Float32Array(1025);
     for (let i = 0; i < curve.length; i++) { const x = (i / 512) - 1; curve[i] = Math.tanh(1.5 * x) / Math.tanh(1.5); }
     clip.curve = curve;
+    // Bubble: 16 random steps a second, looped (its speed set by playbackRate)
+    const buf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate), d = buf.getChannelData(0), per = Math.floor(ctx.sampleRate / 16);
+    for (let k = 0; k < 16; k++) { const v = Math.random() * 2 - 1; d.fill(v, k * per, (k + 1) * per); }
+    steps.buffer = buf; steps.loop = true;
     tone.type = "lowpass"; tone.Q.value = 0.7;
     lim.threshold.value = -9; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.15;
-    gate.gain.value = 0;
+    gate.gain.value = 0; stepDepth.gain.value = 0;
     lfo.connect(depth); depth.connect(o.frequency);
+    steps.connect(stepDepth); stepDepth.connect(o.frequency);
     o.connect(gate); gate.connect(level); level.connect(dly); level.connect(lim);
     dly.connect(tone); tone.connect(clip); clip.connect(fbk); fbk.connect(dly);
     clip.connect(lim);  // the echo return (the mic's echo comes back here too)
     lim.connect(master);
-    o.start(); lfo.start();
-    siren.eng = { o, lfo, depth, gate, dly, fbk, tone, level, lim };
+    o.start(); lfo.start(); steps.start();
+    siren.eng = { o, lfo, depth, steps, stepDepth, gate, dly, fbk, tone, level, lim };
     return siren.eng;
   }
-  const SIREN_MODES = {           // LFO shape, base sweep rate (Hz), sweep depth (share of the pitch)
-    wail: ["triangle", 0.8, 0.45], yelp: ["triangle", 7, 0.3], laser: ["sawtooth", 5, -0.7], horn: ["sine", 0.5, 0] };
+  // Each sound: the sweep's shape, its speed at the middle of the pad (Hz), how wide it sweeps (a share of
+  // the pitch; negative falls), and the speed range from the bottom of the pad to the top (times slower/faster).
+  const SIREN_MODES = {
+    wail:   { lfo: "triangle", rate: 0.5, depth: 0.55, span: 4 },     // the slow rise and fall
+    yelp:   { lfo: "triangle", rate: 7,   depth: 0.35, span: 2.5 },   // fast warble
+    neenaw: { lfo: "square",   rate: 1.3, depth: 0.2,  span: 3 },     // two notes, jumping (about a fifth apart)
+    laser:  { lfo: "sawtooth", rate: 6,   depth: -0.85, span: 3 },    // fast falling zaps
+    bubble: { steps: true,     rate: 9,   depth: 0.5,  span: 3 } };   // random steps
   function sirenSet(m) {
-    const e = sirenEngine(), now = ctx.currentTime, mode = SIREN_MODES[m.mode] || SIREN_MODES.wail;
+    const e = sirenEngine(), now = ctx.currentTime;
     const num = (x, d) => (Number.isFinite(Number(x)) ? Math.max(0, Math.min(1, Number(x))) : d);
     if (m.echoOnly) { echoSet(e, m, now, num); return; }
-    const f = 110 * Math.pow(2, num(m.pitch, 0.5) * 4.5);              // about 110 Hz to 2.5 kHz
+    const mode = SIREN_MODES[m.mode] || SIREN_MODES.wail;
+    const f = 80 * Math.pow(2, num(m.x, 0.5) * 5);                                  // 80 Hz to 2.5 kHz across the pad
+    const rate = mode.rate * Math.pow(mode.span, num(m.y, 0.5) * 2 - 1);            // slower at the bottom, faster at the top
     const shapes = ["sine", "triangle", "square", "sawtooth"];
     e.o.type = shapes.includes(m.shape) ? m.shape : "square";
-    e.lfo.type = mode[0];
-    e.o.frequency.setTargetAtTime(f, now, 0.01);
-    e.lfo.frequency.setTargetAtTime(mode[1] * Math.pow(4, num(m.rate, 0.5) * 2 - 1), now, 0.01);  // a quarter to 4 times
-    e.depth.gain.setTargetAtTime(f * mode[2], now, 0.01);
+    const wasOn = siren.on;
+    siren.on = Boolean(m.on);
+    if (m.on) {
+      e.o.frequency.cancelScheduledValues(now);
+      e.o.frequency.setTargetAtTime(f, now, wasOn ? 0.015 : 0.002);
+      if (mode.steps) {
+        e.depth.gain.setTargetAtTime(0, now, 0.005);
+        e.stepDepth.gain.setTargetAtTime(f * mode.depth, now, 0.01);
+        e.steps.playbackRate.setTargetAtTime(rate / 16, now, 0.02);
+      } else {
+        e.stepDepth.gain.setTargetAtTime(0, now, 0.005);
+        if (e.lfo.type !== mode.lfo) e.lfo.type = mode.lfo;
+        e.lfo.frequency.setTargetAtTime(rate, now, 0.02);
+        e.depth.gain.setTargetAtTime(f * mode.depth, now, 0.015);
+      }
+    }
     echoSet(e, m, now, num);
     e.level.gain.setTargetAtTime(num(m.level, 0.5) * 0.6, now, 0.02);
     clearTimeout(siren.off);
     if (m.on) {
       e.gate.gain.setTargetAtTime(1, now, 0.004);
       siren.off = setTimeout(() => e.gate.gain.setTargetAtTime(0, ctx.currentTime, 0.02), 2500); // the phone went quiet
+    } else if (wasOn && m.dive) {                 // DIVE: the pitch falls away as it fades into the echo
+      e.o.frequency.cancelScheduledValues(now);
+      e.o.frequency.setValueAtTime(e.o.frequency.value, now);
+      e.o.frequency.exponentialRampToValueAtTime(Math.max(30, f * 0.12), now + 0.45);
+      e.gate.gain.setTargetAtTime(0, now + 0.05, 0.12);
     } else e.gate.gain.setTargetAtTime(0, now, 0.02);
   }
   function echoSet(e, m, now, num) {  // the dub echo, shared by the siren and the mic
@@ -2288,10 +2335,48 @@
     hp.type = "highpass"; hp.frequency.value = 120; hp.Q.value = 0.7;
     bp.type = "allpass"; bp.frequency.value = 1500;
     gate.gain.value = 0;
-    src.connect(hp); hp.connect(bp); bp.connect(drive); drive.connect(gate); gate.connect(level);
+    // The feedback catcher: six narrow notches, set where the mic starts to ring.
+    const notches = Array.from({ length: 6 }, () => { const n = ctx.createBiquadFilter(); n.type = "peaking"; n.Q.value = 18; n.gain.value = 0; n.frequency.value = 1000; return n; });
+    src.connect(hp); hp.connect(bp);
+    notches.reduce((prev, n) => { prev.connect(n); return n; }, bp).connect(drive);
+    drive.connect(gate); gate.connect(level);
     level.connect(sirenEngine().lim); level.connect(echo); level.connect(verb);
     echo.connect(sirenEngine().dly); verb.connect(micVerb());
-    const c = { gate, level, echo, verb, bp, drive, off: null, stop() { try { src.disconnect(); level.disconnect(); } catch (e) { /* gone */ } el.srcObject = null; } };
+    const c = { gate, level, echo, verb, bp, drive, notches, off: null, duck: 1, vol: 0.9,
+      stop() { clearInterval(watch); try { src.disconnect(); level.disconnect(); } catch (e) { /* gone */ } el.srcObject = null; } };
+    // Watch the open mic ~15 times a second. One narrow frequency standing 30 dB above the rest for a third
+    // of a second is feedback, not a voice: notch it (-20 dB). With all six notches used, pull the mic down 6 dB.
+    const an = ctx.createAnalyser(); an.fftSize = 4096; an.smoothingTimeConstant = 0;
+    gate.connect(an);
+    const spec = new Float32Array(an.frequencyBinCount), binHz = ctx.sampleRate / an.fftSize;
+    const lo = Math.floor(150 / binHz), hi = Math.floor(8000 / binHz);
+    let cand = null, used = 0;
+    const watch = setInterval(() => {
+      if (c.gate.gain.value < 0.5) { cand = null; return; }
+      an.getFloatFrequencyData(spec);
+      let top = lo;
+      for (let i = lo; i <= hi; i++) if (spec[i] > spec[top]) top = i;
+      const band = Array.from(spec.subarray(lo, hi + 1)).sort((p, q) => p - q), median = band[band.length >> 1];
+      if (spec[top] > -55 && spec[top] - median > 30) cand = cand && Math.abs(cand.i - top) <= 2 ? { i: top, n: cand.n + 1 } : { i: top, n: 1 };
+      else cand = null;
+      if (!cand || cand.n < 5) return;
+      cand = null;
+      const a = spec[top - 1], b = spec[top], g = spec[top + 1], shift = (a - g) / (2 * (a - 2 * b + g)) || 0;   // the peak between bins
+      const hz = (top + Math.max(-0.5, Math.min(0.5, shift))) * binHz;
+      const near = notches.find((n) => n.gain.value < -1 && Math.abs(n.frequency.value - hz) / hz < 0.03);
+      let said;
+      if (near || used >= notches.length) {
+        c.duck = Math.max(0.125, c.duck * 0.5);
+        c.level.gain.setTargetAtTime(c.vol * c.duck, ctx.currentTime, 0.02);
+        said = "Feedback at " + (hz / 1000).toFixed(1) + " kHz: mic turned down. Move away from the speaker, or hold the mic closer to your mouth.";
+      } else {
+        const n = notches[used++];
+        n.frequency.value = hz; n.gain.setTargetAtTime(-20, ctx.currentTime, 0.005);
+        said = "Feedback caught at " + (hz >= 1000 ? (hz / 1000).toFixed(1) + " kHz" : Math.round(hz) + " Hz") + " (" + used + " of 6 notches).";
+      }
+      sessSend({ t: "micinfo", to: from, text: said });
+      say(((sess.people.find((p) => p.id === from) || {}).name || "Mic") + ": " + said);
+    }, 66);
     mic.chains.set(from, c);
   }
   function micSet(m) {
@@ -2307,7 +2392,8 @@
       for (let i = 0; i < k.length; i++) { const x = i / 512 - 1; k[i] = Math.tanh(4 * x) / Math.tanh(4); }
       c.drive.curve = k;
     } else c.drive.curve = null;
-    c.level.gain.setTargetAtTime(num(m.level, 0.6) * 1.5, now, 0.02);
+    c.vol = num(m.level, 0.6) * 1.5;
+    c.level.gain.setTargetAtTime(c.vol * c.duck, now, 0.02);
     c.echo.gain.setTargetAtTime(num(m.echo, 0.3), now, 0.02);
     c.verb.gain.setTargetAtTime(num(m.verb, 0.2), now, 0.02);
     sirenSet({ echoOnly: true, beats: m.beats, fb: m.fb, tone: m.tone });
@@ -2736,7 +2822,7 @@
     let sx = null, sy = 0;
     main.addEventListener("touchstart", (e) => {
       const t = e.target;
-      sx = narrow() && !(t.closest && t.closest("input, select, canvas, .rk, .xf, .d-tempo, .dj-track, .d-pads, .dj-out, .siren-pad")) ? e.touches[0].clientX : null;
+      sx = narrow() && !(t.closest && t.closest("input, select, canvas, .rk, .xf, .d-tempo, .dj-track, .d-pads, .dj-out, .siren-xy, .mic-talk")) ? e.touches[0].clientX : null;
       sy = e.touches[0].clientY;
     }, { passive: true });
     main.addEventListener("touchend", (e) => {
