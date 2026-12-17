@@ -1376,124 +1376,14 @@
     play(first);
   }));
 
-  // Liked, for someone signed in who isn't the site owner: made here from their own 👍, newest first,
-  // then a playlist per style, from the record list Search uses (so their likes never go on the public site).
-  (function () {
-    let who = null;
-    try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
-    const main = document.querySelector("main.liked");
-    if (!who || who === "owner" || !main || !worker) return;
-    const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    const slug = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const old = cards.filter((c) => main.contains(c));          // the owner's cards: out of the lists
-    old.forEach((c) => { cards.splice(cards.indexOf(c), 1); const i = playable.indexOf(c); if (i >= 0) playable.splice(i, 1); });
-    main.innerHTML = '<p class="none">Loading your likes…</p>';
-    const jump = document.querySelector("nav.jump"); if (jump) jump.innerHTML = "";
-    const header = document.querySelector("header.top > div");
-    if (header) header.innerHTML = "<h1>👍 Liked</h1><p class=\"sub\">Your likes, " + esc(who) + ", newest first: all of them, then a playlist " +
-      "for each style. ▶ Play all plays one through; in the player, + Set files a track in your Set crate for the decks.</p>";
-    // A card the same as the hourly update makes, from the record's details file (data/r/<last two>.json).
-    const NOT_CARD = new Set(["united kingdom", "uk", "england", "scotland", "wales", "vinyl", "digital", "cassette"]);
-    const cardTags = (tags) => {
-      const kept = [], words = new Set();
-      for (const t of tags || []) {
-        const low = t.toLowerCase().trim(), parts = low.split(/[/,]/).map((w) => w.trim().replace(/^&+|&+$/g, "").trim()).filter(Boolean);
-        if (NOT_CARD.has(low) || !parts.length || parts.some((w) => words.has(w))) continue;
-        kept.push(t); parts.forEach((w) => words.add(w)); words.add(low);
-        if (kept.length === 4) break;
-      }
-      return kept;
-    };
-    const lnk = (href, text, cls) => (href ? `<a class="btn ${cls}" href="${esc(href)}" target="_blank" rel="noopener">${text}</a>` : "");
-    const card = (key, r) => {
-      let pick = { random: '<span class="badge">Random pick</span>', "for-you": '<span class="badge fy">For you</span>', followed: '<span class="badge fl">Following</span>' }[r.pick] || "";
-      if (r.radio && r.radio.length) pick = `<span class="badge fy">Played by ${esc(r.radio.join(" & "))}</span>`;
-      else if (r.shop && r.shop.names) pick = `<span class="badge fy">${esc(r.shop.names.join(" & "))}: ${r.shop.pick ? "pick of the week" : "new in"}</span>`;
-      if (String(r.player || "").startsWith("sp:")) pick += '<span class="sp-mark" title="Not on Bandcamp: plays in Spotify’s player">Spotify</span>';
-      const label = r.label ? (r.label_page ? `<a class="label-link" href="${esc(r.label_page)}">${esc(r.label)}</a>` : esc(r.label)) : "Self-released";
-      const spot = r.spotify || "https://open.spotify.com/search/" + encodeURIComponent(((r.artist || "") + " " + (r.title || "")).trim());
-      const save = r.save ? `<button type="button" class="save" data-save-key="${esc(r.save[0])}" data-save-name="${esc(r.save[1])}" data-save-url="${esc(r.save[2])}" data-save-kind="${esc(r.save[3])}" aria-pressed="false"><span class="star" aria-hidden="true">☆</span> Save ${esc(r.save[3])}</button>` : "";
-      return `<article class="card" data-key="${esc(key)}" data-city="${esc(r.city || "")}" data-pick="${esc(r.pick || "")}">
- <div class="art">${r.art ? `<img src="${esc(r.art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<div class="noart" aria-hidden="true">♪</div>'}${pick}</div>
- <div class="body">
-  <h3><a class="more" href="release.html?k=${encodeURIComponent(key)}">${esc(r.title)}</a></h3>
-  <p class="artist">${esc(r.artist)}</p>
-  <p class="meta">${label} · ${esc(r.city || "UK")} · ${esc(r.date || "")}</p>
-  <ul class="tags">${cardTags(r.tags).map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
-  <div class="links">${r.player ? `<button type="button" class="btn play" data-player="${esc(r.player)}" aria-label="Play ${esc(r.title)}">▶ Play</button>` : ""}${lnk(r.bandcamp, "Bandcamp", "bc")}${lnk(r.discogs, "Discogs", "dg")}${lnk(spot, r.spotify ? "Spotify" : "Find on Spotify", "sp")}</div>
-  <div class="vote" role="group" aria-label="Rate this release"><button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button><button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button></div>
-  ${save}
- </div></article>`;
-    };
-    call("/votes").then((mine) => {
-      Object.keys(mine).forEach((k) => (votes[k] = mine[k].vote));
-      const liked = Object.keys(mine).filter((k) => mine[k].vote > 0)
-        .sort((a, b) => String(mine[b].at || "").localeCompare(String(mine[a].at || "")));
-      const files = Array.from(new Set(liked.map((k) => k.slice(-2))));
-      return Promise.all(files.map((f) => fetch("data/r/" + encodeURIComponent(f) + ".json").then((r) => r.json()).catch(() => ({}))))
-        .then((parts) => { const all = Object.assign({}, ...parts); return liked.filter((k) => all[k]).map((k) => [k, all[k]]).concat([[null, liked.length]]); });
-    }).then((list) => {
-      const total = list.pop()[1], found = list;
-      if (!found.length) {
-        main.innerHTML = '<p class="none">Nothing liked yet: tap 👍 on records you love (This week, Still to listen, Search) and they gather here.</p>';
-        return;
-      }
-      // The same playlists as the site owner's Liked: all likes, then one for each style tag on 3 or more
-      // records (biggest first, up to 30; a record can be in several), and a record in none of them goes
-      // in its style's own playlist.
-      const byTag = {};
-      found.forEach((x) => (x[1].playlists || []).forEach((t) => (byTag[t] = byTag[t] || []).push(x)));
-      const names = Object.keys(byTag).filter((n) => byTag[n].length >= 3)
-        .sort((a, b) => byTag[b].length - byTag[a].length || a.localeCompare(b)).slice(0, 30);
-      const groups = [["all likes", found]].concat(names.map((n) => [n, byTag[n]]));
-      const placed = new Set(names.flatMap((n) => byTag[n].map((x) => x[0])));
-      const rest = {};
-      found.forEach((x) => { if (!placed.has(x[0])) { const g = x[1].section || "other"; (rest[g] = rest[g] || []).push(x); } });
-      Object.keys(rest).forEach((g) => { const have = groups.find((e) => e[0] === g); if (have) have[1] = have[1].concat(rest[g]); else groups.push([g, rest[g]]); });
-      if (header) header.innerHTML = "<h1>👍 Liked</h1><p class=\"sub\">Your likes, " + esc(who) + ": " + found.length + " records, newest first: all of them, " +
-        "then a playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through; in the player, " +
-        "+ Set files a track in your Set crate for the decks.</p>";
-      main.innerHTML = groups.map(([g, rs]) => `<details class="genre" id="g-${slug(g)}"><summary><h2>${esc(g)}</h2>` +
-        `<span class="count">${rs.length}</span><button type="button" class="btn play play-all">▶ Play all</button></summary>` +
-        `<div class="grid">${rs.map((x) => card(x[0], x[1])).join("")}</div></details>`).join("") +
-        (total > found.length ? `<p class="sub">${total - found.length} more you liked arrive here after the next hourly update.</p>` : "");
-      if (jump) jump.innerHTML = groups.map(([g, rs]) => `<a class="chip" href="#g-${slug(g)}" data-target="g-${slug(g)}">${esc(g)} <span class="n">${rs.length}</span></a>`).join("");
-      const citySel = document.getElementById("f-city");
-      if (citySel) {
-        const cities = Array.from(new Set(found.map((x) => x[1].city).filter(Boolean))).sort();
-        citySel.innerHTML = '<option value="">All</option>' + cities.map((c) => `<option>${esc(c)}</option>`).join("");
-      }
-      const made = Array.from(main.querySelectorAll(".card"));
-      made.forEach((c) => {
-        cards.push(c); paint(c);
-        c.querySelectorAll(".vote button").forEach((b) => b.addEventListener("click", () => vote(c, Number(b.dataset.vote)).then((v) => votedOn(c, v))));
-      });
-      registerCards(made);
-      main.querySelectorAll("button.save").forEach((b) => { saveButtons.push(b); b.addEventListener("click", () => toggleSave(b)); });
-      paintSaves();
-      main.querySelectorAll("button.play-all").forEach((b) => b.addEventListener("click", (e) => {
-        e.preventDefault(); e.stopPropagation();
-        const section = b.closest("details"), first = playable.find((c) => section.contains(c) && !c.hidden);
-        if (!first) return;
-        scope = section; section.open = true; play(first);
-      }));
-      if (jump) jump.querySelectorAll(".chip").forEach((chip) => chip.addEventListener("click", (e) => {
-        const section = document.getElementById(chip.dataset.target);
-        if (!section) return;
-        e.preventDefault(); section.open = true; section.scrollIntoView({ behavior: "smooth", block: "start" });
-      }));
-    }).catch((e) => {
-      main.innerHTML = '<p class="none">' + (e.message === "pin" ? "Sign in again in Settings to see your likes." : "Couldn't load your likes: try again in a moment.") + "</p>";
-    });
-  })();
-  // This week, Still to listen and My taste, for someone signed in who isn't the site owner: their own
+  // This week, Still to listen, Liked and My taste, for someone signed in who isn't the site owner: their own
   // versions (made each hour from their votes and saved labels, kept on the vote server) swapped in.
   (function () {
     let who = null;
     try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
     if (!who || who === "owner" || !worker) return;
     const page = (location.pathname.split("/").pop() || "index.html");
-    const kind = { "index.html": "week", "": "week", "backlog.html": "backlog", "taste.html": "taste" }[page];
+    const kind = { "index.html": "week", "": "week", "backlog.html": "backlog", "taste.html": "taste", "liked.html": "liked" }[page];
     const main = document.querySelector("main");
     if (!kind || !main || /\/digests\//.test(location.pathname)) return;
     main.style.visibility = "hidden";                         // not a flash of the owner's page first
@@ -1514,6 +1404,7 @@
         main.innerHTML = part.main;
         return;
       }
+      if (part.subs) { const head = document.querySelector("header.top > div"); if (head) head.innerHTML = "<h1>👍 Liked</h1>" + part.subs; }
       cards.filter((c) => main.contains(c)).forEach((c) => {
         cards.splice(cards.indexOf(c), 1);
         const i = playable.indexOf(c); if (i >= 0) playable.splice(i, 1);

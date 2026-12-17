@@ -249,7 +249,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 14, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 15, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -343,7 +343,7 @@ export default {
     // hourly update (the owner's key sends them all at once), read back by the person's own pages. Kept here,
     // not on the public site, so nobody's likes are published.
     // Each part arrives zipped (base64 gzip) and is only saved when it has changed, to spare the daily saves.
-    const PARTS = ["week", "backlog", "taste", "radio"];
+    const PARTS = ["week", "backlog", "taste", "radio", "liked"];
     if (path === "/personal" && request.method === "POST") {
       if (!owner) return reply({ error: "owner only" }, 403);
       let body;

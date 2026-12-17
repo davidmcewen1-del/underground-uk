@@ -934,6 +934,31 @@ def set_page(cfg):
 def liked_page(cfg, digests, all_votes):
     """Every release you've given a thumbs up, newest vote first, with the player: press play
     on the first and it carries on through the rest. Made at each run and rebuild."""
+    jump, sections, cities, subs = liked_parts(digests, all_votes)
+    body = f"""<header class="top">
+ <div>
+  <h1>👍 Liked</h1>
+  {subs}
+ </div>
+</header>
+<nav class="jump" aria-label="Playlists">{jump}</nav>
+<section class="filters" aria-label="Filters">
+ <label>City <select id="f-city"><option value="">All</option>{cities}</select></label>
+ <div class="view" role="group" aria-label="View">
+  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
+ </div>
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres liked">
+{sections}
+</main>
+<p class="empty" hidden>No releases match these filters.</p>
+{PLAYER}"""
+    return _page("Liked", body, "", cfg["votes"]["worker_url"])
+
+
+def liked_parts(digests, all_votes):
+    """Liked's insides for one person's votes: (jump chips, sections, city options, the lines at the top)."""
     meta = {}
     for week in sorted(digests):
         for r in digests[week]:
@@ -962,31 +987,13 @@ def liked_page(cfg, digests, all_votes):
             groups.setdefault(genre, []).append(rel)
     jump, sections = _sections([], play_all=True, groups=groups)
     sections = sections or '<p class="none">Nothing liked yet: tap 👍 on a release you love.</p>'
-    body = f"""<header class="top">
- <div>
-  <h1>👍 Liked</h1>
-  <p class="sub">{sum(1 for r in releases if r.get("spotify_url"))} of {len(releases)} found on Spotify (the Spotify button opens
+    subs = f"""<p class="sub">{sum(1 for r in releases if r.get("spotify_url"))} of {len(releases)} found on Spotify (the Spotify button opens
   the album there, to add it); the rest have a Find on Spotify search. Each new like is looked up within the hour.</p>
   <p class="sub"><a href="radio.html">📻 Radio</a> plays them non-stop, one track at a time, matched by tempo and key.</p>
   <p class="sub">{len(releases)} releases you've liked ({playable} playable here), newest first: all of them, then a
   playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through.
-  Updated every hour from 8am to midnight.</p>
- </div>
-</header>
-<nav class="jump" aria-label="Playlists">{jump}</nav>
-<section class="filters" aria-label="Filters">
- <label>City <select id="f-city"><option value="">All</option>{_options(r.get('city') for r in releases)}</select></label>
- <div class="view" role="group" aria-label="View">
-  <button type="button" data-view="cards" aria-pressed="true">▦ Cards</button><button type="button" data-view="list" aria-pressed="false">☰ List</button><button type="button" data-view="covers" aria-pressed="false">▣ Covers</button>
- </div>
- <span id="vote-status" class="status" role="status"></span>
-</section>
-<main class="genres liked">
-{sections}
-</main>
-<p class="empty" hidden>No releases match these filters.</p>
-{PLAYER}"""
-    return _page("Liked", body, "", cfg["votes"]["worker_url"])
+  Updated every hour from 8am to midnight.</p>"""
+    return jump, sections, _options(r.get('city') for r in releases), subs
 
 
 def label_suggestions(cfg, saved, digests, all_votes, labels):
@@ -1189,9 +1196,11 @@ def personal_docs(cfg, week, releases, digests, people):
         theirs_digests = {w: [r for r in rs if not r.get("for") or tag in r["for"]] for w, rs in digests.items()}
         chips, main, cities, total, n_weeks = backlog_parts(cfg, week, theirs_digests, votes_)
         sub, tables = taste_parts(votes_, saved)
+        l_jump, l_sections, l_cities, l_subs = liked_parts(theirs_digests, votes_)
         out[name] = {"week": {"jump": jump, "main": sections, "cities": _options(r.get("city") for r in mine), "count": count_line(mine)},
                      "backlog": {"jump": chips, "main": main, "cities": cities, "total": total, "weeks": n_weeks},
-                     "taste": {"sub": sub, "main": tables}}
+                     "taste": {"sub": sub, "main": tables},
+                     "liked": {"jump": l_jump, "main": l_sections, "cities": l_cities, "subs": l_subs}}
     return out
 
 
