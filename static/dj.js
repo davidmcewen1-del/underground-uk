@@ -638,13 +638,14 @@
         <span class="row-label">JUMP</span>
         <button type="button" class="btn jump" data-beats="-8">−8</button>
         <button type="button" class="btn jump" data-beats="8">+8</button>
+        <button type="button" class="btn d-gridbtn" aria-pressed="false" aria-label="Fix the beat grid">GRID</button>
       </div>
-      <div class="d-loops d-grid">
+      <div class="d-loops d-grid" hidden>
         <span class="row-label">GRID</span>
         <button type="button" class="btn grid-fix" data-fix="half" aria-label="Halve the tempo">÷2</button>
         <button type="button" class="btn grid-fix" data-fix="double" aria-label="Double the tempo">×2</button>
-        <button type="button" class="btn grid-fix" data-fix="early" aria-label="Move the grid earlier">◀</button>
-        <button type="button" class="btn grid-fix" data-fix="late" aria-label="Move the grid later">▶</button>
+        <button type="button" class="btn grid-fix" data-fix="early" aria-label="Move the grid earlier (hold to keep moving)">◀</button>
+        <button type="button" class="btn grid-fix" data-fix="late" aria-label="Move the grid later (hold to keep moving)">▶</button>
         <button type="button" class="btn grid-fix" data-fix="bar" aria-label="Make the nearest beat bar 1">BAR 1</button>
         <button type="button" class="btn grid-fix" data-fix="reset" aria-label="Back to the analysed grid">↺</button>
         <span class="d-gridinfo"></span>
@@ -704,7 +705,10 @@
       const fromAnalysis = fix.mult === 2 ? baseBar0 * 2 : fix.mult === 0.5 ? Math.floor(baseBar0 / 2) : baseBar0;
       bar0 = fix.bar === null ? fromAnalysis : fix.bar;
       const g = $(".d-gridinfo");
-      if (g) g.textContent = gridKind + (fix.mult !== 1 || fix.shift || fix.bar !== null ? " · fixed" : "");
+      const fixed = fix.mult !== 1 || fix.shift || fix.bar !== null;
+      if (g) g.textContent = [fix.mult === 2 ? "×2" : fix.mult === 0.5 ? "÷2" : "", fix.shift ? (fix.shift > 0 ? "+" : "") + Math.round(fix.shift * 1000) + " ms" : "",
+        fix.bar !== null ? "bar 1 set" : ""].filter(Boolean).join(" · ") || gridKind;
+      $(".d-gridbtn").classList.toggle("has", Boolean(fixed));   // a dot: this track's grid has been fixed
       paintBpm();
     }
     function straightGrid(anchor, b, until) {               // from the hourly analysis, until our own is ready
@@ -799,6 +803,7 @@
         cue = 0; loop = null; loopIn = null; lastLoop = null; previewing = false; autoGain = 1;
         d.unlock();
         baseBeats = null; beats = null; baseBar0 = 0; gridKind = "";
+        $(".d-gridinfo").textContent = "finding the beats…"; $(".d-gridbtn").classList.remove("has");
         try { fix = Object.assign({ mult: 1, shift: 0, bar: null }, JSON.parse(localStorage.getItem("dj-grid:" + newId) || "{}")); }
         catch (e) { fix = { mult: 1, shift: 0, bar: null }; }
         if (bpm && grid !== null && grid !== undefined) { baseBeats = straightGrid(grid, bpm, 1200); gridKind = "rough grid"; buildBeats(); }
@@ -1285,13 +1290,19 @@
 
     // Grid fixes, kept for this track: ÷2 / ×2 for a tempo found at half or double, ◀ ▶ to
     // move the grid 5 ms, BAR 1 to make the beat nearest the playhead the first of the bar.
-    box.querySelectorAll(".grid-fix").forEach((b) => b.addEventListener("click", () => {
-      if (!baseBeats) return;
-      const f = b.dataset.fix;
+    // GRID: the grid fixes, tucked away until wanted (set once per track, saved).
+    $(".d-gridbtn").addEventListener("click", (e) => {
+      const row = $(".d-grid"), on = row.hidden;
+      row.hidden = !on;
+      e.currentTarget.setAttribute("aria-pressed", String(on));
+      e.currentTarget.classList.toggle("on", on);
+    });
+    function gridFix(f) {
+      if (!baseBeats) { say("Deck " + letter + ": still finding the beats, try again in a moment."); return; }
       if (f === "half") fix.mult = fix.mult === 2 ? 1 : 0.5;
       if (f === "double") fix.mult = fix.mult === 0.5 ? 1 : 2;
-      if (f === "early") fix.shift = Math.round((fix.shift - 0.005) * 1000) / 1000;
-      if (f === "late") fix.shift = Math.round((fix.shift + 0.005) * 1000) / 1000;
+      if (f === "early") fix.shift = Math.round((fix.shift - 0.01) * 1000) / 1000;
+      if (f === "late") fix.shift = Math.round((fix.shift + 0.01) * 1000) / 1000;
       if (f === "reset") fix = { mult: 1, shift: 0, bar: null };
       if (f === "half" || f === "double") fix.bar = null;
       buildBeats();
@@ -1300,7 +1311,19 @@
       if (loop) { loop = null; paintLoop(); }
       say("Deck " + letter + " grid: " + (fix.mult !== 1 ? (fix.mult === 2 ? "double time" : "half time") + ", " : "") +
         (fix.shift ? (fix.shift > 0 ? "+" : "") + Math.round(fix.shift * 1000) + " ms, " : "") + localBpm().toFixed(2) + " BPM");
-    }));
+    }
+    box.querySelectorAll(".grid-fix").forEach((b) => {
+      let hold = null, repeated = false;
+      const stop = () => { clearTimeout(hold); clearInterval(hold); hold = null; };
+      if (b.dataset.fix === "early" || b.dataset.fix === "late") {   // hold to keep moving, 10 ms at a time
+        b.addEventListener("pointerdown", () => {
+          repeated = false; stop();
+          hold = setTimeout(() => { repeated = true; hold = setInterval(() => gridFix(b.dataset.fix), 90); }, 400);
+        });
+        ["pointerup", "pointerleave", "pointercancel"].forEach((t) => b.addEventListener(t, stop));
+      }
+      b.addEventListener("click", () => { if (repeated) { repeated = false; return; } gridFix(b.dataset.fix); });
+    });
     media.addEventListener("ended", renderLib);
     media.addEventListener("play", renderLib);
     return d;
@@ -1990,7 +2013,7 @@
   root.addEventListener("click", (e) => {
     if (sessRole !== "guest" || sess.applying) return;
     const b = e.target.closest && e.target.closest(".dj-row button");
-    if (!b || b.closest(".phones") || b.matches(".d-range, .d-bank")) return;
+    if (!b || b.closest(".phones") || b.matches(".d-range, .d-bank, .d-gridbtn")) return;
     e.preventDefault(); e.stopImmediatePropagation();
     if (b.matches(".d-cue") && e.detail > 0) return;   // a held CUE went as down/up
     sessSend({ t: "tap", i: buttons().indexOf(b) });
