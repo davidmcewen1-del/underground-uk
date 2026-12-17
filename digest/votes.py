@@ -1,4 +1,5 @@
 """Thumbs up/down: syncing from the Cloudflare Worker and turning votes into picks."""
+import json
 import random
 from collections import Counter
 
@@ -67,10 +68,40 @@ def sync_set(worker_url, vote_key):
     return crate
 
 
-def backup(worker_url, vote_key):
-    """Everyone's votes, saved labels, set crate and named sets, person by person, in data/backup.json
-    (committed every hour, so GitHub keeps each version). Needs vote server 6; skipped otherwise."""
+BACKUP_LABEL = b"crate-backup-1"
+
+
+def _backup_key(text):
+    """BACKUP_KEY is 32 random bytes in base64 (in GitHub's secrets and the owner's keys.txt)."""
+    import base64
+    try:
+        key = base64.b64decode((text or "").strip(), validate=True)
+    except Exception:
+        return None
+    return key if len(key) == 32 else None
+
+
+def open_backup(path, backup_key):
+    """The unlocked backup (a dict), from a data/backup.enc.json file."""
+    import base64
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    key = _backup_key(backup_key)
+    if key is None:
+        raise ValueError("that isn't a backup key (32 bytes in base64)")
+    box = json.loads(open(path, encoding="utf-8").read())
+    plain = AESGCM(key).decrypt(base64.b64decode(box["nonce"]), base64.b64decode(box["data"]), BACKUP_LABEL)
+    return json.loads(plain)
+
+
+def backup(worker_url, vote_key, backup_key=None):
+    """Everyone's votes, saved labels, set crate and named sets, person by person, locked (AES-256-GCM)
+    with BACKUP_KEY into data/backup.enc.json (committed every hour, so GitHub keeps each version; the
+    repo is public, so it's never written unlocked). Open it with tools/open_backup.py. Needs vote server 6."""
     if not worker_url or not vote_key:
+        return
+    key = _backup_key(backup_key)
+    if key is None:
+        log.warning("Backup: skipped (no BACKUP_KEY to lock it with)")
         return
     out = {}
     try:
@@ -86,7 +117,14 @@ def backup(worker_url, vote_key):
     if not out["votes"]["owner"]:  # never replace a good backup with an empty one
         log.warning("Backup: the vote server sent no votes, keeping the last backup")
         return
-    save_json("backup.json", out)
+    import base64
+    import datetime
+    import os as _os
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    nonce = _os.urandom(12)
+    sealed = AESGCM(key).encrypt(nonce, json.dumps(out, ensure_ascii=False).encode("utf-8"), BACKUP_LABEL)
+    save_json("backup.enc.json", {"format": "crate-backup-1 (AES-256-GCM)", "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                                  "nonce": base64.b64encode(nonce).decode(), "data": base64.b64encode(sealed).decode()})
     log.info("Backup: %d of your votes, %d sets; %d other people", len(out["votes"]["owner"]),
              len(out["lists"]["owner"]), len(out["votes"]["people"]))
 
