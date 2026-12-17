@@ -51655,6 +51655,7 @@
   "source": "discogs"
  },
  "dg:1059949": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1059949,
@@ -51712,6 +51713,23 @@
   "last_checked": "2026-12-04",
   "name": "Tiny Global Productions",
   "parents": [],
+  "profile": {
+   "bio": "Label from the UK.",
+   "image": "https://i.discogs.com/3hahG34v4JAGjigCI-n0gi5sx5OKzTdnp79JOXysHPo/rs:fit/g:sm/q:90/h:848/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNTk5/NDktMTUyMTkzMTYx/MC0yOTY5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "tinyglobalproductions.bandcamp.com",
+     "url": "https://tinyglobalproductions.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/tinyglobalproductions",
+     "url": "https://www.facebook.com/tinyglobalproductions"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1060": {
@@ -53216,6 +53234,7 @@
   "source": "discogs"
  },
  "dg:110537": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 110537,
@@ -53263,6 +53282,43 @@
   "last_checked": "2026-11-27",
   "name": "Tin Angel Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label based in Coventry, England.",
+   "image": "https://i.discogs.com/Npy_9PHg9_Dzgprgcy1R9A_oiUCyDe-lUftKIJ48DUA/rs:fit/g:sm/q:90/h:210/w:221/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMDUz/Ny0xMjc5ODc3Mzg3/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "tinangelrecords.co.uk",
+     "url": "http://www.tinangelrecords.co.uk"
+    },
+    {
+     "text": "facebook.com/tinangelrecords",
+     "url": "https://www.facebook.com/tinangelrecords"
+    },
+    {
+     "text": "tinangelrecords.bandcamp.com",
+     "url": "https://tinangelrecords.bandcamp.com"
+    },
+    {
+     "text": "twitter.com/Tinangelrecords",
+     "url": "https://twitter.com/Tinangelrecords"
+    },
+    {
+     "text": "soundcloud.com/tin-angel-records",
+     "url": "https://soundcloud.com/tin-angel-records"
+    },
+    {
+     "text": "tinangelrecords.tumblr.com",
+     "url": "http://tinangelrecords.tumblr.com"
+    }
+   ],
+   "wiki": {
+    "extract": "Tin Angel Records is a British independent record label.",
+    "title": "Tin Angel Records",
+    "url": "https://en.wikipedia.org/wiki/Tin_Angel_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1107417": {
@@ -55025,6 +55081,7 @@
   "source": "discogs"
  },
  "dg:1174361": {
+  "about_checked": "2026-12-17",
   "city": "Milton Keynes, UK",
   "city_checked": true,
   "discogs_id": 1174361,
@@ -55053,6 +55110,14 @@
   "last_checked": "2026-10-30",
   "name": "Burning Sounds Recordings Ltd.",
   "parents": [],
+  "profile": {
+   "bio": "Record company operating from the 27 Aug 1987, owner of the  label and rights to back catalogue. Owned by . (The company was formerly incorporated as \" Salford Records Ltd.\" on the 4th Apr 1984.)\n\nFormer company director until Feb 2007-",
+   "image": "https://i.discogs.com/V4en3-K6jAsoepEx8M8LX2rMLj_fwu_VAEYkksdyw5w/rs:fit/g:sm/q:90/h:89/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzQz/NjEtMTU3MTkyNjA2/MC02NjY4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1175055": {
@@ -64920,6 +64985,7 @@
   "source": "discogs"
  },
  "dg:1453423": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1453423,
@@ -64949,6 +65015,19 @@
   "last_checked": "2026-11-27",
   "name": "Waggle Dance Records",
   "parents": [],
+  "profile": {
+   "bio": "Label specialising in reggae, ska and rocksteady in a traditional format with a flavor of its own.\n\nHand crafted reggae music made in tribute to the sounds of 60's, 70's and 80's Jamaica.\n\nRecorded and mixed at Waggle Dance Studios by Eeyun Delroy Purkins employing a combination of traditional and modern recording techniques with the 'use what you got' mantra as the studios foundation stone.",
+   "image": "https://i.discogs.com/YZz35H0KLqBDAajp3rupWccewv8guauAJTFEP0fDTAk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NTM0/MjMtMTUyNDU4NjA3/MS04MDIwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "waggledancerecords.bandcamp.com",
+     "url": "https://waggledancerecords.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1453710": {
@@ -65592,6 +65671,7 @@
   "source": "discogs"
  },
  "dg:1464644": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1464644,
@@ -65604,6 +65684,14 @@
   "last_checked": "2026-11-27",
   "name": "Sibling",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1465501": {
@@ -65700,6 +65788,7 @@
   "source": "discogs"
  },
  "dg:146758": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 146758,
@@ -65753,6 +65842,39 @@
   "last_checked": "2026-10-30",
   "name": "Thirty Tigers",
   "parents": [],
+  "profile": {
+   "bio": "Thirty Tigers is a global music distribution, label services and management company based in Nashville, Tennessee with representation in Atlanta, New York, LA and London. Founded in 2001, Thirty Tigers has served as a label infrastructure for a vast client base including Jason Isbell and the 400 Unit, John Prine, Lucinda Williams, Patty Griffin, Trampled By Turtles, Sturgill Simpson, Metric, Lupe Fiasco, Alanis Morissette, The Smashing Pumpkins and many others. As part of our mission, Thirty Tigers strives to deliver Tenacity, Agility, Integrity, Love, and Service to all of our artists and clients. \n\nDistributes to physical retailers in North America and Europe.",
+   "image": "https://i.discogs.com/ExpxcebXNvED1gvv1gN7UMH2Hrn6S4ICEP_wFclL3ks/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0Njc1/OC0xNjA4MjUwMzMz/LTQ2NTIuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "thirtytigers.com",
+     "url": "https://www.thirtytigers.com/"
+    },
+    {
+     "text": "facebook.com/thirtytigers",
+     "url": "https://www.facebook.com/thirtytigers"
+    },
+    {
+     "text": "twitter.com/ThirtyTigers",
+     "url": "https://twitter.com/ThirtyTigers"
+    },
+    {
+     "text": "instagram.com/thirtytigers",
+     "url": "https://instagram.com/thirtytigers"
+    },
+    {
+     "text": "soundcloud.com/thirtytigers",
+     "url": "https://soundcloud.com/thirtytigers"
+    },
+    {
+     "text": "youtube.com/channel/UCaLeMXrNfeHefiSUmXdNmFg",
+     "url": "https://www.youtube.com/channel/UCaLeMXrNfeHefiSUmXdNmFg"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:146761": {
@@ -66135,6 +66257,7 @@
   "source": "discogs"
  },
  "dg:14811": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 14811,
@@ -66187,6 +66310,43 @@
   "last_checked": "2026-11-27",
   "name": "Fierce Panda",
   "parents": [],
+  "profile": {
+   "bio": "UK based label formed in 1994, whose original idea was to put out a single release - a six track compilation EP by the name 'Shagging In The Streets' - and then retire from the music business. This soon became 4 more releases, featuring the likes of Supergrass, Ash and The Bluetones.\nThe label is known to have opened the doors for artists like Placebo, The Music, Coldplay, Keane, Winnebago Deal, The Polyphonic Spree and Embrace, as well as an interview single 'Wibbling Rivalry' that somehow managed to crack the top 100.\nThey are also responsible for 2 short-lived sub labels: Livid Meerkat (NUNG) and Rabid Badger (NANG). \n\nRelease Ning 11 was a T-shirt available on Suzi Quatro Lives In Chelmsford tour.\nRelease Ning 07 was a Fierce Panda tour T-shirt",
+   "image": "https://i.discogs.com/l4plX9t8_Ha6IUpUegQpkIn_x6NK7LMTifd0-kJPkYs/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0ODEx/LTE0ODA1MTI1ODYt/NzgwNC5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "fiercepanda.co.uk",
+     "url": "http://www.fiercepanda.co.uk"
+    },
+    {
+     "text": "soundcloud.com/fierce-panda-records",
+     "url": "https://soundcloud.com/fierce-panda-records"
+    },
+    {
+     "text": "fiercepanda.ca",
+     "url": "http://www.fiercepanda.ca"
+    },
+    {
+     "text": "facebook.com/fiercepanda",
+     "url": "http://www.facebook.com/fiercepanda"
+    },
+    {
+     "text": "twitter.com/_fiercepanda",
+     "url": "http://www.twitter.com/_fiercepanda"
+    },
+    {
+     "text": "instagram.com/fierce_panda_records",
+     "url": "https://www.instagram.com/fierce_panda_records/"
+    }
+   ],
+   "wiki": {
+    "extract": "Fierce Panda Records is a London-based independent record label, with its first release in February 1994. It also produced a small number of releases that year by now famous artists such as Ash, The Bluetones, Baby Bird and Supergrass. Fierce Panda is also credited with releases by Acres of Lions, Air Traffic, Art Brut, The Blackout, Boy Kill Boy, Coldplay, Death Cab for Cutie, Desperate Journalist, Embrace, Goldheart Assembly, Hundred Reasons, Kenickie, Seafood, Keane, Placebo, The Polyphonic Spree and Shitdisco.",
+    "title": "Fierce Panda Records",
+    "url": "https://en.wikipedia.org/wiki/Fierce_Panda_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1483355": {
@@ -69894,6 +70054,7 @@
   "source": "discogs"
  },
  "dg:1588664": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1588664,
@@ -69908,6 +70069,14 @@
   "last_checked": "2026-11-27",
   "name": "Nica Recordings",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:159039": {
@@ -70941,6 +71110,7 @@
   "source": "discogs"
  },
  "dg:1614426": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1614426,
@@ -70959,9 +71129,18 @@
   "last_checked": "2026-11-27",
   "name": "Vandalism Begins At Home",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1617272": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1617272,
@@ -71009,6 +71188,14 @@
   "parents": [
    "Glassnote Entertainment Group LLC"
   ],
+  "profile": {
+   "bio": "Mostly known for company entries related to . Also credited as \n- Glassnote Music LLC",
+   "image": null,
+   "location": null,
+   "parent": "Glassnote Entertainment Group LLC",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:161947": {
@@ -71606,6 +71793,7 @@
   "source": "discogs"
  },
  "dg:163382": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 163382,
@@ -71659,6 +71847,23 @@
    "Esoteric Recordings",
    "Cherry Red Records Ltd."
   ],
+  "profile": {
+   "bio": "Cherry Red label managed by Esoteric Recordings and established in 2008 as the home of the recorded work of the  between 1976-1997 and of solo projects by various band members, reissuing remastered versions of previously out-of-print releases from that time, many including bonus material.",
+   "image": "https://i.discogs.com/-Zw1tktCoOBkffl6uf7W69wgOTqe5YcRb3Ts7ustCsw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MzM4/Mi0xNTEyODA5MTMw/LTYzMDMucG5n.jpeg",
+   "location": null,
+   "parent": "Esoteric Recordings",
+   "websites": [
+    {
+     "text": "cherryred.co.uk/label/atomhenge",
+     "url": "https://www.cherryred.co.uk/label/atomhenge/"
+    },
+    {
+     "text": "esotericrecordings.com/atomhenge.html",
+     "url": "http://esotericrecordings.com/atomhenge.html"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1634419": {
@@ -72419,6 +72624,7 @@
   "source": "discogs"
  },
  "dg:1659487": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1659487,
@@ -72434,6 +72640,14 @@
   "last_checked": "2026-11-27",
   "name": "Maledictus Records",
   "parents": [],
+  "profile": {
+   "bio": "UK",
+   "image": "https://i.discogs.com/x_Ji6aFubQ0ut3Bs1Ur9Ybu3NiRsLlWAebE0AETiPz4/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NTk0/ODctMTc4OTA2MTU3/Ny0zMTM0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1665381": {
@@ -74099,6 +74313,7 @@
   "source": "discogs"
  },
  "dg:1714275": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1714275,
@@ -74129,6 +74344,19 @@
   "last_checked": "2026-11-27",
   "name": "Dakota Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label and music media publisher, based in Manchester, U.K.",
+   "image": "https://i.discogs.com/GVjY2oLM24Ieh9p43Mulfuxuufu6xWS6oGdAq2QscPY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MTQy/NzUtMTY4NzA4NTE5/OC05OTA0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "dakotamusicmedia.square.site",
+     "url": "https://dakotamusicmedia.square.site/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1717903": {
@@ -75450,6 +75678,7 @@
   "source": "discogs"
  },
  "dg:1758024": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1758024,
@@ -75471,6 +75700,14 @@
   "last_checked": "2026-11-27",
   "name": "Divine Schism",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/2U-brhaJdaQfNMJ7JywEA1hn6MIL40pQl6hv3JaHB6Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NTgw/MjQtMTY0NzUwMzE3/NS04OTgyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1758243": {
@@ -77439,6 +77676,7 @@
   "source": "discogs"
  },
  "dg:1804957": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1804957,
@@ -77461,6 +77699,31 @@
   "last_checked": "2026-11-27",
   "name": "Colorama Records Ltd",
   "parents": [],
+  "profile": {
+   "bio": "UK Independent record company.",
+   "image": "https://i.discogs.com/A2VaTTY-Sl5XBHBJ-urwBlXQLSl71mskAt1BCpwLLtA/rs:fit/g:sm/q:90/h:749/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4MDQ5/NTctMTU5MzA3MTY3/Ni0zMDQwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "coloramarecords.com",
+     "url": "https://www.coloramarecords.com/"
+    },
+    {
+     "text": "instagram.com/coloramarecords",
+     "url": "https://www.instagram.com/coloramarecords"
+    },
+    {
+     "text": "twitter.com/coloramarecords",
+     "url": "https://twitter.com/coloramarecords"
+    },
+    {
+     "text": "facebook.com/coloramarecords",
+     "url": "https://www.facebook.com/coloramarecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1809245": {
@@ -78071,6 +78334,7 @@
   "source": "discogs"
  },
  "dg:1838106": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1838106,
@@ -78086,6 +78350,19 @@
   "last_checked": "2026-11-27",
   "name": "Weird Vacation",
   "parents": [],
+  "profile": {
+   "bio": "Appears to be Plush main man's own label.",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "liamhayesandplush.com/news",
+     "url": "https://liamhayesandplush.com/news"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:183888": {
@@ -79660,6 +79937,7 @@
   "source": "discogs"
  },
  "dg:187161": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 187161,
@@ -79720,6 +79998,39 @@
   "last_checked": "2026-11-27",
   "name": "All In Vinyl",
   "parents": [],
+  "profile": {
+   "bio": "UK based punk rock label.",
+   "image": "https://i.discogs.com/UeF0Fv6HvGRbGbEudxIra9QeMc31j2f-_arRZYaEqJU/rs:fit/g:sm/q:90/h:851/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NzE2/MS0xMjY4ODczMzgx/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "allinvinyl.com",
+     "url": "http://allinvinyl.com/"
+    },
+    {
+     "text": "allinvinyl.limitedrun.com",
+     "url": "http://allinvinyl.limitedrun.com/"
+    },
+    {
+     "text": "facebook.com/AllInVinyl",
+     "url": "https://www.facebook.com/AllInVinyl/"
+    },
+    {
+     "text": "twitter.com/All_In_Vinyl",
+     "url": "https://twitter.com/All_In_Vinyl"
+    },
+    {
+     "text": "soundcloud.com/allinvinyl",
+     "url": "https://soundcloud.com/allinvinyl"
+    },
+    {
+     "text": "allinvinyl.bandcamp.com",
+     "url": "https://allinvinyl.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1872056": {
@@ -80874,6 +81185,7 @@
   "source": "discogs"
  },
  "dg:1895871": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1895871,
@@ -80886,6 +81198,14 @@
   "last_checked": "2026-11-27",
   "name": "Mattiel Worldwide",
   "parents": [],
+  "profile": {
+   "bio": "USA label created for .",
+   "image": "https://i.discogs.com/W0sSrPb5s5BwO1AnRkjQNJBg9Ea2xhiDXyB_Stc0f2I/rs:fit/g:sm/q:90/h:94/w:360/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4OTU4/NzEtMTc3NzMzODkz/My03MDcwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1899564": {
@@ -84037,6 +84357,7 @@
   "source": "discogs"
  },
  "dg:199974": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 199974,
@@ -84060,6 +84381,14 @@
    "Shanachie",
    "Shanachie Records Corp."
   ],
+  "profile": {
+   "bio": "1970s-1980s folk label from Nutley, New Jersey.\nA division of Shanachie Records.\n\nThe label illustration was made for Morning Star Records in 1980 by Robert Crumb. It can be seen as drawing number 61 in the unpaginated book \"R. Crumb The Record Cover Collection\" from publisher W. W. Norton.",
+   "image": "https://i.discogs.com/-o8MXH8MEU445l2UqAPn2eGWGrfdGO2bVm0TGXQOWbQ/rs:fit/g:sm/q:90/h:461/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5OTk3/NC0xNjM2OTk1MTg5/LTgxNjIuanBlZw.jpeg",
+   "location": null,
+   "parent": "Shanachie",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2014929": {
@@ -86859,6 +87188,7 @@
   "source": "discogs"
  },
  "dg:2186377": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2186377,
@@ -86874,6 +87204,19 @@
   "last_checked": "2026-11-27",
   "name": "Mulberry Tree Music",
   "parents": [],
+  "profile": {
+   "bio": "Independent British record label set up in 2008 to release the music of  and .",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "peterjamesjazz.com/about-mulberry-tree-music",
+     "url": "https://www.peterjamesjazz.com/about-mulberry-tree-music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2193064": {
@@ -91840,6 +92183,7 @@
   "source": "discogs"
  },
  "dg:249513": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 249513,
@@ -91892,6 +92236,43 @@
   "parents": [
    "Exceleration Music Partners, LLC"
   ],
+  "profile": {
+   "bio": "Los Angeles-based label started by  and  in 1995 mainly focusing on punk and related genres.",
+   "image": "https://i.discogs.com/lykYU3zGnKOc-sr9p2H0M2ng8cdL5XbtFOgqcitWEsQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0OTUx/My0xNDk3NzAyODMx/LTczNDYuanBlZw.jpeg",
+   "location": null,
+   "parent": "Exceleration Music Partners, LLC",
+   "websites": [
+    {
+     "text": "sideonedummy.com",
+     "url": "http://sideonedummy.com/"
+    },
+    {
+     "text": "soundcloud.com/sideonedummy",
+     "url": "https://soundcloud.com/sideonedummy"
+    },
+    {
+     "text": "sideonedummyrecords.tumblr.com",
+     "url": "http://sideonedummyrecords.tumblr.com/"
+    },
+    {
+     "text": "youtube.com/sideonedummy",
+     "url": "https://www.youtube.com/sideonedummy"
+    },
+    {
+     "text": "twitter.com/sideonedummy",
+     "url": "https://twitter.com/sideonedummy"
+    },
+    {
+     "text": "facebook.com/SideOneDummy",
+     "url": "https://www.facebook.com/SideOneDummy"
+    }
+   ],
+   "wiki": {
+    "extract": "SideOneDummy Records is an independent record label based in Los Angeles. It was founded in 1995 by Bill Armstrong and Joe Sib. The label began as a way for them to release music for their friends' bands. Thereafter SideOneDummy launched the careers of bands like The Gaslight Anthem, AJJ, Flogging Molly, Gogol Bordello, Title Fight and others. Since 1998, SideOneDummy Records has also released the annual Warped Tour compilation album, which features music by bands playing on the current year's tour. Their YouTube channel, which features artists in their current roster, has 116,000 subscribers and 170,015,900 views.",
+    "title": "SideOneDummy Records",
+    "url": "https://en.wikipedia.org/wiki/SideOneDummy_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:2498": {
@@ -92665,6 +93046,7 @@
   "source": "discogs"
  },
  "dg:2543281": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2543281,
@@ -92696,6 +93078,19 @@
   "last_checked": "2026-11-27",
   "name": "Westway Music",
   "parents": [],
+  "profile": {
+   "bio": "Westway Music was formed in November 2020 and is based in London, England. Set up by live music agent and producer Neil O'Brien, the label is the new home of The Music Of Theatre. The first release was a new original Christmas song, In My Arms for Christmas - performed by stage and TV star, Lee Mead, written by Adam Dennis and rush released in December 2020. The New Year of 2021 saw the appointment of Rhydian Roberts as A&R Director and Rachel Agnew as Label Manager and the signing of some of the biggest names in UK musical theatre - Kerry Ellis, Ramin Karimloo, Samantha Barks, Cassidy Janson and Joe Stilgoe - all tasked with making their respective musical projects over the next twelve months.",
+   "image": "https://i.discogs.com/ohVSgayci-KLJQvfs6kaqLYKBHurJQSLmsJkgs37f40/rs:fit/g:sm/q:90/h:211/w:251/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NDMy/ODEtMTY0MDYxNjUz/MC04MzQ2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "westwaymusic.com",
+     "url": "https://www.westwaymusic.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2544511": {
@@ -94882,6 +95277,7 @@
   "source": "discogs"
  },
  "dg:27326": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 27326,
@@ -94911,6 +95307,14 @@
   "last_checked": "2026-11-27",
   "name": "Meek Giant",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2734178": {
@@ -98233,6 +98637,7 @@
   "source": "discogs"
  },
  "dg:2971007": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2971007,
@@ -98250,6 +98655,14 @@
   "last_checked": "2026-11-27",
   "name": "Golden Hour Music",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2973584": {
@@ -99578,6 +99991,7 @@
   "source": "discogs"
  },
  "dg:3111010": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3111010,
@@ -99617,6 +100031,14 @@
   "last_checked": "2026-11-27",
   "name": "Vital Mix",
   "parents": [],
+  "profile": {
+   "bio": "UK & Europe",
+   "image": "https://i.discogs.com/weYQ_qKU66ONPfrikQMPLSnVvJNa0WrkUGju40WBYO0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMTEw/MTAtMTY5MjY0NjU4/NC0yODM0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:311290": {
@@ -106246,6 +106668,7 @@
   "source": "discogs"
  },
  "dg:3498907": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3498907,
@@ -106259,6 +106682,23 @@
   "last_checked": "2026-12-04",
   "name": "Fog & Lime",
   "parents": [],
+  "profile": {
+   "bio": "Underground Record/Tape label from Brooklyn, NYC",
+   "image": "https://i.discogs.com/MHtCdxp1ySysxD8iXmW4cGlBGwd6_-qgcewxU6wGj2k/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0OTg5/MDctMTcwMTYyNjIx/Ny00OTA0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "fogandlime.com",
+     "url": "https://www.fogandlime.com"
+    },
+    {
+     "text": "fogandlime.bandcamp.com",
+     "url": "https://fogandlime.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3526684": {
@@ -110015,6 +110455,7 @@
   "source": "discogs"
  },
  "dg:374186": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 374186,
@@ -110067,6 +110508,27 @@
   "last_checked": "2026-11-27",
   "name": "Acid Redux Productions",
   "parents": [],
+  "profile": {
+   "bio": "Extreme music label and mailorder service out of the US founded in 2009.",
+   "image": "https://i.discogs.com/1_rUC-AJI63GndyvEaD2Cy3ytBTf_g-Kc--pewAdoNI/rs:fit/g:sm/q:90/h:570/w:447/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3NDE4/Ni0xMzM2NDMzMDMy/LmdpZg.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "acidreduxproductions.com",
+     "url": "http://www.acidreduxproductions.com"
+    },
+    {
+     "text": "facebook.com/acidreduxproductions",
+     "url": "http://www.facebook.com/acidreduxproductions"
+    },
+    {
+     "text": "acidreduxproductions.bandcamp.com",
+     "url": "http://www.acidreduxproductions.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3742456": {
@@ -110264,6 +110726,7 @@
   "source": "discogs"
  },
  "dg:3772012": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3772012,
@@ -110321,6 +110784,27 @@
   "last_checked": "2026-11-27",
   "name": "p(doom) records",
   "parents": [],
+  "profile": {
+   "bio": "Record label started by the members of King Gizzard and The Lizard Wizard to release their own records as well as their friend's.\n\nPlease see  for the copyright holder.",
+   "image": "https://i.discogs.com/hrRF12BaF9YuVkC6xxxt8pI7jvswmFigmiUb4E4J-pk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3NzIw/MTItMTcyNDA1OTY4/My03Mzk4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "pdoomrecords.com",
+     "url": "https://pdoomrecords.com/"
+    },
+    {
+     "text": "eu.pdoomrecords.com/collections/all",
+     "url": "https://eu.pdoomrecords.com/collections/all"
+    },
+    {
+     "text": "au.pdoomrecords.com",
+     "url": "https://au.pdoomrecords.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:37789": {
@@ -111808,6 +112292,7 @@
   "source": "discogs"
  },
  "dg:38558": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 38558,
@@ -111865,6 +112350,31 @@
   "last_checked": "2026-11-27",
   "name": "Iodine Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label from Boston, Massachusetts, US, started in 1996 by Casey Horrigan. The label closed in 2004 due to financial issues, then relaunched in 2021.",
+   "image": "https://i.discogs.com/VUpLUmQV2Ts7C8GDzBAObQDgr7geh8AVJVrMoODFMq4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NTU4/LTE1MjAwMjAyODYt/Nzc2NC5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "iodinerecords.com",
+     "url": "https://iodinerecords.com"
+    },
+    {
+     "text": "iodinerecordings.bandcamp.com",
+     "url": "https://iodinerecordings.bandcamp.com"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Iodine_Recordings",
+     "url": "https://en.wikipedia.org/wiki/Iodine_Recordings"
+    }
+   ],
+   "wiki": {
+    "extract": "Iodine Recordings is an independent record label based in Boston, Massachusetts, United States. Iodine Recordings releases punk, hardcore, and indie rock music. It was once home to bands such as Brand New, Orange Island, Smoke or Fire, There Were Wires, Gregor Samsa, and more.",
+    "title": "Iodine Recordings",
+    "url": "https://en.wikipedia.org/wiki/Iodine_Recordings"
+   }
+  },
   "source": "discogs"
  },
  "dg:3857785": {
@@ -113594,6 +114104,7 @@
   "source": "discogs"
  },
  "dg:3934887": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3934887,
@@ -113623,6 +114134,14 @@
   "last_checked": "2026-11-27",
   "name": "NAPA Discos",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3936051": {
@@ -117894,6 +118413,7 @@
   "source": "discogs"
  },
  "dg:4230884": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4230884,
@@ -117908,6 +118428,14 @@
   "last_checked": "2026-10-15",
   "name": "Death Before Detransition",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4230986": {
@@ -119803,6 +120331,7 @@
   "source": "discogs"
  },
  "dg:432538": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 432538,
@@ -119835,6 +120364,23 @@
   "last_checked": "2026-11-27",
   "name": "I Ka Ching Records",
   "parents": [],
+  "profile": {
+   "bio": "Welsh Independent Record Label formed in September 2011.",
+   "image": "https://i.discogs.com/igzed9EQIKMJhwakaEO_VjYpIFcHTzW-gHZW2HQ62Ws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMjUz/OC0xNzIzNTkyNTEx/LTEwNzMucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "ikaching.cymru/?fbclid",
+     "url": "https://ikaching.cymru/?fbclid"
+    },
+    {
+     "text": "facebook.com/Ikaching",
+     "url": "https://www.facebook.com/Ikaching/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4331287": {
@@ -124394,6 +124940,7 @@
   "source": "discogs"
  },
  "dg:4634454": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4634454,
@@ -124411,6 +124958,19 @@
   "last_checked": "2026-11-27",
   "name": "CARPE DIEM STUDIOS",
   "parents": [],
+  "profile": {
+   "bio": "Carpe Diem Studios produces and records ambient rock music streams and gothic atmospheric visuals.",
+   "image": "https://i.discogs.com/iC9IVWkipKeKzfp15o9TSel8lz0aKVzl5rODuuSG75M/rs:fit/g:sm/q:90/h:750/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ2MzQ0/NTQtMTc4NDAyNDU4/Mi0xOTE3LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "elasticstage.com/mishahorizons",
+     "url": "https://elasticstage.com/mishahorizons"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4636587": {
@@ -129184,6 +129744,7 @@
   "source": "discogs"
  },
  "dg:4791243": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4791243,
@@ -129195,6 +129756,14 @@
   "last_checked": "2026-11-27",
   "name": "Superfeet",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4791867": {
@@ -129278,6 +129847,7 @@
   "source": "discogs"
  },
  "dg:4792626": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4792626,
@@ -129289,6 +129859,14 @@
   "last_checked": "2026-11-27",
   "name": "Rose City Media Group",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4792662": {
@@ -129334,6 +129912,7 @@
   "source": "discogs"
  },
  "dg:4794588": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4794588,
@@ -129345,6 +129924,14 @@
   "last_checked": "2026-11-27",
   "name": "Venture",
   "parents": [],
+  "profile": {
+   "bio": "UK label spun out from Venture Concerts.",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4794639": {
@@ -129469,6 +130056,7 @@
   "source": "discogs"
  },
  "dg:4797321": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4797321,
@@ -129480,6 +130068,14 @@
   "last_checked": "2026-11-27",
   "name": "No Soap",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4798437": {
@@ -129506,6 +130102,7 @@
   "source": "discogs"
  },
  "dg:4798977": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4798977,
@@ -129518,6 +130115,14 @@
   "last_checked": "2026-11-27",
   "name": "Unholy Dominion Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4799220": {
@@ -129593,6 +130198,7 @@
   "source": "discogs"
  },
  "dg:4800036": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4800036,
@@ -129604,6 +130210,14 @@
   "last_checked": "2026-11-27",
   "name": "Irieka Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4800189": {
@@ -132844,6 +133458,7 @@
   "source": "discogs"
  },
  "dg:531566": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 531566,
@@ -132856,6 +133471,14 @@
   "last_checked": "2026-11-27",
   "name": "Church Of Sound",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:5317": {
@@ -141022,6 +141645,7 @@
   "source": "discogs"
  },
  "dg:70282": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 70282,
@@ -141083,6 +141707,23 @@
   "parents": [
    "FOAD Musick"
   ],
+  "profile": {
+   "bio": "Dublin-based label and home for .\nThe head of the label and band co-founder since 1981 is .",
+   "image": "https://i.discogs.com/o76rQovHOWuBbwAFOTh7tk00-1keLnyGd3zyoeNcGAc/rs:fit/g:sm/q:90/h:244/w:368/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMjgy/LTE1MjYzODQ1NTkt/OTYzNi5qcGVn.jpeg",
+   "location": null,
+   "parent": "FOAD Musick",
+   "websites": [
+    {
+     "text": "facebook.com/paranoidvisions",
+     "url": "https://www.facebook.com/paranoidvisions"
+    }
+   ],
+   "wiki": {
+    "extract": "F.O.A.D. is the 12th studio album by the Norwegian band Darkthrone. It was released 25 September 2007 by Peaceville Records.",
+    "title": "F.O.A.D.",
+    "url": "https://en.wikipedia.org/wiki/F.O.A.D."
+   }
+  },
   "source": "discogs"
  },
  "dg:703103": {
@@ -144577,6 +145218,7 @@
   "source": "discogs"
  },
  "dg:78710": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 78710,
@@ -144637,6 +145279,39 @@
   "parents": [
    "Charly Records Ltd."
   ],
+  "profile": {
+   "bio": "Also appears as \"Charly\" only.\nCharly Records is a label specializing in reissuing old music, most notably from the Sun Record Company and  catalogs. It was founded in 1975 by Jean-Luc Young and Joop Visser. It was operated from offices in London (headed by Visser) and Paris (headed by Young).\n\nAlthough a British (UK) company, during their history Charly Records established several associated companies for licensing and rights, including Charly Records International APS (based in Denmark) and Charly Holdings Inc. (registered in the USA). In the 1990s they adopted proxy manufacture of CD releases via Movieplay Portuguesa, S.A.R.L., hence the SPA rights society found on such releases, although the discs were often made by MPO in France. All such releases were for the UK market only, with Ariston licensing in Italy and Spalax licensing in France. According to Giorgio Gomelsky, a producer who worked with Charly Records in the 70s, the label repeatedly released and sub-licensed recordings without the approval of artists.\n\nCharly Records (UK) Limited was dissolved in 2001, and under new management became part of the  group.\n\nDistributed by Snapper Music.",
+   "image": "https://i.discogs.com/xC5oGuPrQ0mgv5RYyWfImsv8lsLvEjpUZylwAXDa-YA/rs:fit/g:sm/q:90/h:380/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc4NzEw/LTE1MTQ5NDIzOTAt/NzYxOC5qcGVn.jpeg",
+   "location": null,
+   "parent": "Charly Records Ltd.",
+   "websites": [
+    {
+     "text": "charly.co.uk",
+     "url": "https://www.charly.co.uk/"
+    },
+    {
+     "text": "facebook.com/CharlyRecordsUK",
+     "url": "https://www.facebook.com/CharlyRecordsUK"
+    },
+    {
+     "text": "twitter.com/CharlyRecs",
+     "url": "https://twitter.com/CharlyRecs"
+    },
+    {
+     "text": "instagram.com/charlyrecordsltd",
+     "url": "https://www.instagram.com/charlyrecordsltd/"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Charly_Records",
+     "url": "https://en.wikipedia.org/wiki/Charly_Records"
+    }
+   ],
+   "wiki": {
+    "extract": "Charly Records is a British record label that specialises in reissued material.",
+    "title": "Charly Records",
+    "url": "https://en.wikipedia.org/wiki/Charly_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:787992": {
@@ -150408,6 +151083,7 @@
   "source": "discogs"
  },
  "dg:94729": {
+  "about_checked": "2026-12-17",
   "city": "York, UK",
   "city_checked": true,
   "discogs_id": 94729,
@@ -150462,6 +151138,27 @@
    "Blue Raincoat Music, Limited",
    "Reservoir Media Management Inc."
   ],
+  "profile": {
+   "bio": "DO NOT USE THIS AS A LABEL, ONLY AS A COMPANY.\nFor credits for the label/brand, please use Chrysalis.",
+   "image": "https://i.discogs.com/InnCj78CIYvkHZL2mPFWXlvEkQXc_YppbtvsF0w46Cw/rs:fit/g:sm/q:90/h:257/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk0NzI5/LTE3Mzc0MjMwNTAt/NDA2OC5qcGVn.jpeg",
+   "location": null,
+   "parent": "Blue Raincoat Music, Limited",
+   "websites": [
+    {
+     "text": "blueraincoatmusic.com/chrysalisrecords",
+     "url": "https://www.blueraincoatmusic.com/chrysalisrecords/"
+    },
+    {
+     "text": "instagram.com/chrysalisrecs",
+     "url": "https://www.instagram.com/chrysalisrecs"
+    }
+   ],
+   "wiki": {
+    "extract": "Chrysalis Records is a British independent record label that was founded in 1968. The name is both a reference to the pupal stage of a butterfly and a combination of its founders' names, Chris Wright and Terry Ellis. It started as the Ellis-Wright Agency.",
+    "title": "Chrysalis Records",
+    "url": "https://en.wikipedia.org/wiki/Chrysalis_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:947446": {
