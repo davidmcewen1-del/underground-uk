@@ -390,6 +390,16 @@ window.keyName = (cam) => {
       paintPin();
       say("Signed out on this device.");
     });
+    // The owner's name, as friends see it on things you send.
+    const ownerBox = document.getElementById("owner-name");
+    if (ownerBox && localStorage.getItem("vote-pin") && (localStorage.getItem("vote-user") || "owner") === "owner") {
+      ask("/who").then((d) => { if (d.me && d.me !== "Site owner") ownerBox.value = d.me; }).catch(() => {});
+      document.getElementById("owner-name-save").addEventListener("click", () => {
+        const name = ownerBox.value.trim();
+        if (!name) return;
+        ask("/me", { name }).then(() => say("Friends will see you as " + name + ".")).catch((e) => say(e.message));
+      });
+    }
     document.getElementById("person-add").addEventListener("click", () => {
       const name = document.getElementById("person-name").value.trim(), p = document.getElementById("person-pin").value.trim();
       if (!name || !p) { say("Give a name and a PIN."); return; }

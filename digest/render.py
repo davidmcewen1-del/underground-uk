@@ -365,6 +365,7 @@ def site_nav(prefix):
     return (f'<nav class="site-nav" aria-label="Site"><a class="brand" href="{prefix}index.html">Crate Digging</a>'
             f'<div class="nav-links">{groups}</div>'
             f'<a class="nav-settings nav-search" href="{prefix}search.html" data-page="search.html" aria-label="Search">🔍</a>'
+            f'<a class="nav-settings nav-inbox" href="{prefix}inbox.html" data-page="inbox.html" aria-label="Inbox">📬<span class="nav-count" hidden></span></a>'
             f'<a class="nav-settings nav-gear" href="{prefix}settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>')
 
 
@@ -398,6 +399,7 @@ PLAYER = """<div id="player" class="player" hidden>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
   <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
+  <button type="button" id="pl-send" class="pl-btn pl-rel" aria-label="Send to a friend" hidden>📨</button>
   <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
  </div>
@@ -495,6 +497,24 @@ def recent_page(cfg):
 <p class="none" id="recent-none" hidden>Nothing played on this device yet: records appear here as you play them.</p>
 {PLAYER}"""
     return _page("Recently played", body, "", cfg["votes"]["worker_url"])
+
+
+def inbox_page(cfg):
+    """Records, tracks and sets your friends sent you (built in the browser from the vote server)."""
+    body = f"""<header class="top">
+ <div>
+  <h1>📬 Inbox</h1>
+  <p class="sub">What friends on the site have sent you. To send something, play it and tap <strong>📨</strong> in the
+  player; to share a set, pick it in Set crate and tap <strong>📨 Share</strong>.</p>
+ </div>
+</header>
+<section class="filters" aria-label="Inbox">
+ {VIEW_BUTTONS}
+ <span id="vote-status" class="status" role="status"></span>
+</section>
+<main class="genres inbox"><div id="inbox-list" class="inbox-list"><p class="none">Loading…</p></div></main>
+{PLAYER}"""
+    return _page("Inbox", body, "", cfg["votes"]["worker_url"])
 
 
 def search_page(cfg):
@@ -767,6 +787,9 @@ def settings_page(cfg):
   <p class="sub">Everyone you add gets their own PIN, likes, saved labels, set crate and sets. Tell them their PIN:
   they type it in Settings (or when they first tap 👍) on their own device. Removing someone locks them out; their
   likes and sets are kept, so adding them again with a PIN brings it all back.</p>
+  <div class="gen-row"><span>Your name</span><span class="sub">what friends see on things you send</span>
+   <input type="text" id="owner-name" maxlength="20" placeholder="Your name" aria-label="Your name" autocomplete="off">
+   <button type="button" class="btn" id="owner-name-save">Save</button></div>
   <ul class="people" id="people-list"></ul>
   <div class="gen-row"><input type="text" id="person-name" placeholder="Name" aria-label="Name" maxlength="20" autocomplete="off">
    <input type="text" id="person-pin" placeholder="Their PIN (4+ letters or numbers)" aria-label="Their PIN" maxlength="20" autocomplete="off">
@@ -849,6 +872,7 @@ def set_page(cfg):
  <button type="button" class="btn" id="set-new">+ New set</button>
  <button type="button" class="btn" id="set-rename" hidden>Rename</button>
  <button type="button" class="btn" id="set-delete" hidden>Delete set</button>
+ <button type="button" class="btn" id="set-share" hidden>📨 Share</button>
 </section>
 <section class="filters" aria-label="Sort and filter">
  <label>Sort <select id="set-sort"><option value="added">Newest first</option><option value="bpm">BPM</option>
@@ -1072,6 +1096,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "mixes.html").write_text(_moved("backlog.html#c-best"), encoding="utf-8")  # Mixes now live in Still to listen
     (DOCS / "recent.html").write_text(recent_page(cfg), encoding="utf-8")
     (DOCS / "search.html").write_text(search_page(cfg), encoding="utf-8")
+    (DOCS / "inbox.html").write_text(inbox_page(cfg), encoding="utf-8")
     (DOCS / "data" / "search.json").write_text(json.dumps(search_index(digests), separators=(",", ":")), encoding="utf-8")
     (DOCS / "taste.html").write_text(taste_page(cfg, all_votes or {}, saved or {}, digests), encoding="utf-8")
     write_labels(cfg, load_json("labels.json", {}) if labels is None else labels, digests, saved or {}, all_votes or {})

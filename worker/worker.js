@@ -139,6 +139,59 @@ export default {
 
     if (path === "/check" && request.method === "GET") return reply({ ok: true, user });
 
+    // --- Sending to each other (version 9): each person's inbox is one key, "x:inbox" under their prefix.
+    const prefixOf = (who) => (who === "owner" ? "" : "p:" + who + ":");
+    const ownerName = async () => (await env.VOTES.get("x:owner-name")) || "Site owner";
+    if (path === "/who" && request.method === "GET") {  // everyone you can send to (not you)
+      const out = [];
+      if (!owner) out.push({ id: "owner", name: await ownerName() });
+      const people = await env.VOTES.list({ prefix: "u:" });
+      for (const k of people.keys) { const n = k.name.slice(2); if (n !== user) out.push({ id: n, name: n }); }
+      return reply({ me: owner ? await ownerName() : user, people: out });
+    }
+    if (path === "/me" && request.method === "POST") {  // the owner's name, as others see it
+      if (!owner) return reply({ error: "owner only" }, 403);
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const name = String((body || {}).name || "").trim().slice(0, 20);
+      if (!name) return reply({ error: "give a name" }, 400);
+      await env.VOTES.put("x:owner-name", name);
+      return reply({ ok: true, name });
+    }
+    if (path === "/send" && request.method === "POST") {
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const b = body || {};
+      const to = String(b.to || "");
+      if (to === user) return reply({ error: "that's you" }, 400);
+      if (to !== "owner" && !(await env.VOTES.getWithMetadata("u:" + to)).metadata) {
+        return reply({ error: "no one called " + to }, 400);
+      }
+      const item = cleanItem(b.item);
+      if (!item) return reply({ error: "bad item" }, 400);
+      const key = prefixOf(to) + "x:inbox";
+      const box = (await env.VOTES.get(key, "json")) || { items: [], seen: "" };
+      box.items.unshift({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        from: owner ? await ownerName() : user, fromId: user, note: String(b.note || "").slice(0, 200), at: new Date().toISOString(), item });
+      box.items = box.items.slice(0, 100);
+      await env.VOTES.put(key, JSON.stringify(box));
+      return reply({ ok: true });
+    }
+    if (path === "/inbox" && request.method === "GET") {
+      return reply((await env.VOTES.get(prefixOf(user) + "x:inbox", "json")) || { items: [], seen: "" });
+    }
+    if (path === "/inbox" && request.method === "POST") {
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const b = body || {};
+      const key = prefixOf(user) + "x:inbox";
+      const box = (await env.VOTES.get(key, "json")) || { items: [], seen: "" };
+      if (b.seen) box.seen = new Date().toISOString();
+      if (typeof b.remove === "string") box.items = box.items.filter((x) => x.id !== b.remove);
+      await env.VOTES.put(key, JSON.stringify(box));
+      return reply(box);
+    }
+
     // People: owner only.
     if (path === "/people" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
@@ -179,7 +232,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 8, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 9, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -379,6 +432,27 @@ async function spotifyLink(link) {
     ? [{ title: e.name || e.title || "", artists: by, id: m[2] }]
     : (e.trackList || []).map((t) => ({ title: t.title || "", artists: names(t.subtitle), id: idOf(t.uri) }));
   return { kind: m[1], id: m[2], name: e.name || e.title || "", by, art, link: `https://open.spotify.com/${m[1]}/${m[2]}`, tracks };
+}
+
+// Something sent to a friend: a record, one track of it, or a whole set (a copy of its tracks).
+function cleanItem(it) {
+  if (!it || typeof it !== "object") return null;
+  const text = (v, n) => (typeof v === "string" ? v.slice(0, n) : "");
+  const link = (v) => (typeof v === "string" && /^https:\/\/[^\s"<>]{1,300}$/.test(v) ? v : "");
+  const setId = /^bc:(album|track):\d{1,15}:\d{1,3}$/;
+  if (it.kind === "set") {
+    const tracks = (Array.isArray(it.tracks) ? it.tracks : []).filter((t) => t && setId.test(t.id)).slice(0, 150)
+      .map((t) => ({ id: t.id, title: text(t.title, 120), artist: text(t.artist, 80), release: text(t.release, 100),
+                     rkey: text(t.rkey, 40), url: link(t.url), n: Number.isInteger(t.n) ? t.n : 0 }));
+    if (!tracks.length) return null;
+    return { kind: "set", name: text(it.name, 60) || "A set", tracks };
+  }
+  if (it.kind !== "release" && it.kind !== "track") return null;
+  if (typeof it.ref !== "string" || !/^[a-z]{2,10}:[A-Za-z0-9:._-]{1,100}$/.test(it.ref)) return null;
+  const out = { kind: it.kind, ref: it.ref, key: /^(bc|dg):\d{1,20}$/.test(it.key || "") ? it.key : "",
+    title: text(it.title, 120), artist: text(it.artist, 80), art: link(it.art), url: link(it.url) };
+  if (it.kind === "track") { out.n = Number.isInteger(it.n) ? it.n : 0; out.track = text(it.track, 120); }
+  return out;
 }
 
 // A PIN is never stored: only this hash of it, to find whose it is.
