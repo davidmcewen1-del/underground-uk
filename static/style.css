@@ -862,3 +862,12 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
 .welcome-styles { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
 .welcome-styles .chip[aria-pressed="true"] { background: var(--accent); color: #000; border-color: var(--accent); }
 .welcome-go { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+
+/* Labels › Following: name and city on the left, the "saved by you / set up for you" tag and Remove in fixed columns */
+.label-list.following li:not(.none) { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "name origin remove" "city state remove"; align-items: center; column-gap: 10px; row-gap: 2px; }
+.label-list.following li > a { grid-area: name; overflow-wrap: anywhere; }
+.label-list.following li > .when:not(.state) { grid-area: city; }
+.label-list.following li > .origin { grid-area: origin; justify-self: end; white-space: nowrap; }
+.label-list.following li > .state { grid-area: state; justify-self: end; }
+.label-list.following li > .remove { grid-area: remove; }
+.label-list.following li[hidden] { display: none; }
