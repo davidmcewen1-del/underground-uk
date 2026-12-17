@@ -566,13 +566,18 @@
         applyRatio();
       },
       set keylock(on) { keylock = on; applyRatio(); },
+      // A loop starts or changes: the sound restarts from the same spot with the loop set before it starts
+      // (the iPad ignores loop changes on a sound already playing). If the loop's end is already behind the
+      // play point (OUT pressed just after the beat), it goes round to the matching spot in the loop, as a CDJ does.
       setLoop(l) {
-        if (!paused && src) { offset = rawPos(); t0 = now(); }
+        const playing = !paused && src;
+        let at = playing ? rawPos() : offset;
         loopSpan = l ? { start: l.start, end: l.end } : null;
-        if (src) {
-          if (loopSpan && offset < loopSpan.end) { src.loopStart = loopSpan.start; src.loopEnd = loopSpan.end; src.loop = true; }
-          else src.loop = false;
+        if (loopSpan && at >= loopSpan.end) {
+          const len = loopSpan.end - loopSpan.start;
+          at = len > 0.01 ? loopSpan.start + ((at - loopSpan.end) % len) : loopSpan.start;
         }
+        if (playing) { stopSource(0.004); startSource(at); } else offset = at;
       },
       play() {
         if (!buffer || !paused) return Promise.resolve();
@@ -880,7 +885,14 @@
       if (locked) { locked = false; corr = 0; paintSync(); say("Deck " + letter + ": SYNC off (tempo moved by hand)."); }
       setRate();
     });
-    $(".d-pct").addEventListener("click", () => { tempo.value = 0; setRate(); });
+    const tempoReset = () => { tempo.value = 0; tempo.dispatchEvent(new Event("input", { bubbles: true })); };
+    $(".d-pct").addEventListener("click", tempoReset);
+    // Double-tap the fader to reset it (counted by hand: a touch screen doesn't send double-clicks for sliders).
+    let lastTap = 0;
+    tempo.addEventListener("pointerdown", () => {
+      const t = Date.now();
+      if (t - lastTap < 350) { lastTap = 0; setTimeout(tempoReset, 0); } else lastTap = t;
+    });
     // Tempo range, as on a CDJ: ±6, ±10, ±16 or WIDE (±100); finer steps on the narrow ranges.
     const RANGES = [[6, 0.02], [10, 0.05], [16, 0.05], [100, 0.5]];
     function setRange(r) {

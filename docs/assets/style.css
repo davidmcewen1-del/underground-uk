@@ -830,3 +830,5 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
 .d-pads[data-bank="0"] .pad[data-bank="1"], .d-pads[data-bank="1"] .pad[data-bank="0"] { display: none; }
 .d-bank { position: relative; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--muted); font: inherit; font-size: 0.75rem; font-weight: 800; }
 .d-bank.has::after { content: ""; position: absolute; top: 5px; right: 5px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.d-tempo .d-pct { line-height: 1.15; padding: 3px 2px; }
+.d-tempo .d-pct::after { content: "RESET"; display: block; font-size: 0.6rem; font-weight: 800; color: var(--muted); letter-spacing: 0.05em; }

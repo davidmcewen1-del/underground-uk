@@ -50632,6 +50632,7 @@
   "source": "discogs"
  },
  "dg:1024637": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1024637,
@@ -50685,6 +50686,14 @@
   "last_checked": "2026-12-12",
   "name": "Parachute Recording Company",
   "parents": [],
+  "profile": {
+   "bio": "European label which has specialized in unofficial releases of radio broadcast recordings licensed from Leftfield Media.",
+   "image": "https://i.discogs.com/1ANeOK6KY5A-4GVo9r2QY_JMZ_CghCEe1ZyR-VVCX5I/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMjQ2/MzctMTQ2OTE1MTE2/Ny01MTc2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1029278": {
@@ -55239,6 +55248,7 @@
   "source": "discogs"
  },
  "dg:1173049": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1173049,
@@ -55273,6 +55283,19 @@
   "last_checked": "2026-12-12",
   "name": "Komedia Entertainment",
   "parents": [],
+  "profile": {
+   "bio": "Over the last 22 years Komedia has become one of the most influential comedy brands in the country. In the top tier of live venue operators, with multi-award winning operations in Brighton and Bath, Komedia presents one of the largest, most diverse live arts and entertainment programmes in the UK.",
+   "image": "https://i.discogs.com/1l-c9bTLZtyKXSy41MIJ2F7Myo1s7hgOHrIhlR3Ebqs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzMw/NDktMTQ4NzYyMjI2/NC05OTYyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "komediaentertainment.com",
+     "url": "http://www.komediaentertainment.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1174361": {
@@ -56736,6 +56759,7 @@
   "source": "discogs"
  },
  "dg:1210899": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1210899,
@@ -56786,6 +56810,19 @@
   "last_checked": "2026-12-12",
   "name": "Counterculture Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/sX-Jmma3ATmALB0ob3SBHP9Z4u5tB5I1-JjTx3xGgys/rs:fit/g:sm/q:90/h:221/w:220/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTA4/OTktMTY1MTYxMjk5/MS00NjYyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "counterculturerecords.bigcartel.com",
+     "url": "http://counterculturerecords.bigcartel.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1213": {
@@ -61091,6 +61128,7 @@
   "source": "discogs"
  },
  "dg:1348370": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1348370,
@@ -61148,6 +61186,39 @@
    "北京现代天空文化发展有限公司",
    "北京摩登天空文化发展有限公司"
   ],
+  "profile": {
+   "bio": "Modern Sky UK is a Liverpool, UK based label headed by Dave Pichilingi (Sound City’).",
+   "image": "https://i.discogs.com/yLFpOzL5gBoRJAjnLuMAExw-P251YoicSLa_hnNLefU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNDgz/NzAtMTUxNjA0Mjgw/Ny00MzYwLnBuZw.jpeg",
+   "location": null,
+   "parent": "Modern Sky",
+   "websites": [
+    {
+     "text": "modernsky.uk",
+     "url": "http://modernsky.uk/"
+    },
+    {
+     "text": "modernsky.bandcamp.com",
+     "url": "https://modernsky.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/ModernSkyUK",
+     "url": "https://www.facebook.com/ModernSkyUK/"
+    },
+    {
+     "text": "twitter.com/ModernSkyUK",
+     "url": "https://twitter.com/ModernSkyUK"
+    },
+    {
+     "text": "instagram.com/ukmodernsky",
+     "url": "https://www.instagram.com/ukmodernsky/"
+    },
+    {
+     "text": "soundcloud.com/modernsky-uk",
+     "url": "https://soundcloud.com/modernsky-uk"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:134882": {
@@ -62530,6 +62601,7 @@
   "source": "discogs"
  },
  "dg:1381904": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1381904,
@@ -62582,6 +62654,23 @@
   "last_checked": "2026-12-12",
   "name": "Hyperloop Records",
   "parents": [],
+  "profile": {
+   "bio": "Label based in Gloucestershire, UK, owned by , specializing in reissuing classic psych, garage rock and surf records.",
+   "image": "https://i.discogs.com/Jm7djvCdoJcd8jJ9dMpLsUYxhibEqp32-5Mzp0NQDeU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzODE5/MDQtMTUzMTQ4OTU3/NS00MTg1LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "hyperlooprecords.bigcartel.com",
+     "url": "https://hyperlooprecords.bigcartel.com"
+    },
+    {
+     "text": "facebook.com/HyperloopRecords",
+     "url": "https://www.facebook.com/HyperloopRecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1382408": {
@@ -66666,6 +66755,7 @@
   "source": "discogs"
  },
  "dg:1473719": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1473719,
@@ -66726,6 +66816,39 @@
   "last_checked": "2026-12-12",
   "name": "Copper Feast Records",
   "parents": [],
+  "profile": {
+   "bio": "A London, UK based record label which specialises in vinyl releases for psych, garage and stoner rock bands.",
+   "image": "https://i.discogs.com/E2V7OKdIjP6Y_mqsB2b10SsSsU1_UQx4aUt1OWbfnfE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NzM3/MTktMTUzNDg1OTY4/Mi0yMjE3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "copperfeastrecords.com",
+     "url": "https://www.copperfeastrecords.com/"
+    },
+    {
+     "text": "facebook.com/CopperFeastRecords",
+     "url": "https://www.facebook.com/CopperFeastRecords/"
+    },
+    {
+     "text": "instagram.com/copperfeastrecords",
+     "url": "http://instagram.com/copperfeastrecords"
+    },
+    {
+     "text": "soundcloud.com/copper-feast-records",
+     "url": "https://soundcloud.com/copper-feast-records"
+    },
+    {
+     "text": "youtube.com/@copperfeastrecords",
+     "url": "https://www.youtube.com/@copperfeastrecords"
+    },
+    {
+     "text": "copperfeastrecords.bandcamp.com",
+     "url": "https://copperfeastrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1476777": {
@@ -70479,6 +70602,7 @@
   "source": "discogs"
  },
  "dg:157449": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 157449,
   "excluded": null,
@@ -70487,6 +70611,27 @@
   "last_checked": null,
   "name": "Lucky",
   "parents": [],
+  "profile": {
+   "bio": "1970s UK reggae label.",
+   "image": "https://i.discogs.com/Y_OMnNfyJUfWrpU3xbD73LlQYh5hRo0oy2Nuu6KV4Z4/rs:fit/g:sm/q:90/h:430/w:406/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1NzQ0/OS0xMzY0NjY0OTk5/LTM5NzkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "xs4all.nl/~tapirs/luckyalb.htm",
+     "url": "http://www.xs4all.nl/~tapirs/luckyalb.htm"
+    },
+    {
+     "text": "xs4all.nl/~tapirs/lucky7.htm",
+     "url": "http://www.xs4all.nl/~tapirs/lucky7.htm"
+    }
+   ],
+   "wiki": {
+    "extract": "Lucky Records is the name of several different record labels.",
+    "title": "Lucky Records",
+    "url": "https://en.wikipedia.org/wiki/Lucky_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1576664": {
@@ -74715,6 +74860,7 @@
   "source": "discogs"
  },
  "dg:1698796": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1698796,
@@ -74757,6 +74903,19 @@
   "last_checked": "2026-12-12",
   "name": "Scenic Route",
   "parents": [],
+  "profile": {
+   "bio": "London-based label and party run by Bryce's Brother, Jon Phonics and Sean OD.",
+   "image": "https://i.discogs.com/zUN5QscXjgIRI5ks65L6EHxQc__SJMaJepbTpqcmhPs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTg3/OTYtMTU2OTMyNTE0/NC04MzkyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "scenicroute.bandcamp.com",
+     "url": "https://scenicroute.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1698840": {
@@ -77800,6 +77959,7 @@
   "source": "discogs"
  },
  "dg:178430": {
+  "about_checked": "2026-12-17",
   "city": "Bristol, UK",
   "city_checked": true,
   "discogs_id": 178430,
@@ -77853,6 +78013,43 @@
   "last_checked": "2026-10-30",
   "name": "Specialist Subject Records",
   "parents": [],
+  "profile": {
+   "bio": "Specialist Subject Records is a record label and shop based in Bristol, UK run by  and . \nPutting out punk and indie rock records since 2007.",
+   "image": "https://i.discogs.com/OZJs79MTL8ITZ3EgY-Y0x5IPwkC_qFxBpiKj-b1dUYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3ODQz/MC0xNTAwMzk0Njk3/LTE0MzMucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "specialistsubjectrecords.co.uk",
+     "url": "http://www.specialistsubjectrecords.co.uk/"
+    },
+    {
+     "text": "facebook.com/specialistsubject",
+     "url": "https://www.facebook.com/specialistsubject"
+    },
+    {
+     "text": "twitter.com/specialistsub",
+     "url": "https://twitter.com/specialistsub"
+    },
+    {
+     "text": "specialistsubject.bandcamp.com",
+     "url": "https://specialistsubject.bandcamp.com/"
+    },
+    {
+     "text": "youtube.com/channel/UCWKXkxg8dJ7bYyke-Xpt0QQ",
+     "url": "https://www.youtube.com/channel/UCWKXkxg8dJ7bYyke-Xpt0QQ"
+    },
+    {
+     "text": "soundcloud.com/specialistsubject",
+     "url": "https://soundcloud.com/specialistsubject"
+    }
+   ],
+   "wiki": {
+    "extract": "Specialist Subject Records is an English independent record label initially founded in Leeds in 2007, but based largely in Exeter then Bristol since being revived in 2009. They have been described as a \"powerhouse\" of DIY Indie Rock.",
+    "title": "Specialist Subject Records",
+    "url": "https://en.wikipedia.org/wiki/Specialist_Subject_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:178754": {
@@ -80856,6 +81053,7 @@
   "source": "discogs"
  },
  "dg:186568": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 186568,
@@ -80907,6 +81105,19 @@
   "last_checked": "2026-12-12",
   "name": "Bracken Records",
   "parents": [],
+  "profile": {
+   "bio": "Bracken Records was an independent British record label set up by Andy Bracken in late 2004. In 2008, Andy and his business partner Keith Jones co-founded Fruits de Mer Records, which initially operated as an imprint of Bracken Records. Bracken Records folded in 2010, at which time Fruits de Mer Records became the primary company. Andy and Keith also co-founded Regal Crabomophone in 2011. Andy left the partnership in 2012 to move to the United States and he became an author..\nBracken restarted issuing records again in 2024",
+   "image": "https://i.discogs.com/cw8zy-NiKR-cu-UVNhNpVqTcw7aS4qRoDlgV3cRR6ZE/rs:fit/g:sm/q:90/h:191/w:192/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjU2/OC0xMzA3ODA0OTQ3/LmdpZg.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "morningbrake.com/bracken-records-home",
+     "url": "https://www.morningbrake.com/bracken-records-home"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1865870": {
@@ -84285,6 +84496,7 @@
   "source": "discogs"
  },
  "dg:193512": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 193512,
@@ -84345,6 +84557,35 @@
   "last_checked": "2026-12-12",
   "name": "Me Saco Un Ojo Records",
   "parents": [],
+  "profile": {
+   "bio": "Death metal label from the UK.\nActive since 2009.",
+   "image": "https://i.discogs.com/F2SNXSrZfbb2xDbQZLDBbktiw4XT3NtwRyuOxbBQYAk/rs:fit/g:sm/q:90/h:204/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzUx/Mi0xNTkzODE2MTEz/LTE2MzcucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "mesacounojo.com",
+     "url": "https://www.mesacounojo.com"
+    },
+    {
+     "text": "facebook.com/mesacounojo",
+     "url": "https://www.facebook.com/mesacounojo"
+    },
+    {
+     "text": "instagram.com/mesacounojo",
+     "url": "https://www.instagram.com/mesacounojo"
+    },
+    {
+     "text": "mesacounojo.bandcamp.com",
+     "url": "https://mesacounojo.bandcamp.com"
+    },
+    {
+     "text": "soundcloud.com/me-saco-un-ojo",
+     "url": "https://soundcloud.com/me-saco-un-ojo"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1936895": {
@@ -89895,6 +90136,7 @@
   "source": "discogs"
  },
  "dg:2228209": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2228209,
@@ -89921,6 +90163,14 @@
   "last_checked": "2026-12-12",
   "name": "Jepsongs Recordings",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:22328": {
@@ -94425,6 +94675,7 @@
   "source": "discogs"
  },
  "dg:253": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 253,
@@ -94479,6 +94730,43 @@
   "parents": [
    "Peacefrog Holdings Ltd."
   ],
+  "profile": {
+   "bio": "Started by Pete Hutchison and Paul Ballard in 1991, Peacefrog is a UK independent label releasing many different styles of electronic music. After the 19436, Paul Ballard withdrew from Peacefrog Records.\n\nThe label was named after the track Peace Frog by  (from the album 45415).",
+   "image": "https://i.discogs.com/w7KMm5sLd1eUJBSqK7fEVjePO5NZsk8B0B4vbJAVAEc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1My0x/NTI5MTI4Mjc4LTI1/MDkucG5n.jpeg",
+   "location": null,
+   "parent": "Peacefrog Holdings Ltd.",
+   "websites": [
+    {
+     "text": "peacefrog.com",
+     "url": "https://peacefrog.com/"
+    },
+    {
+     "text": "peacefrog.bandcamp.com",
+     "url": "https://peacefrog.bandcamp.com"
+    },
+    {
+     "text": "instagram.com/peacefrog_records",
+     "url": "https://www.instagram.com/peacefrog_records"
+    },
+    {
+     "text": "soundcloud.com/peacefrog-records",
+     "url": "https://soundcloud.com/peacefrog-records"
+    },
+    {
+     "text": "twitter.com/PeacefrogMusic",
+     "url": "https://twitter.com/PeacefrogMusic"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Peacefrog_Records",
+     "url": "https://en.wikipedia.org/wiki/Peacefrog_Records"
+    }
+   ],
+   "wiki": {
+    "extract": "Peacefrog Records is a British independent record label based in London, England. The label produces releases in many different styles of electronic music, as well as branching out into folk and indie artists such as José González, Nouvelle Vague and Little Dragon. The label was started by Pete Hutchison and Paul Ballard in 1991. After the Lodger 303 EP, Ballard withdrew from Peacefrog Records. The record label subsequently released a number of techno records, by artists including Luke Slater, Moodymann and Suburban Knight.",
+    "title": "Peacefrog Records",
+    "url": "https://en.wikipedia.org/wiki/Peacefrog_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:253099": {
@@ -95011,6 +95299,7 @@
   "source": "discogs"
  },
  "dg:255934": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 255934,
@@ -95032,6 +95321,14 @@
   "last_checked": "2026-12-12",
   "name": "Gonzo",
   "parents": [],
+  "profile": {
+   "bio": "Label of",
+   "image": "https://i.discogs.com/DbQ1SCzYir4WF_LkOSdVmp_c_YN_-iCgW8_CBEtatDk/rs:fit/g:sm/q:90/h:164/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NTkz/NC0xNDAwNzA0Njk3/LTU2OTUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2569": {
@@ -95051,6 +95348,7 @@
   "source": "discogs"
  },
  "dg:2574943": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2574943,
@@ -95083,6 +95381,23 @@
   "parents": [
    "Dyamond Roxx Records"
   ],
+  "profile": {
+   "bio": "Metal label based in England, formed in 2022. Does NWOBHM releases mostly, but also some Thrash/Crossover and Stoner/Doom Metal. Belongs to the DYAMOND ROXX group of labels. \nIncludes a Punk/HC Sublabel called Mob Clash that did some releases betweeen 2021 and 2022.",
+   "image": "https://i.discogs.com/zgl7VufbxnxEWa0YRThJ7KDyK0ZC-Oj_KXF9_fEhefI/rs:fit/g:sm/q:90/h:594/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NzQ5/NDMtMTY0MjcwOTYx/MS04NzMyLmpwZWc.jpeg",
+   "location": null,
+   "parent": "Dyamond Roxx Records",
+   "websites": [
+    {
+     "text": "fasterandlouderrecords.com",
+     "url": "https://www.fasterandlouderrecords.com/"
+    },
+    {
+     "text": "instagram.com/fasterlouder2022",
+     "url": "https://www.instagram.com/fasterlouder2022/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:25777": {
@@ -95843,6 +96158,7 @@
   "source": "discogs"
  },
  "dg:2642626": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 2642626,
   "excluded": null,
@@ -95851,6 +96167,23 @@
   "last_checked": null,
   "name": "Week-End Records",
   "parents": [],
+  "profile": {
+   "bio": "Week–End Records, founded in 2021 by Jan Lankisch, is a Cologne based label, focusing on artists related to the festival \"Week–End Fest\" and other artists from their musical cosmos.",
+   "image": "https://i.discogs.com/5lPxHse4dBWgkWPuuTmwT8aySxYrVjFrbyz_G9yG--g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NDI2/MjYtMTcwNDkxMTk2/Ny0yNDQzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "weekendfest.de/records",
+     "url": "https://www.weekendfest.de/records"
+    },
+    {
+     "text": "week-end.bandcamp.com",
+     "url": "https://week-end.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:264372": {
@@ -96190,6 +96523,7 @@
   "source": "discogs"
  },
  "dg:26748": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 26748,
   "excluded": null,
@@ -96203,6 +96537,18 @@
    "Sanctuary Records Group Ltd.",
    "BMG Rights Management (UK) Limited"
   ],
+  "profile": {
+   "bio": "1970s UK reggae label",
+   "image": "https://i.discogs.com/uGcrE8FbiQpIWeMsaS2Hk3SQnNXnyU9Y-ow14hiXBXU/rs:fit/g:sm/q:90/h:600/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NzQ4/LTE2OTYwMzk5MjMt/MzM5MS5qcGVn.jpeg",
+   "location": null,
+   "parent": "Creole Records",
+   "websites": [],
+   "wiki": {
+    "extract": "\n\nCactus was a UK record label that found most of its success with music from the reggae genre in the mid 1970s.",
+    "title": "Cactus (record label)",
+    "url": "https://en.wikipedia.org/wiki/Cactus_(record_label)"
+   }
+  },
   "source": "discogs"
  },
  "dg:2677064": {
@@ -96234,6 +96580,7 @@
   "source": "discogs"
  },
  "dg:267807": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 267807,
@@ -96274,6 +96621,43 @@
   "last_checked": "2026-12-12",
   "name": "Melodic Revolution Records",
   "parents": [],
+  "profile": {
+   "bio": "Melodic Revolution Records (MRR) is a (mainly) progressive music label.\nInitially Melodic Revolution Records (MRR) was formed in October 2004 by Nick Katona and his wife Jennifer as a music store in Clinton, NY, selling Compact Discs, DVDs, Vinyl and memorabilia.\nIn 2006 Melodic Revolution Records (MRR) additionally a new independent label was launched. It's now located in Orlando, Florida.",
+   "image": "https://i.discogs.com/bYrzQ_K0Rv-s1WnHfXW1y1yYuAcK7QVhdPT8mCajkO8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzgw/Ny0xNDk2NTMyMzE5/LTQ5OTEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "mrrmusic.com",
+     "url": "https://mrrmusic.com/"
+    },
+    {
+     "text": "melodicrevolutionrecords.com",
+     "url": "http://melodicrevolutionrecords.com/"
+    },
+    {
+     "text": "facebook.com/MelodicRevolutionRecords",
+     "url": "https://www.facebook.com/MelodicRevolutionRecords/"
+    },
+    {
+     "text": "twitter.com/MusicIsOurVoice",
+     "url": "https://twitter.com/MusicIsOurVoice"
+    },
+    {
+     "text": "melodicrevolutionvinyl.bandcamp.com",
+     "url": "https://melodicrevolutionvinyl.bandcamp.com/"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Melodic_Revolution_Records",
+     "url": "https://en.wikipedia.org/wiki/Melodic_Revolution_Records"
+    }
+   ],
+   "wiki": {
+    "extract": "Melodic Revolution Records (MRR) was formed in October 2004 by Nick Katona and his wife Jennifer. It began out as a music store in Clinton, NY selling compact discs, DVDs, Vinyl and memorabilia.",
+    "title": "Melodic Revolution Records",
+    "url": "https://en.wikipedia.org/wiki/Melodic_Revolution_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:26786": {
@@ -98120,6 +98504,7 @@
   "source": "discogs"
  },
  "dg:28060": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 28060,
@@ -98176,6 +98561,43 @@
   "last_checked": "2026-12-12",
   "name": "Tapete Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label based in Hamburg, Germany. \nFounded in 2002 by Gunther Buskies and Dirk Darmstaedter.\nDirk Darmstaedter left the company in 2013.\n\nLabelcode: LC 12227",
+   "image": "https://i.discogs.com/y_Vc8dHXuRCIjQPo1fC5qSvDyxJHPWhsrdQX2d0IYy8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4MDYw/LTE1MTI4NDE1Mzct/NDA1MS5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "tapeterecords.de",
+     "url": "https://www.tapeterecords.de/"
+    },
+    {
+     "text": "tapeterecords.bandcamp.com",
+     "url": "https://tapeterecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/tapeterecords",
+     "url": "https://www.facebook.com/tapeterecords/"
+    },
+    {
+     "text": "instagram.com/tapeterecords",
+     "url": "https://www.instagram.com/tapeterecords/"
+    },
+    {
+     "text": "myspace.com/tapeterecords",
+     "url": "https://myspace.com/tapeterecords"
+    },
+    {
+     "text": "soundcloud.com/tapete-records",
+     "url": "https://soundcloud.com/tapete-records"
+    }
+   ],
+   "wiki": {
+    "extract": "Tapete Records is an independent record label based in Hamburg, Germany.",
+    "title": "Tapete Records",
+    "url": "https://en.wikipedia.org/wiki/Tapete_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:2806109": {
@@ -101205,6 +101627,7 @@
   "source": "discogs"
  },
  "dg:3019138": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 3019138,
   "excluded": null,
@@ -101215,9 +101638,27 @@
   "parents": [
    "Ace Records Ltd."
   ],
+  "profile": {
+   "bio": "Measured Mile is a 7\" label run by . The label's plan is to release DJ-friendly 45s that are either very rare or previously unavailable on seven-inch.",
+   "image": "https://i.discogs.com/DCHb_NCySgLUZVjGva1fItS99hO7Sm5zANZQoWL3Pgc/rs:fit/g:sm/q:90/h:207/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwMTkx/MzgtMTc0ODYxNDIy/MS0xMDY2LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Ace Records Ltd.",
+   "websites": [
+    {
+     "text": "acerecords.co.uk/various-artists-measured-mile",
+     "url": "https://acerecords.co.uk/various-artists-measured-mile"
+    },
+    {
+     "text": "saintetiennedisco.com/labels2/mm/mm.html",
+     "url": "https://www.saintetiennedisco.com/labels2/mm/mm.html"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3021964": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3021964,
@@ -101243,6 +101684,31 @@
   "last_checked": "2026-12-12",
   "name": "Velemoon Records",
   "parents": [],
+  "profile": {
+   "bio": "Pagan Black Metal label promoting Slavic Heritage, based in Russia and the Netherlands",
+   "image": "https://i.discogs.com/zQZ1aTuBR4I7MT1fYLer-QbeywmLll-XyIc9asbveyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwMjE5/NjQtMTc3MzA3MDQy/Mi0xMTIxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "vk.com/truesvat",
+     "url": "https://vk.com/truesvat"
+    },
+    {
+     "text": "t.me/velemoon1",
+     "url": "https://t.me/velemoon1"
+    },
+    {
+     "text": "velemoonrecords.bandcamp.com",
+     "url": "https://velemoonrecords.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/velemoonunion",
+     "url": "https://www.instagram.com/velemoonunion/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3027907": {
@@ -106607,6 +107073,7 @@
   "source": "discogs"
  },
  "dg:3380": {
+  "about_checked": "2026-12-17",
   "city": "York, UK",
   "city_checked": true,
   "discogs_id": 3380,
@@ -106669,6 +107136,31 @@
    "BBC",
    "British Broadcasting Corporation"
   ],
+  "profile": {
+   "bio": "The British Broadcasting Corporation () first introduced its own record label in 1967. It has used various names through the years. Please be sure to use the correct label:\n\n1967-70 BBC Radio Enterprises\n1970-74 BBC Records\n1974-89 BBC Records And Tapes\n1990s- BBC Worldwide.\n\nWith a remit to release singles and albums connected to TV and radio programmes (plus royal souvenirs), its output has been extremely varied and takes in a large amount of spoken-word material as well as music in a wide range of styles including theme music released as singles. The BBC Radiophonic Workshop established in 1958 created experimental music and other sounds used for programmes. \n\nDistributed in the United States by Gemcom Inc.",
+   "image": "https://i.discogs.com/EJaVF1GQ-IK4BNVgdeQkFmM8XlCh8-qmhr89FaRT_U8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzODAt/MTM2NTkyMTM1NS00/NTUzLmpwZWc.jpeg",
+   "location": null,
+   "parent": "BBC Enterprises",
+   "websites": [
+    {
+     "text": "6868.me.uk/viewlabels.php?",
+     "url": "https://www.6868.me.uk/viewlabels.php?"
+    },
+    {
+     "text": "thevinylfactory.com/features/bizarre-world-bbc-records",
+     "url": "https://thevinylfactory.com/features/bizarre-world-bbc-records/"
+    },
+    {
+     "text": "bbc.com/historyofthebbc/anniversaries/april/bbc-radiophonic-workshop",
+     "url": "https://www.bbc.com/historyofthebbc/anniversaries/april/bbc-radiophonic-workshop"
+    }
+   ],
+   "wiki": {
+    "extract": "BBC Records was a division of the BBC founded in 1967 to commercially exploit the corporation's output for radio and television for both educational and domestic use. The division was known as BBC Radio Enterprises (1967–1970), BBC Records (1970–1972) and BBC Records & Tapes (1972–1989).",
+    "title": "BBC Records",
+    "url": "https://en.wikipedia.org/wiki/BBC_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:338186": {
@@ -111201,6 +111693,7 @@
   "source": "discogs"
  },
  "dg:3667343": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 3667343,
   "excluded": null,
@@ -111209,6 +111702,23 @@
   "last_checked": null,
   "name": "Celestial Echo",
   "parents": [],
+  "profile": {
+   "bio": "Reissue label focusing on modern soul and boogie, established in 2023 by Miche (8) and Stu Clark ().\nListed on some releases as Celestial Echo Records or Celestial Echo Preservation Group.\nManufactured and distributed by Prime Direct Distribution.",
+   "image": "https://i.discogs.com/CnNzpo95JMwd3N3Nc4TmdT00hSWXXxJc-3BX3X_R9tY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Njcz/NDMtMTcxMzM2Nzg3/OC00MDM1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/celestialecho_records",
+     "url": "https://www.instagram.com/celestialecho_records/"
+    },
+    {
+     "text": "celestialechopanorama.bandcamp.com",
+     "url": "https://celestialechopanorama.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3667367": {
@@ -113294,6 +113804,7 @@
   "source": "discogs"
  },
  "dg:37789": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 37789,
@@ -113351,6 +113862,23 @@
   "parents": [
    "Ace Records Ltd."
   ],
+  "profile": {
+   "bio": "Sublabel and forerunner of Ace Records, started in 1975 by Ted Carroll and Roger Armstrong, with its origins in a second hand 45 records market stall in London. They were later joined by record fanatic Trevor Churchill. Towards the end of the 70s, they were releasing work by a series of \"pub rock\" bands. It is now the punk, power pop and rock label in the Ace Records stable.\nGerman releases were distributed by Metronome Musik GmbH\nLabelcode: LC 4658\nFor unofficial releases use:",
+   "image": "https://i.discogs.com/7ewFD_KRE_F4b0BJ-csQ3HMiGbLBFlkQ0Npa1QqRKuk/rs:fit/g:sm/q:90/h:87/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3Nzg5/LTExMTg2OTM2OTEu/anBn.jpeg",
+   "location": null,
+   "parent": "Ace Records Ltd.",
+   "websites": [
+    {
+     "text": "en.wikipedia.org/wiki/Chiswick_Records",
+     "url": "https://en.wikipedia.org/wiki/Chiswick_Records"
+    }
+   ],
+   "wiki": {
+    "extract": "Chiswick Records was a British independent record label. Established in 1975, Chiswick was the \"first true 'indie' label to be established in Britain for nearly a decade\". The label has been described as \"significant\" in the \"punk era\". It released some of the earliest records recorded by The Hammersmith Gorillas, The Count Bishops, Motörhead, Joe Strummer’s The 101ers, The Damned, Skrewdriver, Billy Bragg, Kirsty MacColl, and Shane MacGowan.",
+    "title": "Chiswick Records",
+    "url": "https://en.wikipedia.org/wiki/Chiswick_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:3780868": {
@@ -116943,6 +117471,7 @@
   "source": "discogs"
  },
  "dg:3949": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3949,
@@ -116998,6 +117527,43 @@
   "parents": [
    "Relapse Records, Inc."
   ],
+  "profile": {
+   "bio": "American metal, hardcore/punk and experimental label founded by Matthew F. Jacobson. Styles include death metal, grindcore, metalcore, sludge, industrial, post-rock, synthwave, black metal, etc.\n\nPrevious sublabels focusing on ambient/dark ambient include Release Entertainment and Desolation House.\nSeries: Cult Classic, Relapse Singles Series. \n\nBeginning in 2016 new vinyl releases and reissues come with stickers having a 7 character code. \nThe format is as follows: LPXXXXR. This is a stock keeping unit (SKU) code used by the label to distinguish vinyl color variants.\nThis code should be added to the LCCN as an additional catalog number variant.",
+   "image": "https://i.discogs.com/bf4z666txuNsou9EBiaoJjNoDQ8fIkQuKd9iNa-NZpQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5NDkt/MTQ5NzE2ODgwNC04/MDE3LnBuZw.jpeg",
+   "location": null,
+   "parent": "Relapse Records, Inc.",
+   "websites": [
+    {
+     "text": "relapse.com",
+     "url": "https://www.relapse.com/"
+    },
+    {
+     "text": "facebook.com/RelapseRecords",
+     "url": "https://www.facebook.com/RelapseRecords/"
+    },
+    {
+     "text": "facebook.com/RelapseRecordsEurope",
+     "url": "https://www.facebook.com/RelapseRecordsEurope"
+    },
+    {
+     "text": "youtube.com/RelapseRecords",
+     "url": "https://www.youtube.com/RelapseRecords"
+    },
+    {
+     "text": "x.com/RelapseRecords",
+     "url": "https://x.com/RelapseRecords"
+    },
+    {
+     "text": "instagram.com/relapserecords",
+     "url": "https://www.instagram.com/relapserecords"
+    }
+   ],
+   "wiki": {
+    "extract": "Relapse Records is an American independent record label based in Upper Darby Township, Pennsylvania. It was founded by Matthew F. Jacobson in 1990. The label features many grindcore, death metal, metalcore and sludge metal artists.",
+    "title": "Relapse Records",
+    "url": "https://en.wikipedia.org/wiki/Relapse_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:395958": {
@@ -119883,6 +120449,7 @@
   "source": "discogs"
  },
  "dg:4117221": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4117221,
@@ -119897,6 +120464,14 @@
   "last_checked": "2026-12-12",
   "name": "La Izquierda Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4117725": {
@@ -122688,6 +123263,7 @@
   "source": "discogs"
  },
  "dg:4302859": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4302859,
@@ -122703,6 +123279,14 @@
   "last_checked": "2026-12-12",
   "name": "Vainglorious UK.com",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4305280": {
@@ -127062,6 +127646,7 @@
   "source": "discogs"
  },
  "dg:4558068": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4558068,
@@ -127080,6 +127665,14 @@
   "last_checked": "2026-12-12",
   "name": "Sanguineous Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/SjvR6DOoiniwQeVQRarkrW3O0lIXWy79BXG9Csi5kM8/rs:fit/g:sm/q:90/h:384/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ1NTgw/NjgtMTc3OTY5Njkw/OS0xMzQzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4559139": {
@@ -134439,6 +135032,7 @@
   "source": "discogs"
  },
  "dg:4818490": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4818490,
@@ -134451,6 +135045,14 @@
   "last_checked": "2026-12-12",
   "name": "The 9th Side Records, Inc.",
   "parents": [],
+  "profile": {
+   "bio": "Californian record label formed in 2025. Originally started as \"Okra Records\", followed by \"Nappypuppy Records\", and now \"9th Side Records\".",
+   "image": "https://i.discogs.com/FYbKlj77T6evFaQai0cEaIltXHDixe2KHu8e9Q_Th34/rs:fit/g:sm/q:90/h:218/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MTg0/OTAtMTc5Njk1MDk3/Ny0yNTk0LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4819321": {
@@ -134513,6 +135115,7 @@
   "source": "discogs"
  },
  "dg:4822003": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 4822003,
   "excluded": null,
@@ -134521,6 +135124,19 @@
   "last_checked": null,
   "name": "Fabrique Global",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/fTJnYzquzujGT_oJ9GlrT_4I7Mu7l8yxPJ6IY6aLXwo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MjIw/MDMtMTc5NzE2MzM4/NS02NzM3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/fabrique.global",
+     "url": "https://www.instagram.com/fabrique.global/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4855": {
@@ -135272,6 +135888,7 @@
   "source": "discogs"
  },
  "dg:491229": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 491229,
   "excluded": null,
@@ -135280,6 +135897,14 @@
   "last_checked": null,
   "name": "Driven By The Music",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/2gbRiZFNNB7yZumpcJHYWT3V2WfdXjaUtbx-gsDC6tQ/rs:fit/g:sm/q:90/h:336/w:337/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ5MTIy/OS0xNTg0ODY2MTY5/LTYxODAuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:49231": {
@@ -139398,6 +140023,7 @@
   "source": "discogs"
  },
  "dg:56485": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 56485,
@@ -139458,6 +140084,43 @@
   "parents": [
    "Xtra Mile Recordings Ltd."
   ],
+  "profile": {
+   "bio": "Record label from London, UK, founded by Charlie Caplowe in 2003.",
+   "image": "https://i.discogs.com/MrcyePGPdQf9U3wN3VksF3YCKAeqXBUfQaZK8frRxxQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2NDg1/LTE0OTg5OTAwNDYt/MjcyNy5wbmc.jpeg",
+   "location": null,
+   "parent": "Xtra Mile Recordings Ltd.",
+   "websites": [
+    {
+     "text": "xtramilerecordings.com",
+     "url": "http://www.xtramilerecordings.com"
+    },
+    {
+     "text": "facebook.com/xtramilerecordings",
+     "url": "https://www.facebook.com/xtramilerecordings"
+    },
+    {
+     "text": "instagram.com/xtramilerecordings",
+     "url": "https://www.instagram.com/xtramilerecordings"
+    },
+    {
+     "text": "twitter.com/xtra_mile",
+     "url": "http://www.twitter.com/xtra_mile"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Xtra_Mile_Recordings",
+     "url": "https://en.wikipedia.org/wiki/Xtra_Mile_Recordings"
+    },
+    {
+     "text": "youtube.com/xtramilerecordings",
+     "url": "http://www.youtube.com/xtramilerecordings"
+    }
+   ],
+   "wiki": {
+    "extract": "Xtra Mile Recordings are a British independent record label based in London, England. The label was founded in 2003 by Charlie Caplowe and they release an eclectic mix of genres with a focus on rock and folk.",
+    "title": "Xtra Mile Recordings",
+    "url": "https://en.wikipedia.org/wiki/Xtra_Mile_Recordings"
+   }
+  },
   "source": "discogs"
  },
  "dg:565010": {
@@ -140855,6 +141518,7 @@
   "source": "discogs"
  },
  "dg:603246": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 603246,
@@ -140883,6 +141547,14 @@
   "last_checked": "2026-12-12",
   "name": "Northern Cowboy Records",
   "parents": [],
+  "profile": {
+   "bio": "UK & Ireland label.",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:606595": {
@@ -144014,6 +144686,7 @@
   "source": "discogs"
  },
  "dg:669539": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 669539,
@@ -144063,6 +144736,23 @@
   "last_checked": "2026-12-12",
   "name": "Country Mile Records",
   "parents": [],
+  "profile": {
+   "bio": "Small independent record label based in South Wales, UK.",
+   "image": "https://i.discogs.com/Ebya7G8Q1iNcKIwTyOsa8RKACG6hDnlngbElOrDfzcw/rs:fit/g:sm/q:90/h:142/w:256/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY2OTUz/OS0xNTYyMTc3MTIw/LTkyMDQuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "countrymile.org",
+     "url": "http://countrymile.org/"
+    },
+    {
+     "text": "twitter.com/country_mile",
+     "url": "https://twitter.com/country_mile"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:669760": {
@@ -148369,6 +149059,7 @@
   "source": "discogs"
  },
  "dg:76883": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 76883,
   "excluded": null,
@@ -148377,6 +149068,14 @@
   "last_checked": null,
   "name": "Leal",
   "parents": [],
+  "profile": {
+   "bio": "1970s reggae label from Jamaica, for  & .",
+   "image": "https://i.discogs.com/QDM5rDPTqUbCkSLiObdEFQQ-LEjzJCxrSAVLk7GMbSI/rs:fit/g:sm/q:90/h:184/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc2ODgz/LTE2ODYzNTg5ODgt/NTg4MS5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:769094": {
@@ -149215,6 +149914,7 @@
   "source": "discogs"
  },
  "dg:783425": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 783425,
@@ -149264,9 +149964,39 @@
   "last_checked": "2026-12-12",
   "name": "Keeled Scales",
   "parents": [],
+  "profile": {
+   "bio": "Keeled Scales is an independent record label based in Austin, Texas. It was founded in 2014 by  and . Keeled Scales is distributed by Secretly Distribution.",
+   "image": "https://i.discogs.com/y_jrJ7-wUmZlBewYT8OeFL3aN4u-RXTwqptrPge2n6k/rs:fit/g:sm/q:90/h:380/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc4MzQy/NS0xNDIwMjQ4NjAy/LTE4NDQuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "keeledscales.com",
+     "url": "http://keeledscales.com"
+    },
+    {
+     "text": "keeledscales.bandcamp.com",
+     "url": "http://keeledscales.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/keeledscales",
+     "url": "http://facebook.com/keeledscales"
+    },
+    {
+     "text": "instagram.com/keeledscales",
+     "url": "http://instagram.com/keeledscales"
+    }
+   ],
+   "wiki": {
+    "extract": "Keeled Scales is an independent record label based in Austin, Texas. It was founded in 2014 by musicians Tony Presley and Seth Whaland. The label has released over 60 albums from artists such as Buck Meek, Katy Kirby, Lunar Vacation, Sun June and more.",
+    "title": "Keeled Scales",
+    "url": "https://en.wikipedia.org/wiki/Keeled_Scales"
+   }
+  },
   "source": "discogs"
  },
  "dg:78402": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 78402,
   "excluded": null,
@@ -149275,6 +150005,19 @@
   "last_checked": null,
   "name": "Black Art",
   "parents": [],
+  "profile": {
+   "bio": "One of Lee Perry's legendary Jamaican reggae/dub labels, connected to his Black Ark studios.\n\nThe label was revived by his son Omar Perry in the UK and those issues and reissues should also be listed here. \nThose can be identified by the ART catalogue number prefix.",
+   "image": "https://i.discogs.com/jfHFgnfrdClpb3SKhZ1V0oa2dLihb-bANu53XlRed3g/rs:fit/g:sm/q:90/h:104/w:289/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc4NDAy/LTEzMjgzNDk0Mzcu/anBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "graalrecords.fr/arko.htm",
+     "url": "http://www.graalrecords.fr/arko.htm"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:784483": {
@@ -151637,6 +152380,7 @@
   "source": "discogs"
  },
  "dg:841900": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 841900,
@@ -151696,6 +152440,35 @@
   "last_checked": "2026-10-30",
   "name": "Aaahh!!! Real Records",
   "parents": [],
+  "profile": {
+   "bio": "Cambridge, UK based independent record label, founded in 2010 by . Distributed by .",
+   "image": "https://i.discogs.com/ahHnrbhh5NLopPeS0na3zkIjnTmcsuVvz-mXDwGm5-w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg0MTkw/MC0xNDMxMTIxNjMx/LTEzNzcucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "real-records.co.uk",
+     "url": "http://www.real-records.co.uk"
+    },
+    {
+     "text": "realrecords.bandcamp.com",
+     "url": "http://realrecords.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/aaahhrealrecords",
+     "url": "http://www.facebook.com/aaahhrealrecords"
+    },
+    {
+     "text": "twitter.com/aaahh_rr",
+     "url": "http://twitter.com/aaahh_rr"
+    },
+    {
+     "text": "instagram.com/aaahh_rr",
+     "url": "http://instagram.com/aaahh_rr"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:843681": {
@@ -156657,6 +157430,7 @@
   "source": "discogs"
  },
  "dg:978": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 978,
@@ -156705,6 +157479,23 @@
    "Dragonfly Records",
    "Butterfly Recordings (2)"
   ],
+  "profile": {
+   "bio": "In 1998,  (Martin Glover) decided to set up, LSD - Liquid Sound Design as 's sister label, specialising in chilled out soundscapes, sonic beats and mellow grooves. LSD was as natural progression for Dragonfly keen to create an outlet for more experimental and down-tempo music as well as satisfying the demand for the post club chill out sounds.\nIn 2007 the name was changed to \"Liquid Sound\" and was managed by  for a short while. \nIn 2015 the label was re-launched by Youth under its original name.",
+   "image": "https://i.discogs.com/zUGoSk6w9abdXS-sgqQkb9VrBstvYjyiYXZyMNlFeh8/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk3OC0x/NjI4MDc3NTQ4LTk0/NjYuanBlZw.jpeg",
+   "location": null,
+   "parent": "Dragonfly Records",
+   "websites": [
+    {
+     "text": "liquidsounddesignuk.bandcamp.com/ ",
+     "url": "https://liquidsounddesignuk.bandcamp.com/ "
+    },
+    {
+     "text": "facebook.com/LiquidSoundDesign",
+     "url": "https://www.facebook.com/LiquidSoundDesign/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:97816": {
@@ -157628,6 +158419,7 @@
   "source": "discogs"
  },
  "dg:9974": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 9974,
   "excluded": null,
@@ -157638,6 +158430,23 @@
   "parents": [
    "Expansion Records"
   ],
+  "profile": {
+   "bio": "UK-based label run and co-owned by  specialising in soul, issuing a mixture of new music, plus reissues of in-demand classics and obscurities.\nLabel Code: LC 65814",
+   "image": "https://i.discogs.com/EWtKB4mhHO-6nmlGyN73AQnsx8S8_elmQS7Ry5OGS8E/rs:fit/g:sm/q:90/h:500/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk5NzQt/MTM3Mjg2ODExMi0z/OTg4LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Expansion Records",
+   "websites": [
+    {
+     "text": "expansionrecords.com",
+     "url": "http://www.expansionrecords.com/"
+    },
+    {
+     "text": "expansionrecords.bandcamp.com",
+     "url": "https://expansionrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:99774": {
