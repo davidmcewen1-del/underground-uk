@@ -586,7 +586,7 @@ body.dj-full .dj-bag-head { display: flex; flex-wrap: wrap; align-items: center;
 .dj-bag-slot { flex: 1; min-width: 0; }
 .dj-bag-slot .tabs-in { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0; }
 #dj-bag { font-weight: 800; }
-body.dj-full .dj-out { position: fixed; top: 8px; left: 8px; right: 8px; z-index: 60; max-height: 70dvh; overflow: auto; }
+
 
 /* Liked: a record you've just voted down fades, with Undo for a few seconds */
 .card.leaving { opacity: 0.35; transition: opacity 0.4s; }
@@ -798,3 +798,16 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
 .xy-x { right: 8px; bottom: 6px; }
 .xy-y { left: 6px; top: 10px; writing-mode: vertical-rl; transform: rotate(180deg); }
 .siren-dive[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+
+/* Session and Outputs: compact pop-ups, top right, scrolling inside */
+.dj-out { position: fixed; top: 12px; right: 12px; z-index: 60; width: min(400px, calc(100vw - 24px)); max-height: 75vh; max-height: 75dvh;
+  overflow: auto; margin: 0; box-shadow: 0 10px 30px rgb(0 0 0 / 0.45); font-size: 0.92rem; overscroll-behavior: contain; }
+.dj-out .sub { font-size: 0.85rem; margin: 0; }
+.dj-out h2 { padding-right: 36px; }
+.pop-x { position: absolute; top: 6px; right: 6px; width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent;
+  color: var(--muted); font-size: 1.1rem; cursor: pointer; }
+.pop-x:hover { color: var(--text); background: var(--bg); }
+.howto summary { cursor: pointer; color: var(--accent); font-size: 0.85rem; font-weight: 700; }
+.howto[open] summary { margin-bottom: 4px; }
+.dj-out .sess-qr { width: 140px; height: 140px; }
+.dj-out .status:empty { display: none; }

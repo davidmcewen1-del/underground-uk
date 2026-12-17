@@ -64531,6 +64531,7 @@
   "source": "discogs"
  },
  "dg:1443122": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1443122,
@@ -64554,6 +64555,14 @@
   "last_checked": "2026-12-04",
   "name": "SOB X RBE",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1443575": {
@@ -64938,6 +64947,7 @@
   "source": "discogs"
  },
  "dg:1450950": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1450950,
@@ -64954,6 +64964,19 @@
   "last_checked": "2026-12-04",
   "name": "Super Rare Games",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/auzE8vSurUc96f35cNntA_AlfmbpbBs9H-zLBZ769vM/rs:fit/g:sm/q:90/h:136/w:180/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NTA5/NTAtMTU1NDI3MDU2/Mi00MzQwLnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "superraregames.com",
+     "url": "https://superraregames.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1452776": {
@@ -66683,6 +66706,7 @@
   "source": "discogs"
  },
  "dg:1492961": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1492961,
@@ -66735,6 +66759,39 @@
   "last_checked": "2026-12-04",
   "name": "No Fuss Records",
   "parents": [],
+  "profile": {
+   "bio": "House music label based in London run by Saison (2).",
+   "image": "https://i.discogs.com/gsn63AoYgRs6D3iH2pKlGBjGYGc4li0g8QK-lwulyuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0OTI5/NjEtMTU4MjU3NDAz/OS01MTE5LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "nofussrecords.com",
+     "url": "https://www.nofussrecords.com/"
+    },
+    {
+     "text": "soundcloud.com/nofussrecords",
+     "url": "https://soundcloud.com/nofussrecords"
+    },
+    {
+     "text": "facebook.com/Nofussrecords",
+     "url": "https://www.facebook.com/Nofussrecords"
+    },
+    {
+     "text": "instagram.com/nofussrecords",
+     "url": "https://www.instagram.com/nofussrecords/"
+    },
+    {
+     "text": "twitter.com/nofussrecords",
+     "url": "https://twitter.com/nofussrecords"
+    },
+    {
+     "text": "nofussrecords.bandcamp.com/music",
+     "url": "https://nofussrecords.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:149411": {
@@ -69375,6 +69432,7 @@
   "source": "discogs"
  },
  "dg:1560206": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1560206,
@@ -69405,6 +69463,14 @@
   "last_checked": "2026-12-04",
   "name": "Beans On Toast Music",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/UYRGpSvK5wBIueGiaDrR9n64MyEvtpdMaDI3OfNLfxQ/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1NjAy/MDYtMTc5NjU0NjA0/Mi04NjUwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:156026": {
@@ -69501,6 +69567,7 @@
   "source": "discogs"
  },
  "dg:1560834": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1560834,
@@ -69528,6 +69595,14 @@
   "last_checked": "2026-12-04",
   "name": "Color Red",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1561489": {
@@ -76380,6 +76455,7 @@
   "source": "discogs"
  },
  "dg:177087": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 177087,
@@ -76440,6 +76516,23 @@
   "last_checked": "2026-12-04",
   "name": "Paranoid Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Formed in 2009 by Gaffer and RenegadeGenius, Paranoid Recordings had their first release in January 2010 (Paranoid Recordings Volume 1) The focus of the label has always been on breakbeat hardcore in the oldskool early 90's style, featuring new artists alongside some more established names. \n\nThe early releases were compilations from various artists initially in CD format with unmixed tracks on the first disk and a DJ mix on disk 2, eventually the label moved on to various releases on both digital and vinyl formats",
+   "image": "https://i.discogs.com/Q62M06Qs_XYBcHG3xeKZt0bgD0TPsOlRiJZpJ0wN-W4/rs:fit/g:sm/q:90/h:411/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NzA4/Ny0xNzk2OTM5ODIx/LTc1NDEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "paranoidrecordingsuk.bandcamp.com",
+     "url": "https://paranoidrecordingsuk.bandcamp.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Paranoid is the second studio album by the British heavy metal band Black Sabbath. It was released on 18 September 1970 in the United Kingdom by Vertigo Records, and on 7 January 1971 in the United States by Warner Bros. Records. The album contains several of the band's signature songs, including \"Iron Man\", \"War Pigs\" and the title track, which was the band's only top 20 hit, reaching number four on the UK Singles Chart. The title track reached No. 1 on the US Billboard Hot Hard Rock Songs for the first time 55 years after its release in July 2025.",
+    "title": "Paranoid (album)",
+    "url": "https://en.wikipedia.org/wiki/Paranoid_(album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:1770891": {
@@ -85955,6 +86048,7 @@
   "source": "discogs"
  },
  "dg:210306": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 210306,
@@ -86003,6 +86097,43 @@
   "last_checked": "2026-11-27",
   "name": "High Focus Records",
   "parents": [],
+  "profile": {
+   "bio": "High Focus Records was established in 2010 to offer a platform for a new generation of rappers & producers in the UK. With support from all of the major hip hop promoters, distributors, magazines and websites in the country, you can expect a steady flow of diverse releases, live showcases, videos and virals in the future from the artists on our roster.\n\nHigh Focus has one aim – to resurrect the legacy of UK hip hop.",
+   "image": "https://i.discogs.com/d_521t0yEq0hF9ERGY73pDc_zwS7c3Pv3IuHDR_NaC0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMDMw/Ni0xNTE1OTU2NTQ2/LTQxMDgucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "high-focus.com",
+     "url": "http://www.high-focus.com"
+    },
+    {
+     "text": "facebook.com/highfocus",
+     "url": "https://www.facebook.com/highfocus/"
+    },
+    {
+     "text": "twitter.com/HighFocusUK",
+     "url": "https://twitter.com/HighFocusUK"
+    },
+    {
+     "text": "instagram.com/highfocusrecords",
+     "url": "https://www.instagram.com/highfocusrecords/"
+    },
+    {
+     "text": "youtube.com/user/HighFocusTV",
+     "url": "https://www.youtube.com/user/HighFocusTV"
+    },
+    {
+     "text": "soundcloud.com/highfocusrecords",
+     "url": "https://soundcloud.com/highfocusrecords"
+    }
+   ],
+   "wiki": {
+    "extract": "High Focus Records is an independent British hip-hop record label founded by rapper Fliptrix in 2010, following the collapse of Low Life Records.\n",
+    "title": "High Focus Records",
+    "url": "https://en.wikipedia.org/wiki/High_Focus_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:21040": {
@@ -92168,6 +92299,7 @@
   "source": "discogs"
  },
  "dg:2450533": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2450533,
@@ -92194,6 +92326,14 @@
   "last_checked": "2026-12-04",
   "name": "Thousand8",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:245136": {
@@ -95775,6 +95915,7 @@
   "source": "discogs"
  },
  "dg:2731205": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2731205,
@@ -95814,6 +95955,19 @@
   "last_checked": "2026-12-04",
   "name": "Scruniversal Records",
   "parents": [],
+  "profile": {
+   "bio": "Scruscru's label.",
+   "image": "https://i.discogs.com/Xd-nxBLwbH6GImP9MMB2C0Wjd7d-Mk0yT-LFoBwayJE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MzEy/MDUtMTY1MDc5NzM0/OS02NzUwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/scruniversal.records",
+     "url": "https://www.instagram.com/scruniversal.records/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:27326": {
@@ -97559,6 +97713,7 @@
   "source": "discogs"
  },
  "dg:2859": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 2859,
@@ -97623,6 +97778,43 @@
    "Walt Disney Studios",
    "The Walt Disney Company"
   ],
+  "profile": {
+   "bio": "Hollywood Records is a multi-national record label focusing on pop, rock, alternative and country genres. It was founded on January 1, 1990 and is a part of the Disney Music Group. The label is currently under the leadership of Ken Blunt. It was originally created as a way for Disney to distance itself from the \"Disney\" brand, and allow more mature music material to be released, similar to what Touchstone Pictures did for Disney's film market. Hollywood Records was created specifically to release music by The Party, a backronym for \"Positive Attitude Reflects Today's Youth,\" a 5-piece music group, comprised of cast members of The All-New Mickey Mouse Club, which was also the first act signed to the label. \n\nIn America and Australia, it is distributed by Universal Music Group, in continental Europe by EMI Records Ltd. and in Japan, it is marketed by Avex Inc.\n\nFor unofficial releases which use the Hollywood Records-logo and/or claim to be an Hollywood Records-release please use this label: Hollywood Records (5)!",
+   "image": "https://i.discogs.com/0pgSL3e5sLfivLV6fq2uTleLdSgcC5hp4V_ogAqQq6E/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTkt/MTYyNjc3NzIyOC0y/MzM1LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Hollywood Records, Inc.",
+   "websites": [
+    {
+     "text": "hollywoodrecords.com",
+     "url": "https://www.hollywoodrecords.com/"
+    },
+    {
+     "text": "facebook.com/HollywoodRecords",
+     "url": "https://www.facebook.com/HollywoodRecords/"
+    },
+    {
+     "text": "x.com/HollywoodRecs",
+     "url": "https://x.com/HollywoodRecs"
+    },
+    {
+     "text": "instagram.com/hollywoodrecords",
+     "url": "https://www.instagram.com/hollywoodrecords/"
+    },
+    {
+     "text": "giphy.com/hollywoodrecords",
+     "url": "https://giphy.com/hollywoodrecords"
+    },
+    {
+     "text": "linkedin.com/company/hollywood-records",
+     "url": "https://www.linkedin.com/company/hollywood-records"
+    }
+   ],
+   "wiki": {
+    "extract": "Hollywood Records is an American record label owned by the Disney Music Group which focuses on pop, rock, alternative, hip-hop and country genres, also specializing in recordings for a more mature audience not suitable for the flagship Walt Disney Records label.",
+    "title": "Hollywood Records",
+    "url": "https://en.wikipedia.org/wiki/Hollywood_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:2859047": {
@@ -98360,6 +98552,7 @@
   "source": "discogs"
  },
  "dg:2919014": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2919014,
@@ -98408,6 +98601,27 @@
   "last_checked": "2026-12-04",
   "name": "Relaxin Records",
   "parents": [],
+  "profile": {
+   "bio": "Label run by Alina Astrova, aka \n\nLondon, UK\nEst. 2022",
+   "image": "https://i.discogs.com/wz1QWdBZvPSXqTJPthl_kNaB1Uuqh1PTyIFASF7ZjyQ/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5MTkw/MTQtMTY2MzE0MzQ5/My00OTU4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "relaxinrecords.com",
+     "url": "https://relaxinrecords.com"
+    },
+    {
+     "text": "relaxinrecords.bandcamp.com/releases",
+     "url": "https://relaxinrecords.bandcamp.com/releases"
+    },
+    {
+     "text": "instagram.com/relaxinrecords",
+     "url": "https://www.instagram.com/relaxinrecords/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2923925": {
@@ -99229,6 +99443,7 @@
   "source": "discogs"
  },
  "dg:2973584": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2973584,
@@ -99266,6 +99481,19 @@
   "last_checked": "2026-12-04",
   "name": "Real Bad Man Records",
   "parents": [],
+  "profile": {
+   "bio": "US hip-hop label operated by , known for limited vinyl releases and underground collaborations.",
+   "image": "https://i.discogs.com/dQE74yYYIu-hfYhdu0E51CPiIOd5cwYSgkC1bF4z3t8/rs:fit/g:sm/q:90/h:466/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5NzM1/ODQtMTY2NjUxMzk1/Ny04MDI5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "realbadman.com",
+     "url": "http://realbadman.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2974061": {
@@ -103559,6 +103787,7 @@
   "source": "discogs"
  },
  "dg:3310041": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3310041,
@@ -103614,6 +103843,19 @@
   "last_checked": "2026-12-04",
   "name": "RRC Music Co.",
   "parents": [],
+  "profile": {
+   "bio": "RRC Music Co. is an independent hip-hop record label and distributor founded in 2022 by , formerly co-founder of . Originally established in Rome, Italy and later relocated to Amsterdam, Netherlands, the company curates limited-edition vinyl releases, provides executive production on select projects, and handles international distribution for a number of labels such as , its reissue sub-label, , , ,  and . RRC Music Co. focuses on artist-driven hip-hop releases with a strong emphasis on quality, curation, and global reach.",
+   "image": "https://i.discogs.com/AZPPSCG-EGXO8bWgJI8eufaTI3hHFZCdsUeIIResvyo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzMTAw/NDEtMTY4Nzk5MDI0/MC02NjQxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "rrcmusic.co",
+     "url": "https://rrcmusic.co/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3312774": {
@@ -105869,6 +106111,7 @@
   "source": "discogs"
  },
  "dg:3399955": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3399955,
@@ -105903,6 +106146,14 @@
   "last_checked": "2026-12-04",
   "name": "Rezonance Rekords",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3400996": {
@@ -110803,6 +111054,7 @@
   "source": "discogs"
  },
  "dg:3718992": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3718992,
@@ -110862,6 +111114,14 @@
   "last_checked": "2026-12-04",
   "name": "DisOrder Records",
   "parents": [],
+  "profile": {
+   "bio": "UK dance music net label founded by David Dollimore in partnership with Geffen Records.\n\nSome catalog numbers use \"DSRDR\" prefix, while others use \"ICLG\" prefix (which stands for Interscope Capitol Labels Group)",
+   "image": "https://i.discogs.com/_IWHpW2lkXC0GW_vIE3dQmBqAp7o1Bb5kPCdzjgOlzY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3MTg5/OTItMTc1NDk0ODk3/Ni0xODgwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3720348": {
@@ -111827,6 +112087,7 @@
   "source": "discogs"
  },
  "dg:3784789": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3784789,
@@ -111844,6 +112105,14 @@
   "last_checked": "2026-12-04",
   "name": "Fascination Street Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:37884": {
@@ -117667,6 +117936,7 @@
   "source": "discogs"
  },
  "dg:4106364": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4106364,
@@ -117699,6 +117969,14 @@
   "last_checked": "2026-12-04",
   "name": "Classic Rock Agency Ltd",
   "parents": [],
+  "profile": {
+   "bio": "Fictitious record company, used on bootlegs by Stylus Groove. \nHowever, a real book publishing company exists but is unrelated.",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4106448": {
@@ -125605,6 +125883,7 @@
   "source": "discogs"
  },
  "dg:4619856": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4619856,
@@ -125617,6 +125896,14 @@
   "last_checked": "2026-12-04",
   "name": "Moments On The Floor",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/WE8CcafZsdsoRB_Z-7a59JGyqbgQ2GSh8k_sF-d10LA/rs:fit/g:sm/q:90/h:119/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ2MTk4/NTYtMTc4OTI0MDYx/MS00NTE5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4622964": {
@@ -126017,6 +126304,7 @@
   "source": "discogs"
  },
  "dg:4654512": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4654512,
@@ -126030,6 +126318,14 @@
   "last_checked": "2026-12-04",
   "name": "Hollow Hill Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4658943": {
@@ -126912,6 +127208,7 @@
   "source": "discogs"
  },
  "dg:4718994": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4718994,
@@ -126926,6 +127223,19 @@
   "last_checked": "2026-12-04",
   "name": "Nerth Records",
   "parents": [],
+  "profile": {
+   "bio": "Hardcore Gabba Crew from deeeeep in the SW of England.",
+   "image": "https://i.discogs.com/SEAL1MQSVLhW2jd18rINwtjHkWF00gG2nsJHcFFeNaE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3MTg5/OTQtMTc5MDQzMTc5/OS03ODI2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "instagram.com/nerthrecords",
+     "url": "https://www.instagram.com/nerthrecords/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4720344": {
@@ -131127,6 +131437,7 @@
   "source": "discogs"
  },
  "dg:4800189": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4800189,
@@ -131138,6 +131449,27 @@
   "last_checked": "2026-12-04",
   "name": "Body 2 Body",
   "parents": [],
+  "profile": {
+   "bio": "Body2Body is a record label Founded by Nikizi, Elia Nafzger and Axel Pineau based in London.\n\nRooted in the underground, celebrating deep, hypnotic, and timeless music. \nFocusing on pure, honest sound that connects bodies and minds through groove and repetition.",
+   "image": "https://i.discogs.com/KwvnHFcwXvQzTDGboDtUgHlCNL8is3JAhB-t82o0YN4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MDAx/ODktMTc5NjQ2MzIx/NS0xMDM2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "body2body.bandcamp.com",
+     "url": "https://body2body.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/body2body.records",
+     "url": "https://www.instagram.com/body2body.records/"
+    },
+    {
+     "text": "on.soundcloud.com/xFMTy2l4eCJ9I2o3nd",
+     "url": "https://on.soundcloud.com/xFMTy2l4eCJ9I2o3nd"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4801": {
@@ -131218,6 +131550,7 @@
   "source": "discogs"
  },
  "dg:4801278": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4801278,
@@ -131229,9 +131562,18 @@
   "last_checked": "2026-12-04",
   "name": "Bella Ciao Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4801413": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4801413,
@@ -131243,6 +131585,14 @@
   "last_checked": "2026-12-04",
   "name": "Big Limbo Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4803282": {
@@ -131260,6 +131610,7 @@
   "source": "discogs"
  },
  "dg:4803402": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4803402,
@@ -131271,6 +131622,14 @@
   "last_checked": "2026-12-04",
   "name": "VIIZUALIZE",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4804110": {
@@ -131458,6 +131817,7 @@
   "source": "discogs"
  },
  "dg:4808727": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4808727,
@@ -131469,6 +131829,14 @@
   "last_checked": "2026-12-04",
   "name": "OMA Recordings",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4809066": {
@@ -134219,6 +134587,7 @@
   "source": "discogs"
  },
  "dg:526235": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 526235,
@@ -134271,6 +134640,14 @@
   "last_checked": "2026-12-04",
   "name": "Reel Torque",
   "parents": [],
+  "profile": {
+   "bio": "UK cassette tape label.",
+   "image": "https://i.discogs.com/xVUNVxlvC_AMmgSWAam8GwrmSDef6HlXt8-R56FeezM/rs:fit/g:sm/q:90/h:65/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUyNjIz/NS0xNzg4OTk2MDIy/LTM3ODAuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:5267": {
@@ -136309,6 +136686,7 @@
   "source": "discogs"
  },
  "dg:5634": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 5634,
@@ -136368,6 +136746,43 @@
   "parents": [
    "Elefant Records S.L."
   ],
+  "profile": {
+   "bio": "Spanish indie pop label founded by  in 1989 in Bembibre (León). Run by him and his couple .\nLabelcode: LC20216. All digital releases have serial number, please, check label website\nIn early 90s company credited is .\nFor company credits since 1993 use \nFor publishing credits use  (officially Elefant Publishing S.L.)",
+   "image": "https://i.discogs.com/KelP5gzujs-OcGqoPAedXbKZCzj-Eq9096bnZlBt3oo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2MzQt/MTUwMDc2NjUyMi03/MDE3LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Elefant Records S.L.",
+   "websites": [
+    {
+     "text": "elefant.com",
+     "url": "https://elefant.com"
+    },
+    {
+     "text": "instagram.com/elefant_records",
+     "url": "https://www.instagram.com/elefant_records"
+    },
+    {
+     "text": "youtube.com/@elefantrecords",
+     "url": "https://www.youtube.com/@elefantrecords"
+    },
+    {
+     "text": "open.spotify.com/user/elefantrecords",
+     "url": "https://open.spotify.com/user/elefantrecords"
+    },
+    {
+     "text": "elefantrecords.bandcamp.com",
+     "url": "https://elefantrecords.bandcamp.com"
+    },
+    {
+     "text": "elefantbackcatalogue.bandcamp.com",
+     "url": "https://elefantbackcatalogue.bandcamp.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Elefant Records is an independent record label based in Madrid, Spain.",
+    "title": "Elefant Records",
+    "url": "https://en.wikipedia.org/wiki/Elefant_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:564079": {
@@ -145167,6 +145582,7 @@
   "source": "discogs"
  },
  "dg:766406": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 766406,
@@ -145179,9 +145595,18 @@
   "last_checked": "2026-12-04",
   "name": "SLO",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:76678": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 76678,
@@ -145241,6 +145666,43 @@
   "parents": [
    "Energise Records Ltd."
   ],
+  "profile": {
+   "bio": "British label.",
+   "image": "https://i.discogs.com/c3QlD9ti9EHuRYBm_xmFlMemmqIyqnlm2aiZ52eSXo4/rs:fit/g:sm/q:90/h:462/w:408/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc2Njc4/LTE2NDAxMTQ0ODIt/MjkzOC5qcGVn.jpeg",
+   "location": null,
+   "parent": "Energise Records Ltd.",
+   "websites": [
+    {
+     "text": "energiserecords.com",
+     "url": "http://www.energiserecords.com"
+    },
+    {
+     "text": "energiserecords2020.bandcamp.com",
+     "url": "https://energiserecords2020.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/energiserecords",
+     "url": "http://soundcloud.com/energiserecords"
+    },
+    {
+     "text": "facebook.com/energiserecords",
+     "url": "http://www.facebook.com/energiserecords"
+    },
+    {
+     "text": "twitter.com/Energise",
+     "url": "https://www.twitter.com/Energise"
+    },
+    {
+     "text": "youtube.com/user/energiserecords1",
+     "url": "http://www.youtube.com/user/energiserecords1"
+    }
+   ],
+   "wiki": {
+    "extract": "Energise Records is a British independent record label established in 1993.",
+    "title": "Energise Records",
+    "url": "https://en.wikipedia.org/wiki/Energise_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:7680": {
@@ -147037,6 +147499,7 @@
   "source": "discogs"
  },
  "dg:79724": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 79724,
@@ -147092,6 +147555,39 @@
   "last_checked": "2026-12-04",
   "name": "echospace [detroit]",
   "parents": [],
+  "profile": {
+   "bio": "Label based in Midwest US (Chicago/Detroit).\nDistributed worldwide by Rubadub, Glasgow.",
+   "image": "https://i.discogs.com/d8vp0rjEDYIeTjCKOA4N8xcgx2y363ts4_FA9vKEEZc/rs:fit/g:sm/q:90/h:102/w:316/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc5NzI0/LTExNjk2ODAxNTMu/anBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "echospacedetroit.com",
+     "url": "http://www.echospacedetroit.com"
+    },
+    {
+     "text": "echospace313.bandcamp.com",
+     "url": "https://echospace313.bandcamp.com/"
+    },
+    {
+     "text": "echospacedetroit.bandcamp.com",
+     "url": "http://echospacedetroit.bandcamp.com"
+    },
+    {
+     "text": "echospacestudio.bandcamp.com",
+     "url": "https://echospacestudio.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/echospace",
+     "url": "http://www.facebook.com/echospace"
+    },
+    {
+     "text": "myspace.com/echospacedetroit",
+     "url": "http://www.myspace.com/echospacedetroit"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:799409": {
@@ -151305,6 +151801,7 @@
   "source": "discogs"
  },
  "dg:923845": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 923845,
@@ -151325,6 +151822,14 @@
   "parents": [
    "Hot Digits Music"
   ],
+  "profile": {
+   "bio": "Vinyl label from Hot Digits",
+   "image": "https://i.discogs.com/PePG68BVFh14jSbCz86YY5u6AMaGJzoYoekiBoTjPTM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkyMzg0/NS0xNDkzMzE2MzQx/LTcxNzMuanBlZw.jpeg",
+   "location": null,
+   "parent": "Hot Digits Music",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:92453": {
@@ -152920,6 +153425,7 @@
   "source": "discogs"
  },
  "dg:9578": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 9578,
@@ -152976,6 +153482,43 @@
   "last_checked": "2026-10-16",
   "name": "Cold Spring",
   "parents": [],
+  "profile": {
+   "bio": "Cold Spring Records is a UK label, owned by Justin Mitchell, specializing in all forms of extreme media, but particularly, black industrial/ambience, neo-classical and orchestral power-sampling, and hardcore power electronics/noise from Japan.\n\nMissing catalogue numbers:\nCSR2LP was an unreleased split album between Alan Moore and Psychic TV, withdrawn due to major label pressure.\nCSR44TS is a Folkstorm t-shirt.\nCSR48TS is a Laibach t-shirt.\nCSR57TS is a H.E.R.R. t-shirt.\nCSR59TS is an official Cold Spring t-shirt.\nCSR70TS is a Goatvargr t-shirt.\nCSR76CA is an official Cold Spring calendar.\nCSR81TS is a Merzbow vs. Nordvargr t-shirt.\nCSR87TS is a Nordvargr t-shirt.\nCSR88TS is a TenHornedBeast t-shirt.\nCSR194DVD is a documentary \"The Sound Of Progress\".",
+   "image": "https://i.discogs.com/xhbew71qFd-Mmodsz6drsy-Znt8pltIiqkPCods_j9Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk1Nzgt/MTU0NjY3NjEyMi02/OTU3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "coldspring.co.uk",
+     "url": "https://coldspring.co.uk/"
+    },
+    {
+     "text": "facebook.com/coldspringhq",
+     "url": "https://www.facebook.com/coldspringhq/"
+    },
+    {
+     "text": "x.com/coldspringhq",
+     "url": "https://x.com/coldspringhq/"
+    },
+    {
+     "text": "instagram.com/coldspringrecords",
+     "url": "https://www.instagram.com/coldspringrecords/"
+    },
+    {
+     "text": "instagram.com/csrmailorder",
+     "url": "https://www.instagram.com/csrmailorder/"
+    },
+    {
+     "text": "youtube.com/@coldspringhq23",
+     "url": "https://www.youtube.com/@coldspringhq23"
+    }
+   ],
+   "wiki": {
+    "extract": "Cold Spring is an independent record label based in Northamptonshire, England, specialising in \"all forms of extreme media, but particularly: dark ambient, neo-classical/neo-folk, orchestral, power electronics/noise, Japanese noise, minimal, death industrial, dark soundtracks, experimental, obscure electronics from Russia, China, Japan, Poland and others.\"",
+    "title": "Cold Spring (label)",
+    "url": "https://en.wikipedia.org/wiki/Cold_Spring_(label)"
+   }
+  },
   "source": "discogs"
  },
  "dg:95877": {
@@ -153814,6 +154357,7 @@
   "source": "discogs"
  },
  "dg:98145": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 98145,
@@ -153827,6 +154371,14 @@
   "last_checked": "2026-12-04",
   "name": "3 Daft Monkeys",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:98317": {
@@ -154138,6 +154690,7 @@
   "source": "discogs"
  },
  "dg:99676": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 99676,
@@ -154172,6 +154725,14 @@
   "last_checked": "2026-12-04",
   "name": "Rabble Rouser Music",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/x2Budvf1jRinGj3UlMDgoLWBzSSB9bhyr7JFnFLArr8/rs:fit/g:sm/q:90/h:52/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk5Njc2/LTEyNTMzMDcwNTYu/Z2lm.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:997": {
