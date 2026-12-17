@@ -39,7 +39,9 @@
   const call = (path) => fetch(worker + path, { headers: { Authorization: "Bearer " + pin } })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http " + r.status))));
   const wrap = (x) => x - Math.round(x); // a phase difference in beats, -0.5..0.5
-  const CUE_COLOURS = ["#e11d48", "#f59e0b", "#10b981", "#3b82f6"];
+  const CUE_COLOURS = ["#e11d48", "#f59e0b", "#eab308", "#10b981", "#06b6d4", "#3b82f6", "#8b5cf6", "#ec4899"];  // hot cues A-H
+  const CUE_NAMES = "ABCDEFGH";
+  const blankHot = () => CUE_COLOURS.map(() => null);
   // Waveform colours by brightness: bass red, mids orange/yellow, highs blue (32 steps).
   const PALETTE = Array.from({ length: 32 }, (_, i) => {
     const t = i / 31;
@@ -606,22 +608,28 @@
       <div class="d-phase" title="Beat phase against the other deck"><i></i></div>
       <canvas class="d-wave" height="44"></canvas>
       <div class="d-time"><span class="d-pos">0:00</span><span class="d-gain"></span><span class="d-left"></span></div>
+      <div class="d-main"><div class="d-left">
       <div class="d-controls">
-        <button type="button" class="btn d-cue">CUE</button>
+        <button type="button" class="btn d-cue" aria-label="CUE (hold to play from the cue)">CUE</button>
         <button type="button" class="btn d-play" aria-label="Play">▶</button>
         <button type="button" class="btn d-sync">SYNC</button>
         <button type="button" class="btn d-nudge" data-n="-1" aria-label="Nudge back (hold)">◀◀</button>
         <button type="button" class="btn d-nudge" data-n="1" aria-label="Nudge forward (hold)">▶▶</button>
-        <button type="button" class="btn d-lock" aria-pressed="true">KEYLOCK</button>
+        <button type="button" class="btn d-lock" aria-pressed="true" title="Keylock: the key stays put when the tempo moves">MASTER TEMPO</button>
         <label class="btn d-file" title="Play a file from this iPad (FLAC, WAV, AIFF, MP3…)">📁 FILE
           <input type="file" accept="audio/*,.flac,.wav,.aif,.aiff,.m4a,.alac,.mp3" hidden></label>
       </div>
-      <div class="d-pads">${CUE_COLOURS.map((c, i) => `<button type="button" class="pad" data-cue="${i}" style="--pad:${c}" aria-label="Hot cue ${i + 1}">${i + 1}</button>`).join("")}</div>
+      <div class="d-pads">${CUE_COLOURS.map((c, i) => `<button type="button" class="pad" data-cue="${i}" style="--pad:${c}" aria-label="Hot cue ${CUE_NAMES[i]}">${CUE_NAMES[i]}</button>`).join("")}</div>
       <div class="d-loops">
         <span class="row-label">LOOP</span>
         ${[1, 2, 4, 8, 16].map((n) => `<button type="button" class="btn loop" data-beats="${n}">${n}</button>`).join("")}
         <button type="button" class="btn loop-size" data-f="0.5" aria-label="Halve the loop">½</button>
         <button type="button" class="btn loop-size" data-f="2" aria-label="Double the loop">×2</button>
+      </div>
+      <div class="d-loops">
+        <button type="button" class="btn loop-in" aria-label="Loop in">IN</button>
+        <button type="button" class="btn loop-out" aria-label="Loop out">OUT</button>
+        <button type="button" class="btn reloop" aria-label="Reloop or exit the loop">RELOOP/EXIT</button>
         <span class="row-label">JUMP</span>
         <button type="button" class="btn jump" data-beats="-8">−8</button>
         <button type="button" class="btn jump" data-beats="8">+8</button>
@@ -636,12 +644,16 @@
         <button type="button" class="btn grid-fix" data-fix="reset" aria-label="Back to the analysed grid">↺</button>
         <span class="d-gridinfo"></span>
       </div>
-      <label class="d-tempo">TEMPO <input type="range" min="-8" max="8" step="0.02" value="0" aria-label="Tempo">
-        <button type="button" class="d-pct" aria-label="Tempo: tap to reset">0.00%</button></label>`;
+      </div>
+      <div class="d-tempo">
+        <button type="button" class="d-range" aria-label="Tempo range: tap to change">±10</button>
+        <div class="d-fader"><input type="range" min="-10" max="10" step="0.05" value="0" aria-label="Tempo (minus at the top)"></div>
+        <button type="button" class="d-pct" aria-label="Tempo: tap to reset">0.00%</button>
+      </div></div>`;
     const $ = (s) => box.querySelector(s);
     const media = Player();
     let id = null, bpm = 0, grid = null, camelot = "", peaks = null, overview = null, cue = 0, nudge = 0, url = null;
-    let autoGain = 1, hot = [null, null, null, null], loop = null;
+    let autoGain = 1, hot = blankHot(), loop = null, loopIn = null, lastLoop = null, previewing = false, latched = false;
     // Beats: from the browser's own beat tracking of the whole track (or, until that's done,
     // a straight grid from the hourly analysis), with any grid fixes for this track applied.
     let baseBeats = null, baseBar0 = 0, beats = null, bar0 = 0, gridKind = "";
@@ -714,7 +726,7 @@
       start() { audio(); return media.play(); },
       stop() { media.pause(); },
       lock() { if (!locked) $(".d-sync").click(); return locked; },
-      setTempo(pct) { d.unlock(); tempo.value = pct; setRate(); },
+      setTempo(pct) { d.unlock(); fitRange(pct); tempo.value = pct; setRate(); },
       tempoPct: () => Number(tempo.value),
       beatLen: () => period(),
       // The first bar line at or after t (or at or before, with `before`), counting bars in groups of
@@ -779,13 +791,13 @@
         const a = file ? {} : info[newId] || {};
         media.pause();
         id = newId; bpm = a.bpm || 0; grid = a.grid; camelot = a.camelot || ""; peaks = null; overview = null;
-        cue = 0; loop = null; autoGain = 1;
+        cue = 0; loop = null; loopIn = null; lastLoop = null; previewing = false; autoGain = 1;
         d.unlock();
         baseBeats = null; beats = null; baseBar0 = 0; gridKind = "";
         try { fix = Object.assign({ mult: 1, shift: 0, bar: null }, JSON.parse(localStorage.getItem("dj-grid:" + newId) || "{}")); }
         catch (e) { fix = { mult: 1, shift: 0, bar: null }; }
         if (bpm && grid !== null && grid !== undefined) { baseBeats = straightGrid(grid, bpm, 1200); gridKind = "rough grid"; buildBeats(); }
-        hot = JSON.parse(localStorage.getItem("dj-cues:" + newId) || "[null,null,null,null]");
+        { const h = JSON.parse(localStorage.getItem("dj-cues:" + newId) || "[]"); hot = blankHot().map((x, i) => (typeof h[i] === "number" ? h[i] : null)); }
         if (d.onLoad) d.onLoad();
         $(".d-title").textContent = t.title;
         $(".d-artist").textContent = t.artist + " · loading…";
@@ -841,7 +853,7 @@
       },
       draw,
       tick,
-      cueButton, playButton, hotCue, nudgeOn, nudgeOff, follow,
+      cueButton, cueDown, cueUp, playButton, hotCue, nudgeOn, nudgeOff, follow,
     };
 
     function paintBpm() {
@@ -869,6 +881,26 @@
       setRate();
     });
     $(".d-pct").addEventListener("click", () => { tempo.value = 0; setRate(); });
+    // Tempo range, as on a CDJ: ±6, ±10, ±16 or WIDE (±100); finer steps on the narrow ranges.
+    const RANGES = [[6, 0.02], [10, 0.05], [16, 0.05], [100, 0.5]];
+    function setRange(r) {
+      const [max, step] = RANGES.find((x) => x[0] === r) || RANGES[1];
+      const v = Math.max(-max, Math.min(max, Number(tempo.value)));
+      tempo.min = -max; tempo.max = max; tempo.step = step; tempo.value = v;
+      $(".d-range").textContent = max === 100 ? "WIDE" : "±" + max;
+    }
+    function fitRange(pct) {   // widen the range when a tempo (from SYNC, the auto mix or a session) won't fit
+      if (Math.abs(pct) <= Number(tempo.max)) return;
+      const r = RANGES.find((x) => x[0] >= Math.abs(pct));
+      setRange(r ? r[0] : 100);
+    }
+    tempo.fit = fitRange;
+    $(".d-range").addEventListener("click", () => {
+      const i = RANGES.findIndex((x) => x[0] === Number(tempo.max));
+      let next = RANGES[(i + 1) % RANGES.length][0];
+      if (Math.abs(Number(tempo.value)) > next) next = RANGES.find((x) => x[0] >= Math.abs(Number(tempo.value)))[0];  // never cut the tempo playing
+      setRange(next);
+    });
 
     // Peaks (150 a second) with a brightness value for colour, and auto gain from the loudness.
     function analyse(buf) {
@@ -1001,8 +1033,7 @@
       if (target / mine > 1.5) { target /= 2; k = 2; } else if (mine / target > 1.5) { target *= 2; k = 0.5; }
       syncRate = target / mine;
       if (Math.abs(syncRate - 1) > 0.16) { d.unlock(); say("Too far apart to sync (" + ((syncRate - 1) * 100).toFixed(1) + "%)."); return; }
-      const range = Math.abs(syncRate - 1) > 0.08 ? 16 : 8;
-      if (Number(tempo.max) !== range) { tempo.min = -range; tempo.max = range; }
+      fitRange((syncRate - 1) * 100);
       const shown = ((syncRate - 1) * 100).toFixed(2);
       const tempoMoved = tempo.value !== shown && Number(tempo.value).toFixed(2) !== shown;
       if (tempoMoved) tempo.value = shown;
@@ -1076,16 +1107,38 @@
     function playButton() {
       audio();
       if (!media.src) return;
+      if (previewing) { latched = true; return; }   // PLAY while holding CUE: carry on playing when CUE is let go
       if (media.paused) media.play().catch(() => {}); else media.pause();
     }
-    // CUE: stopped -> sets the cue point (on the nearest beat); playing -> back to it and stop.
-    function cueButton() {
+    // CUE, as on a CDJ. Playing: back to the cue point and stop. Stopped: this spot (on the nearest beat)
+    // becomes the cue point, and holding CUE plays from it; let go and it's back to the cue, stopped
+    // (unless PLAY was pressed while holding).
+    function cueDown() {
       if (!media.src) return;
-      if (media.paused) cue = snap(media.currentTime, "round");
-      else { media.pause(); media.currentTime = cue; }
+      audio();
+      if (!media.paused) { media.pause(); media.currentTime = cue; return; }
+      cue = snap(media.currentTime, "round");
+      media.currentTime = cue;
+      previewing = true; latched = false;
+      $(".d-cue").classList.add("on");
+      media.play().catch(() => {});
     }
-    $(".d-play").addEventListener("click", playButton);
-    $(".d-cue").addEventListener("click", cueButton);
+    function cueUp() {
+      if (!previewing) return;
+      previewing = false;
+      $(".d-cue").classList.remove("on");
+      if (!latched) { media.pause(); media.currentTime = cue; }
+    }
+    function cueButton() { cueDown(); cueUp(); }    // a tap from the keyboard or a session
+    let latchedAt = 0;
+    $(".d-play").addEventListener("click", () => { if (Date.now() - latchedAt > 800) playButton(); });  // not the tail of a latching touch
+    // A second finger on PLAY while CUE is held: browsers don't send that as a click, so catch the touch itself.
+    $(".d-play").addEventListener("pointerdown", (e) => { if (previewing) { e.preventDefault(); latched = true; latchedAt = Date.now(); } });
+    const cueBtn = $(".d-cue");
+    cueBtn.addEventListener("pointerdown", (e) => { e.preventDefault(); try { cueBtn.setPointerCapture(e.pointerId); } catch (err) { /* fine */ } cueDown(); });
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach((t) => cueBtn.addEventListener(t, cueUp));
+    cueBtn.addEventListener("click", (e) => { if (e.detail === 0) cueButton(); });   // Enter/Space, or a session tap
+    cueBtn.addEventListener("contextmenu", (e) => e.preventDefault());
 
     // Hot cues: tap an empty pad to set one on the nearest beat; tap a set pad to jump to it;
     // hold a pad (half a second) to clear it. Kept for each track on this device.
@@ -1095,7 +1148,7 @@
     }
     function hotCue(i, clear) {
       if (!media.src) return;
-      if (clear) { hot[i] = null; saveCues(); paintPads(); say("Hot cue " + (i + 1) + " cleared"); return; }
+      if (clear) { hot[i] = null; saveCues(); paintPads(); say("Hot cue " + CUE_NAMES[i] + " cleared"); return; }
       if (hot[i] === null) { hot[i] = snap(media.currentTime, "round"); saveCues(); paintPads(); }
       else {
         audio();
@@ -1114,8 +1167,36 @@
 
     // Loops of 1-16 beats from the beat just played; ½ / ×2 change the length; tap again to end.
     function paintLoop() {
+      if (loop) lastLoop = loop;
       box.querySelectorAll(".loop").forEach((b) => b.classList.toggle("on", Boolean(loop) && loop.beats === Number(b.dataset.beats)));
+      $(".loop-in").classList.toggle("armed", loopIn !== null);
+      $(".loop-in").classList.toggle("on", Boolean(loop));
+      $(".loop-out").classList.toggle("on", Boolean(loop));
+      $(".reloop").classList.toggle("on", Boolean(loop));
     }
+    // IN / OUT / RELOOP-EXIT, as on a CDJ (on the nearest beat when the beats are known).
+    const here = () => (hasGrid() ? snap(media.currentTime, "round") : media.currentTime);
+    $(".loop-in").addEventListener("click", () => {
+      if (!media.src) return;
+      loopIn = here(); loop = null; paintLoop();
+    });
+    $(".loop-out").addEventListener("click", () => {
+      if (!media.src) return;
+      const start = loopIn !== null ? loopIn : loop ? loop.start : null;
+      if (start === null) { say("Deck " + letter + ": press IN first, then OUT."); return; }
+      let end = here();
+      if (end - start < 0.05) end = media.currentTime;
+      if (end - start < 0.05) return;
+      loop = { start, end, beats: hasGrid() ? Math.round((idxAt(end) - idxAt(start)) * 100) / 100 : null };
+      loopIn = null;
+      paintLoop();
+    });
+    $(".reloop").addEventListener("click", () => {
+      if (!media.src) return;
+      if (loop) { loop = null; paintLoop(); return; }
+      if (!lastLoop) return;
+      loop = lastLoop; media.currentTime = loop.start; paintLoop();
+    });
     box.querySelectorAll(".loop").forEach((b) => b.addEventListener("click", () => {
       if (!media.src) return;
       const n = Number(b.dataset.beats);
@@ -1126,7 +1207,7 @@
       paintLoop();
     }));
     box.querySelectorAll(".loop-size").forEach((b) => b.addEventListener("click", () => {
-      if (!loop) return;
+      if (!loop || !loop.beats || !hasGrid()) return;
       const n = loop.beats * Number(b.dataset.f);
       if (n < 0.25 || n > 32) return;
       loop = { start: loop.start, end: timeAt(idxAt(loop.start) + n), beats: n };
@@ -1515,11 +1596,11 @@
   route();
 
   // --- Keyboard (laptop) ------------------------------------------------------------------
-  // A: Q cue, W play, 1-4 hot cues (Shift clears), A/S nudge.  B: O cue, P play, 7-0 hot cues,
+  // A: Q cue (hold to preview), W play, 1-4 hot cues A-D (Shift clears), A/S nudge.  B: O cue, P play, 7-0 hot cues,
   // K/L nudge.  Left/right arrows: crossfader.
   const keys = {
-    q: () => decks[0].cueButton(), w: () => decks[0].playButton(),
-    o: () => decks[1].cueButton(), p: () => decks[1].playButton(),
+    q: () => decks[0].cueDown(), w: () => decks[0].playButton(),
+    o: () => decks[1].cueDown(), p: () => decks[1].playButton(),
   };
   const nudgeKeys = { a: [0, -1], s: [0, 1], k: [1, -1], l: [1, 1] };
   const cueKeys = { "1": [0, 0], "2": [0, 1], "3": [0, 2], "4": [0, 3], "7": [1, 0], "8": [1, 1], "9": [1, 2], "0": [1, 3],
@@ -1540,6 +1621,7 @@
   document.addEventListener("keyup", (e) => {
     const k = e.key.toLowerCase();
     if (nudgeKeys[k]) decks[nudgeKeys[k][0]].nudgeOff();
+    if (k === "q" || k === "o") decks[k === "q" ? 0 : 1].cueUp();
   });
 
   // --- Auto mix: plays the chosen set in its order, mixing each track into the next ---------
@@ -1868,7 +1950,7 @@
         if (!x || valueOf(x) === val) return;
         if (sessRole === "guest" && Date.now() - (sess.touched.get(x) || 0) < 800) return; // you're turning it
         if (x.matches("button")) x.click();
-        else { x.value = val; x.dispatchEvent(new Event("input", { bubbles: true })); x.dispatchEvent(new Event("change", { bubbles: true })); }
+        else { if (x.fit) x.fit(Number(val)); x.value = val; x.dispatchEvent(new Event("input", { bubbles: true })); x.dispatchEvent(new Event("change", { bubbles: true })); }
         sess.last.set(Number(i), valueOf(x));
       });
     } finally { sess.applying = false; }
@@ -1886,17 +1968,37 @@
   root.addEventListener("click", (e) => {
     if (sessRole !== "guest" || sess.applying) return;
     const b = e.target.closest && e.target.closest(".dj-row button");
-    if (!b || b.closest(".phones")) return;
+    if (!b || b.closest(".phones") || b.matches(".d-range")) return;
     e.preventDefault(); e.stopImmediatePropagation();
+    if (b.matches(".d-cue") && e.detail > 0) return;   // a held CUE went as down/up
     sessSend({ t: "tap", i: buttons().indexOf(b) });
   }, true);
   // Hold-to-clear pads, nudging and dragging the waveforms are for the device on the speaker.
   root.addEventListener("pointerdown", (e) => {
+    const cueB = sessRole === "guest" && e.target.closest && e.target.closest(".dj-row .d-cue");
+    if (cueB) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      sess.holding = buttons().indexOf(cueB);
+      sessSend({ t: "hold", i: sess.holding, on: true });
+      return;
+    }
     if (sessRole === "guest" && e.target.closest && e.target.closest(".d-nudge, .d-wave, .d-zoom, .pad")) {
       e.preventDefault(); e.stopImmediatePropagation();  // a pad's tap still goes to the host as a click
     }
   }, true);
 
+  ["pointerup", "pointercancel"].forEach((t) => document.addEventListener(t, () => {
+    if (sessRole !== "guest" || sess.holding === undefined || sess.holding < 0) return;
+    sessSend({ t: "hold", i: sess.holding, on: false });
+    sess.holding = -1;
+  }, true));
+  // The host: a guest holding CUE.
+  function hostHold(m) {
+    const b = buttons()[m.i], deckBox = b && b.closest(".deck");
+    const d = deckBox && decks.find((x) => x.letter.toLowerCase() === deckBox.dataset.deck);
+    if (!d || !b.matches(".d-cue")) return;
+    if (m.on) d.cueDown(); else d.cueUp();
+  }
   // The host: carry out a guest's tap. A play (on a stopped deck, while the other plays) waits for the next beat.
   function hostTap(i) {
     const b = buttons()[i];
@@ -1986,6 +2088,7 @@
     if (sessRole === "host") {
       if (m.t === "ctl") applyControls(m.v);
       else if (m.t === "tap") hostTap(m.i);
+      else if (m.t === "hold") hostHold(m);
       else if (m.t === "load") {
         const d = decks.find((x) => x.letter === m.deck);
         if (!d || typeof m.id !== "string") return;
