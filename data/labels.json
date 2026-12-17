@@ -50569,6 +50569,7 @@
   "source": "discogs"
  },
  "dg:1017105": {
+  "about_checked": "2026-12-17",
   "city": "Japan",
   "discogs_id": 1017105,
   "excluded": null,
@@ -50579,6 +50580,19 @@
   "parents": [
    "Clinck Co., Ltd."
   ],
+  "profile": {
+   "bio": "Oldays Records is a Japanese reissue label, run by Clinck Co., Ltd. (president, Kazuo Nagano). Releases are of dubious legality. \n\nNote: Despite operating in the mini LP sleeve niche, the label does not do exact replicas of original vinyl sleeves. Original art is only used as inspiration.",
+   "image": "https://i.discogs.com/4rX_I3cwG8tAeB8sqwx6CgjWlNiRG7zdIDhivKMKFc4/rs:fit/g:sm/q:90/h:374/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMTcx/MDUtMTQ3ODExODUw/NC01MTI4LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Clinck Co., Ltd.",
+   "websites": [
+    {
+     "text": "oldays.merurido.jp/catalog.php",
+     "url": "http://oldays.merurido.jp/catalog.php"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1019605": {
@@ -50621,6 +50635,7 @@
   "source": "discogs"
  },
  "dg:102151": {
+  "about_checked": "2026-12-17",
   "city": "US",
   "discogs_id": 102151,
   "excluded": null,
@@ -50629,6 +50644,35 @@
   "last_checked": null,
   "name": "Tuff Gong Worldwide",
   "parents": [],
+  "profile": {
+   "bio": "With Tuff Gong Worldwide, Ziggy Marley continues a dream of his father to own and manage not only his own music, but nearly every aspect of his career. From record label operations to book publishing, Ziggy not only records and releases all of his recent solo studio albums and DVDs via Tuff Gong Worldwide but also has become a major player in the comic book / graphic novel industry with the release of the MarijuanaMan series.",
+   "image": "https://i.discogs.com/D79cyL7qX7y17Jgyxbxj9sHPol0nTWnu-7h4TEMLzjo/rs:fit/g:sm/q:90/h:496/w:505/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMjE1/MS0xNTkzMjEwNjIy/LTgxMTEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "tuffgongworldwide.com",
+     "url": "http://www.tuffgongworldwide.com/"
+    },
+    {
+     "text": "facebook.com/TuffGongWorldwide",
+     "url": "https://www.facebook.com/TuffGongWorldwide"
+    },
+    {
+     "text": "twitter.com/tuffgongww",
+     "url": "https://twitter.com/tuffgongww"
+    },
+    {
+     "text": "youtube.com/channel/UC6Tfcp7gVE6ObJccEFZr1Mg",
+     "url": "https://www.youtube.com/channel/UC6Tfcp7gVE6ObJccEFZr1Mg"
+    },
+    {
+     "text": "instagram.com/tuffgongworldwide",
+     "url": "https://www.instagram.com/tuffgongworldwide/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1024637": {
@@ -57005,6 +57049,7 @@
   "source": "discogs"
  },
  "dg:1217": {
+  "about_checked": "2026-12-17",
   "city": "US",
   "discogs_id": 1217,
   "excluded": null,
@@ -57015,6 +57060,43 @@
   "parents": [
    "Stones Throw Records LLC"
   ],
+  "profile": {
+   "bio": "Independent record label based in Los Angeles, California.\nFounded in 1996 by DJ/producer Chris Manak aka Peanut Butter Wolf.\nStones Throw series: , ,  and .",
+   "image": "https://i.discogs.com/o12I_XYjtzwldBddwWdN7SLVrYLojTW13pZKUGSJ-l4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTct/MTQ0NzMwNzE4Ny03/OTY1LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Stones Throw Records LLC",
+   "websites": [
+    {
+     "text": "stonesthrow.com",
+     "url": "http://www.stonesthrow.com/"
+    },
+    {
+     "text": "facebook.com/stonesthrow",
+     "url": "http://www.facebook.com/stonesthrow"
+    },
+    {
+     "text": "twitter.com/stonesthrow",
+     "url": "http://twitter.com/stonesthrow"
+    },
+    {
+     "text": "twitter.com/StonesThrowJP",
+     "url": "http://twitter.com/StonesThrowJP"
+    },
+    {
+     "text": "instagram.com/stonesthrow",
+     "url": "http://instagram.com/stonesthrow"
+    },
+    {
+     "text": "myspace.com/stonesthrow",
+     "url": "http://myspace.com/stonesthrow"
+    }
+   ],
+   "wiki": {
+    "extract": "Stones Throw Records is an American independent record label based in Los Angeles, California. Under the direction of founder Peanut Butter Wolf, Stones Throw has released music ranging from hip-hop to experimental psychedelic rock. LA Weekly deemed the label an \"eternally evolving experiment\" in celebration of its 20th anniversary.",
+    "title": "Stones Throw Records",
+    "url": "https://en.wikipedia.org/wiki/Stones_Throw_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:121705": {
@@ -57299,6 +57381,7 @@
   "source": "discogs"
  },
  "dg:1222099": {
+  "about_checked": "2026-12-17",
   "city": "US",
   "discogs_id": 1222099,
   "excluded": null,
@@ -57307,6 +57390,14 @@
   "last_checked": null,
   "name": "5020 Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/HFfcwOZViiu85kuFz3FevyKWDVqyCcvuuVHQjizyRh4/rs:fit/g:sm/q:90/h:447/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjIw/OTktMTc3NDAxMDM3/My02MzIwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:122633": {
@@ -83566,6 +83657,7 @@
   "source": "discogs"
  },
  "dg:1922096": {
+  "about_checked": "2026-12-17",
   "city": "Italy",
   "discogs_id": 1922096,
   "excluded": null,
@@ -83574,6 +83666,14 @@
   "last_checked": null,
   "name": "Sowing Records",
   "parents": [],
+  "profile": {
+   "bio": "Italian reissue label dedicated to jazz, R&B, soul and Brazilian music.",
+   "image": "https://i.discogs.com/-xKbe5NpfD_ow-o2Gs9qp8fSgd1n4sMYIWo_CqXVHLI/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MjIw/OTYtMTYwMzY0Mzc0/My0xNjYxLnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1924122": {
@@ -83756,6 +83856,7 @@
   "source": "discogs"
  },
  "dg:19271": {
+  "about_checked": "2026-12-17",
   "city": "Japan",
   "discogs_id": 19271,
   "excluded": null,
@@ -83766,6 +83867,14 @@
   "parents": [
    "Kitty Records, Inc."
   ],
+  "profile": {
+   "bio": "Japanese label founded in 1972 by producer . Renamed to Kitty Enterprises in 1995. Acquired by Universal Music in 2000.\n\nFormer address:\nKitty Records(株)\nŌhashi 1-8-4\nMeguro-ku\nTokyo\n〒153-0044",
+   "image": "https://i.discogs.com/2Y2ZyjQCRxmFxrC_wQs5o67oXqc3s9P7Sj81wuvxCrk/rs:fit/g:sm/q:90/h:178/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5Mjcx/LTE1NDM0ODg3MzUt/MjA0Mi5wbmc.jpeg",
+   "location": null,
+   "parent": "Kitty Records, Inc.",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:192785": {
@@ -85705,6 +85814,7 @@
   "source": "discogs"
  },
  "dg:19735": {
+  "about_checked": "2026-12-17",
   "city": "Worldwide",
   "discogs_id": 19735,
   "excluded": null,
@@ -85715,6 +85825,35 @@
   "parents": [
    "SoSouth Music Distribution, LLC"
   ],
+  "profile": {
+   "bio": "Founded by James \"\" Smith and  in 1986, Rap-A-Lot Records is a hip-hop and R&B music label, headquartered in Smith's hometown of Houston, Texas. Upon foundation and local notoriety, it soon became a prominent independent hip-hop label in the Gulf Coast region of the United States.\n\nIn 1987, the label initiated a distribution deal with Def Jam Recordings, but former parent company Sony Music rejected the idea. It then received its first signage, a Houston-based gangsta rap group, the Geto Boys, put together by the label's co-founder, J. Prince. In 1989, Rap-A-Lot negotiated a deal with Rick Rubin's American Recordings (formerly Def American Recordings) to release the group's sophomore studio album, but Geffen Records (whose parent company at the time, Warner Bros. Records; now Warner Records) rejected the proposed negotiation, due to the album's lyrical nature and violent content. Warner eventually awarded Rap-A-Lot with a distribution deal with the aptly-titled Grip It! On that Other Level eventually going platinum in ten months. A make-or-break moment for the label, Smith was on the verge of giving up from the industry and leaving Rap-A-Lot defunct until he learned of the album's success.\n\nIn 1991, the label signed with Priority Records to manufacture and distribute its music. Three years later, Rap-A-Lot then switched over to Noo Trybe Records (which was a subsidiary of Virgin Records America, Inc.) for distribution as a result of parent company EMI's changes following its ",
+   "image": "https://i.discogs.com/BIT6nxa7OTh-_xfH9s-Bo8yP-pgnjb0lcdDVNTkIFUk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5NzM1/LTE0OTc2OTc5NjAt/NTUxMi5wbmc.jpeg",
+   "location": null,
+   "parent": "SoSouth Music Distribution, LLC",
+   "websites": [
+    {
+     "text": "rapalotrecords.com",
+     "url": "http://www.rapalotrecords.com/"
+    },
+    {
+     "text": "twitter.com/rapalot4life",
+     "url": "http://twitter.com/rapalot4life"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Rap-A-Lot_Records",
+     "url": "http://en.wikipedia.org/wiki/Rap-A-Lot_Records"
+    },
+    {
+     "text": "fr.wikipedia.org/wiki/Rap-A-Lot_Records",
+     "url": "http://fr.wikipedia.org/wiki/Rap-A-Lot_Records"
+    }
+   ],
+   "wiki": {
+    "extract": "Rap-A-Lot is a hip-hop record label co-founded by record executives James Prince and Cliff Blodget in 1986. Smoke-a-Lot Records is a subsidiary.",
+    "title": "Rap-A-Lot Records",
+    "url": "https://en.wikipedia.org/wiki/Rap-A-Lot_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1975242": {
@@ -87865,6 +88004,7 @@
   "source": "discogs"
  },
  "dg:212821": {
+  "about_checked": "2026-12-17",
   "city": "Brazil",
   "discogs_id": 212821,
   "excluded": null,
@@ -87875,6 +88015,23 @@
   "parents": [
    "Poly Som Com. E Ind. de Plásticos Ltda."
   ],
+  "profile": {
+   "bio": "Brazilian Label owned by .\n\nCare should be taken to not credit this brand on releases where the logo is only shown to indicate  as the manufacturer. In those cases other valid labels shown on release must be credited or, if there's none shown, \"Not On Label\" must be the entry.",
+   "image": "https://i.discogs.com/nRdO0bGrsf7EDTKBdyOAlcvaW3xutRttvJHNomRo0aY/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMjgy/MS0xNTI2NTgyNTc0/LTg5NjgucG5n.jpeg",
+   "location": null,
+   "parent": "Poly Som Com. E Ind. de Plásticos Ltda.",
+   "websites": [
+    {
+     "text": "polysom.com.br",
+     "url": "http://www.polysom.com.br"
+    },
+    {
+     "text": "pt.wikipedia.org/wiki/Polysom",
+     "url": "http://pt.wikipedia.org/wiki/Polysom"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2133172": {
@@ -92531,6 +92688,7 @@
   "source": "discogs"
  },
  "dg:23773": {
+  "about_checked": "2026-12-17",
   "city": "Europe",
   "discogs_id": 23773,
   "excluded": null,
@@ -92541,6 +92699,23 @@
   "parents": [
    "NPG Records, Inc."
   ],
+  "profile": {
+   "bio": "NPG Records is an independent record label founded by Prince in 1993. \nIt was created during Prince's feud with Warner Bros. over ownership and artistic freedom and a short time before Paisley Park Records ceased its operations. The label, short for ‘New Power Generation’, shares its name with Prince's band at the time and a song on Graffiti Bridge. NPG records has released Prince albums and singles as well as records by The New Power Generation and side-projects with Pressing And Distribution deal (P&D deal) with record companies or digitally with Prince's official websites or general platforms. While Paisley Park Records was a conventional joint-venture with Warner Bros. Records, Prince used NPG Records to explore new and unconventional ways to distribute his music. Artists who recorded for NPG Records include Larry Graham, Chaka Khan, Andy Allo, Támar Davis, Mayte, Liv Warfield, Bria Valente and Judith Hill. \nThe label is currently run by the Estate.\n\nFor bootleg/counterfeit releases claiming to be from NPG Records, please use .",
+   "image": "https://i.discogs.com/p4LQQQWieQ6ckzVDpI4io2R7ZiqPp6dNSYZ7KNNhMmU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzNzcz/LTE0MjUzMTczNTAt/MjIzNS5qcGVn.jpeg",
+   "location": null,
+   "parent": "NPG Records, Inc.",
+   "websites": [
+    {
+     "text": "princevault.com/index.php?title=NPG_Records",
+     "url": "http://www.princevault.com/index.php?title=NPG_Records"
+    }
+   ],
+   "wiki": {
+    "extract": "NPG Records is a record label that was owned by Prince and run by Trevor Guy. \"NPG\" is short for New Power Generation. It was founded to release his music after Paisley Park Records was shut down by Warner Bros. Records in 1994.",
+    "title": "NPG Records",
+    "url": "https://en.wikipedia.org/wiki/NPG_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:2379355": {
@@ -95772,6 +95947,7 @@
   "source": "discogs"
  },
  "dg:260399": {
+  "about_checked": "2026-12-17",
   "city": "Czech Republic",
   "discogs_id": 260399,
   "excluded": null,
@@ -95782,6 +95958,14 @@
   "parents": [
    "Snake's Music"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/yJEYpawG6rGqvY3P6wwIxjYbE9VH7_SRg5su3BQJTtM/rs:fit/g:sm/q:90/h:326/w:548/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2MDM5/OS0xNjA4MDQ5MDM2/LTMyMDAuanBlZw.jpeg",
+   "location": null,
+   "parent": "Snake's Music",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:261228": {
@@ -96441,6 +96625,7 @@
   "source": "discogs"
  },
  "dg:266129": {
+  "about_checked": "2026-12-17",
   "city": "Czech Republic & Slovakia",
   "discogs_id": 266129,
   "excluded": null,
@@ -96449,6 +96634,31 @@
   "last_checked": null,
   "name": "Supraphon a.s.",
   "parents": [],
+  "profile": {
+   "bio": "Czech record company, publisher and distributor. \nOwned by MMG, spol. s r.o. (100%). \nOwner of the labels Supraphon (rarely also with logo Supraphon Records), Esta and Ultraphon.\n\nCompany history:\n“Supraphon a.s.” was a Czech publisher and distributor, established on 5 May 1992. On 24 October 2005 it was merged with Bonton Online a.s. and renamed to “Supraphon a.s., právní zástupce”, on 9 November 2005 transformed and renamed to “Supraphon a.s., právní nástupce”, owned by Bonton Music a.s.. On 27 March 2006 transformed and renamed to Supraphon Music a.s.. On 1 April 2009 transformed and renamed back to “Supraphon a.s.”",
+   "image": "https://i.discogs.com/uRWUGvH9AzOaDRSHqGGS-o2h0_nstildi_-yfc8zXn0/rs:fit/g:sm/q:90/h:356/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NjEy/OS0xMzM1MDEzNjU3/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "supraphon.cz",
+     "url": "http://www.supraphon.cz/"
+    },
+    {
+     "text": "supraphon.com",
+     "url": "https://www.supraphon.com/"
+    },
+    {
+     "text": "x.com/SupraphonCZ",
+     "url": "https://x.com/SupraphonCZ"
+    },
+    {
+     "text": "x.com/supraphonlinecz",
+     "url": "https://x.com/supraphonlinecz"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:26651": {
@@ -102499,6 +102709,7 @@
   "source": "discogs"
  },
  "dg:31037": {
+  "about_checked": "2026-12-17",
   "city": "Worldwide",
   "discogs_id": 31037,
   "excluded": null,
@@ -102509,6 +102720,14 @@
   "parents": [
    "Exile Productions Ltd."
   ],
+  "profile": {
+   "bio": "Label owned by Van Morrison.\n** For (unofficial) releases, see label:",
+   "image": "https://i.discogs.com/pU5yZS0jY0yEjuUyPOMQQSo1NYVbhRLHVkM-o1lUdmU/rs:fit/g:sm/q:90/h:141/w:253/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMDM3/LTE0NzUzODU4NTct/MjYxOC5qcGVn.jpeg",
+   "location": null,
+   "parent": "Exile Productions Ltd.",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3106987": {
@@ -107059,6 +107278,7 @@
   "source": "discogs"
  },
  "dg:3379": {
+  "about_checked": "2026-12-17",
   "city": "US",
   "discogs_id": 3379,
   "excluded": null,
@@ -107070,6 +107290,39 @@
    "Phase One Network",
    "Phase One Network, Inc."
   ],
+  "profile": {
+   "bio": "Eclectic but mainly dance music label (1981–1992) founded by cellist, visionary composer, and underground disco artist Arthur Russell (1951-1992) and William Socolov, and Juggy Gales. Its sub-label Fresh Records was founded in 1984. Kurtis Mantronik acted as its A&R executive as well as recording as Mantronix.\n\nAfter closing its doors in 1992, the catalog sat in limbo until 1996 when the label and its catalog were puchased by Warlock Records, which has been rereleasing its titles with the Sleeping Bag and Fresh logos alongside the Warlock Records logo ever since. The building where the label had its headquarters was torn down in the 1990s and a luxury apartment building now stands in its place.\n\nIts catalog is presently controlled by Phase One Network, an asset management company.\n\nLabelcode: LC 7241",
+   "image": "https://i.discogs.com/IgMEiEHBrLuUo4MAaCikiKojzWzFkMElWZax2Nar7WA/rs:fit/g:sm/q:90/h:369/w:293/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzNzkt/MTYzODY4NjY3Mi04/NjU4LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Phase One Network",
+   "websites": [
+    {
+     "text": "sleepingbagfreshrecords.com",
+     "url": "http://sleepingbagfreshrecords.com/"
+    },
+    {
+     "text": "facebook.com/SleepingBagRecords",
+     "url": "https://www.facebook.com/SleepingBagRecords/"
+    },
+    {
+     "text": "instagram.com/sleepingbagrecords",
+     "url": "http://www.instagram.com/sleepingbagrecords"
+    },
+    {
+     "text": "twitter.com/SleepingBagNYC",
+     "url": "https://twitter.com/SleepingBagNYC"
+    },
+    {
+     "text": "en.wikipedia.org/wiki/Sleeping_Bag_Records",
+     "url": "http://en.wikipedia.org/wiki/Sleeping_Bag_Records"
+    },
+    {
+     "text": "youtube.com/@sleepingbagfreshrecords",
+     "url": "http://youtube.com/@sleepingbagfreshrecords"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3380": {
@@ -107888,6 +108141,7 @@
   "source": "discogs"
  },
  "dg:33962": {
+  "about_checked": "2026-12-17",
   "city": "Japan",
   "discogs_id": 33962,
   "excluded": null,
@@ -107898,6 +108152,18 @@
   "parents": [
    "Musidor B.V."
   ],
+  "profile": {
+   "bio": "Label created and owned by . The label was launched in 1971 when the Rolling Stones signed with the Kinney group. It was distributed in the U.S. by ATCO, then Atlantic. In the rest of the world, it was distributed by Kinney, then WEA's affiliated companies until 1978.  In 1978, the label moved to EMI for the world outside North America, with this deal lasting until 1986. It remained with Atlantic in North America. In 1986 CBS (world beyond the Americans) and Columbia (North America) took over distribution. This deal expired in 1994 and the band moved their label's catalogue and new band releases to Virgin worldwide where it remained until 2009.\n\nSince 2009 Rolling Stones Records has been distributed globally by Universal Music Group. \n\nThe first Rolling Stones release on this label was the \"Sticky Fingers\" LP.  Other artists that had releases on Rolling Stones Records include Peter Tosh and Bill Wyman. Since 1984, it has been used exclusively for releases by the band, including reissues. Please add this label to all releases that carry the \"tongue and lips\" logo including artistic variations of it as have appeared from time to time.\n\nLabel Code: LC 2251 / LC 02251",
+   "image": "https://i.discogs.com/quOCHnuCamP6CtR7lrq9EkaU46OPf0CETLhZOz6CTDA/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzOTYy/LTE3OTIzMTcxNTUt/MTc1NS5qcGVn.jpeg",
+   "location": null,
+   "parent": "Musidor B.V.",
+   "websites": [],
+   "wiki": {
+    "extract": "Rolling Stones Records was the record label formed by the Rolling Stones members Mick Jagger, Keith Richards, Mick Taylor, Charlie Watts, and Bill Wyman in 1970, after their recording contract with Decca Records expired. The label was initially headed by Marshall Chess, the son of Chess Records founder Leonard Chess. It was first distributed in the United States by Atlantic Records subsidiary Atco Records. On 1 April 1971, the band signed a distribution deal for five albums with Ahmet Ertegun, acting on behalf of Atlantic Records. In the US, the albums were distributed by Atlantic until 1984. In the UK, Rolling Stones Records were distributed by WEA from 1971 to 1977 and by EMI from 1978 to 1984. In 1986, Columbia Records started distributing it in the United States and CBS for the rest of the world until 1991. It was discontinued in 1992 when the band signed to Virgin Records in partnership under their company Promotone BV instead, but the tongue and lips logo remains on all post-1970 Rolling Stones releases.",
+    "title": "Rolling Stones Records",
+    "url": "https://en.wikipedia.org/wiki/Rolling_Stones_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:3398260": {
@@ -115559,6 +115825,7 @@
   "source": "discogs"
  },
  "dg:3863201": {
+  "about_checked": "2026-12-17",
   "city": "Worldwide",
   "discogs_id": 3863201,
   "excluded": null,
@@ -115567,6 +115834,14 @@
   "last_checked": null,
   "name": "Right On Records",
   "parents": [],
+  "profile": {
+   "bio": "Record label owned by The Sheepdogs.",
+   "image": "https://i.discogs.com/nC9s4O__oAEM7YZ5xTKrlHnJWjsTeFCRocVWACVQoAg/rs:fit/g:sm/q:90/h:80/w:191/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NjMy/MDEtMTc2MTY3MDAx/MS05NTk1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3863852": {
@@ -118283,6 +118558,7 @@
   "source": "discogs"
  },
  "dg:4005942": {
+  "about_checked": "2026-12-17",
   "city": "Europe",
   "discogs_id": 4005942,
   "excluded": null,
@@ -118291,6 +118567,14 @@
   "last_checked": null,
   "name": "Ermitage Records",
   "parents": [],
+  "profile": {
+   "bio": "Copyrights for",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4008912": {
@@ -118398,6 +118682,7 @@
   "source": "discogs"
  },
  "dg:4014930": {
+  "about_checked": "2026-12-17",
   "city": "France",
   "discogs_id": 4014930,
   "excluded": null,
@@ -118406,6 +118691,19 @@
   "last_checked": null,
   "name": "Reissued Sounds",
   "parents": [],
+  "profile": {
+   "bio": "Reissued Sounds is bringing your favourite records back to vinyl, the way they were meant to be heard.",
+   "image": "https://i.discogs.com/F72ISKPwmlzdLmivPuf2hOS7BxnbAO-KbYMHc2JSD_4/rs:fit/g:sm/q:90/h:113/w:258/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwMTQ5/MzAtMTczOTgyMDQ4/MS00Mzc2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "reissued-sounds.com",
+     "url": "https://www.reissued-sounds.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:40177": {
@@ -119163,6 +119461,7 @@
   "source": "discogs"
  },
  "dg:4059455": {
+  "about_checked": "2026-12-17",
   "city": "Mexico",
   "discogs_id": 4059455,
   "excluded": null,
@@ -119171,6 +119470,14 @@
   "last_checked": null,
   "name": "Las Dunas Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/GmJMNIC3c7Fw6pyF6QFWRkgF4p4ERB8K-kQnE0TmEvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwNTk0/NTUtMTc4NjM3NDk1/Mi05NjA1LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4059608": {
@@ -121086,6 +121393,7 @@
   "source": "discogs"
  },
  "dg:4174000": {
+  "about_checked": "2026-12-17",
   "city": "Brazil",
   "discogs_id": 4174000,
   "excluded": null,
@@ -121096,6 +121404,19 @@
   "parents": [
    "Rocinante Atividades Artísticas"
   ],
+  "profile": {
+   "bio": "This is a record label.\nOnly use it for releases after mid-2025 and in conjuction releases with Três Selos, through the Três Selos-Rocinante partnership.\n\nFor releases before mid-2025 or only for releases by artists featured in the Rocinante label catalog, use Rocinante. For the record company/vinyl manufacturer, use Rocinante Atividades Artísticas. For the recording, mixing and mastering studios, use Estúdio Rocinante.\n\nRecord label based in Araras, Petrópolis, Rio de Janeiro.\n\nIn mid-2025, Rocinante split into two segments: Rocinante, which will continue to release artists from its label, and Fábrica Rocinante, which is responsible for releases in conjunction with Três Selos, through the Três Selos-Rocinante partnership and the new vinyl subscription club Clube Três Selos-Rocinante.\n\nTo be used when the logo and the text \"Fábrica Rocinante\" is displayed.",
+   "image": "https://i.discogs.com/EAquOoR6dZY1rdZWfal7awubqtroIZ4UCWfdE-YY0-g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQxNzQw/MDAtMTc1MTQyNzg5/Ny03MjYzLnBuZw.jpeg",
+   "location": null,
+   "parent": "Rocinante Atividades Artísticas",
+   "websites": [
+    {
+     "text": "instagram.com/fabricarocinante",
+     "url": "https://www.instagram.com/fabricarocinante/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4179421": {
@@ -121313,6 +121634,7 @@
   "source": "discogs"
  },
  "dg:420541": {
+  "about_checked": "2026-12-17",
   "city": "US",
   "discogs_id": 420541,
   "excluded": null,
@@ -121323,6 +121645,14 @@
   "parents": [
    "Signature Sounds Recording Company"
   ],
+  "profile": {
+   "bio": "Corporate entity for Signature Sounds Recording Company",
+   "image": null,
+   "location": null,
+   "parent": "Signature Sounds Recording Company",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4211628": {
@@ -121585,6 +121915,7 @@
   "source": "discogs"
  },
  "dg:422174": {
+  "about_checked": "2026-12-17",
   "city": "Netherlands",
   "discogs_id": 422174,
   "excluded": null,
@@ -121593,6 +121924,19 @@
   "last_checked": null,
   "name": "Aggrobeat",
   "parents": [],
+  "profile": {
+   "bio": "Aggrobeat is a record label & mailorder based in the Dutch / German border area. The label started as a pure Oi! & punk label and although punk is still part of the label, they shifted their focus to early reggae, roots reggae and soul music.",
+   "image": "https://i.discogs.com/bDE1ZpdWdWbD7AhGBmh4W1m-jZHRGiQJ_K6zc3VhwkE/rs:fit/g:sm/q:90/h:210/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyMjE3/NC0xNjEyMjkyOTM2/LTEwNTcuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "aggroshop.com",
+     "url": "http://www.aggroshop.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4223624": {
@@ -125553,6 +125897,7 @@
   "source": "discogs"
  },
  "dg:44515": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 44515,
   "excluded": null,
@@ -125566,6 +125911,43 @@
    "BBC Studios Limited",
    "BBC"
   ],
+  "profile": {
+   "bio": "UK reissue label; see also DMG (10).\nLabel Code: LC 13221",
+   "image": "https://i.discogs.com/b75N0mwn0Shfycq2LnbLjfOTjiuMZXQjueqB_O9WyWc/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0NTE1/LTE0ODI0MTM2MjIt/Mjk1NC5wbmc.jpeg",
+   "location": null,
+   "parent": "Demon Music Group Ltd.",
+   "websites": [
+    {
+     "text": "demonmusicgroup.co.uk",
+     "url": "https://www.demonmusicgroup.co.uk/"
+    },
+    {
+     "text": "find-and-update.company-information.service.gov.uk/company/01622224",
+     "url": "https://find-and-update.company-information.service.gov.uk/company/01622224"
+    },
+    {
+     "text": "facebook.com/DemonMusicGroup",
+     "url": "https://www.facebook.com/DemonMusicGroup"
+    },
+    {
+     "text": "instagram.com/demonmusicgroup",
+     "url": "https://instagram.com/demonmusicgroup"
+    },
+    {
+     "text": "linkedin.com/company/demon-music-group",
+     "url": "https://www.linkedin.com/company/demon-music-group"
+    },
+    {
+     "text": "mixcloud.com/DemonMusicGroup",
+     "url": "https://www.mixcloud.com/DemonMusicGroup"
+    }
+   ],
+   "wiki": {
+    "extract": "Demon Music Group Limited is a record company owned by BBC Studios that is mainly concerned with back-catalogue rights and re-issuing recordings as compilations on physical media via supermarkets and specialist stores.",
+    "title": "Demon Music Group",
+    "url": "https://en.wikipedia.org/wiki/Demon_Music_Group"
+   }
+  },
   "source": "discogs"
  },
  "dg:4451515": {
@@ -133600,6 +133982,7 @@
   "source": "discogs"
  },
  "dg:4790751": {
+  "about_checked": "2026-12-17",
   "city": "Europe",
   "discogs_id": 4790751,
   "excluded": null,
@@ -133608,6 +133991,14 @@
   "last_checked": null,
   "name": "Tamba Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/FyQ1gmoqWrbuDsQK9Olswcll-6coVmQvpfu_1KAvWUc/rs:fit/g:sm/q:90/h:642/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3OTA3/NTEtMTc5NjMyNjY3/My00Njc1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4791081": {
@@ -137475,6 +137866,7 @@
   "source": "discogs"
  },
  "dg:522460": {
+  "about_checked": "2026-12-17",
   "city": "Japan",
   "discogs_id": 522460,
   "excluded": null,
@@ -137485,6 +137877,19 @@
   "parents": [
    "Ultra-Vybe, Inc."
   ],
+  "profile": {
+   "bio": "Japanese independent record label.",
+   "image": "https://i.discogs.com/5Du3Gb6JK-eMf3Rs95S-kFDt9-G-m9d6p21AVlSvt8U/rs:fit/g:sm/q:90/h:186/w:272/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUyMjQ2/MC0xNDUwOTUzNjQx/LTkzMTUucG5n.jpeg",
+   "location": null,
+   "parent": "Ultra-Vybe, Inc.",
+   "websites": [
+    {
+     "text": "ultra-vybe.co.jp",
+     "url": "http://www.ultra-vybe.co.jp/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:525063": {
@@ -139165,6 +139570,7 @@
   "source": "discogs"
  },
  "dg:54833": {
+  "about_checked": "2026-12-17",
   "city": "Spain",
   "discogs_id": 54833,
   "excluded": null,
@@ -139175,6 +139581,14 @@
   "parents": [
    "Calle 54 Records, S.L."
   ],
+  "profile": {
+   "bio": "Spanish label founded about 2000, dedicated to latin music.",
+   "image": "https://i.discogs.com/-4nVvbzFZoY17_trn2IEHN9Ykge-d-CXOl4pcEnfkbA/rs:fit/g:sm/q:90/h:146/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0ODMz/LTEzMjAzMDMzNjku/anBlZw.jpeg",
+   "location": null,
+   "parent": "Calle 54 Records, S.L.",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:551378": {
@@ -140795,6 +141209,7 @@
   "source": "discogs"
  },
  "dg:58690": {
+  "about_checked": "2026-12-17",
   "city": "Europe",
   "discogs_id": 58690,
   "excluded": null,
@@ -140803,6 +141218,23 @@
   "last_checked": null,
   "name": "Elemental Music",
   "parents": [],
+  "profile": {
+   "bio": "Label specialising in newly discovered archival or out-of-print jazz and other classic genres. Founded in 2012 as a partnership between American producer Zev Feldman and Spanish producer Jordi Soley.",
+   "image": "https://i.discogs.com/Nq2-VJPTpeWUktB4xOoEKmdj-v6ZI1DzL82MjCoIj-0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU4Njkw/LTE0MzAyMjI4OTkt/OTYzOC5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "elemental-music.com",
+     "url": "https://www.elemental-music.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Elemental is the fourth studio album by the English pop rock band Tears for Fears, released on 7 June 1993 by Phonogram/Mercury Records. It was the band's first album recorded following the departure of co-founder Curt Smith, with Roland Orzabal assuming sole leadership with the help of additional musicians, essentially making it an Orzabal solo album to many people.",
+    "title": "Elemental (Tears for Fears album)",
+    "url": "https://en.wikipedia.org/wiki/Elemental_(Tears_for_Fears_album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:588536": {
@@ -142278,6 +142710,7 @@
   "source": "discogs"
  },
  "dg:62008": {
+  "about_checked": "2026-12-17",
   "city": "US",
   "discogs_id": 62008,
   "excluded": null,
@@ -142288,6 +142721,39 @@
   "parents": [
    "Secretly Group"
   ],
+  "profile": {
+   "bio": "Chicago-based reissue label founded by Tom Lunt, Rob Sevier and Ken Shipley in 2003.\nBased in the same building as Star Creature.",
+   "image": "https://i.discogs.com/vZPlpvRmU6f_dcYWT4KFAkLFnWEL69scwp1GKZNWGC8/rs:fit/g:sm/q:90/h:263/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyMDA4/LTEzNDE0ODU2MzEt/OTQzNC5qcGVn.jpeg",
+   "location": null,
+   "parent": "Secretly Group",
+   "websites": [
+    {
+     "text": "numerogroup.com",
+     "url": "https://numerogroup.com/"
+    },
+    {
+     "text": "numerogroup.bandcamp.com",
+     "url": "https://numerogroup.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/numerogroup",
+     "url": "https://www.facebook.com/numerogroup"
+    },
+    {
+     "text": "instagram.com/thenumerogroup",
+     "url": "https://instagram.com/thenumerogroup"
+    },
+    {
+     "text": "soundcloud.com/numerogroup",
+     "url": "https://soundcloud.com/numerogroup"
+    },
+    {
+     "text": "numerogroup.tumblr.com",
+     "url": "https://numerogroup.tumblr.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:62136": {
@@ -146175,6 +146641,7 @@
   "source": "discogs"
  },
  "dg:70195": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 70195,
   "excluded": null,
@@ -146183,6 +146650,14 @@
   "last_checked": null,
   "name": "Flames Records",
   "parents": [],
+  "profile": {
+   "bio": "1970s-1990s reggae label from Brooklyn, New York.",
+   "image": "https://i.discogs.com/u0p2XBwfjYH4MjCaX2yHZwbwhGM5J23SmPZHJeKnfXA/rs:fit/g:sm/q:90/h:300/w:437/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMTk1/LTEzODQzMTY3NDAt/NzcyOC5qcGVn.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:70249": {
@@ -148681,6 +149156,7 @@
   "source": "discogs"
  },
  "dg:76194": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 76194,
   "excluded": null,
@@ -148691,6 +149167,19 @@
   "parents": [
    "Daptone Recording Co."
   ],
+  "profile": {
+   "bio": "US label founded by  in Brooklyn, New York in 2006. The label is co-run by Brenneck and , and is a subsidiary of Daptone Recording Company.\n\nThe label was originally run out of Brenneck's bedroom in Bushwick but has since relocated to a large loft space in Williamsburg.",
+   "image": "https://i.discogs.com/rMsPlv2puEfpRqeLfl6_RT434BgSphTMQJ5WoRDB3y0/rs:fit/g:sm/q:90/h:96/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc2MTk0/LTE0MzQwNjcxMDUt/ODg5Ny5qcGVn.jpeg",
+   "location": null,
+   "parent": "Daptone Recording Co.",
+   "websites": [
+    {
+     "text": "daptonerecords.com/dunham-records",
+     "url": "https://daptonerecords.com/dunham-records/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:763900": {
@@ -153500,6 +153989,7 @@
   "source": "discogs"
  },
  "dg:86840": {
+  "about_checked": "2026-12-17",
   "city": "US",
   "discogs_id": 86840,
   "excluded": null,
@@ -153508,6 +153998,14 @@
   "last_checked": null,
   "name": "A Stable Sound",
   "parents": [],
+  "profile": {
+   "bio": "Hiphop label run by  aka  to release his own productions.",
+   "image": "https://i.discogs.com/Iu0phyKFu7QX4uhswErDeBB1jXkGMnl_7LnXcjUeTUM/rs:fit/g:sm/q:90/h:220/w:178/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg2ODQw/LTEzOTIxMjI1Mjgt/MTk1MS5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:87": {
@@ -155832,6 +156330,7 @@
   "source": "discogs"
  },
  "dg:93633": {
+  "about_checked": "2026-12-17",
   "city": "Europe",
   "discogs_id": 93633,
   "excluded": null,
@@ -155840,6 +156339,19 @@
   "last_checked": null,
   "name": "Second Records",
   "parents": [],
+  "profile": {
+   "bio": "Music label from Austria. Mostly releasing unofficial public domain reissues.\n\nCurrently releasing the following Sub-Labels/Categories:\nURBAN SERIES (Hip-Hop)\nARTIST Releases (Mainly Jazz)\nPublic Domain Re-Issues",
+   "image": "https://i.discogs.com/zJgLWmWE8CKGKtCJ-ofASaYNGKuwU4lPWJFX_8j77Rw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkzNjMz/LTE2NjQxODE2MTAt/NTYzNy5wbmc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "second-records.com",
+     "url": "https://second-records.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:937369": {
@@ -156020,6 +156532,7 @@
   "source": "discogs"
  },
  "dg:942576": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "discogs_id": 942576,
   "excluded": null,
@@ -156028,6 +156541,23 @@
   "last_checked": null,
   "name": "Happy People",
   "parents": [],
+  "profile": {
+   "bio": "Happy People Records is a Rocksteady, soul & dub label from London UK.\n\nFounded by production duo Lenny Bignell & Sean Flowerdew.",
+   "image": "https://i.discogs.com/HhAZh0VeQQ0bffMxO1ThreViv3KpnuodiTldsl3zwV8/rs:fit/g:sm/q:90/h:110/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk0MjU3/Ni0xNTkxNTI4NTQ5/LTE2MjEucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/HappyPeopleRecords",
+     "url": "https://www.facebook.com/HappyPeopleRecords"
+    },
+    {
+     "text": "happypeoplerecords1.bandcamp.com/artists",
+     "url": "https://happypeoplerecords1.bandcamp.com/artists"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:943810": {
@@ -156551,6 +157081,7 @@
   "source": "discogs"
  },
  "dg:950885": {
+  "about_checked": "2026-12-17",
   "city": "USA & Canada",
   "discogs_id": 950885,
   "excluded": null,
@@ -156559,9 +157090,18 @@
   "last_checked": null,
   "name": "Seeker Music",
   "parents": [],
+  "profile": {
+   "bio": "Publisher",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:953308": {
+  "about_checked": "2026-12-17",
   "city": "Mexico",
   "discogs_id": 953308,
   "excluded": null,
@@ -156570,6 +157110,31 @@
   "last_checked": null,
   "name": "Discos Valiente",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/_tMR21sSicwKe5XYf2202XugDd5pnt3D1dDdWIy6HR0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk1MzMw/OC0xNTQ3MjkyNjA0/LTEyODMucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "discosvaliente.mx",
+     "url": "http://www.discosvaliente.mx/"
+    },
+    {
+     "text": "facebook.com/discosvaliente",
+     "url": "https://www.facebook.com/discosvaliente/"
+    },
+    {
+     "text": "twitter.com/DiscosValiente",
+     "url": "https://twitter.com/DiscosValiente"
+    },
+    {
+     "text": "instagram.com/discosvaliente",
+     "url": "https://www.instagram.com/discosvaliente/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:955765": {

@@ -832,3 +832,7 @@ body.sess-guest .dj-siren { display: block; margin-top: 12px; background: var(--
 .d-bank.has::after { content: ""; position: absolute; top: 5px; right: 5px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 .d-tempo .d-pct { line-height: 1.15; padding: 3px 2px; }
 .d-tempo .d-pct::after { content: "RESET"; display: block; font-size: 0.6rem; font-weight: 800; color: var(--muted); letter-spacing: 0.05em; }
+.d-grid[hidden] { display: none; }
+.d-gridbtn { position: relative; margin-left: auto; font-size: 0.75rem; }
+.d-gridbtn.on { background: var(--text); color: var(--bg); }
+.d-gridbtn.has::after { content: ""; position: absolute; top: 4px; right: 4px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
