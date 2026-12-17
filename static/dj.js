@@ -1927,7 +1927,8 @@
     return new Promise((ok, fail) => {
       let opened = false;
       const ws = new WebSocket(url);
-      ws.onopen = () => { opened = true; ok(ws); };
+      const late = setTimeout(() => { if (!opened) { try { ws.close(); } catch (e) { /* gone */ } fail(new Error("No answer from the session server. Check this phone's internet (Wi-Fi or data) and try again.")); } }, 8000);
+      ws.onopen = () => { opened = true; clearTimeout(late); ok(ws); };
       ws.onerror = () => { if (!opened) fail(new Error(role === "guest" ? "No session with that code (is the speaker device in it?)" : "Couldn't start the session")); };
       ws.onmessage = (e) => { try { onMessage(JSON.parse(e.data)); } catch (err) { /* a bad message */ } };
       ws.onclose = () => {
@@ -1948,7 +1949,14 @@
   document.addEventListener("visibilitychange", () => { if (sessRole && document.visibilityState === "visible") keepAwake(); });
 
   async function startSession(role, code) {
-    if (!worker || !pin) { say("Sign in first (Settings)."); return; }
+    if (!worker || !pin) {
+      sessNote("This phone isn't signed in on this browser yet. Open ⚙ Settings (top right), type your PIN, then come back to Decks. " +
+        "(If you opened a link or QR code, it may have opened a different browser from the one you signed in on.)");
+      return;
+    }
+    if (sess.starting) return;
+    sess.starting = true;
+    sessNote(role === "host" ? "Starting…" : "Joining " + code + "…");
     audio();
     try {
       if (role === "host") {
@@ -1959,6 +1967,7 @@
         }
       } else sess.ws = await connect("guest", code);
     } catch (e) { sessNote(e.message); return; }
+    finally { sess.starting = false; }
     sessRole = role; sess.code = code; sess.retries = 0; sess.best = 1e9; sess.last = new Map();
     sess.everyone = new Map(); sess.played = []; sess.playing = {}; sess.saved = 0;
     document.body.classList.add("in-sess");
