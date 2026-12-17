@@ -232,7 +232,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 9, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 10, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -298,6 +298,15 @@ export default {
       if (!what) return reply({ error: "what?" }, 400);
       const read = (prefix) => readAll(prefix);
       const out = { owner: await read(what), people: {} };
+      if (what === "t:" || what === "l:") {  // shared sets: their tracks (for tempo and key) and the sets themselves (backup)
+        const all = await env.VOTES.list({ prefix: "c:" });
+        out.shared = {};
+        for (const k of all.keys) {
+          const c = await env.VOTES.get(k.name, "json");
+          if (!c) continue;
+          if (what === "t:") Object.assign(out.shared, c.items); else out.shared["sh-" + k.name.slice(2)] = c;
+        }
+      }
       const people = await env.VOTES.list({ prefix: "u:" }); // one list a call; the hourly update makes 4
       for (const k of people.keys) out.people[k.name.slice(2)] = await read("p:" + k.name.slice(2) + ":" + what);
       return reply(out);
@@ -357,13 +366,116 @@ export default {
       return reply({ ok: true, item: meta });
     }
 
-    if (path === "/lists" && request.method === "GET") return reply(await readAll(P + "l:"));
+    // --- Shared sets (version 10): one copy under "c:<id>" that every member can edit. To the pages they
+    // look like ordinary sets with the id "sh-<id>" (so + Set, dragging and the Decks all just work),
+    // plus who's in them and the details of every track (a member's tracks needn't be in your crate).
+    // Each person keeps a short index of their shared sets ("x:shared" under their prefix).
+    const nameOf = async (id) => (id === "owner" ? await ownerName() : id);
+    const sharedIndex = async (who) => (await env.VOTES.get(prefixOf(who) + "x:shared", "json")) || [];
+    const setIndex = async (who, cid, on) => {
+      const list = await sharedIndex(who);
+      const next = on ? [...new Set(list.concat([cid]))] : list.filter((x) => x !== cid);
+      if (next.join() !== list.join()) await env.VOTES.put(prefixOf(who) + "x:shared", JSON.stringify(next));
+    };
+    const sharedView = async (cid, c) => ({
+      name: c.name, tracks: c.tracks, at: c.at, shared: true, creator: c.creator, mine: c.creator === user, edited: c.edited || null,
+      members: await Promise.all(c.members.map(async (m) => ({ id: m, name: await nameOf(m) }))), items: c.items,
+    });
+    const readShared = async () => {
+      const out = {};
+      for (const cid of await sharedIndex(user)) {
+        const c = await env.VOTES.get("c:" + cid, "json");
+        if (c && c.members.includes(user)) out["sh-" + cid] = await sharedView(cid, c);
+      }
+      return out;
+    };
+    const validMembers = async (ids) => {
+      const out = [];
+      for (const m of Array.isArray(ids) ? ids.slice(0, 10) : []) {
+        if (typeof m !== "string") continue;
+        if (m === "owner" || (await env.VOTES.getWithMetadata("u:" + m)).metadata) out.push(m);
+      }
+      return out;
+    };
+    // Track details for new tracks in a shared set, from the crate of whoever added them.
+    const fillItems = async (c, tracks) => {
+      const by = await nameOf(user);
+      for (const t of tracks) {
+        if (c.items[t]) continue;
+        const found = await env.VOTES.getWithMetadata(P + "t:" + t);
+        const m = found.metadata || {};
+        c.items[t] = { title: m.title || "", artist: m.artist || "", release: m.release || "", rkey: m.rkey || "",
+                       url: m.url || "", n: m.n || 0, by };
+      }
+      for (const t of Object.keys(c.items)) if (!tracks.includes(t)) delete c.items[t];
+    };
+
+    // Make a set shared (moving it out of your own sets), or change who's in it (whoever started it).
+    if (path === "/share-set" && request.method === "POST") {
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const b = body || {};
+      const members = (await validMembers(b.members)).filter((m) => m !== user);
+      if (typeof b.id === "string" && b.id.startsWith("sh-")) {
+        const cid = b.id.slice(3), c = await env.VOTES.get("c:" + cid, "json");
+        if (!c) return reply({ error: "no such set" }, 404);
+        if (c.creator !== user) return reply({ error: "only whoever shared it can change who's in it" }, 403);
+        const next = [user].concat(members);
+        for (const m of c.members) if (!next.includes(m)) await setIndex(m, cid, false);
+        for (const m of next) await setIndex(m, cid, true);
+        c.members = next;
+        await env.VOTES.put("c:" + cid, JSON.stringify(c));
+        return reply({ ok: true, id: b.id, list: await sharedView(cid, c) });
+      }
+      if (typeof b.id !== "string" || !/^[a-z0-9-]{1,60}$/.test(b.id)) return reply({ error: "bad id" }, 400);
+      if (!members.length) return reply({ error: "pick who to share it with" }, 400);
+      const own = await env.VOTES.get(P + "l:" + b.id, "json");
+      if (!own) return reply({ error: "no such set" }, 404);
+      const cid = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      const c = { name: own.name, tracks: own.tracks, items: {}, creator: user, members: [user].concat(members), at: own.at || new Date().toISOString() };
+      await fillItems(c, c.tracks);
+      await env.VOTES.put("c:" + cid, JSON.stringify(c));
+      for (const m of c.members) await setIndex(m, cid, true);
+      await env.VOTES.delete(P + "l:" + b.id);
+      await changeCopy(P + "l:", b.id, null);
+      return reply({ ok: true, id: "sh-" + cid, list: await sharedView(cid, c) });
+    }
+
+    if (path === "/lists" && request.method === "GET") {
+      return reply(Object.assign({}, await readAll(P + "l:"), await readShared()));
+    }
 
     if (path === "/lists" && request.method === "POST") {
       let body;
       try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
       const b = body || {};
       if (typeof b.id !== "string" || !/^[a-z0-9-]{1,60}$/.test(b.id)) return reply({ error: "bad id" }, 400);
+      if (b.id.startsWith("sh-")) {  // a shared set: any member can change it
+        const cid = b.id.slice(3), c = await env.VOTES.get("c:" + cid, "json");
+        if (!c || !c.members.includes(user)) return reply({ error: "not one of your sets" }, 404);
+        if (b.remove) {  // whoever started it deletes it for everyone; anyone else just leaves
+          if (c.creator === user) {
+            for (const m of c.members) await setIndex(m, cid, false);
+            await env.VOTES.delete("c:" + cid);
+          } else {
+            c.members = c.members.filter((m) => m !== user);
+            await setIndex(user, cid, false);
+            await env.VOTES.put("c:" + cid, JSON.stringify(c));
+          }
+          return reply({ ok: true });
+        }
+        const tracks = Array.isArray(b.tracks) ? b.tracks : c.tracks;
+        if (tracks.length > 300 || !tracks.every((t) => typeof t === "string" && /^bc:(album|track):\d{1,15}:\d{1,3}$/.test(t))) {
+          return reply({ error: "bad tracks" }, 400);
+        }
+        if (typeof b.name === "string" && b.name.trim()) c.name = b.name.trim().slice(0, 60);
+        c.tracks = [...new Set(tracks)];
+        await fillItems(c, c.tracks);
+        c.edited = { by: await nameOf(user), at: new Date().toISOString() };
+        await env.VOTES.put("c:" + cid, JSON.stringify(c));
+        if (b.run) ctx.waitUntil(startRun(env, { set_only: "true" }));
+        return reply({ ok: true, list: await sharedView(cid, c) });
+      }
       if (b.remove) {
         await env.VOTES.delete(P + "l:" + b.id);
         await changeCopy(P + "l:", b.id, null);

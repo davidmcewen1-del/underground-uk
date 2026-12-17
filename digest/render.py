@@ -872,7 +872,9 @@ def set_page(cfg):
  <button type="button" class="btn" id="set-new">+ New set</button>
  <button type="button" class="btn" id="set-rename" hidden>Rename</button>
  <button type="button" class="btn" id="set-delete" hidden>Delete set</button>
- <button type="button" class="btn" id="set-share" hidden>📨 Share</button>
+ <button type="button" class="btn" id="set-collab" hidden>👥 Make it shared</button>
+ <button type="button" class="btn" id="set-share" hidden>📨 Send a copy</button>
+ <span id="set-who" class="status set-who" hidden></span>
 </section>
 <section class="filters" aria-label="Sort and filter">
  <label>Sort <select id="set-sort"><option value="added">Newest first</option><option value="bpm">BPM</option>

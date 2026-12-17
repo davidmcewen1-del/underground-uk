@@ -56,6 +56,8 @@ def sync_set(worker_url, vote_key):
             for items in every["people"].values():
                 for k, v in (items or {}).items():
                     crate.setdefault(k, v)
+            for k, v in (every.get("shared") or {}).items():  # tracks in shared sets (vote server 10)
+                crate.setdefault(k, v)
     except Exception as exc:
         log.info("Set crate: no one else's tracks (%s)", exc)
     if isinstance(crate, dict) and "error" not in crate:

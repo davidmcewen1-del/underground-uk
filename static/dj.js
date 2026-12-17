@@ -137,7 +137,7 @@
 
   // The chosen set in its order, or every saved track by tempo.
   const setIds = () => (source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x])
-    : Object.keys(crate).sort((x, y) => ((info[x] || {}).bpm || 999) - ((info[y] || {}).bpm || 999)));
+    : Object.keys(crate).filter((x) => !crate[x]._shared).sort((x, y) => ((info[x] || {}).bpm || 999) - ((info[y] || {}).bpm || 999)));
   // Loading over a playing deck: a second tap within 3 seconds, not the browser's confirm box (on the iPad
   // that box pauses all web audio, so both decks stopped).
   function sure(button, deck, go) {
@@ -280,7 +280,7 @@
     const refBpm = live ? live.bpmNow() : 0;
     let picks = [];
     if (live && refBpm) {
-      const pool = source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x]) : Object.keys(crate);
+      const pool = source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x]) : Object.keys(crate).filter((x) => !crate[x]._shared);
       picks = pool.filter((x) => !playedNow.has(x) && !decks.some((d) => d.id === x) && (info[x] || {}).bpm)
         .map((x) => {
           const a = info[x];
@@ -1778,9 +1778,14 @@
     fetch("set-data.json?v=" + Date.now()).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))])
     .then(([c, l, a]) => {
       crate = c; lists = l; info = a;
+      // Shared sets bring a friend's tracks with them: kept with the crate (marked) so they load and play,
+      // but left out of "All saved tracks".
+      Object.values(lists).forEach((li) => Object.entries(li.items || {}).forEach(([id, it]) => {
+        if (!crate[id]) crate[id] = Object.assign({ _shared: true }, it);
+      }));
       nextSig = "";
       Object.entries(lists).sort((x, y) => x[1].name.localeCompare(y[1].name))
-        .forEach(([lid, li]) => source.appendChild(new Option(li.name, lid)));
+        .forEach(([lid, li]) => source.appendChild(new Option((li.shared ? "👥 " : "") + li.name, lid)));
       const chosen = localStorage.getItem("set-list");
       if (chosen && lists[chosen]) source.value = chosen;
       renderLib();
