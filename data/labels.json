@@ -20705,6 +20705,7 @@
   "url": "https://dwaynetryumf.bandcamp.com"
  },
  "bc:eartoground": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -20801,7 +20802,8 @@
      "text": "SoundCloud",
      "url": "http://soundcloud.com/eartoground"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://eartoground.bandcamp.com"
@@ -24562,6 +24564,7 @@
   "url": "https://houseofquiet.bandcamp.com"
  },
  "bc:hydrogendukeboxrecords": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "first_seen": "2026-10-13",
   "known": [
@@ -24616,7 +24619,8 @@
      "text": "HydrogenDukebox.com",
      "url": "http://www.HydrogenDukebox.com"
     }
-   ]
+   ],
+   "wiki": null
   },
   "source": "bandcamp",
   "url": "https://hydrogendukeboxrecords.bandcamp.com"
@@ -58189,6 +58193,7 @@
   "source": "discogs"
  },
  "dg:1262052": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1262052,
@@ -58249,6 +58254,23 @@
   "last_checked": "2026-10-16",
   "name": "Demonic Wavs",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/nG17wL-esRF0G7dNg_wqsOqjqyznPaK5ZR641QrOMpE/rs:fit/g:sm/q:90/h:62/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNjIw/NTItMTY1NjQ2ODMw/Mi02OTYyLnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "demonicwavs.bandcamp.com",
+     "url": "http://demonicwavs.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/Demonic-wavs-370891203372946",
+     "url": "http://www.facebook.com/Demonic-wavs-370891203372946/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1262164": {
@@ -68288,6 +68310,7 @@
   "source": "discogs"
  },
  "dg:1537680": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1537680,
@@ -68350,6 +68373,23 @@
   "parents": [
    "WhoDemSound"
   ],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/ztW7LLoDyP9DB4PNi39zKYa8XzFoP0R7MpF3QAjCbyc/rs:fit/g:sm/q:90/h:668/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1Mzc2/ODAtMTU5NDgwMTk5/MS0zNTY2LmpwZWc.jpeg",
+   "location": null,
+   "parent": "WhoDemSound",
+   "websites": [
+    {
+     "text": "soundcloud.com/jrobinson",
+     "url": "https://soundcloud.com/jrobinson"
+    },
+    {
+     "text": "facebook.com/JRobinsonwhodem",
+     "url": "https://www.facebook.com/JRobinsonwhodem/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1538966": {
@@ -69585,6 +69625,7 @@
   "source": "discogs"
  },
  "dg:1565499": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1565499,
@@ -69611,6 +69652,23 @@
   "last_checked": "2026-12-04",
   "name": "Depth Request",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/kgL8GPTMQhB-bmE3rn_gsWvMDUTvZ2pe3adnEDyJrqE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1NjU0/OTktMTU0NDk3MzE0/NC04MTIyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "depthrequest.bandcamp.com",
+     "url": "https://depthrequest.bandcamp.com"
+    },
+    {
+     "text": "facebook.com/Depth.Request",
+     "url": "https://www.facebook.com/Depth.Request/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1565938": {
@@ -71150,6 +71208,7 @@
   "source": "discogs"
  },
  "dg:1614128": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1614128,
@@ -71195,6 +71254,14 @@
   "last_checked": "2026-12-04",
   "name": "Group Mind",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/pq2OUSKTO3Dfidp7a-Sfuietd0EwyFoPIwHtwBibuh8/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTQx/MjgtMTY0NTE4NTE0/NC0yOTI2LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1614426": {
@@ -72193,6 +72260,7 @@
   "source": "discogs"
  },
  "dg:1642394": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1642394,
@@ -72235,9 +72303,27 @@
   "last_checked": "2026-12-04",
   "name": "Kool Katz Digital",
   "parents": [],
+  "profile": {
+   "bio": "'Kool Katz Digital' is a music label that was launched on the 17th of May 2019 by Si Thompson. The label caters for a variety of styles in Hardcore music, and it doesn't follow trends. If it's a good tune, it's a good tune. There is no thirteenth release as KAT13 was skipped for superstitious reasons.",
+   "image": "https://i.discogs.com/Jzksyu9d8xRDXGSHiDDzLUubalCuC_tNeNhVxvz8_8w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NDIz/OTQtMTY5ODM1MDg0/OS0yMzIwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/kool-katz-digital",
+     "url": "https://soundcloud.com/kool-katz-digital"
+    },
+    {
+     "text": "sithompson1.bandcamp.com/releases",
+     "url": "https://sithompson1.bandcamp.com/releases"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1646650": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1646650,
@@ -72275,6 +72361,23 @@
   "last_checked": "2026-12-04",
   "name": "Gob Nation",
   "parents": [],
+  "profile": {
+   "bio": "DIY label based in Brighton / London, founded by Max Warren in 2017.",
+   "image": "https://i.discogs.com/aXXs5SP-KNYa3WfRL2JJyaWK1KQpDOKaiYiT740BV0I/rs:fit/g:sm/q:90/h:621/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NDY2/NTAtMTU1OTE0MzMx/Ni0yNjMyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "gobnation.bandcamp.com/music",
+     "url": "http://gobnation.bandcamp.com/music"
+    },
+    {
+     "text": "instagram.com/wozman.gobnation",
+     "url": "https://www.instagram.com/wozman.gobnation/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1650557": {
@@ -74580,6 +74683,7 @@
   "source": "discogs"
  },
  "dg:1719554": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1719554,
@@ -74605,6 +74709,31 @@
   "last_checked": "2026-11-13",
   "name": "Real Deal Records",
   "parents": [],
+  "profile": {
+   "bio": "UK\nA wink to the past.",
+   "image": "https://i.discogs.com/Git_LBMFC0P2SkiD_sBpwgnynhckIwOvghq8ufaxqvs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MTk1/NTQtMTU3MzIzMDU0/OS0xNzY5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "realdealrecords-uk.bandcamp.com",
+     "url": "https://realdealrecords-uk.bandcamp.com"
+    },
+    {
+     "text": "soundcloud.com/real-deal-records",
+     "url": "https://soundcloud.com/real-deal-records"
+    },
+    {
+     "text": "facebook.com/realdealrecordsuk",
+     "url": "https://www.facebook.com/realdealrecordsuk"
+    },
+    {
+     "text": "instagram.com/real.deal.records",
+     "url": "https://www.instagram.com/real.deal.records"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1727745": {
@@ -75164,6 +75293,7 @@
   "source": "discogs"
  },
  "dg:1743549": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1743549,
@@ -75204,6 +75334,14 @@
   "parents": [
    "GGM RAW Records"
   ],
+  "profile": {
+   "bio": "UK Hardcore & Gabber label",
+   "image": "https://i.discogs.com/nayZkgoL_HTUiRp3i3N1UOTbwUSdjftv23KjWf3lcb4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NDM1/NDktMTc2MjgwMTYy/MS01NzYyLnBuZw.jpeg",
+   "location": null,
+   "parent": "GGM RAW Records",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1746095": {
@@ -80260,6 +80398,7 @@
   "source": "discogs"
  },
  "dg:1872085": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1872085,
@@ -80315,6 +80454,31 @@
   "last_checked": "2026-12-04",
   "name": "AD 93",
   "parents": [],
+  "profile": {
+   "bio": "AD 93 is a London based record label run by Nic Tasker.\nArt direction by Alex McCullough (2)\nFormerly known as Whities.\nDistribution by Rush Hour Distribution.",
+   "image": "https://i.discogs.com/BL9yxLCK1SEtwu-09iG22q_W5T9XpMUbyT4NvDR7lnc/rs:fit/g:sm/q:90/h:591/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NzIw/ODUtMTY4NzUxNjY1/OS0zNjk0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "ad93.ltd",
+     "url": "http://ad93.ltd/"
+    },
+    {
+     "text": "ad93.bandcamp.com",
+     "url": "https://ad93.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/AD-93-236219693222303",
+     "url": "https://www.facebook.com/AD-93-236219693222303/"
+    },
+    {
+     "text": "youtube.com/user/WHITIESMUSIC",
+     "url": "https://www.youtube.com/user/WHITIESMUSIC"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1873": {
@@ -82086,6 +82250,7 @@
   "source": "discogs"
  },
  "dg:191893": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 191893,
@@ -82146,6 +82311,31 @@
   "last_checked": "2026-12-04",
   "name": "Smiley Fingers",
   "parents": [],
+  "profile": {
+   "bio": "Tech House/House label based in London, UK.",
+   "image": "https://i.discogs.com/l1LazecEH_HU3ta2QCULQuKIgAN-t3I1tz7FYbDKKhU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MTg5/My0xNDY4ODQwMzcz/LTE4NTEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "smileyfingers.com",
+     "url": "http://www.smileyfingers.com"
+    },
+    {
+     "text": "facebook.com/smileyfingersrecords",
+     "url": "http://www.facebook.com/smileyfingersrecords"
+    },
+    {
+     "text": "soundcloud.com/smileyfingers",
+     "url": "http://soundcloud.com/smileyfingers"
+    },
+    {
+     "text": "residentadvisor.net/record-label.aspx?id=4265",
+     "url": "http://www.residentadvisor.net/record-label.aspx?id=4265"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1920410": {
@@ -84395,6 +84585,7 @@
   "source": "discogs"
  },
  "dg:198082": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 198082,
@@ -84446,6 +84637,39 @@
   "last_checked": "2026-12-04",
   "name": "Local Action",
   "parents": [],
+  "profile": {
+   "bio": "London-based label, formed in 2010 by Tom Lea (2).",
+   "image": "https://i.discogs.com/bwED_zkwUch2NohBBYvj7AcVWesw6eA8nLqs0h44f3s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5ODA4/Mi0xNjc2NDc0NTY2/LTk1NjUuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "localaction.co",
+     "url": "http://www.localaction.co"
+    },
+    {
+     "text": "localactionrecords.bandcamp.com",
+     "url": "https://localactionrecords.bandcamp.com"
+    },
+    {
+     "text": "instagram.com/localactionrec",
+     "url": "https://www.instagram.com/localactionrec"
+    },
+    {
+     "text": "soundcloud.com/localactionrecords",
+     "url": "http://www.soundcloud.com/localactionrecords"
+    },
+    {
+     "text": "youtube.com/user/LocalActionRecords",
+     "url": "https://www.youtube.com/user/LocalActionRecords"
+    },
+    {
+     "text": "twitter.com/localactionrec",
+     "url": "http://www.twitter.com/localactionrec"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:199800": {
@@ -84575,6 +84799,7 @@
   "source": "discogs"
  },
  "dg:202": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 202,
@@ -84626,6 +84851,39 @@
   "parents": [
    "The Leaf Label Ltd."
   ],
+  "profile": {
+   "bio": "Eclectic label founded in 1995 by Tony Morley (3). Officially known as 'The Leaf Label', but often abbreviated to Leaf.\n\nLabel Code: LC 12877 .",
+   "image": "https://i.discogs.com/2XkFjqsXjGxgK60_dg-pT6Zk2MhPLou7tdkA3D_a-5E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwMi0x/NzU0NjUyMzkyLTU1/MDMuanBlZw.jpeg",
+   "location": null,
+   "parent": "The Leaf Label Ltd.",
+   "websites": [
+    {
+     "text": "theleaflabel.com",
+     "url": "http://theleaflabel.com"
+    },
+    {
+     "text": "theleaflabel.bandcamp.com",
+     "url": "http://theleaflabel.bandcamp.com"
+    },
+    {
+     "text": "discogs.com/seller/theleaflabel/profile",
+     "url": "https://www.discogs.com/seller/theleaflabel/profile"
+    },
+    {
+     "text": "instagram.com/theleaflabel",
+     "url": "http://instagram.com/theleaflabel"
+    },
+    {
+     "text": "facebook.com/theleaflabel",
+     "url": "http://facebook.com/theleaflabel"
+    },
+    {
+     "text": "bsky.app/profile/theleaflabel.com",
+     "url": "https://bsky.app/profile/theleaflabel.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:202465": {
@@ -88215,6 +88473,7 @@
   "source": "discogs"
  },
  "dg:2215267": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2215267,
@@ -88230,6 +88489,19 @@
   "last_checked": "2026-12-04",
   "name": "Dusk Delay",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/dusk-delay",
+     "url": "https://soundcloud.com/dusk-delay"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2216659": {
@@ -88674,6 +88946,7 @@
   "source": "discogs"
  },
  "dg:2252398": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2252398,
@@ -88698,6 +88971,31 @@
   "last_checked": "2026-12-04",
   "name": "Drifted Records",
   "parents": [],
+  "profile": {
+   "bio": "House / Techno / Tech House label based in London, UK. Founded in 2015 by Charlie Dave Kent aka .",
+   "image": "https://i.discogs.com/8ax6WKKKUrJtopsLMARCykmoRyUhWy16OAnjip1aKeM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyNTIz/OTgtMTc5MzA5OTIy/OC0zODEyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "facebook.com/DriftedRecords",
+     "url": "http://www.facebook.com/DriftedRecords"
+    },
+    {
+     "text": "instagram.com/driftedrecords",
+     "url": "http://www.instagram.com/driftedrecords/"
+    },
+    {
+     "text": "driftedrecords.bandcamp.com",
+     "url": "http://driftedrecords.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/drifted-records",
+     "url": "http://soundcloud.com/drifted-records"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2260630": {
@@ -91990,6 +92288,7 @@
   "source": "discogs"
  },
  "dg:246293": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 246293,
@@ -92050,6 +92349,31 @@
   "last_checked": "2026-12-04",
   "name": "Subexotic Records",
   "parents": [],
+  "profile": {
+   "bio": "Subexotic Records was formed in 2010, with the aim of showcasing interesting electronic experimental music.",
+   "image": "https://i.discogs.com/zc0xUXyRe2eHYrG0uk6lMMdVKS9YMtjoDS0PB1oBIJM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0NjI5/My0xNjA3MjUyODEz/LTI2NjkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "subexotic.com",
+     "url": "https://subexotic.com/"
+    },
+    {
+     "text": "subexoticrecords.bandcamp.com",
+     "url": "https://subexoticrecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/SubxoticRecords",
+     "url": "http://www.facebook.com/SubxoticRecords"
+    },
+    {
+     "text": "twitter.com/subexotic",
+     "url": "https://twitter.com/subexotic"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:246764": {
@@ -92776,6 +93100,7 @@
   "source": "discogs"
  },
  "dg:2520688": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2520688,
@@ -92802,6 +93127,19 @@
   "last_checked": "2026-12-04",
   "name": "Multitrack Reworks",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/nfWgWxkvxmzeR11qpBsaHHb7jwveTAdBMr1q4rfTEqc/rs:fit/g:sm/q:90/h:394/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1MjA2/ODgtMTY2OTk3NzIz/OS01MDM5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "smooveandturrell.com/?fbclid=IwY2xjawIEJJNleHRuA2FlbQIxMAABHTQe2_zRaiNSS5CzgIh-SwCbgTeZIFSCukyJULOeU1xiV50B-Lb3O5gLKw_aem_j3PMoYQfkrUNYuD50MLBYQ",
+     "url": "https://smooveandturrell.com/?fbclid=IwY2xjawIEJJNleHRuA2FlbQIxMAABHTQe2_zRaiNSS5CzgIh-SwCbgTeZIFSCukyJULOeU1xiV50B-Lb3O5gLKw_aem_j3PMoYQfkrUNYuD50MLBYQ"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:25207": {
@@ -96669,6 +97007,7 @@
   "source": "discogs"
  },
  "dg:2822729": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2822729,
@@ -96693,6 +97032,19 @@
   "parents": [
    "Castles in Space"
   ],
+  "profile": {
+   "bio": "UK magazine published by Neil Mason (former  commissioning editor) and Colin Morrison's  label.",
+   "image": "https://i.discogs.com/0fyOF7tRr5CtVH45MROxKRaxo3JJueZwHYFFGb9kbRc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4MjI3/MjktMTY1Njc2NjI1/My01MDI0LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Castles in Space",
+   "websites": [
+    {
+     "text": "moonbuilding.bandcamp.com",
+     "url": "https://moonbuilding.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2823155": {
@@ -98917,6 +99269,7 @@
   "source": "discogs"
  },
  "dg:2974061": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 2974061,
@@ -98939,6 +99292,27 @@
   "last_checked": "2026-12-04",
   "name": "SELN Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Formerly SELCHP Recordings until they had to change their name when the incinerator got in touch.\n\nRun by Conrad Pack and DJ Gonz (2).",
+   "image": "https://i.discogs.com/o4akcrUY5zQf_oB5WA6k8ANsgYBkXsAFAziGuH9TEp0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5NzQw/NjEtMTY2NjUzOTQz/My0yNjQ1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "selnrecordings.com",
+     "url": "http://selnrecordings.com/"
+    },
+    {
+     "text": "selnrecordings.bandcamp.com",
+     "url": "https://selnrecordings.bandcamp.com/"
+    },
+    {
+     "text": "soundcloud.com/selnrecordings",
+     "url": "https://soundcloud.com/selnrecordings"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:2978626": {
@@ -102089,6 +102463,7 @@
   "source": "discogs"
  },
  "dg:323850": {
+  "about_checked": "2026-12-17",
   "city": "Middlesbrough, UK",
   "city_checked": true,
   "discogs_id": 323850,
@@ -102148,6 +102523,19 @@
   "last_checked": "2026-12-04",
   "name": "Ack! Ack! Ack! Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/J1r4QdifaP8yagMD6BIT2QBl-Kf7g1Qm6QZinG3Auxs/rs:fit/g:sm/q:90/h:233/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMyMzg1/MC0xMzI2MDU0NzU1/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "ackackack.bandcamp.com",
+     "url": "http://ackackack.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3239960": {
@@ -103288,6 +103676,7 @@
   "source": "discogs"
  },
  "dg:331592": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 331592,
@@ -103321,6 +103710,19 @@
   "last_checked": "2026-12-04",
   "name": "Life Is Music Entertainment",
   "parents": [],
+  "profile": {
+   "bio": "Founded in 2008 as a creative agency, mgmt, and event production house dedicated to live music, culture, and audiovisual art. Over the years, the brand managed artists' creative output, hosted concerts, partnered with media agencies, and curated cultural programming.\n\nToday, Life Is Music Entertainment operates primarily as an independent visual media platform and video archive (via @LIME-TV) on YouTube.\n\nWithin the scope of physical and digital music releases, the label maintains a minimal, boutique approach — exclusively documenting in-house audiovisual work, archival projects, and selective collaborations with close personal allies. Releases under this catalogue are deliberately limited and non-commercial in frequency, serving as an extension of the agency’s broader visual and documentation archive.",
+   "image": "https://i.discogs.com/y98_f4jBmOiWyDqjw0PdT0Hh7wQH1fnoHtl7Kh6SO6s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzMTU5/Mi0xMzI1MjkyNzE4/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "lifeismusicent.com",
+     "url": "https://www.lifeismusicent.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:33186": {
@@ -103429,6 +103831,7 @@
   "source": "discogs"
  },
  "dg:3319": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3319,
@@ -103452,6 +103855,14 @@
   "parents": [
    "Greenhouse Recordings"
   ],
+  "profile": {
+   "bio": "Founded in 1998 by deep house DJ & Producer Andrew Macari aka Toka Project. The majority of the original releases feature tracks by Toka Project with special appearance from DJ Rasoul.",
+   "image": "https://i.discogs.com/SzO35y6Hus7s6Z8fAICxgD9XIpNxa-AgHPmQj4hYB-8/rs:fit/g:sm/q:90/h:349/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzMTkt/MTc5NTgxODMxNy0y/NDQzLmpwZWc.jpeg",
+   "location": null,
+   "parent": "Greenhouse Recordings",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:33244": {
@@ -107463,6 +107874,7 @@
   "source": "discogs"
  },
  "dg:3569275": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3569275,
@@ -107483,6 +107895,14 @@
   "last_checked": "2026-12-04",
   "name": "Truxalis Records",
   "parents": [],
+  "profile": {
+   "bio": "UK label created for .",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3570766": {
@@ -108675,6 +109095,7 @@
   "source": "discogs"
  },
  "dg:3637487": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3637487,
@@ -108705,6 +109126,14 @@
   "last_checked": "2026-12-04",
   "name": "99 Records",
   "parents": [],
+  "profile": {
+   "bio": "Label created for .",
+   "image": "https://i.discogs.com/eSzcjjt1nc99atKd451V3-aKJc1EExiD7Ek1L96Tbug/rs:fit/g:sm/q:90/h:280/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mzc0/ODctMTc2NDg4MjYw/Ni0yMDY3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3641069": {
@@ -109592,6 +110021,7 @@
   "source": "discogs"
  },
  "dg:3700591": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3700591,
@@ -109610,6 +110040,27 @@
   "last_checked": "2026-12-04",
   "name": "Not 4 Human Consumption",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/_rJ6WpqaeH1pu2a8fWiR7_zD38RNRKZxOAKkFApQXqc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3MDA1/OTEtMTcxNTc5OTk2/Ny05NTc3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/not4humanconsumption",
+     "url": "https://soundcloud.com/not4humanconsumption"
+    },
+    {
+     "text": "instagram.com/not4humanconsumption_",
+     "url": "https://www.instagram.com/not4humanconsumption_/"
+    },
+    {
+     "text": "not4humanconsumption.bandcamp.com",
+     "url": "https://not4humanconsumption.bandcamp.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3700777": {
@@ -110020,6 +110471,7 @@
   "source": "discogs"
  },
  "dg:371101": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 371101,
@@ -110059,6 +110511,14 @@
   "last_checked": "2026-12-04",
   "name": "Turquoise Coal",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/Cgx8zTsSqANdJA0dPkZfU8I8-X8NvcJek9TAHM8poPs/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3MTEw/MS0xMzMyNzY3ODgy/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3712": {
@@ -113544,6 +114004,7 @@
   "source": "discogs"
  },
  "dg:3890322": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3890322,
@@ -113568,6 +114029,14 @@
   "last_checked": "2026-12-04",
   "name": "Jinko Chino",
   "parents": [],
+  "profile": {
+   "bio": "New Hard Trance label from Jon The Baptist & DJ Chuck-E.",
+   "image": "https://i.discogs.com/5bs2BBwM1tc7ncuYhl-JFIa-5WnlPCLEEbc-fQNw72M/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4OTAz/MjItMTczMDY5MTYw/My0yOTIzLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3893340": {
@@ -114235,6 +114704,7 @@
   "source": "discogs"
  },
  "dg:3926235": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3926235,
@@ -114258,6 +114728,19 @@
   "last_checked": "2026-12-04",
   "name": "Staunch VIP",
   "parents": [],
+  "profile": {
+   "bio": "UK Jungle label from London, UK. Focusing on the vintage 90's sound, owned and run by DJ Shadowplay and Bad Minded.",
+   "image": "https://i.discogs.com/ElgDueXtxwA3uHsImVCvV41NoFblDcTY9kb3eTuFimM/rs:fit/g:sm/q:90/h:159/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MjYy/MzUtMTczMzM1OTE0/Ni03MTU0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "staunchvip.bandcamp.com",
+     "url": "https://staunchvip.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:393014": {
@@ -115132,6 +115615,7 @@
   "source": "discogs"
  },
  "dg:3993561": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3993561,
@@ -115150,6 +115634,14 @@
   "last_checked": "2026-12-04",
   "name": "Gems",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/nO49RDOXghoY5-PpwtcJkSqokffzsOgpLlxpAhhV6oc/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5OTM1/NjEtMTc1MDE2Nzg0/Ny0zNTI5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:39936": {
@@ -117573,6 +118065,7 @@
   "source": "discogs"
  },
  "dg:4117800": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4117800,
@@ -117586,6 +118079,23 @@
   "last_checked": "2026-12-04",
   "name": "Relic",
   "parents": [],
+  "profile": {
+   "bio": "Electronic music label based in London, UK.",
+   "image": "https://i.discogs.com/9vm67GH6uYp17Tq2TY9Gk2XcYY_Aq1GtFLt3Z9ksIX4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQxMTc4/MDAtMTc0NzM5NjY4/NC0xMTQyLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "relicrec.bandcamp.com",
+     "url": "https://relicrec.bandcamp.com"
+    },
+    {
+     "text": "instagram.com/relic_rec",
+     "url": "https://www.instagram.com/relic_rec"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4120038": {
@@ -118504,6 +119014,7 @@
   "source": "discogs"
  },
  "dg:4216844": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4216844,
@@ -118521,6 +119032,14 @@
   "last_checked": "2026-12-04",
   "name": "Sorry We Play Vinyl",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/s_f_jRMLhYbANERCHOsp0USZot_rby1Pz3a2PjFuU7M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyMTY4/NDQtMTc5NjY4NTYz/NC03ODUxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4219037": {
@@ -120406,6 +120925,7 @@
   "source": "discogs"
  },
  "dg:4313284": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4313284,
@@ -120428,6 +120948,19 @@
   "last_checked": "2026-12-04",
   "name": "Unchained Soul Records",
   "parents": [],
+  "profile": {
+   "bio": "Rattling dancefloors, electrifying beats, and a relentless pursuit of sonic intensity. Welcome to Unchained Soul Records, where we dive headfirst into the heart of drum and bass, unshackled and ready to unleash the raw power of sound.",
+   "image": "https://i.discogs.com/30OI2yjE0ljwU4oX_7Ya9Jgebdl9vxyMUfM-64e9bLg/rs:fit/g:sm/q:90/h:530/w:546/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMTMy/ODQtMTc2MTY4NDc2/OS04NDc3LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "drumandbassuk.com/label/unchained-soul-records",
+     "url": "https://drumandbassuk.com/label/unchained-soul-records"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4315378": {
@@ -124859,6 +125392,7 @@
   "source": "discogs"
  },
  "dg:4605636": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4605636,
@@ -124879,6 +125413,14 @@
   "last_checked": "2026-12-04",
   "name": "Subsonic : Frequencies",
   "parents": [],
+  "profile": {
+   "bio": "UK based Drum & Bass label foudned by Subsonic (18).",
+   "image": "https://i.discogs.com/hrCf0zU-KkGefXRkjstfrrtAJgzf5E9LWP4LHHCFBKg/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ2MDU2/MzYtMTc4MTg1MTU4/NC0xOTU4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4608792": {
@@ -125590,6 +126132,7 @@
   "source": "discogs"
  },
  "dg:4663020": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4663020,
@@ -125602,6 +126145,14 @@
   "last_checked": "2026-12-04",
   "name": "Closing Night Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:46682": {
@@ -126483,6 +127034,7 @@
   "source": "discogs"
  },
  "dg:4724340": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4724340,
@@ -126495,6 +127047,14 @@
   "last_checked": "2026-12-04",
   "name": "No Where Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/L7vCAN8KR7DiySRNRBRx7vGZ1ev1Pth4hknATf5kT20/rs:fit/g:sm/q:90/h:370/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3MjQz/NDAtMTc5NjEzODg4/MC03NjI5LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4725288": {
@@ -130778,6 +131338,7 @@
   "source": "discogs"
  },
  "dg:4805847": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4805847,
@@ -130789,9 +131350,18 @@
   "last_checked": "2026-12-04",
   "name": "Infinite Black Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4805997": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4805997,
@@ -130803,9 +131373,18 @@
   "last_checked": "2026-12-04",
   "name": "Munter kutz",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4806636": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4806636,
@@ -130817,9 +131396,23 @@
   "last_checked": "2026-12-04",
   "name": "Open Universe",
   "parents": [],
+  "profile": {
+   "bio": "Open Universe is a new record label founded in 2025 following an invitation to envision a series of releases for the German production music library Sonoton.",
+   "image": "https://i.discogs.com/FFccALATpiJJOmQK5fdKOGrim1AhQ3As7_CklPfzyqw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MDY2/MzYtMTc5NjIwNjU4/NC0xMTQ0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "openuniverse.bandcamp.com/music",
+     "url": "https://openuniverse.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4807341": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4807341,
@@ -130831,6 +131424,23 @@
   "last_checked": "2026-12-04",
   "name": "House Cat Records",
   "parents": [],
+  "profile": {
+   "bio": "UK Hard House label founded by .",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "soundcloud.com/house-cat-records",
+     "url": "https://soundcloud.com/house-cat-records"
+    },
+    {
+     "text": "instagram.com/house.cat.records",
+     "url": "https://www.instagram.com/house.cat.records/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4807491": {
@@ -132035,6 +132645,7 @@
   "source": "discogs"
  },
  "dg:49276": {
+  "about_checked": "2026-12-17",
   "city": "Portsmouth, UK",
   "city_checked": true,
   "discogs_id": 49276,
@@ -132095,6 +132706,27 @@
   "last_checked": "2026-12-04",
   "name": "Offkey",
   "parents": [],
+  "profile": {
+   "bio": "Raiden's Drum & Bass label, setup in 2005.",
+   "image": "https://i.discogs.com/0Fz2YU9uQiJZ5e8CW2e2gIIXftfN4WfXzmO6TwoL1nw/rs:fit/g:sm/q:90/h:107/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ5Mjc2/LTExMzM1MzY1OTYu/anBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "offkeymp3.com",
+     "url": "http://www.offkeymp3.com/"
+    },
+    {
+     "text": "myspace.com/offkeykgbrecordings",
+     "url": "http://www.myspace.com/offkeykgbrecordings"
+    },
+    {
+     "text": "offkey.bandcamp.com/music",
+     "url": "https://offkey.bandcamp.com/music"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4936": {
@@ -134803,6 +135435,7 @@
   "source": "discogs"
  },
  "dg:541445": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 541445,
@@ -134861,6 +135494,35 @@
   "last_checked": "2026-12-04",
   "name": "Lossless Music",
   "parents": [],
+  "profile": {
+   "bio": "Drum & Bass label run by Soul Intent.\nLogo design by Nottingham based graffiti artist Small Kid",
+   "image": "https://i.discogs.com/6gMQaqDErv_coH-cCXTMKxDX85cw1dlDhGjItzrBXEk/rs:fit/g:sm/q:90/h:229/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTQ0/NS0xMzY3OTY0NDE5/LTYxMjEuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "losslessmusic.co.uk",
+     "url": "http://www.losslessmusic.co.uk"
+    },
+    {
+     "text": "losslessmusicuk.bandcamp.com",
+     "url": "https://losslessmusicuk.bandcamp.com/"
+    },
+    {
+     "text": "instagram.com/losslessmusic",
+     "url": "https://www.instagram.com/losslessmusic"
+    },
+    {
+     "text": "soundcloud.com/lossless-music",
+     "url": "https://soundcloud.com/lossless-music"
+    },
+    {
+     "text": "facebook.com/LosslessMusicUK",
+     "url": "http://www.facebook.com/LosslessMusicUK"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:541707": {
@@ -142898,6 +143560,7 @@
   "source": "discogs"
  },
  "dg:723082": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 723082,
@@ -142948,6 +143611,23 @@
   "last_checked": "2026-12-04",
   "name": "wavemob",
   "parents": [],
+  "profile": {
+   "bio": "UK\nLabel run by Klimeks",
+   "image": "https://i.discogs.com/axHOWndLgLmjXhhBOqFPtiaXBQO7BqAiDlb2VuSyjBc/rs:fit/g:sm/q:90/h:499/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcyMzA4/Mi0xNDI4NTc1Njkw/LTgzODIucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "wavemob.net",
+     "url": "http://wavemob.net"
+    },
+    {
+     "text": "instagram.com/wavemobdigital",
+     "url": "https://www.instagram.com/wavemobdigital"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:723389": {
@@ -143275,6 +143955,7 @@
   "source": "discogs"
  },
  "dg:726846": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 726846,
@@ -143338,6 +144019,35 @@
    "Black Hole Recordings",
    "Black Hole Recordings B.V."
   ],
+  "profile": {
+   "bio": "UK Tech Trance veteran DJ & producer Mark Sherry's own digital label.\nLaunched in 2014 in collaboration with Dutch label group [L=Black Hole Recordings].\nStyles: Trance, Tech-Trance, Techno, Hard Trance & Psy-Trance\nSister label to his Techno label Techburst Records.",
+   "image": "https://i.discogs.com/Bkib5STn08jfK7l4zOmBpkTrl3kIwXXOOQZCrO9A33o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcyNjg0/Ni0xNDA5ODIyMTA1/LTUwNDIuanBlZw.jpeg",
+   "location": null,
+   "parent": "Black Hole Recordings",
+   "websites": [
+    {
+     "text": "outburstrecords.com",
+     "url": "http://www.outburstrecords.com"
+    },
+    {
+     "text": "facebook.com/outburstrecords",
+     "url": "http://www.facebook.com/outburstrecords"
+    },
+    {
+     "text": "blackholerecordings.com/labels/outburst-records",
+     "url": "http://www.blackholerecordings.com/labels/outburst-records/"
+    },
+    {
+     "text": "soundcloud.com/outburstrecords",
+     "url": "http://soundcloud.com/outburstrecords"
+    },
+    {
+     "text": "twitter.com/outburstrec",
+     "url": "http://twitter.com/outburstrec"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:728540": {
@@ -145532,6 +146242,7 @@
   "source": "discogs"
  },
  "dg:784483": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 784483,
@@ -145549,6 +146260,14 @@
   "last_checked": "2026-12-04",
   "name": "104 Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:78518": {
@@ -146104,6 +146823,7 @@
   "source": "discogs"
  },
  "dg:793538": {
+  "about_checked": "2026-12-17",
   "city": "Brighton, UK",
   "city_checked": true,
   "discogs_id": 793538,
@@ -146157,6 +146877,19 @@
   "last_checked": "2026-12-04",
   "name": "Resident",
   "parents": [],
+  "profile": {
+   "bio": "Record store in Brighton, UK. Resident was opened in 2004 by Natasha Youngs and Derry Watkins, it provides new releases across all genres and an extensive, quality back-catalogue, and often has limited editions, free bonus discs & indie exclusives. As such, it can be credited as exclusive retailer of some releases.",
+   "image": "https://i.discogs.com/bw7T2Pd7TyDQ42CaOs2B4A3Sukv0_CG7u2nlDLAi7lQ/rs:fit/g:sm/q:90/h:110/w:381/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc5MzUz/OC0xNDIyMDUzMTYy/LTEyMzYuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "resident-music.com",
+     "url": "http://www.resident-music.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:79395": {
