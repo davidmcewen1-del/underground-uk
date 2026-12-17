@@ -1995,7 +1995,7 @@
     showCall(null);
     sirenStop();
     micClose();
-    if (siren.held) { siren.held = false; clearInterval(siren.keep); sirenBox.querySelectorAll(".siren-pad").forEach((p) => p.classList.remove("down")); }
+    if (siren.held) { siren.held = false; clearInterval(siren.keep); sirenBox.querySelectorAll(".siren-pad[data-mode]").forEach((p) => p.classList.remove("down")); }
     const tabs = document.querySelector(".dj-parts [data-part=a]");
     if (role === "guest" && root.dataset.part === "siren" && tabs) tabs.click();
     if (role === "guest") decks.forEach((d) => { d.force(0); if (d.playing()) d.stop(); });
@@ -2087,7 +2087,7 @@
       pad.classList.remove("down");
       sessSend(Object.assign({ t: "siren", on: false }, sirenParams()));
     };
-    sirenBox.querySelectorAll(".siren-pad").forEach((pad) => {
+    sirenBox.querySelectorAll(".siren-pad[data-mode]").forEach((pad) => {
       pad.addEventListener("pointerdown", (e) => {
         e.preventDefault();
         try { pad.setPointerCapture(e.pointerId); } catch (err) { /* fine */ }
@@ -2101,7 +2101,7 @@
       pad.addEventListener("contextmenu", (e) => e.preventDefault());
     });
     // The phone locked or switched app mid-hold: let go.
-    document.addEventListener("visibilitychange", () => { const p = sirenBox.querySelector(".siren-pad.down"); if (p && document.hidden) release(p); });
+    document.addEventListener("visibilitychange", () => { const p = sirenBox.querySelector(".siren-pad[data-mode].down"); if (p && document.hidden) release(p); });
   }
   // The speaker device: the siren's sound. Oscillator (swept by an LFO) -> gate -> dub echo (delay with a
   // tone filter and soft clipping in its feedback loop) -> level -> limiter -> master.
