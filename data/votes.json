@@ -2578,6 +2578,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:2178920927": {
+  "artist": "MASICKA",
+  "at": "2026-12-17T13:36:06.061Z",
+  "kind": "radio",
+  "label": "JAYONLINE",
+  "radio": [
+   "Heartless Crew"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "experimental",
+   "reworks",
+   "amapiano",
+   "amapiano remix",
+   "bootlegs",
+   "dancehall"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2179773404": {
   "artist": "blduk",
   "at": "2026-12-13T15:43:28.621Z",
@@ -5216,6 +5236,25 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "bc:3426964029": {
+  "artist": "Kings Of Tomorrow ft Julie McKnight",
+  "at": "2026-12-17T13:36:00.861Z",
+  "kind": "radio",
+  "label": "Dj UnieQ",
+  "radio": [
+   "Heartless Crew"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "disco",
+   "funk",
+   "hip-hop/rap",
+   "world",
+   "house"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:3428490880": {
   "artist": "Bricolage VA",
