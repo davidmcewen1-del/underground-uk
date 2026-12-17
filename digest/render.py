@@ -831,13 +831,30 @@ def dj_page(cfg):
 <section class="dj-out dj-sess" id="dj-sess" aria-label="Session" hidden></section>
 <main class="dj" data-part="a">
  <nav class="dj-parts" aria-label="Show">
-  <button type="button" data-part="a" aria-pressed="true">Deck A</button><button type="button" data-part="mix" aria-pressed="false">Mixer</button><button type="button" data-part="b" aria-pressed="false">Deck B</button><button type="button" data-part="bag" aria-pressed="false">🎒 Bag</button>
+  <button type="button" data-part="a" aria-pressed="true">Deck A</button><button type="button" data-part="mix" aria-pressed="false">Mixer</button><button type="button" data-part="b" aria-pressed="false">Deck B</button><button type="button" data-part="bag" aria-pressed="false">🎒 Bag</button><button type="button" data-part="siren" aria-pressed="false">🚨 Siren</button>
  </nav>
  <div class="dj-row">
   <section class="deck" data-deck="a" aria-label="Deck A"></section>
   <section class="mixer" aria-label="Mixer"></section>
   <section class="deck" data-deck="b" aria-label="Deck B"></section>
  </div>
+ <section class="dj-siren" aria-label="Dub siren">
+  <h2>🚨 Dub siren</h2>
+  <p class="sub">Hold a pad: the siren plays out of the speaker device, into the mix.</p>
+  <div class="siren-pads">
+   <button type="button" class="siren-pad" data-mode="wail">WAIL</button><button type="button" class="siren-pad" data-mode="yelp">YELP</button><button type="button" class="siren-pad" data-mode="laser">LASER</button><button type="button" class="siren-pad" data-mode="horn">HORN</button>
+  </div>
+  <div class="siren-row"><span class="row-label">SOUND</span>
+   <button type="button" class="btn siren-shape" data-shape="sine">Sine</button><button type="button" class="btn siren-shape" data-shape="triangle">Tri</button><button type="button" class="btn siren-shape on" data-shape="square">Square</button><button type="button" class="btn siren-shape" data-shape="sawtooth">Saw</button>
+  </div>
+  <div class="siren-knobs">
+   <label class="siren-knob"><span class="knob-name">PITCH</span><input type="range" id="siren-pitch" min="0" max="1" step="0.01" value="0.5" data-def="0.5" aria-label="Pitch"></label><label class="siren-knob"><span class="knob-name">RATE</span><input type="range" id="siren-rate" min="0" max="1" step="0.01" value="0.5" data-def="0.5" aria-label="Sweep rate"></label><label class="siren-knob"><span class="knob-name">FEEDBACK</span><input type="range" id="siren-fb" min="0" max="1" step="0.01" value="0.55" data-def="0.55" aria-label="Echo feedback"></label><label class="siren-knob"><span class="knob-name">TONE</span><input type="range" id="siren-tone" min="0" max="1" step="0.01" value="0.55" data-def="0.55" aria-label="Echo tone"></label><label class="siren-knob"><span class="knob-name">LEVEL</span><input type="range" id="siren-level" min="0" max="1" step="0.01" value="0.5" data-def="0.5" aria-label="Siren level"></label>
+  </div>
+  <div class="siren-row"><span class="row-label">ECHO</span>
+   <button type="button" class="btn siren-time" data-beats="0.25">¼</button><button type="button" class="btn siren-time on" data-beats="0.375">⅜</button><button type="button" class="btn siren-time" data-beats="0.5">½</button><button type="button" class="btn siren-time" data-beats="0.75">¾</button><button type="button" class="btn siren-time" data-beats="1">1</button>
+   <span class="siren-note">beat, from the playing deck</span>
+  </div>
+ </section>
  <section class="dj-lib" aria-label="Tracks">
   <div class="dj-bag-head">
    <button type="button" class="btn" id="dj-bag" aria-expanded="false">🎒 Record bag</button>
