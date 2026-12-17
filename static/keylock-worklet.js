@@ -82,3 +82,32 @@ class Keylock extends AudioWorkletProcessor {
   }
 }
 registerProcessor("keylock", Keylock);
+
+// The mix recorder's tap: passes the master's sound to the page in blocks of 8192 frames (left, right),
+// which hands them to the MP3 encoder (mp3-worker.js).
+class RecTap extends AudioWorkletProcessor {
+  constructor() {
+    super();
+    this.on = true; this.n = 0; this.size = 8192;
+    this.l = new Float32Array(this.size); this.r = new Float32Array(this.size);
+    this.port.onmessage = (e) => { if (e.data === "stop") { this.send(); this.on = false; this.port.postMessage({ t: "end" }); } };
+  }
+  send() {
+    if (!this.n) return;
+    const l = this.l.slice(0, this.n), r = this.r.slice(0, this.n);
+    this.port.postMessage({ t: "pcm", l, r }, [l.buffer, r.buffer]);
+    this.n = 0;
+  }
+  process(inputs) {
+    if (!this.on) return false;
+    const inp = inputs[0];
+    const L = inp[0], R = inp[1] || inp[0];
+    const len = L ? L.length : 128;
+    for (let i = 0; i < len; i++) {
+      this.l[this.n] = L ? L[i] : 0; this.r[this.n] = R ? R[i] : 0;
+      if (++this.n === this.size) this.send();
+    }
+    return true;
+  }
+}
+registerProcessor("rec-tap", RecTap);

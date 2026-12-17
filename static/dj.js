@@ -1777,25 +1777,60 @@
 
   // --- Record the mix -------------------------------------------------------------------
   const recBtn = document.getElementById("dj-rec"), recOut = document.getElementById("dj-recout");
-  let recorder = null, chunks = [], recStart = 0;
-  recBtn.addEventListener("click", () => {
+  // MP3 (320 kbps): the master's sound is tapped (rec-tap in keylock-worklet.js) and encoded in the background
+  // (mp3-worker.js, LAME), so the file shows its length and skips in any player. Without those, the
+  // browser's own recorder (no length, no skipping) is the fallback.
+  let recorder = null, chunks = [], recStart = 0, rec = null;
+  const assetUrl = (name) => workletUrl.replace("keylock-worklet.js", name);  // keeps the ?v= version
+  const recDone = (blob, ext, seconds) => {
+    const a = el("a", "btn", "⬇ Download mix (" + clock(seconds) + ", " + Math.max(1, Math.round(blob.size / 1048576)) + " MB)");
+    a.href = URL.createObjectURL(blob);
+    a.download = "mix-" + new Date().toISOString().slice(0, 16).replace(/[T:]/g, "-") + ext;
+    recOut.innerHTML = "";
+    recOut.appendChild(a);
+    recBtn.textContent = "● Record mix";
+    recBtn.classList.remove("rec-on");
+  };
+  async function recStartMp3() {
+    if (!ctx.audioWorklet || !window.Worker) return false;
+    try {
+      workletReady = workletReady || ctx.audioWorklet.addModule(workletUrl);
+      await workletReady;
+      const tap = new AudioWorkletNode(ctx, "rec-tap", { numberOfInputs: 1, numberOfOutputs: 1, channelCount: 2, channelCountMode: "explicit", outputChannelCount: [1] });
+      const sink = ctx.createGain(); sink.gain.value = 0;
+      const worker = new Worker(assetUrl("mp3-worker.js"));
+      worker.postMessage({ t: "start", rate: ctx.sampleRate });
+      tap.port.onmessage = (e) => {
+        if (e.data.t === "pcm") worker.postMessage(e.data, [e.data.l.buffer, e.data.r.buffer]);
+        else if (e.data.t === "end") worker.postMessage({ t: "stop" });
+      };
+      worker.onmessage = (e) => {
+        if (e.data.t !== "done") return;
+        try { master.disconnect(tap); tap.disconnect(); sink.disconnect(); } catch (err) { /* gone */ }
+        worker.terminate();
+        rec = null;
+        recDone(e.data.blob, ".mp3", e.data.seconds);
+      };
+      worker.onerror = () => { rec = null; say("The MP3 recorder stopped: try again."); recBtn.textContent = "● Record mix"; recBtn.classList.remove("rec-on"); };
+      master.connect(tap); tap.connect(sink); sink.connect(ctx.destination);
+      rec = { tap, worker };
+      return true;
+    } catch (e) { return false; }
+  }
+  recBtn.addEventListener("click", async () => {
     audio();
-    if (!recDest || !window.MediaRecorder) { say("This browser can't record the mix."); return; }
+    if (rec) { if (!rec.stopping) { rec.stopping = true; rec.tap.port.postMessage("stop"); recBtn.textContent = "Finishing the MP3…"; } return; }
     if (recorder) { recorder.stop(); return; }
+    if (await recStartMp3()) { recStart = Date.now(); recOut.innerHTML = ""; recBtn.classList.add("rec-on"); return; }
+    if (!recDest || !window.MediaRecorder) { say("This browser can't record the mix."); return; }
     const type = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find((t) => MediaRecorder.isTypeSupported(t)) || "";
     recorder = new MediaRecorder(recDest.stream, type ? { mimeType: type, audioBitsPerSecond: 256000 } : {});
     chunks = [];
     recorder.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
     recorder.onstop = () => {
       const blob = new Blob(chunks, { type: recorder.mimeType });
-      const a = el("a", "btn", "⬇ Download mix (" + clock((Date.now() - recStart) / 1000) + ")");
-      a.href = URL.createObjectURL(blob);
-      a.download = "mix-" + new Date().toISOString().slice(0, 16).replace(/[T:]/g, "-") + (blob.type.includes("mp4") ? ".m4a" : ".webm");
-      recOut.innerHTML = "";
-      recOut.appendChild(a);
       recorder = null;
-      recBtn.textContent = "● Record mix";
-      recBtn.classList.remove("rec-on");
+      recDone(blob, blob.type.includes("mp4") ? ".m4a" : ".webm", (Date.now() - recStart) / 1000);
     };
     recorder.start(1000);
     recStart = Date.now();
@@ -2727,7 +2762,7 @@
       showVu(mv[i], pk, now, dt, true);
     });
     mixer.querySelector(".mix-master .clip").classList.toggle("on", now < clipUntil);
-    if (recorder) recBtn.textContent = "■ Stop recording " + clock((Date.now() - recStart) / 1000);
+    if (recorder || (rec && !rec.stopping)) recBtn.textContent = "■ Stop recording " + clock((Date.now() - recStart) / 1000);
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);

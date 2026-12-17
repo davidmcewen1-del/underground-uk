@@ -340,7 +340,7 @@ def _asset_version():
     """A short fingerprint of the script and styles. Added to their links so browsers (Safari
     on the iPad especially) fetch them again whenever they change, instead of a kept copy."""
     digest = hashlib.sha1()
-    for name in ("app.js", "style.css", "dj.js", "eq.js", "beats.js", "keylock-worklet.js"):
+    for name in ("app.js", "style.css", "dj.js", "eq.js", "beats.js", "keylock-worklet.js", "mp3-worker.js"):
         digest.update((ROOT / "static" / name).read_bytes())
     return digest.hexdigest()[:8]
 
