@@ -24,8 +24,11 @@
       say("Loading on deck " + d.letter + ": " + ((crate[id] || {}).title || ""));
       return Promise.resolve();
     }
+    if (sessRole === "host") loadedBy[d.letter] = myName();
     return d.load(id);
   }
+  const loadedBy = {};
+  let callIt = () => {}, myName = () => "";
   const el = (tag, cls, text) => {
     const e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -265,6 +268,11 @@
       names.appendChild(el("span", "", t.artist));
       row.appendChild(names);
       row.appendChild(el("span", "dj-meta", (offline.has(id) ? "⬇ " : "") + (a.bpm ? Math.round(a.bpm) + " · " + keyName(a.camelot) : "…")));
+      const call = el("button", "btn dj-call", "📣");
+      call.type = "button";
+      call.setAttribute("aria-label", "Call it: tell everyone in the session this is next");
+      call.addEventListener("click", () => callIt(id));
+      row.appendChild(call);
       decks.forEach((d) => {
         const b = el("button", "btn dj-load", d.letter);
         b.type = "button";
@@ -1758,7 +1766,7 @@
   //    their copy there, played early or late by their "line up" delay to match the speaker.
   const sessBtn = document.getElementById("dj-sessbtn"), sessBox = document.getElementById("dj-sess");
   const sess = { ws: null, code: "", offset: 0, best: 1e9, people: [], applying: false, touched: new Map(),
-    last: new Map(), lineup: Number(localStorage.getItem("dj-lineup") || 150), timers: [], loading: {}, wake: null, retries: 0, me: "" };
+    last: new Map(), everyone: new Map(), played: [], playing: {}, saved: 0, lineup: Number(localStorage.getItem("dj-lineup") || 150), timers: [], loading: {}, wake: null, retries: 0, me: "" };
   const localNow = () => performance.timeOrigin + performance.now();
   const sharedNow = () => localNow() + sess.offset;
   const VERSION = Array.from(document.querySelectorAll("script[src]")).map((x) => (x.src.match(/v=([^&]+)/) || [])[1]).filter(Boolean)[0] || "";
@@ -1833,7 +1841,22 @@
     list.forEach((x, i) => { const val = valueOf(x); if (sess.last.get(i) !== val) { v[i] = val; sess.last.set(i, val); } });
     if (Object.keys(v).length) sessSend({ t: "ctl", v });
   }
-  function hostDecks() { sessSend({ t: "deck", s: sharedNow(), d: deckState() }); }
+  function hostDecks() {
+    sessSend({ t: "deck", s: sharedNow(), d: deckState() });
+    // The tracklist: a track counts once it has played for 30 seconds.
+    decks.forEach((d) => {
+      const p = sess.playing[d.letter];
+      if (!d.playing() || !d.id || !crate[d.id]) { if (p && p.id !== d.id) sess.playing[d.letter] = null; return; }
+      if (!p || p.id !== d.id) { sess.playing[d.letter] = { id: d.id, since: Date.now(), done: false }; return; }
+      if (!p.done && Date.now() - p.since > 30000) {
+        p.done = true;
+        if (!sess.played.some((x) => x.id === d.id)) {
+          sess.played.push(Object.assign({}, crate[d.id], { id: d.id, by: loadedBy[d.letter] || myName() }));
+          paintSess();
+        }
+      }
+    });
+  }
   function hostFull() {
     const v = {};
     synced().forEach((x, i) => (v[i] = valueOf(x)));
@@ -1873,7 +1896,8 @@
       return;
     }
     if (m.t === "hello") { sess.me = m.you; sess.offset = m.s - localNow(); return; }
-    if (m.t === "people") { sess.people = m.people; paintSess(); return; }
+    if (m.t === "people") { sess.people = m.people; m.people.forEach((p) => p.user && sess.everyone.set(p.user, p.name)); paintSess(); return; }
+    if (m.t === "call") { showCall(m); return; }
     if (m.t === "end") { endSession("The session ended: the speaker device left."); return; }
     if (sessRole === "host") {
       if (m.t === "ctl") applyControls(m.v);
@@ -1883,7 +1907,7 @@
         if (!d || typeof m.id !== "string") return;
         if (m.item && !crate[m.id]) crate[m.id] = m.item;
         if (m.inf && !info[m.id]) info[m.id] = m.inf;
-        if (crate[m.id]) { d.load(m.id).then(hostDecks); say(m.name + " loaded deck " + d.letter + ": " + crate[m.id].title); }
+        if (crate[m.id]) { loadedBy[d.letter] = m.name; d.load(m.id).then(hostDecks); say(m.name + " loaded deck " + d.letter + ": " + crate[m.id].title); }
       } else if (m.t === "auto") autoBtn.click();
       return;
     }
@@ -1932,6 +1956,8 @@
       } else sess.ws = await connect("guest", code);
     } catch (e) { sessNote(e.message); return; }
     sessRole = role; sess.code = code; sess.retries = 0; sess.best = 1e9; sess.last = new Map();
+    sess.everyone = new Map(); sess.played = []; sess.playing = {}; sess.saved = 0;
+    document.body.classList.add("in-sess");
     mixer.classList.add("in-session");
     document.body.classList.toggle("sess-guest", role === "guest");
     if (auto && role === "guest") autoStop("");
@@ -1952,12 +1978,61 @@
     if (sess.ws) { try { sess.ws.close(1000, "left"); } catch (e) { /* gone */ } }
     sess.ws = null; sess.people = [];
     mixer.classList.remove("in-session");
-    document.body.classList.remove("sess-guest");
+    document.body.classList.remove("sess-guest", "in-sess");
+    showCall(null);
     if (role === "guest") decks.forEach((d) => { d.force(0); if (d.playing()) d.stop(); });
     if (sess.wake) { try { sess.wake.release(); } catch (e) { /* gone */ } sess.wake = null; }
     route();
     paintSess();
     if (why) { say(why); sessNote(why); }
+  }
+
+  // Who this device is, by its name in the session.
+  myName = () => ((sess.people.find((p) => p.id === sess.me) || {}).name || "Me");
+  // "Call it": tell everyone which track is next. Shown on every screen until that track is on a deck.
+  const callBox = el("div", "sess-call");
+  callBox.hidden = true;
+  root.insertBefore(callBox, root.querySelector(".dj-row"));
+  let called = null;
+  function showCall(m) {
+    called = m && m.id ? m : null;
+    callBox.hidden = !called;
+    if (!called) return;
+    const t = called.item || crate[called.id] || {};
+    callBox.innerHTML = "";
+    callBox.append(el("span", "", "📣 " + (called.name || myName()) + " calls next: "), el("strong", "", t.title || "a track"),
+      el("span", "", t.artist ? " · " + t.artist : ""));
+    const x = el("button", "btn", "✕"); x.type = "button"; x.setAttribute("aria-label", "Hide");
+    x.addEventListener("click", () => showCall(null));
+    callBox.appendChild(x);
+  }
+  setInterval(() => { if (called && decks.some((d) => d.id === called.id)) showCall(null); }, 1000);
+  callIt = (id) => {
+    if (!sessRole) return;
+    const m = { t: "call", id, item: crate[id] || null };
+    sessSend(m);
+    showCall(Object.assign({ name: myName() }, m));
+  };
+  // The tracklist, as a shared set for everyone who was in the session.
+  async function saveTracklist() {
+    if (!sess.played.length) return;
+    const day = new Date().toLocaleDateString(undefined, { day: "numeric", month: "short" });
+    const names = Array.from(sess.everyone.values()).filter((v, i, a) => a.indexOf(v) === i);
+    try {
+      const r = await fetch(worker + "/session-set", { method: "POST", headers: { Authorization: "Bearer " + pin, "Content-Type": "application/json" },
+        body: JSON.stringify({ name: "B2B " + day + (names.length > 1 ? " · " + names.join(" & ") : ""), members: Array.from(sess.everyone.keys()),
+          tracks: sess.played.map((t) => ({ id: t.id, title: t.title, artist: t.artist, release: t.release, rkey: t.rkey, url: t.url, n: t.n, by: t.by })) }) });
+      if (!r.ok) throw new Error("http " + r.status);
+      sess.saved = sess.played.length;
+      say("Saved the tracklist (" + sess.saved + " tracks) as a shared set: it's in Set crate for everyone who played.");
+      sessNote("Saved: it's in Set crate for everyone who played.");
+    } catch (e) { sessNote("Couldn't save the tracklist (" + e.message + "). Try again."); }
+  }
+  // A link that opens Decks with the code filled in.
+  function shareLink() {
+    const link = location.origin + location.pathname + "?join=" + sess.code;
+    if (navigator.share) { navigator.share({ title: "Decks session", text: "Join my Decks session (code " + sess.code + ")", url: link }).catch(() => {}); return; }
+    (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => sessNote("Link copied: " + link), () => sessNote(link));
   }
 
   // The panel (👥 Session in the header).
@@ -1983,11 +2058,20 @@
       });
     } else if (sessRole === "host") {
       sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
-        <p class="sub">This device plays the speaker. Friends open Decks, tap 👥 Session and type <b>${sess.code}</b>.</p>
+        <p class="sub">This device plays the speaker. Friends open Decks, tap 👥 Session and type <b>${sess.code}</b>, or open the link.</p>
         <p class="sess-who">${names || "Just you so far"}</p>
+        <p class="sess-row"><button type="button" class="btn" id="sess-copy">🔗 Send the link</button>
+          <button type="button" class="btn" id="sess-save"${sess.played.length ? "" : " disabled"}>💾 Save the tracklist (${sess.played.length})</button></p>
         <p class="sess-note status" role="status"></p>
         <p><button type="button" class="btn" id="sess-end">End the session</button> <button type="button" class="btn" id="sess-close">Done</button></p>`;
-      sessBox.querySelector("#sess-end").addEventListener("click", () => { if (confirm("End the session for everyone?")) endSession("Session ended."); });
+      sessBox.querySelector("#sess-end").addEventListener("click", async () => {
+        if (!confirm("End the session for everyone?")) return;
+        const fresh = sess.played.length - sess.saved;
+        if (fresh > 0 && confirm("Save the tracklist (" + sess.played.length + " tracks) as a shared set for everyone who played?")) await saveTracklist();
+        endSession(sess.saved ? "Session ended. The tracklist is in Set crate for everyone who played." : "Session ended.");
+      });
+      sessBox.querySelector("#sess-save").addEventListener("click", saveTracklist);
+      sessBox.querySelector("#sess-copy").addEventListener("click", () => shareLink());
     } else {
       sessBox.innerHTML = `<h2>👥 Session <span class="sess-code">${sess.code}</span></h2>
         <p class="sess-who">${names}</p>
@@ -2007,6 +2091,12 @@
     }
     sessBox.querySelector("#sess-close").addEventListener("click", () => { sessBox.hidden = true; sessBtn.setAttribute("aria-expanded", "false"); });
   }
+  const joinCode = (new URLSearchParams(location.search).get("join") || "").toUpperCase();
+  if (sessBtn && /^[A-Z0-9]{4,6}$/.test(joinCode)) setTimeout(() => {
+    sessBox.hidden = false; sessBtn.setAttribute("aria-expanded", "true"); paintSess();
+    const c = sessBox.querySelector("#sess-code"); if (c) c.value = joinCode;
+    sessNote("Plug your headphones in, then tap 🎧 Join.");
+  }, 300);
   if (sessBtn) sessBtn.addEventListener("click", () => {
     sessBox.hidden = !sessBox.hidden;
     sessBtn.setAttribute("aria-expanded", String(!sessBox.hidden));
@@ -2130,6 +2220,39 @@
     const b = e.target.closest(".dj-load, .dj-next-tile");  // not on a first "Replace?" tap
     if (body.classList.contains("dj-full") && b && !b.classList.contains("arm")) setTimeout(() => openBag(false), 150);
   });
+  // On a phone: one part at a time. Tabs, or swipe left and right across the decks and mixer.
+  const main = document.querySelector("main.dj"), parts = document.querySelector(".dj-parts");
+  const ORDER = ["a", "mix", "b", "bag"];
+  const narrow = () => window.matchMedia("(max-width: 600px)").matches;
+  const show = (p) => {
+    if (p === "bag" && body.classList.contains("dj-full")) { openBag(true); return; }
+    main.dataset.part = p;
+    parts.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.part === p)));
+    try { sessionStorage.setItem("dj-part", p); } catch (e) { /* ignore */ }
+    if (narrow()) window.scrollTo(0, 0);
+  };
+  if (parts) {
+    show(sessionStorage.getItem("dj-part") || "a");
+    parts.addEventListener("click", (e) => { const x = e.target.closest("button[data-part]"); if (x) show(x.dataset.part); });
+    let sx = null, sy = 0;
+    main.addEventListener("touchstart", (e) => {
+      const t = e.target;
+      sx = narrow() && !(t.closest && t.closest("input, select, canvas, .rk, .xf, .d-tempo, .dj-track, .d-pads, .dj-out")) ? e.touches[0].clientX : null;
+      sy = e.touches[0].clientY;
+    }, { passive: true });
+    main.addEventListener("touchend", (e) => {
+      if (sx === null) return;
+      const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
+      if (Math.abs(dx) < 60 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+      const i = ORDER.indexOf(main.dataset.part) + (dx < 0 ? 1 : -1);
+      if (i >= 0 && i < ORDER.length) show(ORDER[i]);
+    }, { passive: true });
+    // Loading a track from the bag shows the deck it went on.
+    lib.addEventListener("click", (e) => {
+      const b = e.target.closest(".dj-load");
+      if (narrow() && b && !b.classList.contains("arm")) setTimeout(() => show(b.textContent.trim().toLowerCase() === "b" ? "b" : "a"), 150);
+    });
+  }
   // Swipe the bag up to open it; down (from its top) to close it.
   let y0 = null;
   lib.addEventListener("touchstart", (e) => { y0 = e.touches[0].clientY; }, { passive: true });

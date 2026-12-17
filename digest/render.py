@@ -829,7 +829,10 @@ def dj_page(cfg):
 </header>
 <section class="dj-out" id="dj-out" aria-label="Outputs" hidden></section>
 <section class="dj-out dj-sess" id="dj-sess" aria-label="Session" hidden></section>
-<main class="dj">
+<main class="dj" data-part="a">
+ <nav class="dj-parts" aria-label="Show">
+  <button type="button" data-part="a" aria-pressed="true">Deck A</button><button type="button" data-part="mix" aria-pressed="false">Mixer</button><button type="button" data-part="b" aria-pressed="false">Deck B</button><button type="button" data-part="bag" aria-pressed="false">🎒 Bag</button>
+ </nav>
  <div class="dj-row">
   <section class="deck" data-deck="a" aria-label="Deck A"></section>
   <section class="mixer" aria-label="Mixer"></section>

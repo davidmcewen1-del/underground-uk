@@ -458,6 +458,29 @@ export default {
       return reply({ ok: true, id: "sh-" + cid, list: await sharedView(cid, c) });
     }
 
+    // A deck session's tracklist, saved as a shared set for everyone who played (from the speaker device).
+    // The tracks come from everyone's bags, so their details come with them.
+    if (path === "/session-set" && request.method === "POST") {
+      let body;
+      try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const b = body || {}, str = (x, n) => (typeof x === "string" ? x.slice(0, n) : "");
+      const list = (Array.isArray(b.tracks) ? b.tracks : []).slice(0, 200)
+        .filter((t) => t && typeof t.id === "string" && /^[a-z]+:[a-z]+:\d+:\d+$/.test(t.id));
+      if (!list.length) return reply({ error: "no tracks" }, 400);
+      const c = { name: str(b.name, 80) || "B2B session", tracks: [], items: {}, creator: user,
+        members: [user].concat((await validMembers(b.members)).filter((m) => m !== user)), at: new Date().toISOString() };
+      for (const t of list) {
+        if (c.items[t.id]) continue;
+        c.tracks.push(t.id);
+        c.items[t.id] = { title: str(t.title, 200), artist: str(t.artist, 200), release: str(t.release, 200), rkey: str(t.rkey, 60),
+          url: /^https:\/\/[^\s"<>]+$/.test(t.url || "") ? t.url.slice(0, 300) : "", n: Number(t.n) || 0, by: str(t.by, 40) || (await nameOf(user)) };
+      }
+      const cid = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      await env.VOTES.put("c:" + cid, JSON.stringify(c));
+      for (const m of c.members) await setIndex(m, cid, true);
+      return reply({ ok: true, id: "sh-" + cid, list: await sharedView(cid, c) });
+    }
+
     if (path === "/lists" && request.method === "GET") {
       return reply(Object.assign({}, await readAll(P + "l:"), await readShared()));
     }
@@ -646,7 +669,7 @@ export class Session {
 
   people() {
     return this.state.getWebSockets().filter((w) => w.readyState === 1).map((w) => w.deserializeAttachment() || {})
-      .map((a) => ({ id: a.id, name: a.name, role: a.role }));
+      .map((a) => ({ id: a.id, name: a.name, role: a.role, user: a.user }));
   }
   tell(msg, except) {
     const text = typeof msg === "string" ? msg : JSON.stringify(msg);

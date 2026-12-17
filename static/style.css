@@ -737,3 +737,24 @@ button.set-pos { background: none; border: 0; padding: 0; font-family: inherit; 
 .sess-lineup input { flex: 1; min-width: 160px; }
 .mixer.no-cue.in-session .ch-cue { display: block; }
 body.sess-guest .d-file, body.sess-guest .d-nudge { display: none; }
+
+/* Decks on a phone: one part at a time (tabs, or swipe left and right) */
+.dj-parts { display: none; }
+@media (max-width: 600px) {
+  .dj-parts { display: flex; position: sticky; top: 0; z-index: 40; gap: 4px; padding: 6px 0; background: var(--bg); }
+  .dj-parts button { flex: 1; min-height: 40px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text);
+    font: inherit; font-weight: 700; font-size: 0.9rem; }
+  .dj-parts button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  main.dj:not([data-part="a"]) .deck[data-deck="a"], main.dj:not([data-part="b"]) .deck[data-deck="b"],
+  main.dj:not([data-part="mix"]) .dj-row .mixer { display: none; }
+  body:not(.dj-full) main.dj[data-part="bag"] .dj-row, body:not(.dj-full) main.dj:not([data-part="bag"]) .dj-lib { display: none; }
+  body.dj-full main.dj[data-part="bag"] .dj-row .mixer { display: block; }
+  .dj-row .mixer { max-width: none; }
+}
+
+.dj-call { display: none; min-width: 44px; justify-content: center; }
+body.in-sess .dj-call { display: inline-flex; }
+.sess-call { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0 0 8px; padding: 6px 6px 6px 12px; border-radius: 10px;
+  background: var(--surface); border: 1px solid var(--accent); }
+.sess-call .btn { margin-left: auto; min-height: 32px; }
+.sess-call[hidden] { display: none; }
