@@ -45515,6 +45515,7 @@
   "url": "https://tmsnge.bandcamp.com"
  },
  "bc:tnsrecords": {
+  "about_checked": "2026-12-17",
   "city": "Manchester, UK",
   "first_seen": "2026-10-30",
   "known": [
@@ -45717,7 +45718,12 @@
      "text": "tnsrecords.co.uk",
      "url": "http://www.tnsrecords.co.uk"
     }
-   ]
+   ],
+   "wiki": {
+    "extract": "TNSrecords is a punk record label based in Manchester, UK. TNSrecords aims to support and spread the word about exciting bands, who could be considered punk in either sound or ethos. The emphasis is very much based around community spirit, the DIY ethos and working collectively with like-minded people. The TNS family continues to expand. They started out as a punk zine and then a gig night way back in 2003 in Manchester. TNS evolved into an independent label in 2008.",
+    "title": "TNSrecords",
+    "url": "https://en.wikipedia.org/wiki/TNSrecords"
+   }
   },
   "source": "bandcamp",
   "url": "https://tnsrecords.bandcamp.com"
@@ -52314,6 +52320,7 @@
   "source": "discogs"
  },
  "dg:108219": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 108219,
@@ -52327,6 +52334,18 @@
   "last_checked": "2026-12-04",
   "name": "Guillotine Records",
   "parents": [],
+  "profile": {
+   "bio": "1990s-2000s hip-hop label from Bronx, New York.",
+   "image": "https://i.discogs.com/gfc4g5DzvAfD08EUpFh63w_-D_vR0pMQp7g5IZe6tYk/rs:fit/g:sm/q:90/h:293/w:199/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwODIx/OS0xNTY0NDc2MjE3/LTkyNDguanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "Guillotine is the debut studio album by the Australian indie rock band British India, released on 30 June 2007 in Australia and New Zealand by the independent record label Flashpoint Music and distributed by Shock Records. Recording sessions for the album took place at Flashpoint Studios in Surry Hills, Sydney, owned by legendary Australian musician and songwriter, Harry Vanda.",
+    "title": "Guillotine (British India album)",
+    "url": "https://en.wikipedia.org/wiki/Guillotine_(British_India_album)"
+   }
+  },
   "source": "discogs"
  },
  "dg:1084": {
@@ -53516,6 +53535,7 @@
   "source": "discogs"
  },
  "dg:1119295": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1119295,
@@ -53573,6 +53593,43 @@
   "last_checked": "2026-12-04",
   "name": "Shuga Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent record store / label based in Chicago (IL), USA.",
+   "image": "https://i.discogs.com/ZnW2cSZ3-Pik28cdDm9v_PMn2ofPNFQYezTeUohEvIQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMTky/OTUtMTQ5ODM3OTQ0/OS02NTYzLnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "shugarecords.com",
+     "url": "https://www.shugarecords.com/"
+    },
+    {
+     "text": "stores.ebay.com/Shuga-Records",
+     "url": "http://stores.ebay.com/Shuga-Records"
+    },
+    {
+     "text": "amazon.com/s?me=A28VTK7ARZSYHE",
+     "url": "https://www.amazon.com/s?me=A28VTK7ARZSYHE"
+    },
+    {
+     "text": "facebook.com/shugarecords",
+     "url": "https://www.facebook.com/shugarecords/"
+    },
+    {
+     "text": "instagram.com/shugarecords",
+     "url": "https://www.instagram.com/shugarecords"
+    },
+    {
+     "text": "twitter.com/shuga_records",
+     "url": "https://twitter.com/shuga_records"
+    }
+   ],
+   "wiki": {
+    "extract": "Shuga Records is a Chicago-based record store and record label specializing in new and vintage rock, punk, indie, hip-hop, EDM, Shoegaze, Psychedelic, Noise, Metal, Neo Soul, collectible, and obscure vinyl records, cassettes and CDs.",
+    "title": "Shuga Records",
+    "url": "https://en.wikipedia.org/wiki/Shuga_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:111962": {
@@ -57296,6 +57353,7 @@
   "source": "discogs"
  },
  "dg:1242514": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1242514,
@@ -57356,6 +57414,31 @@
   "last_checked": "2026-12-04",
   "name": "Breakfast Records",
   "parents": [],
+  "profile": {
+   "bio": "Bristol, UK, based DIY label.",
+   "image": "https://i.discogs.com/3-NAGlHyfNvQ63syAY4yy-rH8609BT5SU_9TnDI4mZI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNDI1/MTQtMTcyMTc5OTE5/NS03Mzc1LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "breakfastrecords.co.uk",
+     "url": "http://breakfastrecords.co.uk/"
+    },
+    {
+     "text": "facebook.com/breakfastlabel",
+     "url": "https://www.facebook.com/breakfastlabel"
+    },
+    {
+     "text": "twitter.com/BreakfastRecs",
+     "url": "https://twitter.com/BreakfastRecs"
+    },
+    {
+     "text": "instagram.com/BREAKFAST_RECORDS",
+     "url": "https://www.instagram.com/BREAKFAST_RECORDS/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:12428": {
@@ -59958,6 +60041,7 @@
   "source": "discogs"
  },
  "dg:133253": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 133253,
@@ -60017,6 +60101,27 @@
   "last_checked": "2026-12-04",
   "name": "Static Shock Records",
   "parents": [],
+  "profile": {
+   "bio": "A London, UK based label focusing on hardcore and punk that is owned and operated by .",
+   "image": "https://i.discogs.com/HRmAVvvTFUD9gofqvgpIC-SxnA1qoGTAqsqlV6EoDzI/rs:fit/g:sm/q:90/h:273/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzI1/My0xNTM3Nzg3OTE4/LTM5NTIuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "staticshockrecords.limitedrun.com",
+     "url": "http://staticshockrecords.limitedrun.com"
+    },
+    {
+     "text": "staticshockrecords.bandcamp.com",
+     "url": "https://staticshockrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Static Shock Records is an English independent record label, gig promoter, and distributor specialising in underground punk founded in London in 2008. From 2012 to 2023 the label organised a 'Static Shock Weekend' festival most years, held at different venues around the city.",
+    "title": "Static Shock Records",
+    "url": "https://en.wikipedia.org/wiki/Static_Shock_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:1333070": {
@@ -62719,6 +62824,7 @@
   "source": "discogs"
  },
  "dg:1388505": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1388505,
@@ -62759,6 +62865,19 @@
    "Splash Blue Limited",
    "Splash Music Productions"
   ],
+  "profile": {
+   "bio": "Formed by David Ranalli and Julian Fontenell in early 2015 in collaboration with Jean-Paul Maunick (aka Bluey (3)) and Ravi Chindambaram.",
+   "image": null,
+   "location": null,
+   "parent": "Splash Blue Limited",
+   "websites": [
+    {
+     "text": "splashmusicproductions.bandcamp.com",
+     "url": "https://splashmusicproductions.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:138890": {
@@ -66451,6 +66570,7 @@
   "source": "discogs"
  },
  "dg:1483355": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1483355,
@@ -66512,6 +66632,27 @@
   "parents": [
    "Glass Modern Ltd."
   ],
+  "profile": {
+   "bio": "Glass Records (2) was one of the key London independent record labels of the 1980s, operating from 1981-1990. \nResurrected in 2015 as Glass Redux, and in 2018 launched the Glass Modern imprint.",
+   "image": "https://i.discogs.com/wUoWisASz5pZyZ6RAgn3Hy7t3H_H2CZix9TT9shJJBQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0ODMz/NTUtMTU1NTE0NjM4/MC0yMjA0LmpwZWc.jpeg",
+   "location": null,
+   "parent": "Glass Modern Ltd.",
+   "websites": [
+    {
+     "text": "glassmodern.bandcamp.com",
+     "url": "https://glassmodern.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/glassrecordsoflondon",
+     "url": "https://www.facebook.com/glassrecordsoflondon"
+    },
+    {
+     "text": "instagram.com/glassmodernrecs",
+     "url": "https://www.instagram.com/glassmodernrecs/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1488970": {
@@ -69815,6 +69956,7 @@
   "source": "discogs"
  },
  "dg:157322": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 157322,
@@ -69877,6 +70019,27 @@
   "parents": [
    "Sonic Wax Records Limited"
   ],
+  "profile": {
+   "bio": "Soul label run by Lee Jeffries (2).\nLabel manager: Adam Buchanan (2).\nSee also Sonic Wax Pressing.",
+   "image": "https://i.discogs.com/0ywDemlf0J3X5W3rNFyYP6IPKoJuTjYnQdtpZCA9czo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1NzMy/Mi0xNjY2NTM4NzM4/LTc1MTkuanBlZw.jpeg",
+   "location": null,
+   "parent": "Sonic Wax Records Limited",
+   "websites": [
+    {
+     "text": "sonicwax.io",
+     "url": "https://sonicwax.io/"
+    },
+    {
+     "text": "facebook.com/sonicwaxrecords",
+     "url": "https://www.facebook.com/sonicwaxrecords/"
+    },
+    {
+     "text": "instagram.com/sonicwax",
+     "url": "https://www.instagram.com/sonicwax/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:157449": {
@@ -75121,6 +75284,7 @@
   "source": "discogs"
  },
  "dg:1734870": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1734870,
@@ -75138,6 +75302,14 @@
   "last_checked": "2026-12-04",
   "name": "Flex7 Recordings",
   "parents": [],
+  "profile": {
+   "bio": "Nicolas Laugier aka  The Reflex's label.",
+   "image": "https://i.discogs.com/TbZYLCBnY4LpCOuU6e2JsAKYEu7lygxZO7rIGxvmNb4/rs:fit/g:sm/q:90/h:124/w:289/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MzQ4/NzAtMTc1Mzg4OTMw/OS01NjA0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1734946": {
@@ -77277,6 +77449,7 @@
   "source": "discogs"
  },
  "dg:1788124": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1788124,
@@ -77289,6 +77462,14 @@
   "last_checked": "2026-12-04",
   "name": "Just Like The Night",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1788482": {
@@ -78046,6 +78227,7 @@
   "source": "discogs"
  },
  "dg:1809245": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1809245,
@@ -78097,6 +78279,39 @@
   "last_checked": "2026-12-04",
   "name": "LRK Records",
   "parents": [],
+  "profile": {
+   "bio": "Independent record label focused on Soul / R&B / Blues / Jazz. \nBased in Cambridgeshire, UK.",
+   "image": "https://i.discogs.com/ORWJT42RT0tmFMqarSZeEZwc-01ryHs37mEl7KobK7o/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4MDky/NDUtMTYwNzkzNjcz/MC01MjQwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "discogs.com/user/LRK_Records",
+     "url": "https://www.discogs.com/user/LRK_Records"
+    },
+    {
+     "text": "lrkrecords.bandcamp.com",
+     "url": "https://lrkrecords.bandcamp.com/"
+    },
+    {
+     "text": "facebook.com/LRKrecords1",
+     "url": "https://www.facebook.com/LRKrecords1"
+    },
+    {
+     "text": "instagram.com/lrk_records",
+     "url": "https://www.instagram.com/lrk_records/"
+    },
+    {
+     "text": "youtube.com/channel/UCcK-m2siSBmNqLhf0C7HP7g",
+     "url": "https://www.youtube.com/channel/UCcK-m2siSBmNqLhf0C7HP7g"
+    },
+    {
+     "text": "twitter.com/LRK_Records?s=09",
+     "url": "https://twitter.com/LRK_Records?s=09"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:18108": {
@@ -80942,6 +81157,7 @@
   "source": "discogs"
  },
  "dg:187931": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 187931,
@@ -80994,6 +81210,14 @@
   "last_checked": "2026-12-04",
   "name": "Birdman Sound Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1881081": {
@@ -81765,6 +81989,7 @@
   "source": "discogs"
  },
  "dg:1900078": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1900078,
@@ -81779,6 +82004,14 @@
   "last_checked": "2026-12-04",
   "name": "Vegetable Records",
   "parents": [],
+  "profile": {
+   "bio": "UK",
+   "image": "https://i.discogs.com/lXnD6b0OKukuhUxaMZdFEEaOGs37vemOzC-3KfuAR7U/rs:fit/g:sm/q:90/h:172/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MDAw/NzgtMTYwMDIyMzcz/OS0xMjYxLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1900856": {
@@ -83883,6 +84116,7 @@
   "source": "discogs"
  },
  "dg:1943907": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1943907,
@@ -83920,6 +84154,14 @@
   "last_checked": "2026-11-27",
   "name": "Billywitch",
   "parents": [],
+  "profile": {
+   "bio": "Billywitch is a new record label marketed and distributed by Mega Dodo. Billywitch will be releasing limited edition runs of vinyl LPs and compact discs",
+   "image": "https://i.discogs.com/MfFRPBXZ79H5KQ7bGgSjjEJehG73SSLSaBPiqww24Ls/rs:fit/g:sm/q:90/h:256/w:381/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5NDM5/MDctMTYwNjc2NjA2/NC00NzM4LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1947189": {
@@ -83973,6 +84215,7 @@
   "source": "discogs"
  },
  "dg:1951995": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 1951995,
@@ -84025,6 +84268,19 @@
   "last_checked": "2026-12-04",
   "name": "Epsilon Record Co.",
   "parents": [],
+  "profile": {
+   "bio": "UK",
+   "image": "https://i.discogs.com/_VMx3axOz-e4rwQgT0RTL5vnwRwTodD5BsWdFWeU2D4/rs:fit/g:sm/q:90/h:384/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5NTE5/OTUtMTY3NzU5NDk2/MS05NzAwLnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "epsilonrecord.com",
+     "url": "https://www.epsilonrecord.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:1955238": {
@@ -87314,6 +87570,7 @@
   "source": "discogs"
  },
  "dg:217007": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 217007,
@@ -87360,6 +87617,23 @@
   "last_checked": "2026-12-04",
   "name": "The Twenty First Century Recording Company",
   "parents": [],
+  "profile": {
+   "bio": "Also known as \"21st Century Recording Company\" and \"Twenty First Century Recording Company\"\n\nThe Twenty First Century Recording Company was originally formed in 1994 by The Alarm lead singer and songwriter Mike Peters, as a way to express his and the band's creativity beyond the limits of the traditional record label. The first ever release was a companion piece to Mike's then solo album 'Breathe' and since then, the label has grown to become the official home for all the creative works of Mike Peters and The Alarm in the modern era.",
+   "image": "https://i.discogs.com/qKpty0LHikpTuwIUGwbpJpAADHkqxIUHznrtbcwoiLE/rs:fit/g:sm/q:90/h:126/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzAw/Ny0xMzkyMTMyNjg0/LTY0OTIucG5n.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "thealarm.myshopify.com/pages/about-us",
+     "url": "http://thealarm.myshopify.com/pages/about-us"
+    },
+    {
+     "text": "thealarm.com",
+     "url": "http://www.thealarm.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:217150": {
@@ -91783,6 +92057,7 @@
   "source": "discogs"
  },
  "dg:240791": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 240791,
@@ -91807,6 +92082,18 @@
   "last_checked": "2026-12-04",
   "name": "Pod Music",
   "parents": [],
+  "profile": {
+   "bio": "Label founded in 1992 by , after her separation with A&M records. \nThe associated company between 1992 and 1996 was .",
+   "image": "https://i.discogs.com/rElOpQRhcjvUmdOsSo81rrzXDldXwmzoQX0r3NkUuDU/rs:fit/g:sm/q:90/h:360/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0MDc5/MS0xMzgyNzE5NzMz/LTg0OTAuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": {
+    "extract": "P.O.D. is an American Christian nu metal band formed in 1992 and based in San Diego, California. The band's line-up consists of vocalist Paul Joshua \"Sonny\" Sandoval, bassist Mark \"Traa\" Daniels, guitarist Marcos Curiel, and drummer Zachary Christopherr. They have sold over 12 million records worldwide.",
+    "title": "P.O.D.",
+    "url": "https://en.wikipedia.org/wiki/P.O.D."
+   }
+  },
   "source": "discogs"
  },
  "dg:2410": {
@@ -102437,6 +102724,7 @@
   "source": "discogs"
  },
  "dg:321759": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 321759,
@@ -102451,6 +102739,14 @@
   "last_checked": "2026-12-04",
   "name": "Total Summoning",
   "parents": [],
+  "profile": {
+   "bio": "Nocturnal Transmissions, Manchester.",
+   "image": "https://i.discogs.com/yq-fraIrEFyFrmiyVe-nssom5gBuXljjOIdyHrGoxUw/rs:fit/g:sm/q:90/h:546/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMyMTc1/OS0xMzIzMzAyMDE3/LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:32218": {
@@ -107052,6 +107348,7 @@
   "source": "discogs"
  },
  "dg:3484801": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3484801,
@@ -107111,6 +107408,23 @@
   "parents": [
    "Impressed Recordings Pty Ltd"
   ],
+  "profile": {
+   "bio": "Australian label specializing in limited, numbered pressings. Founded 2023.",
+   "image": "https://i.discogs.com/WhBFiaX93Ka_48mp6chIT8Iitgkw_KNVl75QqdjFirs/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0ODQ4/MDEtMTcwMDczOTMw/Ny04OTk1LnBuZw.jpeg",
+   "location": null,
+   "parent": "Impressed Recordings Pty Ltd",
+   "websites": [
+    {
+     "text": "impressedrecordings.com",
+     "url": "https://impressedrecordings.com/"
+    },
+    {
+     "text": "instagram.com/impressedrecordings",
+     "url": "https://www.instagram.com/impressedrecordings/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:348645": {
@@ -112449,6 +112763,7 @@
   "source": "discogs"
  },
  "dg:38146": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 38146,
@@ -112473,9 +112788,22 @@
   "parents": [
    "Twilight Records (6)"
   ],
+  "profile": {
+   "bio": "see also Communion Label",
+   "image": "https://i.discogs.com/Wq4QdYnQOZzPVeku-qNNFEuu5LG6YpI92lb4BqRSjok/rs:fit/g:sm/q:90/h:570/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4MTQ2/LTE3MjkzMzI2NDUt/NDY4Ny5qcGVn.jpeg",
+   "location": null,
+   "parent": "Twilight Records",
+   "websites": [],
+   "wiki": {
+    "extract": "Communion Music is a British independent music company that includes a record label,, a publishing company and a concert promoter.",
+    "title": "Communion Music",
+    "url": "https://en.wikipedia.org/wiki/Communion_Music"
+   }
+  },
   "source": "discogs"
  },
  "dg:3814864": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3814864,
@@ -112490,6 +112818,14 @@
   "last_checked": "2026-12-04",
   "name": "Root Note",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3815500": {
@@ -112654,6 +112990,7 @@
   "source": "discogs"
  },
  "dg:382606": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 382606,
@@ -112694,6 +113031,14 @@
   "last_checked": "2026-12-04",
   "name": "Jcpl",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3826925": {
@@ -113107,6 +113452,7 @@
   "source": "discogs"
  },
  "dg:3843230": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 3843230,
@@ -113129,6 +113475,19 @@
   "last_checked": "2026-12-04",
   "name": "Phzle Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/1vINjy-YIaEuvhELR9xToQrVKNksiJQK-Bvmg2SdgNQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NDMy/MzAtMTc3Nzg2MTc2/OC0xNjA0LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "phzle.com",
+     "url": "https://phzle.com"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3847202": {
@@ -115972,6 +116331,7 @@
   "source": "discogs"
  },
  "dg:3994083": {
+  "about_checked": "2026-12-17",
   "city": "London, UK",
   "city_checked": true,
   "discogs_id": 3994083,
@@ -115998,6 +116358,27 @@
   "last_checked": "2026-12-04",
   "name": "5dB Records",
   "parents": [],
+  "profile": {
+   "bio": "5dB are an independent label and creative community based in West London. It features three recording and mixing studios, two songwriting and production suites, one photographic studio, a workshop for servicing and repairs, canteen, and off-site accommodation.",
+   "image": "https://i.discogs.com/uF_WzgxnEkdx7sbTDL6dvKzYhttO4_gEGjeNsVJvfMs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5OTQw/ODMtMTc2NzgwODQ1/MC01NjY3LnBuZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "5db.com",
+     "url": "https://www.5db.com/"
+    },
+    {
+     "text": "instagram.com/5dbmedia",
+     "url": "https://www.instagram.com/5dbmedia/"
+    },
+    {
+     "text": "linkedin.com/company/5db",
+     "url": "https://linkedin.com/company/5db"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:3996558": {
@@ -120184,6 +120565,7 @@
   "source": "discogs"
  },
  "dg:4265860": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4265860,
@@ -120228,6 +120610,14 @@
   "parents": [
    "Kong Studios Essex Ltd."
   ],
+  "profile": {
+   "bio": "British record label owned by the band Gorillaz.\n\nThe label's first releases were Gorillaz's 2026 studio album and its singles. Co-founder Damon Albarn has stated that he would be interested in the label featuring artists other than Gorillaz in the future.\n\nSee also Kong Studios",
+   "image": null,
+   "location": null,
+   "parent": "Kong Studios Essex Ltd.",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4267051": {
@@ -120424,6 +120814,7 @@
   "source": "discogs"
  },
  "dg:4272241": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4272241,
@@ -120439,6 +120830,19 @@
   "last_checked": "2026-12-04",
   "name": "Hastings Got Soul",
   "parents": [],
+  "profile": {
+   "bio": "Record label of Printed Matter Book & Record Shop in Hastings. UK.",
+   "image": "https://i.discogs.com/zy7_dyJs6-4e5_rctJefHxzGTn94AcIILNc-82E3jMo/rs:fit/g:sm/q:90/h:189/w:337/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyNzIy/NDEtMTc1ODgxNjY3/OS04NjUwLmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "printedmatterhastings.co.uk",
+     "url": "https://www.printedmatterhastings.co.uk/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:427458": {
@@ -121242,6 +121646,7 @@
   "source": "discogs"
  },
  "dg:4315378": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4315378,
@@ -121255,6 +121660,14 @@
   "last_checked": "2026-10-23",
   "name": "Studio High Vis",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:43155": {
@@ -121713,6 +122126,7 @@
   "source": "discogs"
  },
  "dg:4351024": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4351024,
@@ -121728,6 +122142,14 @@
   "last_checked": "2026-12-04",
   "name": "Freddie Halkon",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4355710": {
@@ -122811,6 +123233,7 @@
   "source": "discogs"
  },
  "dg:4428274": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4428274,
@@ -122827,6 +123250,39 @@
   "last_checked": "2026-12-04",
   "name": "Serpent Sun Records",
   "parents": [],
+  "profile": {
+   "bio": "Extreme metal label from Glastonbury, UK. Started in 2025.",
+   "image": "https://i.discogs.com/BGzbz-VJgjChDJMXDn3uQjUitxo3lOHXzwlTvQCNADY/rs:fit/g:sm/q:90/h:500/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Mjgy/NzQtMTc5MDc4MjQ2/NC04MTM5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "serpentsunrecords.com",
+     "url": "https://serpentsunrecords.com/"
+    },
+    {
+     "text": "shop.silentfuture.se/serpent-sun",
+     "url": "https://shop.silentfuture.se/serpent-sun"
+    },
+    {
+     "text": "facebook.com/serpentsunrecords",
+     "url": "https://www.facebook.com/serpentsunrecords/"
+    },
+    {
+     "text": "instagram.com/serpent_sun_records",
+     "url": "https://www.instagram.com/serpent_sun_records/"
+    },
+    {
+     "text": "youtube.com/@serpentsunrecords",
+     "url": "https://www.youtube.com/@serpentsunrecords"
+    },
+    {
+     "text": "serpentsunrecords.bandcamp.com",
+     "url": "https://serpentsunrecords.bandcamp.com/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4429279": {
@@ -130546,6 +131002,7 @@
   "source": "discogs"
  },
  "dg:4783412": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4783412,
@@ -130559,6 +131016,14 @@
   "last_checked": "2026-12-04",
   "name": "Consensual Sound",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4784138": {
@@ -131596,6 +132061,7 @@
   "source": "discogs"
  },
  "dg:4803282": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4803282,
@@ -131607,6 +132073,14 @@
   "last_checked": "2026-12-04",
   "name": "Red Telephone Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": "https://i.discogs.com/OUcwI8PbUc6bfJ1W1LP7J__UVBvv9mBLBNc-7VM7pCQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MDMy/ODItMTc5NTk4MzQ4/NS02ODI5LmpwZWc.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4803402": {
@@ -131803,6 +132277,7 @@
   "source": "discogs"
  },
  "dg:4807491": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4807491,
@@ -131814,6 +132289,14 @@
   "last_checked": "2026-12-04",
   "name": "Stroud Green Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4808727": {
@@ -131867,6 +132350,7 @@
   "source": "discogs"
  },
  "dg:4809150": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 4809150,
@@ -131878,6 +132362,14 @@
   "last_checked": "2026-12-04",
   "name": "Kvlt.as.Fvck Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4809456": {
@@ -132381,6 +132873,7 @@
   "source": "discogs"
  },
  "dg:487557": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 487557,
@@ -132436,6 +132929,23 @@
   "parents": [
    "Silva Screen Records Ltd."
   ],
+  "profile": {
+   "bio": "UK label.",
+   "image": "https://i.discogs.com/ekpMFCWglnHYF5N2bJxWlGYUiXzMVxqFJ_lAaly961I/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4NzU1/Ny0xNDA2NjQyODgz/LTE2OTkuanBlZw.jpeg",
+   "location": null,
+   "parent": "Silva Screen Records Ltd.",
+   "websites": [
+    {
+     "text": "sorecordings.com",
+     "url": "https://sorecordings.com/"
+    },
+    {
+     "text": "instagram.com/sorecordings",
+     "url": "https://www.instagram.com/sorecordings/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:48857": {
@@ -136098,6 +136608,7 @@
   "source": "discogs"
  },
  "dg:547028": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 547028,
@@ -136113,6 +136624,14 @@
   "last_checked": "2026-12-04",
   "name": "Legacy Sounds UK",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:54833": {
@@ -138989,6 +139508,7 @@
   "source": "discogs"
  },
  "dg:613584": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 613584,
@@ -139049,6 +139569,19 @@
   "last_checked": "2026-12-04",
   "name": "Link2Wales",
   "parents": [],
+  "profile": {
+   "bio": "Label set up by Neil Crud to run alongside the link2wales.co.uk website",
+   "image": "https://i.discogs.com/OvN-uCPaXiYJD3zZhrSDprS5bGH8QyJ3VhKt2IHqn9Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYxMzU4/NC0xNTM3Mzg4NDU1/LTk0NjIuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [
+    {
+     "text": "link2wales.co.uk",
+     "url": "http://link2wales.co.uk/"
+    }
+   ],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:616873": {
@@ -143276,6 +143809,7 @@
   "source": "discogs"
  },
  "dg:70456": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 70456,
@@ -143336,6 +143870,31 @@
   "parents": [
    "Doctor Bird Records"
   ],
+  "profile": {
+   "bio": "Label Code: LC 04037.\nDoctor Bird is a label; for the company use Doctor Bird Records.\nRevived by Trojan Records in 1970 for just 3 releases (DB 1501 - DB 1503).\nThe label was relaunched in 2017 as a division of Cherry Red Records (2), specialising in vintage Jamaican sounds licensed from the catalogue of Trojan Records.\n\nDoctor Bird was founded in the UK by Australian sound engineer and original Island Records shareholder Graeme Goodall. \nGoodall was sent to Jamaica in 1954 to set up the first FM radio network in Kingston, Radio Jamaica Rediffusion, or RJR. He then began engineering sessions in RJR's studio such as Lance Hayward At The Half Moon for Island Records (1959). In 1961 he built Federal Studio for Lebanese-Jamaican Ken Khouri, already in the recording business, and assisted Coxson Dodd with the construction of Studio One in 1963.\nGoodall produced and engineered countless recordings at Federal in the ska era and developed close relationships with Leslie Kong of Beverley's Records and musician/bandleader Byron Lee. \nIn 1966 Goodall relocated to the UK where he formed Doctor Bird records, named after Jamaica's national bird, a double long-tailed hummingbird (the biggest in the world), which issued numerous Jamaican rocksteady releases throughout 1967. In the same year he launched Pyramid Records for the dissemination of Leslie Kong's Jamaican productions exclusively. He was also the man behind JJ and Rio.\nIn 1969 Pyramid scored a massive hit with Desmond Dekker's \"Isr",
+   "image": "https://i.discogs.com/aSYN48OJHrOjAwd8JOM55hqxQzIdBYs10F4rnVrrCt0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwNDU2/LTE1NTIxNjYzNjgt/NDk1NS5qcGVn.jpeg",
+   "location": null,
+   "parent": "Doctor Bird Records",
+   "websites": [
+    {
+     "text": "cherryred.co.uk/product-category/doctor-bird",
+     "url": "https://www.cherryred.co.uk/product-category/doctor-bird/"
+    },
+    {
+     "text": "facebook.com/DoctorBirdRecords",
+     "url": "https://www.facebook.com/DoctorBirdRecords"
+    },
+    {
+     "text": "twitter.com/CherryRedGroup",
+     "url": "https://twitter.com/CherryRedGroup"
+    }
+   ],
+   "wiki": {
+    "extract": "\n\nDoctor Bird was a British and Jamaican record label named after the Jamaican doctor bird. It was founded by Graeme Goodall after his break from Island Records. By 1971 it had a subsidiary Jazz Workshop Records.",
+    "title": "Doctor Bird Records",
+    "url": "https://en.wikipedia.org/wiki/Doctor_Bird_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:705215": {
@@ -143782,6 +144341,7 @@
   "source": "discogs"
  },
  "dg:719488": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 719488,
@@ -143804,6 +144364,14 @@
   "last_checked": "2026-12-04",
   "name": "Natural High Music",
   "parents": [],
+  "profile": {
+   "bio": "Label from Blaise Davis (2) & Jordan Armond",
+   "image": "https://i.discogs.com/wRtBYU2cKetG9APy-z2IaMxP2B5ktOyBwAKmEpvQdTs/rs:fit/g:sm/q:90/h:470/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcxOTQ4/OC0xNDkwNjU0MDE1/LTY0MDkuanBlZw.jpeg",
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:719528": {
@@ -148126,6 +148694,7 @@
   "source": "discogs"
  },
  "dg:807269": {
+  "about_checked": "2026-12-17",
   "city": "UK",
   "city_checked": true,
   "discogs_id": 807269,
@@ -148150,6 +148719,14 @@
   "last_checked": "2026-12-04",
   "name": "First Run Records",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:811359": {
