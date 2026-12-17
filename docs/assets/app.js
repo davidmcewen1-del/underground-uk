@@ -164,6 +164,16 @@
   let registerCards = () => {};   // set in the player section
   let paintSetButton = () => {};
   let renderSet = null;           // set on the Set crate page
+  // Shared sets carry their tracks' details: a friend's track that isn't in your crate is kept with the
+  // crate's tracks (so it shows and plays in the set) but marked _shared, and left out of "All saved tracks".
+  function mergeShared() {
+    Object.values(setLists).forEach((l) => {
+      if (!l || !l.items) return;
+      Object.entries(l.items).forEach(([id, it]) => { if (!setItems[id]) setItems[id] = Object.assign({ _shared: true }, it); });
+    });
+  }
+  const inCrate = (id) => Boolean(setItems[id] && !setItems[id]._shared);
+  const crateIds = () => Object.keys(setItems).filter(inCrate);
   const setLists = {};            // named sets: id -> {name, tracks: [ids in play order]}
   const currentList = () => { const id = localStorage.getItem("set-list") || ""; return setLists[id] ? id : ""; };
   let playIn = () => {};          // play every card in a container, in order (set in the player section)
@@ -1178,7 +1188,8 @@
     const b = document.getElementById("pl-set");
     if (!b) return;
     b.hidden = !tracks.length || !currentRef.startsWith("bc:");
-    const id = setId(), inSet = Boolean(setItems[id]);
+    mergeShared();
+    const id = setId(), inSet = inCrate(id);
     const sets = Object.values(setLists).filter((l) => l.tracks.includes(id));
     b.textContent = !inSet ? "+ Set" : sets.length === 1 ? "✓ " + sets[0].name : sets.length ? "✓ " + sets.length + " sets" : "✓ In crate";
     b.setAttribute("aria-pressed", String(inSet));
@@ -1193,9 +1204,10 @@
     const id = setId(n);
     const t = tracks[n];
     try {
-      if (setItems[id]) {
+      if (inCrate(id)) {
         await call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) });
         delete setItems[id];
+        mergeShared();
         say("Taken out of your set crate");
       } else {
         const link = current.querySelector("a.btn.bc");
@@ -1224,7 +1236,7 @@
   let setMenu = null;
   async function addToCrate(n) {
     const id = setId(n), t = tracks[n];
-    if (setItems[id]) return id;
+    if (inCrate(id)) return id;
     const link = current.querySelector("a.btn.bc");
     const artist = document.getElementById("pl-artist").textContent;
     const r = await call("/set", { method: "POST", body: JSON.stringify({
@@ -1635,7 +1647,7 @@
     function mixesFor(id) {
       const p = a(id);
       if (!p.bpm || !p.camelot) return null;
-      return Object.keys(setItems)
+      return crateIds()
         .filter((x) => x !== id && a(x).bpm && a(x).camelot && keysMix(p.camelot, a(x).camelot))
         .map((x) => ({ x: x, d: (a(x).bpm - p.bpm) / p.bpm }))
         .filter((o) => Math.abs(o.d) <= 0.06)
@@ -1695,12 +1707,22 @@
     function paintPick() {
       const keep = currentList();
       pick.innerHTML = "";
-      pick.appendChild(new Option("All saved tracks (" + Object.keys(setItems).length + ")", ""));
+      mergeShared();
+      pick.appendChild(new Option("All saved tracks (" + crateIds().length + ")", ""));
       Object.entries(setLists).sort((x, y) => x[1].name.localeCompare(y[1].name))
-        .forEach(([id, l]) => pick.appendChild(new Option(l.name + " (" + l.tracks.filter((t) => setItems[t]).length + ")", id)));
+        .forEach(([id, l]) => pick.appendChild(new Option((l.shared ? "👥 " : "") + l.name + " (" + l.tracks.filter((t) => setItems[t]).length + ")", id)));
       pick.value = setLists[keep] ? keep : "";
       const inList = Boolean(pick.value);
-      ["set-rename", "set-delete", "set-share"].forEach((x) => { const b = document.getElementById(x); if (b) b.hidden = !inList; });
+      ["set-rename", "set-delete", "set-share", "set-collab"].forEach((x) => { const b = document.getElementById(x); if (b) b.hidden = !inList; });
+      // A shared set: who's in it and who changed it last; "Delete" leaves it unless you started it.
+      const l = setLists[pick.value], whoBox = document.getElementById("set-who");
+      if (whoBox) {
+        whoBox.hidden = !(l && l.shared);
+        if (l && l.shared) whoBox.textContent = "👥 Shared: " + l.members.map((m) => m.name).join(", ") + (l.edited ? " · last change by " + l.edited.by : "");
+      }
+      const del = document.getElementById("set-delete"), collab = document.getElementById("set-collab");
+      if (del) del.textContent = l && l.shared && !l.mine ? "Leave set" : "Delete set";
+      if (collab) { collab.textContent = l && l.shared ? "👥 Who's in it" : "👥 Make it shared"; if (l && l.shared && !l.mine) collab.hidden = true; }
       sortBox.hidden = inList;
     }
 
@@ -1716,6 +1738,45 @@
       });
       if (!tracks.length) { say("This set is empty."); return; }
       openSend({ item: { kind: "set", name: l.name, tracks } }, 24, "Share “" + l.name + "” with…");
+    });
+
+    // 👥 Make it shared / Who's in it: tick friends who can edit this set with you.
+    const collabBtn = document.getElementById("set-collab");
+    if (collabBtn) collabBtn.addEventListener("click", async (e) => {
+      e.stopPropagation();
+      const lid = pick.value, l = setLists[lid];
+      if (!l) return;
+      let list;
+      try { list = await who(); } catch (err) { say("Shared sets need the vote server updated (version 10)."); return; }
+      if (!list.people.length) { say("No one else is on the site yet: add friends in Settings → People."); return; }
+      const now = new Set((l.members || []).map((m) => m.id));
+      const box = document.createElement("div");
+      box.className = "set-menu collab-menu";
+      box.setAttribute("role", "dialog");
+      box.style.bottom = "24px";
+      box.innerHTML = '<p class="set-menu-head">' + (l.shared ? "Who can edit “" : "Share “") + escH(l.name) + '” with…</p>' +
+        list.people.map((p) => `<label class="set-menu-row"><input type="checkbox" value="${escH(p.id)}"${now.has(p.id) ? " checked" : ""}> ${escH(p.name)}</label>`).join("") +
+        '<p class="sub">They see it in their Set crate and Decks, and can add, move and take out tracks.</p>' +
+        '<div class="set-menu-foot"><button type="button" class="btn collab-go">' + (l.shared ? "Save" : "👥 Share it") + '</button><button type="button" class="btn collab-no">Cancel</button></div>';
+      box.addEventListener("click", (ev) => ev.stopPropagation());
+      document.body.appendChild(box);
+      const close = () => box.remove();
+      box.querySelector(".collab-no").addEventListener("click", close);
+      setTimeout(() => document.addEventListener("click", close, { once: true }), 0);
+      box.querySelector(".collab-go").addEventListener("click", async () => {
+        const members = Array.from(box.querySelectorAll("input:checked")).map((x) => x.value);
+        if (!l.shared && !members.length) { say("Tick who to share it with."); return; }
+        try {
+          const r = await call("/share-set", { method: "POST", body: JSON.stringify({ id: lid, members }) });
+          if (r.id !== lid) delete setLists[lid];
+          setLists[r.id] = r.list;
+          try { localStorage.setItem("set-list", r.id); } catch (err) { /* private mode */ }
+          close();
+          renderSet();
+          pick.value = r.id; renderSet();
+          say(l.shared ? "Saved who's in it." : "Shared: " + members.map((m) => (list.people.find((p) => p.id === m) || {}).name || m).join(", ") + " can edit it now.");
+        } catch (err) { say("Couldn't share it: try again."); }
+      });
     });
 
     function saveList(id, fields) {
@@ -1827,7 +1888,9 @@
       names.appendChild(el("p", "artist", item.artist));
       head.appendChild(names);
       body.appendChild(head);
-      body.appendChild(el("p", "meta", "from " + (item.release || "")));
+      const shl = listId && setLists[listId] && setLists[listId].shared ? setLists[listId] : null;
+      const addedBy = shl && shl.items && shl.items[id] ? shl.items[id].by : "";
+      body.appendChild(el("p", "meta", "from " + (item.release || "") + (addedBy ? " · added by " + addedBy : "")));
       body.appendChild(el("p", "dj", info.bpm ? Math.round(info.bpm) + " BPM · " + keyName(info.camelot)
         : "Tempo and key: at the next hourly update"));
       const formats = [info.digital ? "Digital " + info.digital : ""].concat(info.formats || []).filter(Boolean);
@@ -1883,7 +1946,8 @@
       note.maxLength = 200;
       note.placeholder = "Note, e.g. opener, into the dub";
       note.value = item.note || "";
-      note.addEventListener("change", () => save(id, { note: note.value }));
+      if (item._shared) { note.disabled = true; note.placeholder = "A friend's track: + Set it to keep it in your crate"; }
+      else note.addEventListener("change", () => save(id, { note: note.value }));
       row.appendChild(note);
       if (!listId) {
         row.appendChild(button("remove", "Remove", () => call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) })
@@ -1902,7 +1966,7 @@
       let ids;
       if (listId) ids = setLists[listId].tracks.filter((x) => setItems[x]);
       else {
-        ids = Object.keys(setItems);
+        ids = crateIds();
         if (sort === "bpm") ids.sort((x, y) => (a(x).bpm || 999) - (a(y).bpm || 999));
         else if (sort === "key") ids.sort((x, y) => camelotOrder(a(x).camelot) - camelotOrder(a(y).camelot) || (a(x).bpm || 0) - (a(y).bpm || 0));
         else ids.sort((x, y) => (setItems[y].at || "").localeCompare(setItems[x].at || ""));
@@ -1921,7 +1985,7 @@
       if (!ids.length) {
         const msg = !pin ? "Tap here to enter your PIN and see your set crate."
           : listId ? "This set is empty: go to All saved tracks and use “Add to a set…”, or tap + Set in the player while this set is chosen."
-          : Object.keys(setItems).length ? "Nothing here with this filter."
+          : crateIds().length ? "Nothing here with this filter."
           : "Empty so far: play a Bandcamp record and tap + Set on the track you want.";
         setList.appendChild(el("p", "none", msg));
         if (!pin) setList.firstChild.addEventListener("click", () => askPin());
@@ -1957,8 +2021,10 @@
       if (name) saveList(id, { name: name });
     });
     document.getElementById("set-delete").addEventListener("click", () => {
-      const id = pick.value;
-      if (!confirm("Delete the set “" + setLists[id].name + "”? The tracks stay in your crate.")) return;
+      const id = pick.value, l = setLists[id];
+      const q = !l.shared ? "Delete the set “" + l.name + "”? The tracks stay in your crate."
+        : l.mine ? "Delete the shared set “" + l.name + "” for everyone in it?" : "Leave the shared set “" + l.name + "”? It carries on for the others.";
+      if (!confirm(q)) return;
       call("/lists", { method: "POST", body: JSON.stringify({ id: id, remove: true }) })
         .then(() => { delete setLists[id]; localStorage.setItem("set-list", ""); renderSet(); });
     });
@@ -2316,6 +2382,7 @@
     Promise.all([call("/set"), call("/lists").catch(() => ({}))]).then(([all, lists]) => {
       Object.assign(setItems, all);
       Object.assign(setLists, lists);
+      mergeShared();
       paintSetButton();
       if (renderSet) renderSet();
     }).catch(() => {});
