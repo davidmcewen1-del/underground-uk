@@ -231,7 +231,7 @@
   (function () {
     let who = null;
     try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
-    const main = document.querySelector("main.liked, main.taste-page, main.radio");
+    const main = document.querySelector("main.taste-page, main.radio");   // Liked is made for them (below)
     if (!who || who === "owner" || !main) return;
     const note = document.createElement("p");
     note.className = "guest-note";
@@ -1362,6 +1362,70 @@
     section.open = true;
     play(first);
   }));
+
+  // Liked, for someone signed in who isn't the site owner: made here from their own 👍, newest first,
+  // then a playlist per style, from the record list Search uses (so their likes never go on the public site).
+  (function () {
+    let who = null;
+    try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
+    const main = document.querySelector("main.liked");
+    if (!who || who === "owner" || !main || !worker) return;
+    const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const slug = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const old = cards.filter((c) => main.contains(c));          // the owner's cards: out of the lists
+    old.forEach((c) => { cards.splice(cards.indexOf(c), 1); const i = playable.indexOf(c); if (i >= 0) playable.splice(i, 1); });
+    main.innerHTML = '<p class="none">Loading your likes…</p>';
+    const jump = document.querySelector("nav.jump"); if (jump) jump.innerHTML = "";
+    const header = document.querySelector("header.top > div");
+    if (header) header.innerHTML = "<h1>👍 Liked</h1><p class=\"sub\">Your likes, " + esc(who) + ", newest first: all of them, then a playlist " +
+      "for each style. ▶ Play all plays one through; in the player, + Set files a track in your Set crate for the decks.</p>";
+    const card = (r) => {
+      const [key, title, artist, label, art, player, week] = r;
+      return `<article class="card" data-key="${esc(key)}"><div class="art">${art ? `<img src="${esc(art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<div class="noart" aria-hidden="true">♪</div>'}</div>
+        <div class="body"><h3><a class="more" href="release.html?k=${encodeURIComponent(key)}">${esc(title)}</a></h3><p class="artist">${esc(artist)}</p>
+        <p class="meta">${esc(label || "Self-released")} · ${esc(week)}</p>
+        <div class="links"><button type="button" class="btn play" data-player="${esc(player)}" aria-label="Play ${esc(title)}">▶ Play</button></div>
+        <div class="vote" role="group" aria-label="Rate this release"><button type="button" data-vote="1" aria-label="Thumbs up" aria-pressed="false">👍</button><button type="button" data-vote="-1" aria-label="Thumbs down" aria-pressed="false">👎</button></div></div></article>`;
+    };
+    Promise.all([call("/votes"), fetch("data/search.json").then((r) => r.json())]).then(([mine, index]) => {
+      Object.keys(mine).forEach((k) => (votes[k] = mine[k].vote));
+      const rows = new Map(index.map((r) => [r[0], r]));
+      const liked = Object.keys(mine).filter((k) => mine[k].vote > 0)
+        .sort((a, b) => String(mine[b].at || "").localeCompare(String(mine[a].at || "")));
+      const found = liked.filter((k) => rows.has(k)).map((k) => rows.get(k));
+      if (!found.length) {
+        main.innerHTML = '<p class="none">Nothing liked yet: tap 👍 on records you love (This week, Still to listen, Search) and they gather here.</p>';
+        return;
+      }
+      const groups = [["all likes", found]], byStyle = {};
+      found.forEach((r) => { const g = r[7] || "other"; (byStyle[g] = byStyle[g] || []).push(r); });
+      Object.keys(byStyle).sort((a, b) => (a === "other") - (b === "other") || a.localeCompare(b)).forEach((g) => groups.push([g, byStyle[g]]));
+      main.innerHTML = groups.map(([g, rs]) => `<details class="genre" id="g-${slug(g)}"${g === "all likes" ? " open" : ""}><summary><h2>${esc(g)}</h2>` +
+        `<span class="count">${rs.length}</span><button type="button" class="btn play play-all">▶ Play all</button></summary>` +
+        `<div class="grid">${rs.map(card).join("")}</div></details>`).join("") +
+        (liked.length > found.length ? `<p class="sub">${liked.length - found.length} more you liked from Bandcamp search arrive here after the next hourly update.</p>` : "");
+      if (jump) jump.innerHTML = groups.map(([g, rs]) => `<a class="chip" href="#g-${slug(g)}" data-target="g-${slug(g)}">${esc(g)} <span class="n">${rs.length}</span></a>`).join("");
+      const made = Array.from(main.querySelectorAll(".card"));
+      made.forEach((c) => {
+        cards.push(c); paint(c);
+        c.querySelectorAll(".vote button").forEach((b) => b.addEventListener("click", () => vote(c, Number(b.dataset.vote)).then((v) => votedOn(c, v))));
+      });
+      registerCards(made);
+      main.querySelectorAll("button.play-all").forEach((b) => b.addEventListener("click", (e) => {
+        e.preventDefault(); e.stopPropagation();
+        const section = b.closest("details"), first = playable.find((c) => section.contains(c) && !c.hidden);
+        if (!first) return;
+        scope = section; section.open = true; play(first);
+      }));
+      if (jump) jump.querySelectorAll(".chip").forEach((chip) => chip.addEventListener("click", (e) => {
+        const section = document.getElementById(chip.dataset.target);
+        if (!section) return;
+        e.preventDefault(); section.open = true; section.scrollIntoView({ behavior: "smooth", block: "start" });
+      }));
+    }).catch((e) => {
+      main.innerHTML = '<p class="none">' + (e.message === "pin" ? "Sign in again in Settings to see your likes." : "Couldn't load your likes: try again in a moment.") + "</p>";
+    });
+  })();
   if (bar) {
     document.getElementById("pl-prev").addEventListener("click", () => step(-1));
     document.getElementById("pl-next").addEventListener("click", () => step(1));
