@@ -816,7 +816,7 @@ def dj_page(cfg):
     body = f"""<header class="top compact">
  <div>
   <h1>Decks</h1>
-  <p class="sub">Practise mixes with your Set crate: tempo with keylock, sync, EQ, crossfader, headphone cue,
+  <p class="sub">Practise mixes with your Set crate: tempo with master tempo (keylock), sync, EQ, crossfader, headphone cue,
   and record the mix. 🎧 Outputs sets where the master and the cue go. Auto mix plays the set chosen below in its
   order and mixes each track into the next, for when you just want to listen.</p>
  </div>

@@ -249,7 +249,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 12, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 13, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -318,7 +318,7 @@ export default {
       try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
       const doc = (await env.VOTES.get(P + "x:dj", "json")) || { cues: {}, grid: {} };
       const okId = (id) => typeof id === "string" && id.length <= 200 && /^(bc:[a-z]+:\d+:\d+|file:.+)$/.test(id);
-      const okCues = (v) => Array.isArray(v) && v.length === 4 && v.every((x) => x === null || (typeof x === "number" && x >= 0 && x < 36000));
+      const okCues = (v) => Array.isArray(v) && (v.length === 4 || v.length === 8) && v.every((x) => x === null || (typeof x === "number" && x >= 0 && x < 36000));
       const okGrid = (v) => v && typeof v === "object" && [0.5, 1, 2].includes(v.mult) && typeof v.shift === "number" && Math.abs(v.shift) < 5 &&
         (v.bar === null || v.bar === undefined || [0, 1, 2, 3].includes(v.bar));
       let changed = 0;
