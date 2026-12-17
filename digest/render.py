@@ -370,7 +370,10 @@ def site_nav(prefix):
 
 
 def _page(title, body, prefix, worker_url):
-    v = _asset_version()
+    # The 2,700 label pages and the older weeks (in folders, prefix "../") link the scripts without the fingerprint,
+    # so a code change doesn't rewrite them all (and grow the repository by thousands of files an hour). GitHub
+    # serves the scripts with a 10-minute cache, so those pages are never more than 10 minutes behind.
+    v = _asset_version() if prefix != "../" else ""
     if 'id="player"' not in body and 'class="dj' not in body:
         body += "\n" + PLAYER  # every page can show what's playing (the Decks have their own sound)
     return f"""<!doctype html>
@@ -381,13 +384,13 @@ def _page(title, body, prefix, worker_url):
 <meta name="theme-color" content="#141412">
 <meta name="robots" content="noindex, nofollow">
 <title>{escape(title)}</title>
-<link rel="stylesheet" href="{prefix}assets/style.css?v={v}">
+<link rel="stylesheet" href="{prefix}assets/style.css{"?v=" + v if v else ""}">
 </head>
 <body data-worker="{escape(worker_url)}">
 {site_nav(prefix)}
 {body}
-<script src="{prefix}assets/eq.js?v={v}"></script>
-<script src="{prefix}assets/app.js?v={v}"></script>
+<script src="{prefix}assets/eq.js{"?v=" + v if v else ""}"></script>
+<script src="{prefix}assets/app.js{"?v=" + v if v else ""}"></script>
 </body>
 </html>
 """
@@ -1291,6 +1294,12 @@ def _long_text(text, cls):
             f'<p>{escape(text[cut:].strip())}</p></details>')
 
 
+def _top(counter, n):
+    """The n most common, ties in A-Z order (Counter.most_common keeps ties in whatever order they came, which
+    changes from run to run and rewrote every label page each hour)."""
+    return sorted(counter.items(), key=lambda kv: (-kv[1], str(kv[0]).lower()))[:n]
+
+
 def _label_facts(releases, catalogue, profile, all_votes, related, name=""):
     """Facts about a label from the site's own records: styles, artists, radio, your votes, kin."""
     from .discogs import UK_CITIES
@@ -1309,12 +1318,12 @@ def _label_facts(releases, catalogue, profile, all_votes, related, name=""):
     if years:
         rows.append(("Releases from", f"{years[0]}" + (f" to {years[-1]}" if years[-1] != years[0] else "")))
     if tags:
-        rows.append(("Styles", escape(", ".join(t for t, _ in tags.most_common(8)))))
-    names = [a for a, _ in artists.most_common(14) if a and norm(a) not in ("various", "various artists", norm(name))]
+        rows.append(("Styles", escape(", ".join(t for t, _ in _top(tags, 8)))))
+    names = [a for a, _ in _top(artists, 14) if a and norm(a) not in ("various", "various artists", norm(name))]
     if names:
         rows.append(("Artists", escape(", ".join(names[:10]))))
     if shows:
-        rows.append(("On the radio", escape(", ".join(f"{s} ({n})" if n > 1 else s for s, n in shows.most_common(6)))))
+        rows.append(("On the radio", escape(", ".join(f"{s} ({n})" if n > 1 else s for s, n in _top(shows, 6)))))
     if ups or downs:
         rows.append(("Your votes", f"{ups} 👍" + (f" · {downs} 👎" if downs else "") + f" of {len(releases)} here"))
     if related:
@@ -1483,7 +1492,7 @@ def write_labels(cfg, labels, digests, saved, all_votes):
     names = {m: clean_name(e.get("name")) or m for _, m, e, _ in built}
     for keys, main_key, merged, releases in built:
         kin = Counter(o for r in releases for o in by_artist.get(norm(clean_name(r.get("artist"))), ()) if o != main_key)
-        related = [(label_slug(o), names[o]) for o, _ in kin.most_common(6)]
+        related = [(label_slug(o), names[o]) for o, _ in _top(kin, 6)]
         is_featured = featured & set(keys)
         for key in keys:
             entry = dict(merged, followed=labels[key].get("followed") or merged.get("followed"))
