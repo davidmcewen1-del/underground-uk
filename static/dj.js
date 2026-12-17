@@ -2537,11 +2537,26 @@
     // The feedback catcher: six narrow notches, set where the mic starts to ring.
     const notches = Array.from({ length: 6 }, () => { const n = ctx.createBiquadFilter(); n.type = "peaking"; n.Q.value = 18; n.gain.value = 0; n.frequency.value = 1000; return n; });
     src.connect(hp); hp.connect(bp);
-    notches.reduce((prev, n) => { prev.connect(n); return n; }, bp).connect(drive);
-    drive.connect(gate); gate.connect(level);
+    const lastNotch = notches.reduce((prev, n) => { prev.connect(n); return n; }, bp);
+    lastNotch.connect(drive);
+    // The frequency shifter (+5 Hz, in keylock-worklet.js): each trip round the speaker and back lands a little
+    // higher, so a ring can't stack up on itself. Slotted in once the worklet has loaded.
+    if (ctx.audioWorklet) {
+      workletReady = workletReady || ctx.audioWorklet.addModule(workletUrl);
+      workletReady.then(() => {
+        if (mic.chains.get(from) !== c) return;
+        const fsh = new AudioWorkletNode(ctx, "freq-shift", { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] });
+        lastNotch.disconnect(); lastNotch.connect(fsh); fsh.connect(drive);
+        c.shifter = fsh;
+      }).catch(() => { /* no shifter: the notches still work */ });
+    }
+    // The voice gate, after a 60 ms look-ahead (the watch below hears the mic before the gate does).
+    const ahead = ctx.createDelay(0.1), vgate = ctx.createGain();
+    ahead.delayTime.value = 0.06; vgate.gain.value = 0.1;
+    drive.connect(gate); gate.connect(ahead); ahead.connect(vgate); vgate.connect(level);
     level.connect(sirenEngine().lim); level.connect(echo); level.connect(verb);
     echo.connect(sirenEngine().dly); verb.connect(micVerb());
-    const c = { gate, level, echo, verb, bp, drive, notches, off: null, duck: 1, vol: 0.9,
+    const c = { gate, vgate, level, echo, verb, bp, drive, notches, off: null, duck: 1, vol: 0.9, shifter: null,
       stop() { clearInterval(watch); try { src.disconnect(); level.disconnect(); } catch (e) { /* gone */ } el.srcObject = null; } };
     // The feedback catcher. Watch the open mic 30 times a second for:
     //  - a ring: one narrow, pure frequency (no harmonics above or below it, so not a voice) standing 20 dB
@@ -2553,7 +2568,8 @@
     const spec = new Float32Array(an.frequencyBinCount), wave = new Float32Array(an.fftSize), binHz = ctx.sampleRate / an.fftSize;
     const lo = Math.floor(150 / binHz), hi = Math.floor(8000 / binHz);
     const maxIn = (i0, i1) => { let m = -Infinity; for (let i = Math.max(0, i0); i <= Math.min(spec.length - 1, i1); i++) m = Math.max(m, spec[i]); return m; };
-    let cand = null, used = 0, loud = 0;
+    let cand = null, used = 0, loud = 0, hold = 0, open = false;
+    const room = [];   // the mic's level over the last 2 s: its quiet end is the room, not you
     const tell = (said) => {
       sessSend({ t: "micinfo", to: from, text: said });
       say(((sess.people.find((p) => p.id === from) || {}).name || "Mic") + ": " + said);
@@ -2564,8 +2580,19 @@
       tell(said + " Mic turned down 6 dB: move away from the speaker, or hold the phone closer to your mouth.");
     };
     const watch = setInterval(() => {
-      if (c.gate.gain.value < 0.5) { cand = null; loud = 0; return; }
+      if (c.gate.gain.value < 0.5) { cand = null; loud = 0; if (open) { open = false; vgate.gain.setTargetAtTime(0.1, ctx.currentTime, 0.02); } return; }
       an.getFloatTimeDomainData(wave);
+      // The voice gate: open when the mic is 10 dB over the room (the quietest fifth of the last 2 s), held
+      // a quarter of a second, then down 20 dB, so a ring can't build in the gaps between words.
+      let sq = 0; for (let i = 0; i < wave.length; i += 2) sq += wave[i] * wave[i];
+      const db = 10 * Math.log10(sq / (wave.length / 2) + 1e-12);
+      room.push(db); if (room.length > 60) room.shift();
+      const floor = room.length < 10 ? -90 : room.slice().sort((p, q) => p - q)[Math.floor(room.length * 0.2)];
+      if (db > Math.max(floor + 10, -60)) hold = 8; else if (hold > 0) hold--;
+      if ((hold > 0) !== open) {
+        open = hold > 0;
+        vgate.gain.setTargetAtTime(open ? 1 : 0.1, ctx.currentTime, open ? 0.004 : 0.06);
+      }
       let pk = 0; for (let i = 0; i < wave.length; i += 2) pk = Math.max(pk, Math.abs(wave[i]));
       loud = pk > 0.7 ? loud + 1 : Math.max(0, loud - 1);
       if (loud >= 12) { loud = 0; cand = null; duck("Mic running away."); return; }
