@@ -46,7 +46,10 @@ pages_per_city = 8            # 60 releases per page
 # of the page (style_share), picked by your taste. Tags as in bandcamp.com/discover/<tag>.
 styles = ["soul", "funk", "jazz", "disco", "broken-beat", "neo-soul", "boogie", "soulful-house", "deep-house",
           "afrobeat", "afro-house", "latin", "jazz-funk", "rare-groove", "spiritual-jazz", "nu-disco", "r-b",
-          "uk-funky", "reggae"]
+          "uk-funky", "reggae",
+          # garage, bass and drum & bass (added 2026-12-19: none of them were here, so they only came in by chance)
+          "uk-garage", "garage", "2-step", "bassline", "grime", "dubstep",
+          "drum-bass", "drum-and-bass", "jungle", "breakbeat"]
 pages_per_style = 3
 style_share = 0.4
 uk_geoname_id = 2635167
