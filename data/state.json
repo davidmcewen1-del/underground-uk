@@ -370,11 +370,16 @@
  "daily_read": {
   "/album-of-the-day/a-billi-free-the-lasso-holy-body-roll-review": "2026-12-19",
   "/album-of-the-day/andre-cymone-the-resurrection-of-funk-review": "2026-12-16",
+  "/album-of-the-day/bacao-rhythm-and-steel-band-expansions-review": "2026-12-19",
+  "/album-of-the-day/butcher-brown-king-butch-review": "2026-12-19",
   "/album-of-the-day/damon-locks-d-composed-dawning-review": "2026-12-16",
   "/album-of-the-day/dawuna-loves-arp-review": "2026-12-16",
+  "/album-of-the-day/dominique-fils-aime-my-world-is-the-sun-review": "2026-12-19",
+  "/album-of-the-day/edo-funk-explosion-volume-one-review": "2026-12-19",
   "/album-of-the-day/izumi-mimi-kobayashi-choice-cuts-1978-1983-review": "2026-12-18",
   "/album-of-the-day/jamma-dee-perceptions-review": "2026-12-18",
   "/album-of-the-day/lalalar-bi-cinnete-bakar-review": "2026-12-19",
+  "/album-of-the-day/marcos-resende-index-marcos-resende-index-review": "2026-12-19",
   "/album-of-the-day/megiapa-intentions-review": "2026-12-16",
   "/album-of-the-day/parlor-greens-emeralds-review": "2026-12-16",
   "/album-of-the-day/potential-badboy-elusive-review": "2026-12-16",
@@ -389,14 +394,19 @@
   "/features/the-staples-jr-singers-when-do-we-get-paid-interview": "2026-12-19",
   "/features/the-womack-sisters-feature": "2026-12-16",
   "/hidden-gems/eramus-hall-your-love-is-my-desire-review": "2026-12-18",
+  "/hidden-gems/maryn-e-cootes-maskeraad-review": "2026-12-19",
   "/hidden-gems/select-level-self-titled-review": "2026-12-19",
   "/label-profile/drink-sum-wtr-label-profile": "2026-12-19",
+  "/lists/2-step-soul-list": "2026-12-19",
+  "/lists/bernie-worrell-discography-list": "2026-12-19",
   "/lists/bill-evans-album-guide": "2026-12-16",
   "/lists/brazilian-funk-list": "2026-12-18",
+  "/lists/brit-funk-list": "2026-12-19",
   "/lists/leroy-burgess-disco-story": "2026-12-19",
   "/lists/mad-professor-ariwa-sounds-album-guide": "2026-12-16",
   "/lists/paul-hillery-folk-funk-feature": "2026-12-18",
-  "/lists/westbound-records-guide": "2026-12-19"
+  "/lists/westbound-records-guide": "2026-12-19",
+  "/lists/women-of-boogie-funk-list": "2026-12-19"
  },
  "discogs_max_id": 39469170,
  "found_failed": {},
@@ -427,6 +437,7 @@
   "bc:162369385": "2026-12-16",
   "bc:1627691448": "2026-12-16",
   "bc:1640463230": "2026-12-18",
+  "bc:1654011808": "2026-12-19",
   "bc:1659234730": "2026-12-16",
   "bc:1665918322": "2026-12-16",
   "bc:1690414633": "2026-12-16",
@@ -549,6 +560,10 @@
   {
    "at": "2026-12-19T19:10+00:00",
    "n": 5
+  },
+  {
+   "at": "2026-12-19T19:31+00:00",
+   "n": 1
   }
  ],
  "week": "2026-W51",

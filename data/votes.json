@@ -1543,13 +1543,23 @@
   "vote": -1
  },
  "bc:1654011808": {
-  "artist": null,
+  "artist": "Kadhja Bonet",
   "at": "2026-12-19T18:23:02.211Z",
-  "kind": null,
-  "label": null,
+  "kind": "found",
+  "label": "Kadhja Bonet",
   "radio": [],
-  "section": null,
-  "tags": [],
+  "section": "pop",
+  "tags": [
+   "pop",
+   "cover",
+   "indie pop",
+   "kadhja bonet",
+   "orchestral soul",
+   "psychedelic rock",
+   "punk",
+   "soul folk",
+   "synth pop"
+  ],
   "url": "https://kadhjabonet.bandcamp.com/track/remember-the-rain",
   "vote": 1
  },
