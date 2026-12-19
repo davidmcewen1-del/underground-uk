@@ -2809,6 +2809,28 @@
   "url": null,
   "vote": 1
  },
+ "bc:227642275": {
+  "artist": "FLUX",
+  "at": "2026-12-19T17:14:18.147Z",
+  "kind": "because",
+  "label": "the flux collective",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "deep house",
+   "electronic",
+   "house",
+   "ambient electronic",
+   "ambient techno",
+   "chill wave",
+   "electro",
+   "synthwave",
+   "techno",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2286875319": {
   "artist": "Cerrero y la Marea",
   "at": "2026-12-13T16:03:06.381Z",
@@ -8072,6 +8094,23 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:640075153": {
+  "artist": "Flava D",
+  "at": "2026-12-19T17:14:12.704Z",
+  "kind": "because",
+  "label": "Flava D",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "d&b",
+   "electronic",
+   "house",
+   "garage",
+   "grime"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:642707213": {
   "artist": "NEIL LAR",

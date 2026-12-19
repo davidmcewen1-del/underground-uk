@@ -4346,6 +4346,107 @@
    }
   ]
  },
+ "bc:640075153": {
+  "ref": "bc:album:640075153",
+  "tracks": [
+   {
+    "bpm": 129.57,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 378,
+    "title": "Good 4 U"
+   },
+   {
+    "bpm": 132.37,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 1,
+    "seconds": 246,
+    "title": "Happier"
+   },
+   {
+    "bpm": 84.27,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 2,
+    "seconds": 326,
+    "title": "More Love"
+   },
+   {
+    "bpm": 88.14,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 3,
+    "seconds": 211,
+    "title": "Clarity"
+   },
+   {
+    "bpm": 128.02,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 4,
+    "seconds": 257,
+    "title": "Tell Me"
+   },
+   {
+    "bpm": 130.04,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 5,
+    "seconds": 324,
+    "title": "Selecta"
+   },
+   {
+    "bpm": 136.57,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 6,
+    "seconds": 274,
+    "title": "War Dub"
+   },
+   {
+    "bpm": 130.51,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 7,
+    "seconds": 283,
+    "title": "Jill Scott"
+   },
+   {
+    "bpm": 130.27,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 8,
+    "seconds": 312,
+    "title": "2 On"
+   },
+   {
+    "bpm": 128.46,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 9,
+    "seconds": 286,
+    "title": "Down"
+   },
+   {
+    "bpm": 130.14,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 10,
+    "seconds": 319,
+    "title": "Rain"
+   },
+   {
+    "bpm": 108.39,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 11,
+    "seconds": 154,
+    "title": "Closure"
+   }
+  ]
+ },
  "bc:642707213": {
   "ref": "bc:album:642707213",
   "tracks": [
