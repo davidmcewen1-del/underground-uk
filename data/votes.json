@@ -1157,6 +1157,24 @@
   "url": null,
   "vote": -1
  },
+ "bc:1508179280": {
+  "artist": "DJ Cosworth & mance",
+  "at": "2026-12-19T17:16:59.944Z",
+  "kind": "shop",
+  "label": "HARDLINE",
+  "radio": [],
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "garage",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1531082308": {
   "artist": "Limpit",
   "at": "2026-12-13T15:23:12.580Z",
@@ -2301,6 +2319,22 @@
    "ambient",
    "atmospheric",
    "electronica"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2000155941": {
+  "artist": "M-Plant",
+  "at": "2026-12-19T17:27:12.680Z",
+  "kind": "shop",
+  "label": "M-Plant",
+  "radio": [],
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "house",
+   "techno",
+   "minimal"
   ],
   "url": null,
   "vote": -1
@@ -4084,6 +4118,23 @@
   "url": null,
   "vote": 1
  },
+ "bc:2750734484": {
+  "artist": "Susan Cadogan",
+  "at": "2026-12-19T17:20:41.483Z",
+  "kind": "radio",
+  "label": "Susan Cadogan",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "reggae",
+   "reggae",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:2763332227": {
   "artist": "BANGERZ & SMASH",
   "at": "2026-12-13T15:24:57.185Z",
@@ -4695,6 +4746,23 @@
   ],
   "section": "on the radio",
   "tags": [],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3001633483": {
+  "artist": "Till Yawuh",
+  "at": "2026-12-19T17:27:04.546Z",
+  "kind": "shop",
+  "label": "Till Yawuh",
+  "radio": [],
+  "section": "in the shops",
+  "tags": [
+   "pop",
+   "bedroom pop",
+   "dream pop",
+   "indie pop",
+   "japan"
+  ],
   "url": null,
   "vote": -1
  },
@@ -6800,6 +6868,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:3978349208": {
+  "artist": "Blackstreet",
+  "at": "2026-12-19T17:24:09.483Z",
+  "kind": "radio",
+  "label": "Eddie Boom",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "hip hop",
+   "neo-soul",
+   "new jack swing",
+   "r&b",
+   "r&b/soul",
+   "soul"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3984036197": {
   "artist": "Paul Jeffrey",
   "at": "2026-12-15T17:35:08.043Z",
@@ -7052,6 +7140,26 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:4087367141": {
+  "artist": "Adam Freeland & Duncan Forbes",
+  "at": "2026-12-19T17:18:11.760Z",
+  "kind": "shop",
+  "label": "Adam Freeland",
+  "radio": [],
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "bass",
+   "breakbeat",
+   "breaks",
+   "electro",
+   "electronica",
+   "leftfield",
+   "leftfield house"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:410327192": {
   "artist": "Don Glori",
@@ -8922,6 +9030,23 @@
   "url": null,
   "vote": -1
  },
+ "bc:969283325": {
+  "artist": "E.B.E.",
+  "at": "2026-12-19T17:24:53.822Z",
+  "kind": "shop",
+  "label": "Wave Makers",
+  "radio": [],
+  "section": "in the shops",
+  "tags": [
+   "electronic",
+   "house",
+   "ambient",
+   "house",
+   "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:97543970": {
   "artist": "Samson A.K",
   "at": "2026-12-16T08:59:27.819Z",
@@ -8953,6 +9078,25 @@
   ],
   "section": "on the radio",
   "tags": [],
+  "url": null,
+  "vote": -1
+ },
+ "bc:986694351": {
+  "artist": "As Valet",
+  "at": "2026-12-19T17:27:24.529Z",
+  "kind": "because",
+  "label": "Oioji Records",
+  "radio": [],
+  "section": "alternative",
+  "tags": [
+   "#lofi #beat #electronic #house ",
+   "alternative",
+   "bèlè",
+   "jazz",
+   "beat",
+   "gwoka",
+   "hip hop"
+  ],
   "url": null,
   "vote": -1
  },
@@ -12522,6 +12666,22 @@
   "url": null,
   "vote": -1
  },
+ "dg:39407803": {
+  "artist": "Sunlightsquare Latin Combo",
+  "at": "2026-12-19T17:16:30.198Z",
+  "kind": "crate",
+  "label": "Sunlightsquare Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "latin jazz",
+   "jazz-funk",
+   "jazz",
+   "latin"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "dg:39419425": {
   "artist": "Cerrone",
   "at": "2026-12-16T17:40:59.400Z",
@@ -12564,6 +12724,25 @@
    "house",
    "electronic",
    "funk / soul"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39449297": {
+  "artist": "The Weeknd",
+  "at": "2026-12-19T17:16:09.114Z",
+  "kind": "crate",
+  "label": "XO",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "contemporary r&b",
+   "synth-pop",
+   "synthwave",
+   "electronic",
+   "hip hop",
+   "funk / soul",
+   "pop"
   ],
   "url": null,
   "vote": -1

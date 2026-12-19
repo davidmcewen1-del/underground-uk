@@ -368,29 +368,38 @@
   ]
  },
  "daily_read": {
+  "/album-of-the-day/a-billi-free-the-lasso-holy-body-roll-review": "2026-12-19",
   "/album-of-the-day/andre-cymone-the-resurrection-of-funk-review": "2026-12-16",
   "/album-of-the-day/damon-locks-d-composed-dawning-review": "2026-12-16",
   "/album-of-the-day/dawuna-loves-arp-review": "2026-12-16",
   "/album-of-the-day/izumi-mimi-kobayashi-choice-cuts-1978-1983-review": "2026-12-18",
   "/album-of-the-day/jamma-dee-perceptions-review": "2026-12-18",
+  "/album-of-the-day/lalalar-bi-cinnete-bakar-review": "2026-12-19",
   "/album-of-the-day/megiapa-intentions-review": "2026-12-16",
   "/album-of-the-day/parlor-greens-emeralds-review": "2026-12-16",
   "/album-of-the-day/potential-badboy-elusive-review": "2026-12-16",
   "/album-of-the-day/the-barigozzi-group-womans-colours-review": "2026-12-16",
+  "/album-of-the-day/tigris-hop-hop-review": "2026-12-19",
   "/album-of-the-day/various-artists-congo-funk-analog-africa-review": "2026-12-18",
   "/album-of-the-day/various-artists-fight-the-fire-digital-reggae-conscious-roots-and-dub-in-nigeria-review": "2026-12-16",
   "/best-jazz/the-best-jazz-on-bandcamp-november-2026": "2026-12-16",
+  "/features/adam-and-jordan-chini-interview": "2026-12-19",
   "/features/bailefunk-kakeko-feature": "2026-12-18",
   "/features/del-jones-positive-vibes-court-is-closed-feature": "2026-12-18",
+  "/features/the-staples-jr-singers-when-do-we-get-paid-interview": "2026-12-19",
   "/features/the-womack-sisters-feature": "2026-12-16",
   "/hidden-gems/eramus-hall-your-love-is-my-desire-review": "2026-12-18",
+  "/hidden-gems/select-level-self-titled-review": "2026-12-19",
+  "/label-profile/drink-sum-wtr-label-profile": "2026-12-19",
   "/lists/bill-evans-album-guide": "2026-12-16",
   "/lists/brazilian-funk-list": "2026-12-18",
+  "/lists/leroy-burgess-disco-story": "2026-12-19",
   "/lists/mad-professor-ariwa-sounds-album-guide": "2026-12-16",
-  "/lists/paul-hillery-folk-funk-feature": "2026-12-18"
+  "/lists/paul-hillery-folk-funk-feature": "2026-12-18",
+  "/lists/westbound-records-guide": "2026-12-19"
  },
- "discogs_max_id": 39469170,
- "last_run": "2026-12-18T14:47:28.474219+00:00",
+ "discogs_max_id": 39482043,
+ "last_run": "2026-12-19T19:09:41.122857+00:00",
  "liked_playlist": "https://open.spotify.com/playlist/3IcuFgpEcjYaJM2vBHRzsK",
  "recs_checked": {
   "bc:1009597854": "2026-12-16",
@@ -459,6 +468,7 @@
   "bc:2745106513": "2026-12-16",
   "bc:2747313119": "2026-12-16",
   "bc:2747469831": "2026-12-18",
+  "bc:2750734484": "2026-12-19",
   "bc:2776338472": "2026-12-16",
   "bc:2778513009": "2026-12-16",
   "bc:2808312097": "2026-12-16",
@@ -502,6 +512,7 @@
   "bc:3868473365": "2026-12-18",
   "bc:4009322754": "2026-12-16",
   "bc:4057397870": "2026-12-16",
+  "bc:4087367141": "2026-12-19",
   "bc:410327192": "2026-12-16",
   "bc:4219592761": "2026-12-16",
   "bc:4268480750": "2026-12-16",
@@ -514,6 +525,7 @@
   "bc:563042151": "2026-12-16",
   "bc:581079333": "2026-12-16",
   "bc:603382105": "2026-12-18",
+  "bc:640075153": "2026-12-19",
   "bc:642707213": "2026-12-16",
   "bc:678047812": "2026-12-16",
   "bc:708665849": "2026-12-18",
@@ -532,6 +544,10 @@
   {
    "at": "2026-12-19T17:14+00:00",
    "n": 1
+  },
+  {
+   "at": "2026-12-19T19:07+00:00",
+   "n": 88
   }
  ],
  "week": "2026-W51",
