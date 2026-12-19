@@ -3,7 +3,7 @@
 
 [digest]
 title = "Crate Digging"
-size = 250                    # releases per weekly digest (plus radio, shops and crate digging, ~450 more)
+size = 500                    # releases per weekly digest (plus radio, shops and crate digging, ~450 more)
 random_share = 0.2            # share of each digest picked at random, ignoring your votes
 max_per_label = 4             # stops one busy label filling the page
 include_self_released = true  # artists releasing without a label
