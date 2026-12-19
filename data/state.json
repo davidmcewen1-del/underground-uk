@@ -398,8 +398,9 @@
   "/lists/paul-hillery-folk-funk-feature": "2026-12-18",
   "/lists/westbound-records-guide": "2026-12-19"
  },
- "discogs_max_id": 39482043,
- "last_run": "2026-12-19T19:09:41.122857+00:00",
+ "discogs_max_id": 39469170,
+ "found_failed": {},
+ "last_run": "2026-12-18T14:47:28.474219+00:00",
  "liked_playlist": "https://open.spotify.com/playlist/3IcuFgpEcjYaJM2vBHRzsK",
  "recs_checked": {
   "bc:1009597854": "2026-12-16",
@@ -546,8 +547,8 @@
    "n": 1
   },
   {
-   "at": "2026-12-19T19:07+00:00",
-   "n": 88
+   "at": "2026-12-19T19:10+00:00",
+   "n": 5
   }
  ],
  "week": "2026-W51",

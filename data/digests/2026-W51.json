@@ -18187,6 +18187,61 @@
     "funk carioca"
    ],
    "title": "TóquioBug"
+  },
+  {
+   "artist": "バイレファンキかけ子",
+   "artwork": "https://f4.bcbits.com/img/a0905517438_2.jpg",
+   "bandcamp_url": "https://bailefunkkakeko.bandcamp.com/album/desvio-full-throttle",
+   "city": "Japan",
+   "daily": "a Daily feature",
+   "daily_url": "https://daily.bandcamp.com/features/bailefunk-kakeko-feature",
+   "discogs_url": null,
+   "genre": "world",
+   "key": "bc:3606003143",
+   "label": "バイレファンキかけ子",
+   "label_url": "https://bailefunkkakeko.bandcamp.com",
+   "pick": "daily",
+   "release_date": "2025-08-31",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "streams": 9,
+   "tags": [
+    "world",
+    "bailefunk"
+   ],
+   "title": "DESVIO FULL THROTTLE"
+  },
+  {
+   "artist": "Kadhja Bonet",
+   "artwork": "https://f4.bcbits.com/img/a1933911765_2.jpg",
+   "bandcamp_url": "https://kadhjabonet.bandcamp.com/track/remember-the-rain",
+   "city": "Toronto, Ontario",
+   "discogs_url": null,
+   "enriched": true,
+   "found": true,
+   "genre": "pop",
+   "key": "bc:1654011808",
+   "label": "Kadhja Bonet",
+   "label_url": "https://kadhjabonet.bandcamp.com",
+   "pick": "",
+   "release_date": "2015-07-21",
+   "self_released": false,
+   "source": "bandcamp",
+   "spotify_url": null,
+   "streams": 1,
+   "tags": [
+    "pop",
+    "cover",
+    "indie pop",
+    "kadhja bonet",
+    "orchestral soul",
+    "psychedelic rock",
+    "punk",
+    "soul folk",
+    "synth pop"
+   ],
+   "title": "Remember the Rain"
   }
  ]
 }

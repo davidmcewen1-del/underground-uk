@@ -927,6 +927,19 @@
    }
   ]
  },
+ "bc:1654011808": {
+  "ref": "bc:track:1654011808",
+  "tracks": [
+   {
+    "bpm": 136.0,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 0,
+    "seconds": 280,
+    "title": "Remember the Rain"
+   }
+  ]
+ },
  "bc:1659234730": {
   "ref": "bc:track:1659234730",
   "tracks": [
@@ -2277,6 +2290,19 @@
     "n": 13,
     "seconds": 513,
     "title": "Charles Lloyd\t- Dervish Dance"
+   }
+  ]
+ },
+ "bc:2750734484": {
+  "ref": "bc:track:2750734484",
+  "tracks": [
+   {
+    "bpm": 156.53,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 211,
+    "title": "Hurt So Good"
    }
   ]
  },
@@ -3707,6 +3733,51 @@
     "n": 0,
     "seconds": 90,
     "title": "B - Dub Wise Fashun"
+   }
+  ]
+ },
+ "bc:4087367141": {
+  "ref": "bc:album:4087367141",
+  "tracks": [
+   {
+    "bpm": 128.0,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 0,
+    "seconds": 474,
+    "title": "Stereo to Mono"
+   },
+   {
+    "bpm": 128.5,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 1,
+    "seconds": 342,
+    "title": "Sweet Life"
+   },
+   {
+    "bpm": 89.39,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 2,
+    "seconds": 394,
+    "title": "Pleasure"
+   },
+   {
+    "bpm": 128.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 3,
+    "seconds": 332,
+    "title": "Stereo to Mono in Dub"
+   },
+   {
+    "bpm": 89.31,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 4,
+    "seconds": 394,
+    "title": "Pleasure (Instrumental)"
    }
   ]
  },
@@ -7411,6 +7482,64 @@
    }
   ]
  },
+ "dg:39405667": {
+  "ref": "bc:album:193456107",
+  "tracks": [
+   {
+    "bpm": 84.32,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 0,
+    "seconds": 305,
+    "title": "Triple Mango"
+   },
+   {
+    "bpm": 90.55,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 1,
+    "seconds": 252,
+    "title": "A Snake Of All Points (Alloy Mix)"
+   },
+   {
+    "bpm": 124.98,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 2,
+    "seconds": 263,
+    "title": "Microwaved USB"
+   },
+   {
+    "bpm": 128.44,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 3,
+    "seconds": 351,
+    "title": "Ripper Doc"
+   },
+   {
+    "bpm": 106.96,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 4,
+    "seconds": 248,
+    "title": "Absurdism"
+   }
+  ]
+ },
+ "dg:39407803": {
+  "ref": "bc:track:3690293770",
+  "tracks": [
+   {
+    "bpm": 109.33,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 234,
+    "title": "I Believe In Miracles"
+   }
+  ]
+ },
  "dg:39419425": {
   "ref": "bc:album:2348808040",
   "tracks": [
@@ -7474,6 +7603,35 @@
     "n": 3,
     "seconds": 351,
     "title": "Ungishiyeleni"
+   }
+  ]
+ },
+ "dg:39439154": {
+  "ref": "bc:album:3563352230",
+  "tracks": [
+   {
+    "bpm": 134.66,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 338,
+    "title": "Dat Ruff Smooth Shit"
+   },
+   {
+    "bpm": 89.22,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 1,
+    "seconds": 387,
+    "title": "Luv's Gonna Be..."
+   },
+   {
+    "bpm": 135.78,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 2,
+    "seconds": 342,
+    "title": "Out 2 Da Buzzheads"
    }
   ]
  },

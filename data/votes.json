@@ -97,6 +97,33 @@
   "url": null,
   "vote": -1
  },
+ "bc:1054858944": {
+  "artist": "Square Nath",
+  "at": "2026-12-19T17:33:08.388Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "jazz",
+   "neo-soul",
+   "street soul",
+   "uk garage",
+   "ukg",
+   "disco",
+   "disco dub",
+   "funk",
+   "jazz",
+   "jazz house",
+   "lofi house",
+   "mixtape",
+   "nu wave",
+   "remixes"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:105544958": {
   "artist": "The Dramatics",
   "at": "2026-12-16T09:04:03.625Z",
@@ -1175,6 +1202,28 @@
   "url": null,
   "vote": -1
  },
+ "bc:153091878": {
+  "artist": "Eyecue",
+  "at": "2026-12-19T17:34:47.671Z",
+  "kind": "new",
+  "label": "Bass Bin Soundz",
+  "radio": [],
+  "section": "drum & bass",
+  "tags": [
+   "electronic",
+   "clubland extreme",
+   "dj",
+   "drum & bass",
+   "eyecue",
+   "happy hardcore",
+   "jungle",
+   "manchester uk",
+   "rave",
+   "uk hardcore"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1531082308": {
   "artist": "Limpit",
   "at": "2026-12-13T15:23:12.580Z",
@@ -1492,6 +1541,17 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:1654011808": {
+  "artist": null,
+  "at": "2026-12-19T18:23:02.211Z",
+  "kind": null,
+  "label": null,
+  "radio": [],
+  "section": null,
+  "tags": [],
+  "url": "https://kadhjabonet.bandcamp.com/track/remember-the-rain",
+  "vote": 1
  },
  "bc:1659234730": {
   "artist": "Khun Narin",
@@ -1958,6 +2018,22 @@
    "new wave",
    "synth",
    "synthpop"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:1852855508": {
+  "artist": "DUENDE",
+  "at": "2026-12-19T17:33:07.286Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "latin",
+   "uk bass",
+   "dancehall"
   ],
   "url": null,
   "vote": -1
@@ -2843,6 +2919,21 @@
   "url": null,
   "vote": 1
  },
+ "bc:2241395353": {
+  "artist": "Untrodden Grove",
+  "at": "2026-12-19T17:33:16.181Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "dubstep",
+   "grime"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:227642275": {
   "artist": "FLUX",
   "at": "2026-12-19T17:14:18.147Z",
@@ -3572,6 +3663,22 @@
   "url": null,
   "vote": -1
  },
+ "bc:2490359428": {
+  "artist": "86 Baby Sound",
+  "at": "2026-12-19T17:32:33.394Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "dance",
+   "uk funky",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2491970012": {
   "artist": "Tenor Saw",
   "at": "2026-12-15T11:11:45.966Z",
@@ -3897,6 +4004,23 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "bc:2616216909": {
+  "artist": "Various Artists",
+  "at": "2026-12-19T17:45:34.267Z",
+  "kind": "new",
+  "label": "Southpoint",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "4x4",
+   "dance",
+   "electronic",
+   "speed garage",
+   "uk garage"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:2622405906": {
   "artist": "Finn Rees",
@@ -6788,6 +6912,23 @@
   "url": null,
   "vote": -1
  },
+ "bc:391858390": {
+  "artist": "Emmanuel L. Spinelli",
+  "at": "2026-12-19T17:38:05.291Z",
+  "kind": "new",
+  "label": "Trax Mori",
+  "radio": [],
+  "section": "experimental",
+  "tags": [
+   "experimental",
+   "electronic",
+   "ambient",
+   "club",
+   "field recording"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3928931212": {
   "artist": "Victor Davies",
   "at": "2026-12-13T16:05:27.436Z",
@@ -6865,6 +7006,32 @@
   ],
   "section": "on the radio",
   "tags": [],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3960102403": {
+  "artist": "Various Artists",
+  "at": "2026-12-19T17:40:22.003Z",
+  "kind": "new",
+  "label": "Profound Sound",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "140",
+   "czech republic",
+   "denmark",
+   "germany",
+   "house",
+   "ukg",
+   "breaks and breakbeat",
+   "dutch",
+   "garage",
+   "speed garage",
+   "techhouse",
+   "twostep",
+   "ukgarage"
+  ],
   "url": null,
   "vote": -1
  },
@@ -8143,6 +8310,25 @@
   "url": null,
   "vote": 1
  },
+ "bc:582824846": {
+  "artist": "The Wild Violets",
+  "at": "2026-12-19T17:38:09.825Z",
+  "kind": "new",
+  "label": "The Disco Express",
+  "radio": [],
+  "section": "funk",
+  "tags": [
+   "funk",
+   "funk soul",
+   "nu disco",
+   "soul",
+   "disco",
+   "funky",
+   "soulful"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:603382105": {
   "artist": "Steve Spacek",
   "at": "2026-12-17T13:40:40.026Z",
@@ -8566,6 +8752,24 @@
   "url": null,
   "vote": -1
  },
+ "bc:766771332": {
+  "artist": "DJ POLO",
+  "at": "2026-12-19T17:32:38.259Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "bounce",
+   "drums",
+   "gqom",
+   "percussive",
+   "uk funky"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:771484911": {
   "artist": "KTALINDJ",
   "at": "2026-12-13T15:31:22.290Z",
@@ -8929,6 +9133,27 @@
    "funky",
    "liquid",
    "soulfoul"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:885516533": {
+  "artist": "Eyecue",
+  "at": "2026-12-19T17:34:52.583Z",
+  "kind": "new",
+  "label": "Bass Bin Soundz",
+  "radio": [],
+  "section": "drum & bass",
+  "tags": [
+   "dj",
+   "drum & bass",
+   "electronic",
+   "eyecue",
+   "happy hardcore",
+   "jungle",
+   "manchester uk",
+   "rave",
+   "uk hardcore"
   ],
   "url": null,
   "vote": -1
@@ -12666,6 +12891,22 @@
   "url": null,
   "vote": -1
  },
+ "dg:39405667": {
+  "artist": "Various",
+  "at": "2026-12-19T17:40:06.418Z",
+  "kind": "new",
+  "label": "Vief Records",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "bass music",
+   "techno",
+   "uk funky",
+   "electronic"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "dg:39407803": {
   "artist": "Sunlightsquare Latin Combo",
   "at": "2026-12-19T17:16:30.198Z",
@@ -12682,6 +12923,20 @@
   "url": null,
   "vote": 1
  },
+ "dg:39419308": {
+  "artist": "Rupture // Rapture",
+  "at": "2026-12-19T17:45:40.927Z",
+  "kind": "new",
+  "label": "Petite Victory Collective",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "uk garage",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "dg:39419425": {
   "artist": "Cerrone",
   "at": "2026-12-16T17:40:59.400Z",
@@ -12695,6 +12950,20 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "dg:39427540": {
+  "artist": "Rupture // Rapture",
+  "at": "2026-12-19T17:32:27.806Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "uk garage",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
  },
  "dg:39436739": {
   "artist": "Teaspoon Ndelu",
@@ -12710,6 +12979,21 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "dg:39439154": {
+  "artist": "Harry Luda",
+  "at": "2026-12-19T17:38:39.907Z",
+  "kind": "new",
+  "label": "Hardline Sounds",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "speed garage",
+   "uk garage",
+   "electronic"
+  ],
+  "url": null,
+  "vote": 1
  },
  "dg:39440483": {
   "artist": "The Joubert Singers",
@@ -12743,6 +13027,34 @@
    "hip hop",
    "funk / soul",
    "pop"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39454973": {
+  "artist": "Contrite Heart, Olion",
+  "at": "2026-12-19T17:37:54.743Z",
+  "kind": "new",
+  "label": "HNW Netlabel",
+  "radio": [],
+  "section": "electronic",
+  "tags": [
+   "harsh noise wall",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39454988": {
+  "artist": "Narehate",
+  "at": "2026-12-19T17:38:00.745Z",
+  "kind": "new",
+  "label": "HNW Netlabel",
+  "radio": [],
+  "section": "electronic",
+  "tags": [
+   "harsh noise wall",
+   "electronic"
   ],
   "url": null,
   "vote": -1

@@ -36644,6 +36644,12 @@
    "spotify:track:359rNKWdzfxo20faTAveHl"
   ]
  },
+ "dg:39405667": {
+  "album": null,
+  "checked": "2026-12-19",
+  "tracks": [],
+  "v": 2
+ },
  "dg:39405997": {
   "album": "https://open.spotify.com/album/1BDrbHfb7bgrqxLWc13DqQ",
   "checked": "2026-12-18",
@@ -36719,21 +36725,10 @@
   "v": 2
  },
  "dg:39407803": {
-  "album": "https://open.spotify.com/album/7skJgHIK6fM8oBz6REK82U",
+  "album": "https://open.spotify.com/track/5VjqjDwBKAUWLdkyBzqzhu",
   "checked": "2026-12-19",
   "tracks": [
-   "spotify:track:4PzFXHCKU0xbVd5yxJzHhW",
-   "spotify:track:5iL9TLeESNyzKuSlm9A6wG",
-   "spotify:track:7GHHZJ0tQu4SVSzvAKus6R",
-   "spotify:track:6Lpm33OgzQr7I3jQnUG4KA",
-   "spotify:track:1GObEql88IFOPupgYHXzh1",
-   "spotify:track:4kx8r9U7I2OHY1EnjXKVqo",
-   "spotify:track:37ogwVDnf19qGJisGbnhQs",
-   "spotify:track:4uENGMCpYJoABSMIOFImmF",
-   "spotify:track:2yvE0VoE8k4OVgGV2qDxUI",
-   "spotify:track:6lUW2eIFJArKSkJbTOKaQe",
-   "spotify:track:4epgrBQ336t9ISl7pwU6Ci",
-   "spotify:track:063ytlrgUrRXI7bU812kfZ"
+   "spotify:track:5VjqjDwBKAUWLdkyBzqzhu"
   ],
   "v": 2
  },
@@ -37375,6 +37370,16 @@
   "album": null,
   "checked": "2026-12-15",
   "tracks": []
+ },
+ "dg:39439154": {
+  "album": "https://open.spotify.com/album/7ofOxctusqFicBFvEGoJPq",
+  "checked": "2026-12-19",
+  "tracks": [
+   "spotify:track:590rIArislwlxdObcSpWMF",
+   "spotify:track:0xcXWfXcgOpSjhD0ADTwJ3",
+   "spotify:track:42yzTwG3doN72suS6mQdsw"
+  ],
+  "v": 2
  },
  "dg:39439619": {
   "album": null,
