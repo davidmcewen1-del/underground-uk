@@ -1323,6 +1323,9 @@ def main():
                         help="only dig: add crate labels' latest releases, reissues and radio plays to the latest digest")
     parser.add_argument("--set", action="store_true",
                         help="only analyse new set crate tracks (tempo, key, price): started by the vote server")
+    parser.add_argument("--weekly", action="store_true",
+                        help="the Friday digest, started by both GitHub's timer and the vote server: whichever comes second "
+                             "finds this week already made and only rebuilds")
     parser.add_argument("--dry-run", action="store_true", help="build the page but save no state and make no playlist")
     parser.add_argument("--cities", type=int, help="only use the first N cities (for quick tests)")
     parser.add_argument("--size", type=int, help="override digest size")
@@ -1344,7 +1347,12 @@ def main():
     elif args.crate:
         crate_only(cfg)
     else:
-        Run(cfg, args.dry_run).run()
+        run = Run(cfg, args.dry_run)
+        if args.weekly and run.redo:
+            log.info("This week's digest is already made (%s): rebuilding instead", run.week)
+            rebuild(cfg)
+        else:
+            run.run()
 
 
 if __name__ == "__main__":

@@ -7,6 +7,11 @@ compatibility_date = "2026-10-13"
 keep_vars = true
 preview_urls = false
 
+# The clock: every hour at :17. (It must be here: a deploy replaces whatever the dashboard had, which is how
+# the hourly updates stopped on 2026-12-17.)
+[triggers]
+crons = ["17 * * * *"]
+
 [vars]
 ALLOWED_ORIGIN = "https://davidmcewen1-del.github.io"
 

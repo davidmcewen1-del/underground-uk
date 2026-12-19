@@ -9,10 +9,15 @@ import re
 from datetime import datetime
 from urllib.parse import urljoin, urlsplit
 
+import requests
+
 from .util import PoliteSession, log, norm
 
 DISCOVER = "https://bandcamp.com/api/discover/1/discover_web"
-SEARCH = "https://bandcamp.com/api/bcsearch_public_api/1/autocomplete_elastic"  # the site's own search box
+SEARCH = "https://bandcamp.com/api/bcsearch_public_api/1/autocomplete_elastic"
+# Bandcamp's own app's data service: used only for labels on their own web address whose pages send a
+# program round in a loop (bandcamp.com -> label.co.uk -> bandcamp.com ...), which a browser never sees.
+APP_API = "https://bandcamp.com/api/mobile/24/"  # the site's own search box
 GENRES = {
     1: "acoustic", 2: "alternative", 3: "ambient", 4: "blues", 5: "classical", 6: "comedy",
     7: "country", 9: "devotional", 10: "electronic", 11: "experimental", 12: "folk", 13: "funk",
@@ -120,6 +125,84 @@ class Bandcamp:
     def __init__(self, cfg):
         self.cfg = cfg
         self.http = PoliteSession(cfg["delay_seconds"], {"Content-Type": "application/json"})
+        self._bands = {}      # web address host -> Bandcamp band id (for the looping ones)
+        self._tralbums = {}   # release URL -> its details from the app's data service
+
+    # --- Labels on their own web address that loop: the app's data service instead -------
+    def _band_id(self, url, name=None):
+        host = (urlsplit(url).hostname or "").lower()
+        if host in self._bands:
+            return self._bands[host]
+        found = None
+        parts = [p for p in host.split(".") if p not in ("www", "music", "shop", "store", "records", "co", "uk", "com", "net", "org", "xyz", "io")]
+        for q in [n for n in (name, max(parts, key=len) if parts else None, host.split(".")[0]) if n]:
+            try:
+                res = self.http.post(SEARCH, json={"search_text": q, "search_filter": "b", "full_page": False}).json()
+            except Exception:
+                continue
+            for r in (res.get("auto") or {}).get("results") or []:
+                if (urlsplit(r.get("item_url_root") or "").hostname or "").lower() == host:
+                    found = r.get("id")
+                    break
+            if found:
+                break
+        self._bands[host] = found
+        return found
+
+    def _tralbum(self, band_id, item):
+        d = self.http.post(APP_API + "tralbum_details", json={
+            "band_id": band_id, "tralbum_type": "t" if item.get("item_type") == "track" else "a", "tralbum_id": item["item_id"]}).json()
+        if d.get("bandcamp_url"):
+            self._tralbums[clean_url(d["bandcamp_url"])] = d
+        return d
+
+    def _label_music_app(self, label_url, newest=6):
+        """A looping label's name and newest releases, from the app's data service (the same shape as its page)."""
+        band_id = self._band_id(label_url)
+        if not band_id:
+            raise RuntimeError(f"{label_url} loops and isn't found on Bandcamp's search")
+        band = self.http.post(APP_API + "band_details", json={"band_id": band_id}).json()
+        items = sorted(band.get("discography") or [], key=lambda i: _app_date(i.get("release_date")) or "", reverse=True)
+        urls, catalogue = [], []
+        for it in items[:newest]:
+            d = self._tralbum(band_id, it)
+            if d.get("bandcamp_url"):
+                urls.append(clean_url(d["bandcamp_url"]))
+                catalogue.append({"title": it.get("title") or "", "artist": it.get("artist_name") or band.get("name") or "",
+                                  "url": clean_url(d["bandcamp_url"]), "art": art_url(it.get("art_id")),
+                                  "player": f"bc:{it.get('item_type') or 'album'}:{it['item_id']}"})
+        log.info("Bandcamp label %s: read through the app's data service (its page loops)", band.get("name"))
+        profile = {"bio": band.get("bio") or "", "websites": [], "image": None, "location": band.get("location")}
+        return {"name": band.get("name") or "", "urls": urls, "profile": profile, "catalogue": catalogue}
+
+    def _album_app(self, url):
+        """A looping release page's details, from the app's data service."""
+        d = self._tralbums.get(clean_url(url))
+        if not d:
+            band_id = self._band_id(url)
+            if not band_id:
+                return None
+            band = self.http.post(APP_API + "band_details", json={"band_id": band_id}).json()
+            slug = urlsplit(url).path.rstrip("/").split("/")[-1]
+            match = next((it for it in band.get("discography") or [] if _slugify(it.get("title")) == slug), None)
+            if not match:
+                return None
+            d = self._tralbum(band_id, match)
+        band = d.get("band") or {}
+        when = d.get("release_date")
+        return {
+            "item_id": d.get("id"),
+            "title": d.get("title") or "",
+            "artist": d.get("tralbum_artist") or band.get("name") or "",
+            "account": band.get("name") or "",
+            "account_url": None,
+            "record_label": d.get("label"),
+            "city": next(((t.get("geoname") or {}).get("fullname") for t in d.get("tags") or [] if t.get("isloc")), None),
+            "tags": [t["name"].lower() for t in d.get("tags") or [] if t.get("name")],
+            "artwork": art_url(d.get("art_id")),
+            "release_date": datetime.utcfromtimestamp(when).date().isoformat() if isinstance(when, (int, float)) else None,
+            "streams": sum(1 for t in d.get("tracks") or [] if t.get("streaming_url")),
+        }
 
     # --- Search: find a Discogs release on Bandcamp ------------------------
     def search_release(self, artist, title):
@@ -205,13 +288,21 @@ class Bandcamp:
 
     def label_music(self, label_url):
         """A label's /music page: name, release URLs, and a profile (bio, links, picture, catalogue)."""
-        resp = self.http.get(label_url.rstrip("/") + "/music")
+        try:
+            resp = self.http.get(label_url.rstrip("/") + "/music")
+        except requests.TooManyRedirects:
+            return self._label_music_app(label_url)
         return parse_label_page(resp.text, resp.url)
 
     # --- Album pages ----------------------------------------------------
     def album_details(self, url):
         """Metadata from an album/track page's JSON-LD block."""
-        page = self.http.get(url).text
+        if clean_url(url) in self._tralbums:
+            return self._album_app(url)
+        try:
+            page = self.http.get(url).text
+        except requests.TooManyRedirects:
+            return self._album_app(url)
         m = re.search(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', page, re.S)
         if not m:
             return None
@@ -306,3 +397,16 @@ class Bandcamp:
             rel["streams"] = d["streams"]  # 0: nothing to play here (vinyl/CD only, or streaming off)
         rel["enriched"] = True
         return rel
+
+
+def _slugify(title):
+    """Bandcamp's address for a release title: lower case, runs of other characters as one hyphen."""
+    return re.sub(r"[^a-z0-9]+", "-", (title or "").lower()).strip("-")
+
+
+def _app_date(text):
+    """'14 Dec 2026 00:00:00 GMT' (the app's data service) -> '2026-12-14'."""
+    try:
+        return datetime.strptime((text or "")[:11], "%d %b %Y").date().isoformat()
+    except ValueError:
+        return None

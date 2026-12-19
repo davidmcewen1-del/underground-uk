@@ -55,7 +55,11 @@ export default {
   async scheduled(event, env, ctx) {
     const hour = Number(new Intl.DateTimeFormat("en-GB", { hour: "numeric", hourCycle: "h23", timeZone: "Europe/London" })
       .format(new Date()));
-    if (hour >= 8) ctx.waitUntil(startRun(env, { rebuild_only: "true" }));
+    const day = new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: "Europe/London" }).format(new Date());
+    // Friday 07:17: the new week (GitHub's own Friday timer often fires hours late; whichever comes second
+    // finds the week made and only rebuilds). Every hour from 08:17: the rebuild.
+    if (day === "Fri" && hour === 7) ctx.waitUntil(startRun(env, { weekly: "true" }));
+    else if (hour >= 8) ctx.waitUntil(startRun(env, { rebuild_only: "true" }));
   },
 
   async fetch(request, env, ctx) {
@@ -249,7 +253,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 17, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 18, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },

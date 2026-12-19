@@ -28,6 +28,10 @@ on:
         description: "Only analyse new set crate tracks (started by the vote server when you add one)"
         type: boolean
         default: false
+      weekly:
+        description: "The Friday digest, unless this week's is already made (then only rebuild)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write                 # commit the updated data/ and docs/ folders
@@ -73,6 +77,8 @@ jobs:
             python -m digest.main --crate
           elif [ "${{ inputs.playlists_only }}" = "true" ] || [ "${{ github.event.schedule }}" = "0 13 * * 5,6" ]; then
             python -m digest.main --playlists
+          elif [ "${{ inputs.weekly }}" = "true" ] || [ "${{ github.event.schedule }}" = "0 7 * * 5" ]; then
+            python -m digest.main --weekly
           else
             python -m digest.main
           fi
