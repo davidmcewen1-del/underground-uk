@@ -6333,6 +6333,19 @@
   "url": null,
   "vote": -1
  },
+ "bc:3682643160": {
+  "artist": "Sweet Mixture",
+  "at": "2026-12-20T20:43:23.965Z",
+  "kind": "shop",
+  "label": "MR BONGO",
+  "radio": [],
+  "section": "in the shops",
+  "tags": [
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:369316738": {
   "artist": "Space Ghost",
   "at": "2026-12-16T00:04:30.778Z",
@@ -7876,23 +7889,6 @@
   ],
   "url": null,
   "vote": -1
- },
- "bc:480528334": {
-  "artist": "Fabio Santos",
-  "at": "2026-12-17T13:49:53.259Z",
-  "kind": "because",
-  "label": "Swingers",
-  "radio": [],
-  "section": "house & disco",
-  "tags": [
-   "electronic",
-   "house",
-   "speed garage",
-   "tech house",
-   "uk garage"
-  ],
-  "url": null,
-  "vote": 1
  },
  "bc:485073297": {
   "artist": "Ghost Funk Orchestra",
@@ -12319,6 +12315,20 @@
   "url": null,
   "vote": -1
  },
+ "dg:39284645": {
+  "artist": "Fcukers, Uffie, Cassius",
+  "at": "2026-12-20T20:42:27.980Z",
+  "kind": "new",
+  "label": "Ninja Tune",
+  "radio": [],
+  "section": "electronic",
+  "tags": [
+   "dance-pop",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "dg:39285347": {
   "artist": "Kloset",
   "at": "2026-12-13T14:02:12.350Z",
@@ -13065,6 +13075,22 @@
   "tags": [
    "harsh noise wall",
    "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39478308": {
+  "artist": "Erasure",
+  "at": "2026-12-20T20:42:44.190Z",
+  "kind": "new",
+  "label": "Mute",
+  "radio": [],
+  "section": "electronic",
+  "tags": [
+   "dance-pop",
+   "synth-pop",
+   "electronic",
+   "pop"
   ],
   "url": null,
   "vote": -1
