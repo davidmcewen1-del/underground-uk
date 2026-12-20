@@ -9315,6 +9315,7 @@
     "art": "https://f4.bcbits.com/img/a4248164606_2.jpg",
     "artist": "LaRombé",
     "player": "bc:album:3532665911",
+    "streams": 12,
     "title": "From Philly",
     "url": "https://aotns.bandcamp.com/album/from-philly"
    },
@@ -9322,6 +9323,7 @@
     "art": "https://f4.bcbits.com/img/a2082543538_2.jpg",
     "artist": "Jean & Trevor",
     "player": "bc:album:3980969437",
+    "streams": 2,
     "title": "Back Together",
     "url": "https://aotns.bandcamp.com/album/back-together"
    },
@@ -9329,6 +9331,7 @@
     "art": "https://f4.bcbits.com/img/a2199331674_2.jpg",
     "artist": "Al Charles",
     "player": "bc:album:1992281689",
+    "streams": 2,
     "title": "Outstanding",
     "url": "https://aotns.bandcamp.com/album/outstanding"
    },
@@ -9336,6 +9339,7 @@
     "art": "https://f4.bcbits.com/img/a1517132105_2.jpg",
     "artist": "Greg Foat",
     "player": "bc:album:3238207162",
+    "streams": 8,
     "title": "The Dreaming Jewels",
     "url": "https://gregfoat.bandcamp.com/album/the-dreaming-jewels"
    },
@@ -9343,6 +9347,7 @@
     "art": "https://f4.bcbits.com/img/a2939852596_2.jpg",
     "artist": "MYTH",
     "player": "bc:album:3842299124",
+    "streams": 2,
     "title": "Play with Me",
     "url": "https://aotns.bandcamp.com/album/play-with-me"
    },
@@ -9350,6 +9355,7 @@
     "art": "https://f4.bcbits.com/img/a3985016539_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:246176272",
+    "streams": 16,
     "title": "Disco with a Feeling",
     "url": "https://aotns.bandcamp.com/album/disco-with-a-feeling"
    },
@@ -9357,6 +9363,7 @@
     "art": "https://f4.bcbits.com/img/a4059349839_2.jpg",
     "artist": "Kansas City Express",
     "player": "bc:album:2045389286",
+    "streams": 2,
     "title": "This Is the Place",
     "url": "https://aotns.bandcamp.com/album/this-is-the-place"
    },
@@ -9364,6 +9371,7 @@
     "art": "https://f4.bcbits.com/img/a1296951346_2.jpg",
     "artist": "James McKenzie & McKenzie Brothers",
     "player": "bc:album:1713909097",
+    "streams": 11,
     "title": "James McKenzie & The Mckenzie Brothers",
     "url": "https://aotns.bandcamp.com/album/james-mckenzie-the-mckenzie-brothers"
    },
@@ -9371,6 +9379,7 @@
     "art": "https://f4.bcbits.com/img/a2988249884_2.jpg",
     "artist": "Bileo",
     "player": "bc:track:524919459",
+    "streams": 1,
     "title": "You Can Win (Spark Something Remix)",
     "url": "https://aotns.bandcamp.com/track/you-can-win-spark-something-remix"
    },
@@ -9378,6 +9387,7 @@
     "art": "https://f4.bcbits.com/img/a2848696185_2.jpg",
     "artist": "Brief Encounter",
     "player": "bc:album:976782594",
+    "streams": 10,
     "title": "Introducing",
     "url": "https://aotns.bandcamp.com/album/introducing"
    },
@@ -9385,6 +9395,7 @@
     "art": "https://f4.bcbits.com/img/a1128608903_2.jpg",
     "artist": "Papa Bear & His Cubs",
     "player": "bc:album:4079336266",
+    "streams": 2,
     "title": "You're so Fine",
     "url": "https://aotns.bandcamp.com/album/youre-so-fine"
    },
@@ -9392,6 +9403,7 @@
     "art": "https://f4.bcbits.com/img/a3939976540_2.jpg",
     "artist": "Brief Encounter",
     "player": "bc:album:3232188807",
+    "streams": 10,
     "title": "We Want To Play",
     "url": "https://aotns.bandcamp.com/album/we-want-to-play"
    },
@@ -9399,6 +9411,7 @@
     "art": "https://f4.bcbits.com/img/a3231361631_2.jpg",
     "artist": "Greg Foat",
     "player": "bc:album:1068342510",
+    "streams": 7,
     "title": "The Mage",
     "url": "https://gregfoat.bandcamp.com/album/the-mage"
    },
@@ -9406,6 +9419,7 @@
     "art": "https://f4.bcbits.com/img/a0304882408_2.jpg",
     "artist": "Dennis Young",
     "player": "bc:album:1624532374",
+    "streams": 12,
     "title": "Primitive Substance",
     "url": "https://aotns.bandcamp.com/album/primitive-substance"
    },
@@ -9413,6 +9427,7 @@
     "art": "https://f4.bcbits.com/img/a0416512486_2.jpg",
     "artist": "LaRombé",
     "player": "bc:album:1673912613",
+    "streams": 2,
     "title": "You're the Best",
     "url": "https://aotns.bandcamp.com/album/youre-the-best"
    },
@@ -9420,6 +9435,7 @@
     "art": "https://f4.bcbits.com/img/a1680662562_2.jpg",
     "artist": "Richard Marks",
     "player": "bc:album:2182189480",
+    "streams": 2,
     "title": "Speak Now",
     "url": "https://aotns.bandcamp.com/album/speak-now"
    },
@@ -9427,6 +9443,7 @@
     "art": "https://f4.bcbits.com/img/a0583248499_2.jpg",
     "artist": "Spider Harrison",
     "player": "bc:album:2032232055",
+    "streams": 2,
     "title": "Beautiful Day",
     "url": "https://aotns.bandcamp.com/album/beautiful-day"
    },
@@ -9434,6 +9451,7 @@
     "art": "https://f4.bcbits.com/img/a2903714913_2.jpg",
     "artist": "Judy Pollak",
     "player": "bc:album:2533254794",
+    "streams": 8,
     "title": "In Togetherness",
     "url": "https://aotns.bandcamp.com/album/in-togetherness"
    },
@@ -9441,6 +9459,7 @@
     "art": "https://f4.bcbits.com/img/a3821764844_2.jpg",
     "artist": "Gratitude",
     "player": "bc:album:2408799653",
+    "streams": 2,
     "title": "We Are Here To Party",
     "url": "https://aotns.bandcamp.com/album/we-are-here-to-party"
    },
@@ -9448,6 +9467,7 @@
     "art": "https://f4.bcbits.com/img/a0349612706_2.jpg",
     "artist": "Peoples Pleasure with Alive and Well",
     "player": "bc:album:982765051",
+    "streams": 9,
     "title": "Do You Hear Me Talking To You?",
     "url": "https://aotns.bandcamp.com/album/do-you-hear-me-talking-to-you"
    },
@@ -9455,6 +9475,7 @@
     "art": "https://f4.bcbits.com/img/a0710844215_2.jpg",
     "artist": "Willie Griffin",
     "player": "bc:album:2851538794",
+    "streams": 2,
     "title": "I Love You",
     "url": "https://aotns.bandcamp.com/album/i-love-you"
    },
@@ -9462,6 +9483,7 @@
     "art": "https://f4.bcbits.com/img/a3809459417_2.jpg",
     "artist": "Orpheus",
     "player": "bc:album:601396761",
+    "streams": 2,
     "title": "Do It  This Way / Beautiful Lady",
     "url": "https://aotns.bandcamp.com/album/do-it-this-way-beautiful-lady"
    },
@@ -9469,6 +9491,7 @@
     "art": "https://f4.bcbits.com/img/a1002265659_2.jpg",
     "artist": "Kashmere Stage Band",
     "player": "bc:album:2963558437",
+    "streams": 2,
     "title": "Kashmere / Scorpio",
     "url": "https://aotns.bandcamp.com/album/kashmere-scorpio"
    },
@@ -9476,6 +9499,7 @@
     "art": "https://f4.bcbits.com/img/a2158817122_2.jpg",
     "artist": "Luther Davis",
     "player": "bc:album:4214871584",
+    "streams": 2,
     "title": "Keep On Dancin / You",
     "url": "https://aotns.bandcamp.com/album/keep-on-dancin-you"
    },
@@ -9483,6 +9507,7 @@
     "art": "https://f4.bcbits.com/img/a0379581067_2.jpg",
     "artist": "Bobby Body",
     "player": "bc:album:2974762103",
+    "streams": 2,
     "title": "Rock On (Bob Blank Remix) / Rock On",
     "url": "https://aotns.bandcamp.com/album/rock-on-bob-blank-remix-rock-on"
    },
@@ -9490,6 +9515,7 @@
     "art": "https://f4.bcbits.com/img/a0393889239_2.jpg",
     "artist": "Grupo Magnético",
     "player": "bc:album:2143939763",
+    "streams": 10,
     "title": "Positivo",
     "url": "https://aotns.bandcamp.com/album/positivo"
    },
@@ -9497,6 +9523,7 @@
     "art": "https://f4.bcbits.com/img/a2876321017_2.jpg",
     "artist": "Bill Brown",
     "player": "bc:album:1373360784",
+    "streams": 2,
     "title": "Bim Bam",
     "url": "https://aotns.bandcamp.com/album/bim-bam"
    },
@@ -9504,6 +9531,7 @@
     "art": "https://f4.bcbits.com/img/a0385427584_2.jpg",
     "artist": "Bobby Boyd",
     "player": "bc:album:2362210131",
+    "streams": 2,
     "title": "I Like What You Do To Me / Girl Like You",
     "url": "https://aotns.bandcamp.com/album/i-like-what-you-do-to-me-girl-like-you"
    },
@@ -9511,6 +9539,7 @@
     "art": "https://f4.bcbits.com/img/a2875320790_2.jpg",
     "artist": "Bobby Boyd",
     "player": "bc:album:3165497682",
+    "streams": 2,
     "title": "Love Goddess / Bad News",
     "url": "https://aotns.bandcamp.com/album/love-goddess-bad-news"
    },
@@ -9518,6 +9547,7 @@
     "art": "https://f4.bcbits.com/img/a2590118026_2.jpg",
     "artist": "Dirty Channels vs Danny Russell / Frazelle",
     "player": "bc:album:903307024",
+    "streams": 2,
     "title": "Watchin' Out / Today is the Day",
     "url": "https://aotns.bandcamp.com/album/watchin-out-today-is-the-day"
    },
@@ -9525,6 +9555,7 @@
     "art": "https://f4.bcbits.com/img/a3185783361_2.jpg",
     "artist": "Brief Encounter",
     "player": "bc:album:3180198893",
+    "streams": 2,
     "title": "Where Will I Go / Always",
     "url": "https://aotns.bandcamp.com/album/where-will-i-go-always"
    },
@@ -9532,6 +9563,7 @@
     "art": "https://f4.bcbits.com/img/a3337665142_2.jpg",
     "artist": "Infinity",
     "player": "bc:album:2290287250",
+    "streams": 2,
     "title": "Party Man / Put Everything In Place",
     "url": "https://aotns.bandcamp.com/album/party-man-put-everything-in-place"
    },
@@ -9539,6 +9571,7 @@
     "art": "https://f4.bcbits.com/img/a0604645774_2.jpg",
     "artist": "Athens Of The North",
     "player": "bc:album:1597069649",
+    "streams": 2,
     "title": "Queen Of My Universe",
     "url": "https://aotns.bandcamp.com/album/queen-of-my-universe"
    },
@@ -9546,6 +9579,7 @@
     "art": "https://f4.bcbits.com/img/a3978872735_2.jpg",
     "artist": "Greg Foat",
     "player": "bc:album:125342534",
+    "streams": 12,
     "title": "Nightshade",
     "url": "https://gregfoat.bandcamp.com/album/nightshade"
    },
@@ -9553,6 +9587,7 @@
     "art": "https://f4.bcbits.com/img/a3004707714_2.jpg",
     "artist": "Bobby Boyd",
     "player": "bc:album:3812597233",
+    "streams": 9,
     "title": "Bobby Boyd",
     "url": "https://aotns.bandcamp.com/album/bobby-boyd"
    },
@@ -9560,6 +9595,7 @@
     "art": "https://f4.bcbits.com/img/a2003197721_2.jpg",
     "artist": "Greg Foat",
     "player": "bc:album:3352984390",
+    "streams": 10,
     "title": "The Honeybear",
     "url": "https://gregfoat.bandcamp.com/album/the-honeybear"
    },
@@ -9567,6 +9603,7 @@
     "art": "https://f4.bcbits.com/img/a1152723575_2.jpg",
     "artist": "Prophets Of Peace",
     "player": "bc:album:2255804320",
+    "streams": 2,
     "title": "Get it On / You Can Be",
     "url": "https://aotns.bandcamp.com/album/get-it-on-you-can-be"
    },
@@ -9574,6 +9611,7 @@
     "art": "https://f4.bcbits.com/img/a2875959090_2.jpg",
     "artist": "David Coleman",
     "player": "bc:album:3672315920",
+    "streams": 2,
     "title": "Drown My Heart",
     "url": "https://aotns.bandcamp.com/album/drown-my-heart"
    },
@@ -9581,6 +9619,7 @@
     "art": "https://f4.bcbits.com/img/a2754475446_2.jpg",
     "artist": "Beverly McKay",
     "player": "bc:album:1246286831",
+    "streams": 2,
     "title": "Say It with Feeling / Conscience",
     "url": "https://aotns.bandcamp.com/album/say-it-with-feeling-conscience-2"
    },
@@ -9588,6 +9627,7 @@
     "art": "https://f4.bcbits.com/img/a3946383645_2.jpg",
     "artist": "Sparkels",
     "player": "bc:album:276494708",
+    "streams": 2,
     "title": "Try Love / That Boy Of Mine",
     "url": "https://aotns.bandcamp.com/album/try-love-that-boy-of-mine"
    },
@@ -9595,6 +9635,7 @@
     "art": "https://f4.bcbits.com/img/a1721059499_2.jpg",
     "artist": "Bubba Suggs",
     "player": "bc:album:1648823251",
+    "streams": 2,
     "title": "Everything That Looks Good",
     "url": "https://aotns.bandcamp.com/album/everything-that-looks-good"
    },
@@ -9602,6 +9643,7 @@
     "art": "https://f4.bcbits.com/img/a4227204924_2.jpg",
     "artist": "Aaron Broomfield",
     "player": "bc:album:3383039743",
+    "streams": 2,
     "title": "I'm Gonna Miss Ya",
     "url": "https://aotns.bandcamp.com/album/im-gonna-miss-ya"
    },
@@ -9609,6 +9651,7 @@
     "art": "https://f4.bcbits.com/img/a1053856881_2.jpg",
     "artist": "Herb Johnson",
     "player": "bc:album:676297599",
+    "streams": 2,
     "title": "War (Previously Unreleased 300 only Bandcamp Exclusive)",
     "url": "https://aotns.bandcamp.com/album/war-previously-unreleased-300-only-bandcamp-exclusive"
    },
@@ -9616,6 +9659,7 @@
     "art": "https://f4.bcbits.com/img/a1379625664_2.jpg",
     "artist": "Love Company",
     "player": "bc:album:3129113773",
+    "streams": 2,
     "title": "Love Tempo",
     "url": "https://aotns.bandcamp.com/album/love-tempo"
    },
@@ -9623,6 +9667,7 @@
     "art": "https://f4.bcbits.com/img/a0917045883_2.jpg",
     "artist": "ice",
     "player": "bc:album:2966155430",
+    "streams": 2,
     "title": "Reality",
     "url": "https://aotns.bandcamp.com/album/reality"
    },
@@ -9630,6 +9675,7 @@
     "art": "https://f4.bcbits.com/img/a0834052022_2.jpg",
     "artist": "Star Quake",
     "player": "bc:album:1063228426",
+    "streams": 2,
     "title": "Don't You Know I Love You",
     "url": "https://aotns.bandcamp.com/album/dont-you-know-i-love-you"
    },
@@ -9637,6 +9683,7 @@
     "art": "https://f4.bcbits.com/img/a3325761871_2.jpg",
     "artist": "Athens Of The North",
     "player": "bc:album:1283985532",
+    "streams": 2,
     "title": "Say Brother (Edit) / Bustin' Out of Doors (Edit)",
     "url": "https://aotns.bandcamp.com/album/say-brother-edit-bustin-out-of-doors-edit"
    },
@@ -9644,6 +9691,7 @@
     "art": "https://f4.bcbits.com/img/a4071628851_2.jpg",
     "artist": "Benita",
     "player": "bc:album:3129885101",
+    "streams": 2,
     "title": "Time For A Change",
     "url": "https://aotns.bandcamp.com/album/time-for-a-change"
    },
@@ -9651,6 +9699,7 @@
     "art": "https://f4.bcbits.com/img/a3858158966_2.jpg",
     "artist": "Pure Essense",
     "player": "bc:album:4127990385",
+    "streams": 2,
     "title": "Third Rock",
     "url": "https://aotns.bandcamp.com/album/third-rock"
    },
@@ -9658,6 +9707,7 @@
     "art": "https://f4.bcbits.com/img/a2197707143_2.jpg",
     "artist": "Grupo Magnético",
     "player": "bc:album:791338944",
+    "streams": 2,
     "title": "Vampiras / Hermanos Latinos",
     "url": "https://aotns.bandcamp.com/album/vampiras-hermanos-latinos"
    },
@@ -9665,6 +9715,7 @@
     "art": "https://f4.bcbits.com/img/a1266440919_2.jpg",
     "artist": "Raw Soul Express",
     "player": "bc:album:2556061464",
+    "streams": 2,
     "title": "Let Go",
     "url": "https://aotns.bandcamp.com/album/let-go"
    },
@@ -9672,6 +9723,7 @@
     "art": "https://f4.bcbits.com/img/a2345160938_2.jpg",
     "artist": "Gold",
     "player": "bc:album:565184024",
+    "streams": 10,
     "title": "What About the Child",
     "url": "https://aotns.bandcamp.com/album/what-about-the-child"
    },
@@ -9679,6 +9731,7 @@
     "art": "https://f4.bcbits.com/img/a1039654968_2.jpg",
     "artist": "East of Underground",
     "player": "bc:album:2314195166",
+    "streams": 2,
     "title": "Smiling Faces",
     "url": "https://aotns.bandcamp.com/album/smiling-faces"
    },
@@ -9686,6 +9739,7 @@
     "art": "https://f4.bcbits.com/img/a0599567608_2.jpg",
     "artist": "Willie Dale",
     "player": "bc:album:3384701116",
+    "streams": 2,
     "title": "Let Your Light Shine",
     "url": "https://aotns.bandcamp.com/album/let-your-light-shine"
    },
@@ -9693,6 +9747,7 @@
     "art": "https://f4.bcbits.com/img/a2323467260_2.jpg",
     "artist": "Nubia",
     "player": "bc:album:3134923034",
+    "streams": 2,
     "title": "The Time is Right",
     "url": "https://aotns.bandcamp.com/album/the-time-is-right"
    },
@@ -9700,6 +9755,7 @@
     "art": "https://f4.bcbits.com/img/a0607715989_2.jpg",
     "artist": "Greg Foat",
     "player": "bc:album:757219949",
+    "streams": 8,
     "title": "Galaxies Like Grains of Sand",
     "url": "https://gregfoat.bandcamp.com/album/galaxies-like-grains-of-sand"
    },
@@ -9707,6 +9763,7 @@
     "art": "https://f4.bcbits.com/img/a0598709855_2.jpg",
     "artist": "Anubis",
     "player": "bc:album:3244019494",
+    "streams": 2,
     "title": "Ecology",
     "url": "https://aotns.bandcamp.com/album/ecology"
    },
@@ -9714,6 +9771,7 @@
     "art": "https://f4.bcbits.com/img/a3779916159_2.jpg",
     "artist": "Henry Thomas & Rise",
     "player": "bc:album:30136772",
+    "streams": 2,
     "title": "My Dreams Are Clouded",
     "url": "https://aotns.bandcamp.com/album/my-dreams-are-clouded"
    },
@@ -9721,6 +9779,7 @@
     "art": "https://f4.bcbits.com/img/a0533376099_2.jpg",
     "artist": "Athens Of The North",
     "player": "bc:album:1108753822",
+    "streams": 2,
     "title": "Simple Song",
     "url": "https://aotns.bandcamp.com/album/simple-song"
    },
@@ -9728,6 +9787,7 @@
     "art": "https://f4.bcbits.com/img/a3057335162_2.jpg",
     "artist": "J.O.B Band",
     "player": "bc:album:1453190786",
+    "streams": 4,
     "title": "Live at the Point After - 20 Aug 1977",
     "url": "https://aotns.bandcamp.com/album/live-at-the-point-after-20-aug-1977"
    },
@@ -9735,6 +9795,7 @@
     "art": "https://f4.bcbits.com/img/a1473704025_2.jpg",
     "artist": "Friction Band",
     "player": "bc:album:1114209568",
+    "streams": 2,
     "title": "Watchin' You / To The Sky",
     "url": "https://aotns.bandcamp.com/album/watchin-you-to-the-sky"
    },
@@ -9742,6 +9803,7 @@
     "art": "https://f4.bcbits.com/img/a4196852668_2.jpg",
     "artist": "Hard Drivers",
     "player": "bc:album:3307264461",
+    "streams": 2,
     "title": "Since I Was A Little Girl",
     "url": "https://aotns.bandcamp.com/album/since-i-was-a-little-girl"
    },
@@ -9749,6 +9811,7 @@
     "art": "https://f4.bcbits.com/img/a2860809428_2.jpg",
     "artist": "BAB",
     "player": "bc:album:1370977325",
+    "streams": 2,
     "title": "BAB - Party & Get On Down",
     "url": "https://aotns.bandcamp.com/album/bab-party-get-on-down"
    },
@@ -9756,6 +9819,7 @@
     "art": "https://f4.bcbits.com/img/a1712912111_2.jpg",
     "artist": "Frazelle",
     "player": "bc:album:2448495367",
+    "streams": 2,
     "title": "Frazelle - Today Is The Day",
     "url": "https://aotns.bandcamp.com/album/frazelle-today-is-the-day"
    },
@@ -9763,6 +9827,7 @@
     "art": "https://f4.bcbits.com/img/a2911456127_2.jpg",
     "artist": "Fruit",
     "player": "bc:album:697889533",
+    "streams": 2,
     "title": "Fruit - What You Gonna Do (500 only)",
     "url": "https://aotns.bandcamp.com/album/fruit-what-you-gonna-do-500-only"
    },
@@ -9770,6 +9835,7 @@
     "art": "https://f4.bcbits.com/img/a0555041317_2.jpg",
     "artist": "Uptown Syndicate",
     "player": "bc:album:4037457993",
+    "streams": 4,
     "title": "Hot Oklahoma Nights",
     "url": "https://aotns.bandcamp.com/album/hot-oklahoma-nights"
    },
@@ -9777,6 +9843,7 @@
     "art": "https://f4.bcbits.com/img/a2711175513_2.jpg",
     "artist": "Penny Goodwin",
     "player": "bc:album:4003651716",
+    "streams": 3,
     "title": "Penny Goodwin",
     "url": "https://aotns.bandcamp.com/album/penny-goodwin"
    },
@@ -9784,6 +9851,7 @@
     "art": "https://f4.bcbits.com/img/a1017373609_2.jpg",
     "artist": "Strange",
     "player": "bc:album:742604696",
+    "streams": 2,
     "title": "Strange - You / Space V",
     "url": "https://aotns.bandcamp.com/album/strange-you-space-v"
    },
@@ -9791,6 +9859,7 @@
     "art": "https://f4.bcbits.com/img/a1508118304_2.jpg",
     "artist": "Penny Goodwin",
     "player": "bc:album:2235269934",
+    "streams": 10,
     "title": "Portrait of a Gemini",
     "url": "https://aotns.bandcamp.com/album/portrait-of-a-gemini"
    },
@@ -9798,6 +9867,7 @@
     "art": "https://f4.bcbits.com/img/a3467113503_2.jpg",
     "artist": "Fruit",
     "player": "bc:album:1535547289",
+    "streams": 2,
     "title": "If You Feel It, Say Yeah",
     "url": "https://aotns.bandcamp.com/album/if-you-feel-it-say-yeah"
    },
@@ -9805,6 +9875,7 @@
     "art": "https://f4.bcbits.com/img/a1795056167_2.jpg",
     "artist": "Flipside",
     "player": "bc:album:3228433483",
+    "streams": 2,
     "title": "Havin' A Party / Music (Makes Me High)",
     "url": "https://aotns.bandcamp.com/album/havin-a-party-music-makes-me-high"
    },
@@ -9812,6 +9883,7 @@
     "art": "https://f4.bcbits.com/img/a1092428025_2.jpg",
     "artist": "Jax Transit Authority",
     "player": "bc:album:1279892401",
+    "streams": 2,
     "title": "Life Is A Miracle",
     "url": "https://aotns.bandcamp.com/album/life-is-a-miracle"
    },
@@ -9819,6 +9891,7 @@
     "art": "https://f4.bcbits.com/img/a0743391117_2.jpg",
     "artist": "Strange",
     "player": "bc:album:2711687782",
+    "streams": 2,
     "title": "Madness / If Your So In Love",
     "url": "https://aotns.bandcamp.com/album/madness-if-your-so-in-love"
    },
@@ -9826,6 +9899,7 @@
     "art": "https://f4.bcbits.com/img/a1824807740_2.jpg",
     "artist": "John Heartsman",
     "player": "bc:album:1516147255",
+    "streams": 2,
     "title": "Mr. Magic (Fryers Edit) /  Talking About My Baby",
     "url": "https://aotns.bandcamp.com/album/mr-magic-fryers-edit-talking-about-my-baby"
    },
@@ -9833,6 +9907,7 @@
     "art": "https://f4.bcbits.com/img/a1286884510_2.jpg",
     "artist": "Felony Theft",
     "player": "bc:album:4238478610",
+    "streams": 2,
     "title": "When You Have Love / Run For Cover",
     "url": "https://aotns.bandcamp.com/album/when-you-have-love-run-for-cover"
    },
@@ -9840,6 +9915,7 @@
     "art": "https://f4.bcbits.com/img/a1500869435_2.jpg",
     "artist": "Nobody",
     "player": "bc:album:1390540714",
+    "streams": 2,
     "title": "I saw You",
     "url": "https://aotns.bandcamp.com/album/i-saw-you"
    },
@@ -9847,6 +9923,7 @@
     "art": "https://f4.bcbits.com/img/a3028203588_2.jpg",
     "artist": "New Holidays",
     "player": "bc:album:3448338319",
+    "streams": 2,
     "title": "Maybe So Maybe No / My Baby Aint No Plaything.",
     "url": "https://aotns.bandcamp.com/album/maybe-so-maybe-no-my-baby-aint-no-plaything"
    },
@@ -9854,6 +9931,7 @@
     "art": "https://f4.bcbits.com/img/a3477932276_2.jpg",
     "artist": "Stephen Colebrooke",
     "player": "bc:album:3967700324",
+    "streams": 2,
     "title": "Stephen Colebrooke / Stay Away From Music",
     "url": "https://aotns.bandcamp.com/album/stephen-colebrooke-stay-away-from-music"
    },
@@ -9861,6 +9939,7 @@
     "art": "https://f4.bcbits.com/img/a2830485924_2.jpg",
     "artist": "The Spirit Of Love",
     "player": "bc:album:26916679",
+    "streams": 2,
     "title": "The Power Of Your Love",
     "url": "https://aotns.bandcamp.com/album/the-power-of-your-love"
    },
@@ -9868,6 +9947,7 @@
     "art": "https://f4.bcbits.com/img/a0327336234_2.jpg",
     "artist": "Fruit",
     "player": "bc:album:2094595162",
+    "streams": 10,
     "title": "Fruit",
     "url": "https://aotns.bandcamp.com/album/fruit"
    },
@@ -9875,6 +9955,7 @@
     "art": "https://f4.bcbits.com/img/a0998114023_2.jpg",
     "artist": "Symbol 8",
     "player": "bc:album:2558127011",
+    "streams": 3,
     "title": "I Thought You Wanted To Dance -",
     "url": "https://aotns.bandcamp.com/album/i-thought-you-wanted-to-dance"
    },
@@ -9882,6 +9963,7 @@
     "art": "https://f4.bcbits.com/img/a0314385509_2.jpg",
     "artist": "T'Spoon",
     "player": "bc:album:1436693522",
+    "streams": 2,
     "title": "If You Dance Tonight",
     "url": "https://aotns.bandcamp.com/album/if-you-dance-tonight"
    },
@@ -9889,6 +9971,7 @@
     "art": "https://f4.bcbits.com/img/a0596098348_2.jpg",
     "artist": "Little George n' The Mixed Generation",
     "player": "bc:album:3332758817",
+    "streams": 2,
     "title": "Listen / Party",
     "url": "https://aotns.bandcamp.com/album/listen-party"
    },
@@ -9896,6 +9979,7 @@
     "art": "https://f4.bcbits.com/img/a3035592765_2.jpg",
     "artist": "New World",
     "player": "bc:album:1253153897",
+    "streams": 2,
     "title": "World Today",
     "url": "https://aotns.bandcamp.com/album/world-today"
    },
@@ -9903,6 +9987,7 @@
     "art": "https://f4.bcbits.com/img/a2202196878_2.jpg",
     "artist": "Rasputin's Stash",
     "player": "bc:album:669159863",
+    "streams": 11,
     "title": "Hidden Stash",
     "url": "https://aotns.bandcamp.com/album/hidden-stash"
    },
@@ -9910,6 +9995,7 @@
     "art": "https://f4.bcbits.com/img/a0692730706_2.jpg",
     "artist": "Mr. Wigg & Co.",
     "player": "bc:album:3671816488",
+    "streams": 2,
     "title": "You've Got A Lot Of Living",
     "url": "https://aotns.bandcamp.com/album/youve-got-a-lot-of-living"
    },
@@ -9917,6 +10003,7 @@
     "art": "https://f4.bcbits.com/img/a1746173802_2.jpg",
     "artist": "Athens Of The North",
     "player": "bc:album:2502733640",
+    "streams": 3,
     "title": "Well Good",
     "url": "https://aotns.bandcamp.com/album/well-good"
    },
@@ -9924,6 +10011,7 @@
     "art": "https://f4.bcbits.com/img/a3359672924_2.jpg",
     "artist": "Tortilla Factory",
     "player": "bc:album:3806664470",
+    "streams": 2,
     "title": "Cookin' / Cokin' and Smokin'",
     "url": "https://aotns.bandcamp.com/album/cookin-cokin-and-smokin"
    },
@@ -9931,6 +10019,7 @@
     "art": "https://f4.bcbits.com/img/a1070303373_2.jpg",
     "artist": "Barbara Mason",
     "player": "bc:album:3375011265",
+    "streams": 0,
     "title": "You Better Stop It / Do I Love You (VINYL ONLY LTD NO REPRESS)",
     "url": "https://aotns.bandcamp.com/album/you-better-stop-it-do-i-love-you-vinyl-only-ltd-no-repress"
    },
@@ -9938,6 +10027,7 @@
     "art": "https://f4.bcbits.com/img/a1055205903_2.jpg",
     "artist": "T'Spoon",
     "player": "bc:album:534677692",
+    "streams": 2,
     "title": "School Dance / Sweetness",
     "url": "https://aotns.bandcamp.com/album/school-dance-sweetness"
    },
@@ -9945,6 +10035,7 @@
     "art": "https://f4.bcbits.com/img/a2969570463_2.jpg",
     "artist": "Tarika Blue",
     "player": "bc:album:1276574741",
+    "streams": 2,
     "title": "Truth is the Key / Dreamflower",
     "url": "https://aotns.bandcamp.com/album/truth-is-the-key-dreamflower"
    },
