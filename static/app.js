@@ -250,8 +250,8 @@
     box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-labelledby", "welcome-h");
     box.innerHTML = `<div class="welcome-card">
       <h2 id="welcome-h">${again ? "Styles you like" : "Welcome, " + String(who).replace(/[&<>"]/g, "")}</h2>
-      ${again ? "" : `<p>New underground releases every week, picked to suit you. Tap 👍 or 👎 on what you hear and it learns
-      your taste: <strong>For you</strong> and <strong>Still to listen</strong> get better with every vote. Your 👍 go in
+      ${again ? "" : `<p>A record shop of about 1000 records, old and new, restocked every week. Tap 👍 or 👎 on what you hear and it
+      learns your taste: the shelves put what suits you at the front and get better with every vote. Your 👍 go in
       <strong>Liked</strong>, and <strong>Radio</strong> plays them non-stop.</p>`}
       <p>To get you started, tick the styles you like (as many as you want). Your own likes take over after a dozen or so.</p>
       <div class="welcome-styles">${STYLES.map(([v, t]) => `<button type="button" class="chip" data-style="${v}" aria-pressed="${ticked.includes(v)}">${t}</button>`).join("")}</div>
@@ -342,7 +342,7 @@
     buttons.forEach((b) => (b.disabled = true));
     try {
       const body = { key: key, vote: next };
-      if (card.dataset.found) body.url = card.dataset.found;  // found on Bandcamp: the hourly update adds it to This week
+      if (card.dataset.found) body.url = card.dataset.found;  // found on Bandcamp: the hourly update adds it to the records (under You found)
       await call("/vote", { method: "POST", body: JSON.stringify(body) });
       if (next) votes[key] = next; else delete votes[key];
       paint(card); // and every other copy of this release (the record page, the player bar)
@@ -1005,7 +1005,7 @@
         if (q !== bcAsked) return;  // typed on since
         const found = (d.results || []).filter((r) => !known.has("bc:" + r.id));
         bcNote.textContent = d.error ? "Bandcamp search isn't working yet (the vote server needs updating)." :
-          found.length ? found.length + " on Bandcamp. 👍 one and the next hourly update adds it to This week, under You found." : "Nothing else on Bandcamp.";
+          found.length ? found.length + " on Bandcamp. 👍 one and the next hourly update adds it to your 👍 Liked." : "Nothing else on Bandcamp.";
         bcOut.innerHTML = found.map(bcCard).join("");
         const made = Array.from(bcOut.querySelectorAll(".card"));
         made.forEach((card) => {
@@ -1074,7 +1074,7 @@
         if (run !== spRun) return;
         const best = bestMatch(results, d.name, d.by || [], d.kind === "album");
         const rest = results.filter((r) => r !== best).slice(0, 11);
-        bcNote.innerHTML = best ? "Found it on Bandcamp. 👍 it and the next hourly update adds it to This week, under You found."
+        bcNote.innerHTML = best ? "Found it on Bandcamp. 👍 it and the next hourly update adds it to your 👍 Liked."
           : esc(d.name) + " doesn't seem to be on Bandcamp. " + (rest.length ? "These came up instead. " : "") +
             `<a href="${esc(d.link)}" target="_blank" rel="noopener">Open it in Spotify ↗</a>`;
         bcOut.innerHTML = (best ? [best] : []).concat(best ? [] : rest).map(bcCard).join("");
@@ -1419,7 +1419,7 @@
     play(first);
   }));
 
-  // This week, Still to listen, Liked and My taste, for someone signed in who isn't the site owner: their own
+  // The shop, Liked and My taste, for someone signed in who isn't the site owner: their own
   // versions (made each hour from their votes and saved labels, kept on the vote server) swapped in.
   const personalReady = (function () {
     let who = null;
@@ -2561,7 +2561,7 @@
   else if (worker && cards.some((c) => c.querySelector(".vote"))) {
     say("This device doesn't know your PIN yet, so releases you've voted on still show. Tap any 👍 or 👎 to enter it.");
   } else if (document.getElementById("saved-label")) {
-    say("Enter your PIN on This week (tap any thumb) to see changes made since Friday.");
+    say("Enter your PIN in the shop (tap any thumb) to see changes made since Friday.");
   }
   document.addEventListener("click", (e) => {  // a shop review: tap to read it all, tap again to fold
     const r = e.target.closest(".review");

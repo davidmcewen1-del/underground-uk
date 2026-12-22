@@ -9,8 +9,11 @@ max_per_label = 4             # stops one busy label filling the page
 include_self_released = true  # artists releasing without a label
 include_preorders = false     # only music that is already out
 pick_extra = 1.6              # picks this many times `size`, then keeps the first `size` that can play
-only_playable = true
-backlog_weeks = 3             # "Still to listen" keeps unvoted releases from this many earlier weeks          # the page leaves off releases with nothing to play (no Bandcamp or Spotify)
+only_playable = true          # the page leaves off releases with nothing to play (no Bandcamp or Spotify)
+shelf_weeks = 6               # the shop (main page): a record you haven't voted on stays up to this many weeks
+shop_size = 1000              # records on the shop's shelves; the ones most likely to suit you stay longest
+shop_fade_per_week = 0.15     # how much a record's taste score drops for each week it has been in the shop
+shop_min_per_style = 12       # every style bin keeps at least its best this many, so no sound disappears
 first_run_lookback_days = 7   # how far back the very first digest looks
 max_collect_minutes = 75      # after this, skip optional label checks so the run finishes
 
