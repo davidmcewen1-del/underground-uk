@@ -1,4 +1,22 @@
 {
+ "bc:1009181409": {
+  "artist": "unfeeling",
+  "at": "2026-12-22T13:30:42.913Z",
+  "kind": "new",
+  "label": "Big Bombing Base Records",
+  "radio": [],
+  "section": "breaks",
+  "tags": [
+   "electronic",
+   "breakbeat",
+   "breakcore",
+   "hard trance",
+   "hardcore",
+   "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1009597854": {
   "artist": "Lee Ritenour",
   "at": "2026-12-13T15:54:04.989Z",
@@ -477,6 +495,23 @@
   "url": null,
   "vote": -1
  },
+ "bc:1189275104": {
+  "artist": "Crowd Work",
+  "at": "2026-12-22T13:26:53.422Z",
+  "kind": "new",
+  "label": "Mimizu Izuru",
+  "radio": [],
+  "section": "alternative",
+  "tags": [
+   "alternative",
+   "jazz",
+   "leeds",
+   "free jazz",
+   "grindcore"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1201890749": {
   "artist": "Tiwayo",
   "at": "2026-12-13T16:04:36.650Z",
@@ -648,6 +683,20 @@
    "cassette",
    "underground hip-hop",
    "vinyl"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:12710174": {
+  "artist": "We'll Always Have Paris",
+  "at": "2026-12-22T13:26:44.563Z",
+  "kind": "new",
+  "label": "Rob Peters",
+  "radio": [],
+  "section": "acoustic",
+  "tags": [
+   "acoustic",
+   "singer-songwriter"
   ],
   "url": null,
   "vote": -1
@@ -1486,6 +1535,23 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "bc:1631185912": {
+  "artist": "AUEL + Distillat",
+  "at": "2026-12-22T13:28:14.979Z",
+  "kind": "new",
+  "label": "Dark Heart Recordings Future Garage Music Label",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "drum & bass",
+   "electronic",
+   "future garage",
+   "post dubstep"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:1640463230": {
   "artist": "Foobar",
@@ -3851,6 +3917,25 @@
   "url": null,
   "vote": -1
  },
+ "bc:2550075900": {
+  "artist": "Fortune & Chance",
+  "at": "2026-12-22T13:28:58.617Z",
+  "kind": "new",
+  "label": "Omni Music",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "ambient",
+   "chillout",
+   "drum and bass",
+   "electronica",
+   "jungle",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:2550238113": {
   "artist": "Ife Ogunjobi",
   "at": "2026-12-13T16:01:34.193Z",
@@ -3995,6 +4080,27 @@
    "electronic",
    "bass",
    "dnb"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2614769543": {
+  "artist": "Rog Hildreth",
+  "at": "2026-12-22T13:27:11.159Z",
+  "kind": "new",
+  "label": "RogHildreth",
+  "radio": [],
+  "section": "alternative",
+  "tags": [
+   "alternative",
+   "christmas",
+   "christmas covers",
+   "christmas music",
+   "christmas songs",
+   "christmassy",
+   "electronic",
+   "folk rock",
+   "indie"
   ],
   "url": null,
   "vote": -1
@@ -5906,6 +6012,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:3474474409": {
+  "artist": "Ranga",
+  "at": "2026-12-22T13:27:06.287Z",
+  "kind": "new",
+  "label": "Algernon Drone",
+  "radio": [],
+  "section": "alternative",
+  "tags": [
+   "alternative",
+   "jazz",
+   "breakbeats",
+   "fourth world",
+   "liverpool",
+   "mpc",
+   "percussion",
+   "samples"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3479126698": {
   "artist": "blackliondubsuk",
   "at": "2026-12-13T15:43:50.448Z",
@@ -6346,6 +6472,25 @@
   "url": null,
   "vote": 1
  },
+ "bc:3684519767": {
+  "artist": "Allean end",
+  "at": "2026-12-22T13:30:18.384Z",
+  "kind": "new",
+  "label": "Ryot",
+  "radio": [],
+  "section": "breaks",
+  "tags": [
+   "electronic",
+   "110bpm",
+   "breakbeat",
+   "breakbeat",
+   "deep house",
+   "electro",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:369316738": {
   "artist": "Space Ghost",
   "at": "2026-12-16T00:04:30.778Z",
@@ -6468,6 +6613,25 @@
    "cosmic jazz",
    "funk",
    "mr bongo"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3737956905": {
+  "artist": "Eschaton",
+  "at": "2026-12-22T13:28:46.751Z",
+  "kind": "new",
+  "label": "Omni Music",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "electronic",
+   "ambient",
+   "chillout",
+   "drum and bass",
+   "electronica",
+   "jungle",
+   "united kingdom"
   ],
   "url": null,
   "vote": -1
@@ -6644,6 +6808,19 @@
    "electronic",
    "uk garage",
    "speed garage"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3798401641": {
+  "artist": "The Huws",
+  "at": "2026-12-22T13:27:14.682Z",
+  "kind": "new",
+  "label": "billy lazzarini",
+  "radio": [],
+  "section": "alternative",
+  "tags": [
+   "alternative"
   ],
   "url": null,
   "vote": -1
@@ -10148,6 +10325,19 @@
   "url": null,
   "vote": -1
  },
+ "dg:39120558": {
+  "artist": "Keb' Mo'",
+  "at": "2026-12-22T13:29:29.314Z",
+  "kind": "new",
+  "label": "Concord Records",
+  "radio": [],
+  "section": "blues",
+  "tags": [
+   "blues"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "dg:39125394": {
   "artist": "Beren",
   "at": "2026-12-15T19:57:56.216Z",
@@ -12971,6 +13161,22 @@
   "url": null,
   "vote": 1
  },
+ "dg:39419890": {
+  "artist": "Charlie Butler",
+  "at": "2026-12-22T13:28:32.501Z",
+  "kind": "new",
+  "label": "Cruel Nature Records",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "experimental",
+   "sound collage",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "dg:39427540": {
   "artist": "Rupture // Rapture",
   "at": "2026-12-19T17:32:27.806Z",
@@ -12981,6 +13187,56 @@
   "tags": [
    "uk garage",
    "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39427726": {
+  "artist": "Various",
+  "at": "2026-12-22T13:27:57.753Z",
+  "kind": "new",
+  "label": "Moolakii Club Audio Interface",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "experimental",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39430804": {
+  "artist": "Sonologyst",
+  "at": "2026-12-22T13:29:15.379Z",
+  "kind": "new",
+  "label": "Cold Spring",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "drone",
+   "dark ambient",
+   "experimental",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39431659": {
+  "artist": "Arctic Diva",
+  "at": "2026-12-22T13:28:23.938Z",
+  "kind": "new",
+  "label": "Scorpio Red",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "soundtrack",
+   "experimental",
+   "electronic",
+   "rock",
+   "stage & screen"
   ],
   "url": null,
   "vote": -1
@@ -13051,6 +13307,21 @@
   "url": null,
   "vote": -1
  },
+ "dg:39452714": {
+  "artist": "Demo Sphere",
+  "at": "2026-12-22T13:28:38.572Z",
+  "kind": "new",
+  "label": "Synecdoche",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "breakbeat",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "dg:39454973": {
   "artist": "Contrite Heart, Olion",
   "at": "2026-12-19T17:37:54.743Z",
@@ -13079,6 +13350,37 @@
   "url": null,
   "vote": -1
  },
+ "dg:39461994": {
+  "artist": "Kelly Moran",
+  "at": "2026-12-22T13:29:05.300Z",
+  "kind": "new",
+  "label": "Warp Records",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "experimental",
+   "modern classical",
+   "electronic",
+   "classical"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39472725": {
+  "artist": "Because Of Art, Blair",
+  "at": "2026-12-22T13:30:38.432Z",
+  "kind": "new",
+  "label": "Anjunadeep",
+  "radio": [],
+  "section": "breaks",
+  "tags": [
+   "breakbeat",
+   "uk garage",
+   "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "dg:39478308": {
   "artist": "Erasure",
   "at": "2026-12-20T20:42:44.190Z",
@@ -13091,6 +13393,23 @@
    "synth-pop",
    "electronic",
    "pop"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "dg:39480063": {
+  "artist": "Soccer Committee, Fergus Jones",
+  "at": "2026-12-22T13:29:09.851Z",
+  "kind": "new",
+  "label": "Scenic Route",
+  "radio": [],
+  "section": "ambient & downtempo",
+  "tags": [
+   "ambient",
+   "experimental",
+   "post rock",
+   "electronic",
+   "rock"
   ],
   "url": null,
   "vote": -1
