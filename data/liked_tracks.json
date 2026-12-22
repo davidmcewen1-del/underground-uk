@@ -1891,6 +1891,43 @@
    }
   ]
  },
+ "bc:2550075900": {
+  "ref": "bc:album:2550075900",
+  "tracks": [
+   {
+    "bpm": 108.5,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 0,
+    "seconds": 327,
+    "title": "A Thousand Thousands"
+   },
+   {
+    "bpm": 164.0,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 1,
+    "seconds": 291,
+    "title": "Hy-Brasil"
+   },
+   {
+    "bpm": 112.9,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 2,
+    "seconds": 293,
+    "title": "Zeta Ceti"
+   },
+   {
+    "bpm": 112.9,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 3,
+    "seconds": 356,
+    "title": "First Wave"
+   }
+  ]
+ },
  "bc:2550238113": {
   "ref": "bc:track:2550238113",
   "tracks": [
@@ -3558,6 +3595,19 @@
    }
   ]
  },
+ "bc:3626157211": {
+  "ref": "bc:track:3626157211",
+  "tracks": [
+   {
+    "bpm": 117.76,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 231,
+    "title": "You Make It Strange"
+   }
+  ]
+ },
  "bc:3663868170": {
   "ref": "bc:track:3663868170",
   "tracks": [
@@ -4578,6 +4628,171 @@
    }
   ]
  },
+ "bc:72334120": {
+  "ref": "bc:album:72334120",
+  "tracks": [
+   {
+    "bpm": 95.21,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 0,
+    "seconds": 92,
+    "title": "Boards Of Canada - Olson"
+   },
+   {
+    "bpm": 170.55,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 1,
+    "seconds": 203,
+    "title": "Erasmo Carlos - Vida Antiga"
+   },
+   {
+    "bpm": 95.93,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 2,
+    "seconds": 167,
+    "title": "Gene Williams - Don't Let Your Love Fade Away"
+   },
+   {
+    "bpm": 88.61,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 3,
+    "seconds": 199,
+    "title": "The Chosen Few - People Make The World Go Round"
+   },
+   {
+    "bpm": 98.63,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 4,
+    "seconds": 205,
+    "title": "Esther Phillips - Home Is Where The Hatred Is"
+   },
+   {
+    "bpm": 94.83,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 5,
+    "seconds": 359,
+    "title": "Delegation - Oh Honey"
+   },
+   {
+    "bpm": 97.34,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 6,
+    "seconds": 172,
+    "title": "Velly Joonas - Kaes On Aeg"
+   },
+   {
+    "bpm": 70.47,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 7,
+    "seconds": 295,
+    "title": "Stereolab - The Flower Called Nowhere"
+   },
+   {
+    "bpm": 115.01,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 8,
+    "seconds": 417,
+    "title": "Kiki Gyan - Disco Dancer"
+   },
+   {
+    "bpm": 118.34,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 9,
+    "seconds": 315,
+    "title": "Admas - Anchi Bale Game"
+   },
+   {
+    "bpm": 129.8,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 10,
+    "seconds": 351,
+    "title": "Francis Bebey - Sanza Nocturne"
+   },
+   {
+    "bpm": 91.58,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 11,
+    "seconds": 215,
+    "title": "Thundercat - For Love I Come"
+   },
+   {
+    "bpm": 163.06,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 12,
+    "seconds": 152,
+    "title": "River Tiber ft Daniel Caesar - West"
+   },
+   {
+    "bpm": 130.0,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 13,
+    "seconds": 224,
+    "title": "Charlotte Day Wilson - Work"
+   },
+   {
+    "bpm": 126.96,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 14,
+    "seconds": 179,
+    "title": "The Beach Boys - Don't Talk (Put Your Head On My Shoulder)"
+   },
+   {
+    "bpm": 92.66,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 15,
+    "seconds": 251,
+    "title": "Donnie & Joe Emerson - Baby"
+   },
+   {
+    "bpm": 142.93,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 16,
+    "seconds": 224,
+    "title": "Les Prospection - Lido"
+   },
+   {
+    "bpm": 121.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 17,
+    "seconds": 146,
+    "title": "BADBADNOTGOOD - To You (Exclusive Andy Shauf Cover Version)"
+   },
+   {
+    "bpm": 107.36,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 18,
+    "seconds": 180,
+    "title": "Steve Kuhn - The Meaning Of Love"
+   },
+   {
+    "bpm": 108.01,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 19,
+    "seconds": 266,
+    "title": "Lydia Lunch - You, Me and Jim Beam (Exclusive Spoken Word Piece)"
+   }
+  ]
+ },
  "bc:764262090": {
   "ref": "bc:track:764262090",
   "tracks": [
@@ -5065,6 +5280,35 @@
     "n": 1,
     "seconds": 361,
     "title": "Lookin' Good (Dave 'Love' Lee's Key II The Groove Mix )"
+   }
+  ]
+ },
+ "dg:38794950": {
+  "ref": "bc:album:2854464593",
+  "tracks": [
+   {
+    "bpm": 100.2,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 211,
+    "title": "Low Can U Go ft. Blvk H3ro"
+   },
+   {
+    "bpm": 112.75,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 1,
+    "seconds": 210,
+    "title": "Soundboy Johnny"
+   },
+   {
+    "bpm": 113.6,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 2,
+    "seconds": 231,
+    "title": "In Your Arms"
    }
   ]
  },
@@ -7674,6 +7918,51 @@
     "n": 2,
     "seconds": 248,
     "title": "Stand On The Word (Walter Mecca Remix)"
+   }
+  ]
+ },
+ "dg:39465093": {
+  "ref": "bc:album:1005032266",
+  "tracks": [
+   {
+    "bpm": 117.27,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 0,
+    "seconds": 426,
+    "title": "Hornets"
+   },
+   {
+    "bpm": 134.68,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 1,
+    "seconds": 237,
+    "title": "Through My Mind"
+   },
+   {
+    "bpm": 113.65,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 2,
+    "seconds": 274,
+    "title": "String Theory"
+   },
+   {
+    "bpm": 112.44,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 3,
+    "seconds": 398,
+    "title": "Vesuvius"
+   },
+   {
+    "bpm": 85.98,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 4,
+    "seconds": 251,
+    "title": "Internal Locust (Culprate Remix)"
    }
   ]
  }

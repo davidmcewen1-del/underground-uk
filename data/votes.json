@@ -36,6 +36,25 @@
   "url": null,
   "vote": 1
  },
+ "bc:1013794368": {
+  "artist": "Dave Ellis & Boo Howard",
+  "at": "2026-12-22T13:37:29.069Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "acoustic",
+  "tags": [
+   "acoustic",
+   "guitarist singer-songwriter",
+   "acoustic duo",
+   "blues",
+   "folk pop",
+   "jazz",
+   "pop folk"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1014421141": {
   "artist": "Moldevik",
   "at": "2026-12-13T15:44:16.621Z",
@@ -2923,6 +2942,26 @@
    "dance music",
    "deep",
    "dub"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2188272081": {
+  "artist": "The Sunny Smiles Three",
+  "at": "2026-12-22T13:37:50.377Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "acoustic",
+  "tags": [
+   "acoustic",
+   "leeds music",
+   "alt folk",
+   "alternative rock",
+   "indie acoustic",
+   "indie folk",
+   "indie rock",
+   "psych folk"
   ],
   "url": null,
   "vote": -1
@@ -6354,6 +6393,17 @@
   "url": null,
   "vote": -1
  },
+ "bc:3626157211": {
+  "artist": "BOY DUDE",
+  "at": "2026-12-22T13:36:01.324Z",
+  "kind": "daily",
+  "label": "CQQL Records",
+  "radio": [],
+  "section": "other",
+  "tags": [],
+  "url": null,
+  "vote": 1
+ },
  "bc:3630827469": {
   "artist": "Big Trouble Records",
   "at": "2026-12-17T13:41:08.798Z",
@@ -8823,6 +8873,19 @@
   "url": null,
   "vote": -1
  },
+ "bc:72334120": {
+  "artist": "BADBADNOTGOOD",
+  "at": "2026-12-22T13:37:22.285Z",
+  "kind": "daily",
+  "label": "Late Night Tales",
+  "radio": [],
+  "section": "other",
+  "tags": [
+   "badbadnotgood"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:728503744": {
   "artist": "Brian Jackson",
   "at": "2026-12-13T16:42:02.576Z",
@@ -9591,6 +9654,21 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "dg:38794950": {
+  "artist": "Conducta",
+  "at": "2026-12-22T13:40:22.533Z",
+  "kind": "new",
+  "label": "Up Ya Archives",
+  "radio": [],
+  "section": "drum & bass",
+  "tags": [
+   "jungle",
+   "drum n bass",
+   "electronic"
+  ],
+  "url": null,
+  "vote": 1
  },
  "dg:38818713": {
   "artist": "Charles Bradley",
@@ -13365,6 +13443,20 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "dg:39465093": {
+  "artist": "Omadhaun",
+  "at": "2026-12-22T13:41:56.327Z",
+  "kind": "new",
+  "label": "Inspected Records",
+  "radio": [],
+  "section": "drum & bass",
+  "tags": [
+   "drum n bass",
+   "electronic"
+  ],
+  "url": null,
+  "vote": 1
  },
  "dg:39472725": {
   "artist": "Because Of Art, Blair",

@@ -5,12 +5,6 @@
   "name": "MR BONGO",
   "url": "https://mrbongo.bandcamp.com"
  },
- "bc:speedhearse": {
-  "at": "2026-12-13T15:03:31.422Z",
-  "kind": "artist",
-  "name": "Speed Hearse",
-  "url": "https://speedhearse.bandcamp.com"
- },
  "dg:109": {
   "at": "2026-12-16T00:05:07.661Z",
   "kind": "label",
@@ -22,5 +16,11 @@
   "kind": "label",
   "name": "Tru Thoughts",
   "url": "https://www.discogs.com/label/2125"
+ },
+ "dg:26465": {
+  "at": "2026-12-22T13:42:50.590Z",
+  "kind": "label",
+  "name": "Domino",
+  "url": "https://www.discogs.com/label/26465"
  }
 }
