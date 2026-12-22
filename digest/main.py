@@ -609,8 +609,8 @@ class Run:
         return True
 
     def dig_crate_labels(self, bc, seen):
-        """Up to N latest releases (already out) from each crate label, and from each followed
-        label in config.toml not read yet. For the dig button; the weekly run picks up their
+        """Up to N releases (already out, playable) from each crate label, and from each followed
+        label in config.toml not read yet: the newest not read before, then further back each dig. For the dig button; the weekly run picks up their
         new releases as followed labels."""
         per_label = self.cfg.get("crate", {}).get("latest_per_label", 6)
         crate_urls = self.crate_labels()
@@ -633,22 +633,30 @@ class Run:
                     entry["name"] = page["name"]
                     entry.pop("name_from_url", None)
             name = page["name"] or entry.get("name") or key[3:]
-            added = 0
-            for u in page["urls"][:per_label * 2]:
-                if added >= per_label:
+            # Each dig goes further back: releases already read on an earlier dig are skipped, so the
+            # newest unseen ones come first and then the back catalogue, a few more every week.
+            dug = set(self.state.setdefault("dug", {}).setdefault(key, []))
+            added = opened = 0
+            for u in page["urls"]:
+                if added >= per_label or opened >= per_label * 3:
                     break
+                if u in dug:
+                    continue
+                opened += 1
                 try:
                     rel = bc.release_from_page(u, name, url)
                 except Exception as exc:
                     log.warning("Bandcamp page %s failed: %s", u, exc)
                     continue
                 if not rel or (rel["release_date"] > self.today and not self.cfg["digest"]["include_preorders"]):
-                    continue
-                if not self._take(rel, seen):
+                    continue  # (a pre-order is read again next time)
+                dug.add(u)
+                if not rel.get("streams") or not self._take(rel, seen):  # (vinyl-only: nothing to play)
                     continue
                 rel.update(label_key=key, pick="followed", crate=in_crate)
                 new.append(rel)
                 added += 1
+            self.state["dug"][key] = sorted(dug)
             if entry:  # Friday's run then only looks for releases newer than these
                 entry["known"] = sorted(set(page["urls"]) | set(entry.get("known") or []))
                 entry["last_checked"] = self.today

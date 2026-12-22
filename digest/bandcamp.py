@@ -35,6 +35,43 @@ def art_url(image_id, is_art=True):
     return f"https://f4.bcbits.com/img/{'a' if is_art else ''}{int(image_id):010d}_2.jpg"
 
 
+FEAT_TAIL = re.compile(r"\s*[\(\[]?\b(?:feat\.?\s|ft\.|featuring\s).*$", re.I)
+
+
+def _core(text):
+    """A title for comparing: featured names, bracketed mix notes and edition words left out."""
+    from .spotify import title_core
+    return title_core(FEAT_TAIL.sub("", text or "") or text)
+
+
+EDIT_WORDS = re.compile(r"[a-z]*(?:edit|mix|rmx|rework|bootleg|refix)\b|\b(?:intro|outro|clean|dirty|flip|blend)\b")
+
+
+def _edit_words(text):
+    """Words that mark a version (an edit, remix, DJ intro...): "original mix" doesn't count."""
+    return set(EDIT_WORDS.findall(re.sub(r"original mix", "", (text or "").lower())))
+
+
+def _title_ok(got, wanted, threshold):
+    from .spotify import similar
+    if not got or not wanted:
+        return False
+    return similar(got, wanted) >= threshold or got.replace(" ", "") == wanted.replace(" ", "")
+
+
+def _artist_ok(band, wanted):
+    """Same artist: alike, one inside the other, or one of several names ("A & B", "A, B")."""
+    from .spotify import similar
+    if not band or not wanted:
+        return False
+    if similar(band, wanted) >= 0.85 or band in wanted or wanted in band:
+        return True
+    if len(wanted) >= 5 and similar(band[:len(wanted)], wanted) >= 0.85:  # "A B" vs "A B and C D"
+        return True
+    split = re.compile(r"\s+(?:and|x|vs|with)\s+")
+    return any(similar(a, b) >= 0.85 for a in split.split(band) for b in split.split(wanted))
+
+
 def site_root(url):
     parts = urlsplit(url)
     return f"{parts.scheme}://{parts.netloc}"
@@ -207,23 +244,54 @@ class Bandcamp:
     # --- Search: find a Discogs release on Bandcamp ------------------------
     def search_release(self, artist, title):
         """{"url", "kind", "id"} for the Bandcamp album or track matching artist and title, or None."""
-        from .spotify import VARIOUS, similar, title_core  # same matching rules as Spotify
+        from .spotify import VARIOUS, title_core  # same matching rules as Spotify
         various = norm(artist) in VARIOUS
-        query = title if various else f"{artist} {title}"
-        data = self.http.post(SEARCH, json={"search_text": query, "search_filter": "", "full_page": False,
-                                            "fan_id": None}).json()
-        wanted_title, wanted_artist = title_core(title), norm(artist)
-        for item in data.get("auto", {}).get("results", []):
+        queries = [title] if various else [f"{artist} {title}", title]  # title alone finds label-posted reissues
+        page_checks = [2]  # albums opened to read their artist (label-posted reissues): at most 2 a search
+        for n, query in enumerate(queries):
+            data = self.http.post(SEARCH, json={"search_text": query, "search_filter": "", "full_page": False,
+                                                "fan_id": None}).json()
+            results = data.get("auto", {}).get("results", [])
+            found = self._pick(results, artist, title, various, page_checks)
+            if not found and not various and n == 0:  # radio listings sometimes swap artist and title
+                found = self._pick(results, title, artist, False, [0])
+            if found:
+                return found
+        return None
+
+    def _pick(self, results, artist, title, various, page_checks):
+        """The first search result that is this artist's track or album. A result's name may be
+        "Artist - Title" (posted by a label), and its account may be a label: then the page
+        itself is read for the artist."""
+        wanted_title, wanted_artist = _core(title), norm(artist)
+        for item in results:
             if item.get("type") not in ("a", "t") or not item.get("id") or not item.get("item_url_path"):
                 continue
-            if similar(title_core(item.get("name", "")), wanted_title) < (0.9 if various else 0.85):
+            name = item.get("name", "")
+            names = [(name, "")]
+            if " - " in name:  # "Artist - Title" or "Title - Some Remix"
+                left, right = name.split(" - ", 1)
+                names += [(right, left), (left, "")]
+            match = next((who for n, who in names
+                          if _title_ok(_core(n), wanted_title, 0.9 if various else 0.85)), None)
+            if match is None:
                 continue
-            band = norm(item.get("band_name", ""))
-            if not various and not (similar(band, wanted_artist) >= 0.85 or (band and band in wanted_artist)
-                                    or (wanted_artist and wanted_artist in band)):
+            if _edit_words(name) - _edit_words(title):  # someone's edit or remix, not the record played
                 continue
-            return {"url": clean_url(item["item_url_path"]), "kind": "album" if item["type"] == "a" else "track",
-                    "id": int(item["id"])}
+            ok = various or _artist_ok(norm(item.get("band_name", "")), wanted_artist) \
+                or (match and _artist_ok(norm(match), wanted_artist))
+            if not ok and page_checks[0] > 0:
+                page_checks[0] -= 1
+                try:
+                    d = self.album_details(clean_url(item["item_url_path"]))
+                    ok = bool(d) and (_artist_ok(norm(d["artist"]), wanted_artist) or any(
+                        _artist_ok(norm(t.split(" - ", 1)[0]), wanted_artist)
+                        for t in (d["title"], d.get("in_album") or "") if " - " in t))
+                except Exception as exc:
+                    log.warning("Bandcamp page %s failed: %s", item["item_url_path"], exc)
+            if ok:
+                return {"url": clean_url(item["item_url_path"]),
+                        "kind": "album" if item["type"] == "a" else "track", "id": int(item["id"])}
         return None
 
     # --- Discover feed -------------------------------------------------
@@ -337,6 +405,7 @@ class Bandcamp:
             "title": ld.get("name") or "",
             "artist": by_artist.get("name") or publisher.get("name") or "",
             "account": publisher.get("name") or "",
+            "in_album": (ld.get("inAlbum") or {}).get("name") or "",  # a track's album: "Artist - Album" on label pages
             "account_url": publisher.get("@id"),
             "record_label": record_label,
             "city": (publisher.get("foundingLocation") or {}).get("name"),
