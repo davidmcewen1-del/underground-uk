@@ -3045,6 +3045,27 @@
    }
   ]
  },
+ "bc:299260708": {
+  "ref": "bc:album:299260708",
+  "tracks": [
+   {
+    "bpm": 118.37,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 471,
+    "title": "Only You (Frankie Francis Disco Jam Edit)"
+   },
+   {
+    "bpm": 124.0,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 1,
+    "seconds": 613,
+    "title": "Hafi Deo (Nick The Record & Dan Tyler Re-Edit Dub)"
+   }
+  ]
+ },
  "bc:3036734425": {
   "ref": "bc:album:3036734425",
   "tracks": [
