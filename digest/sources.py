@@ -41,11 +41,11 @@ class Sources:
         self.cfg = run.cfg.get("sources", {})
         self.http = PoliteSession(1.5)
 
-    def liked(self):
-        """Your liked records that are on Bandcamp, newest like first."""
+    def liked(self, all_votes=None):
+        """Liked records that are on Bandcamp, newest like first: yours, or from the votes given."""
         meta = {r["key"]: r for w in self.run.digests.values() for r in w}
-        votes = sorted(((v.get("at") or "", k) for k, v in (self.run.all_votes or {}).items() if v.get("vote", 0) > 0),
-                       reverse=True)
+        votes = sorted(((v.get("at") or "", k) for k, v in (all_votes if all_votes is not None else self.run.all_votes or {}).items()
+                        if v.get("vote", 0) > 0), reverse=True)
         return [meta[k] for _, k in votes if k in meta and meta[k].get("bandcamp_url")]
 
     def _release(self, url, seen):
@@ -61,38 +61,60 @@ class Sources:
 
     # --- Because you liked ------------------------------------------------
     def because_you_liked(self, seen):
+        """Bandcamp's "you may also like" row on the pages of liked records (its fans who own one also own
+        these): yours, and each signed-in person's, whose finds go on their pages only ("for" them). A record
+        several of someone's likes point to goes first; then the best for that person's taste."""
         if not self.cfg.get("because_you_liked", True):
             return []
-        from .votes import Taste
-        taste = Taste(self.run.all_votes or {})
-        cache = self.run.state.setdefault("recs_checked", {})  # liked key -> date its page was read
+        from .votes import Taste, person_tag
+        # liked key -> {"at": date read, "urls": [suggestions], "for": [who has been given them]} ("" = you)
+        cache = self.run.state.setdefault("recs_checked", {})
         stale = (date.today() - timedelta(days=self.cfg.get("recheck_days", 60))).isoformat()
-        stop = time.monotonic() + 60 * self.cfg.get("because_minutes", 10)
-        found = {}  # url -> [liked titles]
-        for rel in self.liked():
-            if cache.get(rel["key"], "") > stale:
-                continue
-            if time.monotonic() > stop:
-                break
-            try:
-                page = self.bc.http.get(rel["bandcamp_url"]).text
-            except Exception as exc:
-                log.warning("Bandcamp page %s failed: %s", rel["bandcamp_url"], exc)
-                continue
-            cache[rel["key"]] = self.run.today
-            for url, _, _, _ in recommendations(page)[: self.cfg.get("per_like", 4)]:
-                found.setdefault(url, []).append(rel["title"])
-        new = []
-        for url, because in sorted(found.items(), key=lambda kv: -len(kv[1])):  # suggested by several likes first
-            if time.monotonic() > stop + 300 or len(new) >= self.cfg.get("because_max", 40) * 2:
-                break
-            rel = self._release(url, seen)
-            if rel:
-                rel.update(because=because[:3], pick="because")
-                new.append(rel)
-        new.sort(key=lambda r: -taste.score(r))
-        new = new[: self.cfg.get("because_max", 40)]
-        self.run.note(f"Because you liked: {len(found)} suggestions from your likes' pages, {len(new)} kept")
+        stop = time.monotonic() + 60 * self.cfg.get("because_minutes", 20)
+        per_like, most = self.cfg.get("per_like", 8), self.cfg.get("because_max", 120)
+        likers = [("", self.run.all_votes or {})] + [
+            (person_tag(name), d.get("votes") or {}) for name, d in (getattr(self.run, "people", None) or {}).items()]
+        found = {}  # who -> {url: [liked titles]}
+        for who, votes_ in likers:
+            for rel in self.liked(votes_):
+                entry = cache.get(rel["key"])
+                if isinstance(entry, str):  # (the old cache: a date, and only you had been given them)
+                    entry = {"at": entry, "urls": None, "for": [""]}
+                fresh = bool(entry) and entry["at"] > stale
+                if fresh and who in entry["for"]:
+                    continue
+                if not fresh or entry["urls"] is None:
+                    if time.monotonic() > stop:
+                        break
+                    try:
+                        page = self.bc.http.get(rel["bandcamp_url"]).text
+                    except Exception as exc:
+                        log.warning("Bandcamp page %s failed: %s", rel["bandcamp_url"], exc)
+                        continue
+                    entry = {"at": self.run.today, "urls": [u for u, _, _, _ in recommendations(page)],
+                             "for": entry["for"] if fresh else []}
+                entry["for"] = sorted(set(entry["for"]) | {who})
+                cache[rel["key"]] = entry
+                for url in entry["urls"][:per_like]:
+                    found.setdefault(who, {}).setdefault(url, []).append(rel["title"])
+        new, notes = [], []
+        for who, votes_ in likers:
+            urls = found.get(who) or {}
+            taste, picked = Taste(votes_), []
+            for url, because in sorted(urls.items(), key=lambda kv: -len(kv[1])):  # pointed to by several likes first
+                if time.monotonic() > stop + 300 or len(picked) >= most * 2:
+                    break
+                rel = self._release(url, seen)
+                if rel:
+                    rel.update(because=because[:3], pick="because")
+                    if who:
+                        rel["for"] = [who]  # on that person's pages only
+                    picked.append(rel)
+            picked.sort(key=lambda r: -taste.score(r))
+            new += picked[:most]
+            notes.append(f"{len(urls)} suggestions, {len(picked[:most])} kept" if not who else f"{len(picked[:most])}")
+        self.run.note(f"Because you liked: {notes[0] if notes else '0'}"
+                      + (f"; for other people: {', '.join(notes[1:])}" if len(notes) > 1 else ""))
         return new
 
     # --- Bandcamp Daily -----------------------------------------------------

@@ -199,9 +199,9 @@ worker_url = ""
 [sources]
 # More places to find records, each its own group on the week's page. Set any to false to stop it.
 because_you_liked = true      # the "you may also like" row on the Bandcamp pages of records you liked
-per_like = 4                  # suggestions taken from each liked record's page
-because_max = 40              # records a week, best match for your taste first
-because_minutes = 10
+per_like = 8                  # suggestions taken from each liked record's page (8 = the whole row)
+because_max = 120             # records a week for each person, best match for their taste first
+because_minutes = 20
 recheck_days = 60             # read a liked record's page again after this long
 bandcamp_daily = true         # records written up by Bandcamp Daily's editors
 daily_genres = ["funk", "r-b-soul", "reggae", "jazz", "latin", "world", "hip-hop-rap", "electronic"]

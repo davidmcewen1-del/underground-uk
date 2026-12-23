@@ -1285,6 +1285,7 @@ def crate_only(cfg):
     run.digests = digests
     run.all_votes = votes.sync(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)
     run.saved = votes.sync_saved(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"))
+    run.people = votes.people(cfg["votes"]["worker_url"], os.environ.get("VOTE_KEY"), digests)  # for their Because you liked
     run.load_follows()
     run.featured = run.featured_labels()
     # The shop picks are chosen afresh each dig (the shops' lists change), keeping any you've voted on.
