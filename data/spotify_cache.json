@@ -38142,5 +38142,31 @@
   "checked": "2026-12-22",
   "tracks": [],
   "v": 2
+ },
+ "dg:39510623": {
+  "album": "https://open.spotify.com/album/5daEPaHfFiOSpKJLMraH9D",
+  "checked": "2026-12-22",
+  "tracks": [
+   "spotify:track:2r0KlAVemiB1TyTqgCh5ve",
+   "spotify:track:285ZZkwsIPgNCJtYHkxZMK",
+   "spotify:track:7iH5vX8JuxRJiw4VUQ4Pzk",
+   "spotify:track:3GNVlUzXNSQ3Wx9pldn3jD"
+  ],
+  "v": 2
+ },
+ "dg:39512069": {
+  "album": "https://open.spotify.com/album/7cS1kMkHB5U5O2xXethG7s",
+  "checked": "2026-12-22",
+  "tracks": [
+   "spotify:track:7uv3SHEy84JAS4TZzlotdx",
+   "spotify:track:49s3vsplHRM2TOOrhnanub",
+   "spotify:track:4r73CdWszkmbwgdHjKAiTj",
+   "spotify:track:6naB01oNU5oplUW943pb6Q",
+   "spotify:track:4HrUWYmqxsxjs7EsF1j1vZ",
+   "spotify:track:6ebDkyk4PLK9VqOsBz6rU1",
+   "spotify:track:6ehhBXNwgUfhAvavgcBmXT",
+   "spotify:track:2CqMjSFJ66eRASWwfHSMY0"
+  ],
+  "v": 2
  }
 }
