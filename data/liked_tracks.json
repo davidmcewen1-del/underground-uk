@@ -1109,6 +1109,51 @@
    }
   ]
  },
+ "bc:1753641707": {
+  "ref": "bc:album:1753641707",
+  "tracks": [
+   {
+    "bpm": 91.78,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 260,
+    "title": "Haly Gully (Version)"
+   },
+   {
+    "bpm": 123.21,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 1,
+    "seconds": 562,
+    "title": "Haly Gully (Toby Tobias Version)"
+   },
+   {
+    "bpm": 109.88,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 2,
+    "seconds": 236,
+    "title": "The Morning Show"
+   },
+   {
+    "bpm": 109.56,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 3,
+    "seconds": 236,
+    "title": "The Morning Show (Instrumental)"
+   },
+   {
+    "bpm": 92.14,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 4,
+    "seconds": 265,
+    "title": "Haly Gully (Unreleased Version)"
+   }
+  ]
+ },
  "bc:1827391191": {
   "ref": "bc:album:1827391191",
   "tracks": [

@@ -17,6 +17,30 @@
   "url": null,
   "vote": -1
  },
+ "bc:1009567492": {
+  "artist": "Kofi Ayivor",
+  "at": "2026-12-23T21:58:47.806Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "amsterdam",
+   "boogie",
+   "funk",
+   "ghana",
+   "nigeria",
+   "r&b/soul",
+   "remix",
+   "soul",
+   "boogie",
+   "disco",
+   "world music"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1009597854": {
   "artist": "Lee Ritenour",
   "at": "2026-12-13T15:54:04.989Z",
@@ -1938,6 +1962,29 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:1753641707": {
+  "artist": "Desmond Chambers",
+  "at": "2026-12-23T21:55:45.645Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "canada",
+   "caribbean",
+   "disco",
+   "funk",
+   "jamaica",
+   "reggae",
+   "world music"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:1761446884": {
   "artist": "BurningSoleRecords",
@@ -4296,6 +4343,27 @@
   "url": null,
   "vote": 1
  },
+ "bc:264523157": {
+  "artist": "Sweet Clover",
+  "at": "2026-12-23T21:47:55.116Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "disco",
+   "funk",
+   "private press",
+   "reissue",
+   "world music"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2651342878": {
   "artist": "Papa Records",
   "at": "2026-12-15T17:34:24.545Z",
@@ -4306,6 +4374,24 @@
   ],
   "section": "on the radio",
   "tags": [],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2665165257": {
+  "artist": "Sulphur",
+  "at": "2026-12-23T21:56:13.973Z",
+  "kind": "because",
+  "label": "HARDLINE",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "garage",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
+  ],
   "url": null,
   "vote": -1
  },
@@ -5491,6 +5577,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:3195488135": {
+  "artist": "Addmoro",
+  "at": "2026-12-23T21:46:42.698Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "disco",
+   "funk",
+   "reissue",
+   "world music"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3199065818": {
   "artist": "kléo",
   "at": "2026-12-15T17:33:58.026Z",
@@ -5881,6 +5987,27 @@
   "section": "on the radio",
   "tags": [
    "electronic"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3386424682": {
+  "artist": "IgG Band",
+  "at": "2026-12-23T21:55:02.860Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "disco",
+   "funk",
+   "private press",
+   "reissue",
+   "world music"
   ],
   "url": null,
   "vote": -1
@@ -7022,6 +7149,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:3796046204": {
+  "artist": "Various Artists",
+  "at": "2026-12-23T21:28:49.046Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "funk",
+   "r&b/soul",
+   "soul",
+   "south africa",
+   "boogie",
+   "disco",
+   "world music"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3797208516": {
   "artist": "0121 Beats & The Bline",
   "at": "2026-12-13T13:26:08.351Z",
@@ -7172,6 +7319,31 @@
   ],
   "section": "on the radio",
   "tags": [],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3846860985": {
+  "artist": "Wilson Boateng",
+  "at": "2026-12-23T21:33:09.483Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "80s",
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "burger highlife",
+   "disco",
+   "edit",
+   "funk",
+   "ghana",
+   "highlife",
+   "remix",
+   "world music"
+  ],
   "url": null,
   "vote": -1
  },
@@ -7811,6 +7983,26 @@
    "liquid riddim",
    "riddim",
    "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:4111919073": {
+  "artist": "Billy Evans",
+  "at": "2026-12-23T21:29:24.328Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "disco",
+   "jazz-funk",
+   "reissue",
+   "world music"
   ],
   "url": null,
   "vote": -1
