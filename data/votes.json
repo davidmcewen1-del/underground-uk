@@ -1131,6 +1131,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:1427918949": {
+  "artist": "Joss Stone",
+  "at": "2026-12-23T22:10:29.237Z",
+  "kind": "radio",
+  "label": "Ultimate Soul Playlist",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "deepfunk",
+   "instrumental soul",
+   "jazz funk fusion",
+   "r&b/soul",
+   "remixed",
+   "souljazz"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1434074088": {
   "artist": "WAX",
   "at": "2026-12-16T08:59:08.851Z",
@@ -2603,6 +2623,24 @@
   "url": null,
   "vote": -1
  },
+ "bc:1999479070": {
+  "artist": "Lourenço Rebetez",
+  "at": "2026-12-23T22:13:33.779Z",
+  "kind": "radio",
+  "label": "Lourenço Rebetez",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "brazilian",
+   "brazilian jazz",
+   "jazz",
+   "world music"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2000155941": {
   "artist": "M-Plant",
   "at": "2026-12-19T17:27:12.680Z",
@@ -3054,6 +3092,26 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:2181547688": {
+  "artist": "The Delfonics",
+  "at": "2026-12-23T22:11:00.245Z",
+  "kind": "radio",
+  "label": "Ultimate Soul Playlist",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "bedroom soul",
+   "favela funk",
+   "gfunk",
+   "r&b/soul",
+   "synth funk",
+   "thai funk"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:2188272081": {
   "artist": "The Sunny Smiles Three",
@@ -3988,6 +4046,25 @@
    "dark ambient",
    "drone",
    "field recordings"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2514692504": {
+  "artist": "Joyce Moreno",
+  "at": "2026-12-23T22:18:06.024Z",
+  "kind": "radio",
+  "label": "Joyce Moreno",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "world",
+   "bossa nova",
+   "folk",
+   "jazz",
+   "samba"
   ],
   "url": null,
   "vote": -1
@@ -5340,6 +5417,28 @@
   "url": null,
   "vote": -1
  },
+ "bc:3057442173": {
+  "artist": "Adelle First",
+  "at": "2026-12-23T22:05:53.582Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "bubblegum",
+   "disco",
+   "kwaito",
+   "pop",
+   "south africa",
+   "world music"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3060227589": {
   "artist": "Suzi MacGregor",
   "at": "2026-12-13T15:41:24.418Z",
@@ -5354,6 +5453,23 @@
    "folk pop",
    "jazz pop",
    "singer-songwriter"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3065122430": {
+  "artist": "If It Aint Jazz",
+  "at": "2026-12-23T22:09:53.656Z",
+  "kind": "radio",
+  "label": "If It Aint Jazz",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "house",
+   "jazz",
+   "disco"
   ],
   "url": null,
   "vote": -1
@@ -5681,6 +5797,27 @@
    "hip-hop/rap",
    "mash ups",
    "remix"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3227886188": {
+  "artist": "Various Artists",
+  "at": "2026-12-23T22:08:09.915Z",
+  "kind": "because",
+  "label": "Soundway Records",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "balearic beat",
+   "balearic pop",
+   "electronic",
+   "house",
+   "soundway records",
+   "balearic",
+   "boogie",
+   "reissue",
+   "united kingdom"
   ],
   "url": null,
   "vote": -1
@@ -7456,6 +7593,30 @@
    "techno",
    "dark techno",
    "hardware"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3884006168": {
+  "artist": "Jivaro",
+  "at": "2026-12-23T22:03:15.955Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "house",
+   "r&b/soul",
+   "soul",
+   "south africa",
+   "boogie",
+   "bubblegum",
+   "disco",
+   "funk",
+   "kwaito",
+   "proto-house",
+   "world music"
   ],
   "url": null,
   "vote": -1
