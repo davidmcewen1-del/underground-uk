@@ -203,6 +203,9 @@ def sync_saved(worker_url, vote_key):
 # usual you like what it brings. A like rate on little evidence is pulled towards your usual rate,
 # so 3 likes out of 3 counts for less than 120 out of 200; a dislike only weighs against a style
 # in proportion to how many of its records you've heard.
+# A 👎 means "not for my sets or playlists", not "never my thing" (said 2026-12-23): it hides the record
+# but only nudges the taste, a third as much as a 👍. Many 👎 and no 👍 still add up.
+DOWN_WEIGHT = 1 / 3
 PRIOR_VOTES = 6         # how many "usual" votes each name starts with
 NOT_STYLES = {"radio", "shop", "crate", "uk", "united kingdom", "england"}
 WEIGHTS = {"label": 1.0, "artist": 1.0, "radio": 1.0, "source": 0.5, "tag": 1.0}
@@ -241,13 +244,14 @@ class Taste:
                 side[f] += 1
         real = [v for v in votes.values() if not v.get("seed")]   # styles ticked on the welcome screen don't count here
         ups = sum(1 for v in real if v.get("vote", 0) > 0)
-        self.usual = (ups + 1) / (len(real) + 4)  # your overall like rate (a quarter before any votes)
+        downs = len(real) - ups
+        self.usual = (ups + 1) / (ups + DOWN_WEIGHT * downs + 4)  # your overall like rate, 👎 counted lightly
         self.lifts = {f: self._lift(f) for f in set(self.up) | set(self.down)}
 
     def _lift(self, f):
         """log of (smoothed like rate / usual rate): 0 = as usual, +0.7 = twice as often, -0.7 = half."""
         import math
-        up, n = self.up[f], self.up[f] + self.down[f]
+        up, n = self.up[f], self.up[f] + DOWN_WEIGHT * self.down[f]
         return math.log((up + PRIOR_VOTES * self.usual) / (n + PRIOR_VOTES) / self.usual)
 
     def lift(self, family, name):
