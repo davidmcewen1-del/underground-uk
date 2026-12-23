@@ -943,3 +943,7 @@ body.chat-owner .chat-open { display: flex; }
   .chat-log { height: 56vh; }
   .chat-msg { max-width: 90%; }
 }
+
+/* Radio: auto-mix status and Save this mix */
+.radio-mix { max-width: 1400px; margin: 0 auto; padding: 0 20px 8px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.radio-mix:has(#radio-mix:empty):has(#mix-save[hidden]) { display: none; }

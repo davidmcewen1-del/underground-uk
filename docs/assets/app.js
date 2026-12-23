@@ -16,7 +16,13 @@
   function makeShell() {
     const audio = new Audio();
     audio.preload = "auto";
-    window.__siteShell = { audio, state: null, silence: makeSilence(), startEq: eqStarter(window, audio) };
+    let ctx = null;
+    const getCtx = () => ctx || (ctx = new (window.AudioContext || window.webkitAudioContext)());
+    const me = document.querySelector('script[src*="assets/app.js"]');
+    const assetUrl = (name) => (me ? me.src.replace(/app\.js/, name) : "assets/" + name);
+    const silence = makeSilence();
+    window.__siteShell = { audio: mixFacade(audio, silence), realAudio: audio, state: null, silence, getCtx, assetUrl,
+      startEq: eqStarter(window, audio, getCtx), loadMix };
     const frame = document.createElement("iframe");
     frame.src = location.href;
     frame.title = document.title;
@@ -33,6 +39,70 @@
       } catch (e) { /* another site */ }
     });
   }
+  // Auto-mix (the radio, version 20): automix.js and beats.js, loaded into this frame the first time they're needed.
+  function loadMix() {   // (kept on the shell: the frame's copy of this script stops early, before any let below runs)
+    const sh = window.__siteShell;
+    if (!sh.mixLoading) sh.mixLoading = Promise.all(["beats.js", "automix.js"].map((name) => new Promise((ok, fail) => {
+      const el = document.createElement("script");
+      el.src = sh.assetUrl(name); el.onload = ok; el.onerror = fail;
+      document.head.appendChild(el);
+    }))).then(() => { if (!sh.mix) throw new Error("no mixer"); return sh.mix; });
+    return sh.mixLoading;
+  }
+  // What the pages see as "the audio": the site's <audio>, or the auto-mixer while the radio is mixing. It passes on
+  // the events of whichever is playing, so the player bar works the same for both. setMix(true) before a radio track.
+  function mixFacade(real, silence) {
+    const L = {};
+    let mixing = false, active = real, engine = null, want = "";
+    const types = ["play", "pause", "playing", "timeupdate", "durationchange", "loadedmetadata", "ended", "error"];
+    const fire = (type, from) => {
+      if (from !== active) return;
+      (L[type] || []).slice().forEach((x) => {
+        if (x.once) L[type] = L[type].filter((y) => y !== x);
+        try { x.fn.call(f, { type }); } catch (e) { /* a page that's gone */ }
+      });
+    };
+    types.forEach((t) => real.addEventListener(t, () => fire(t, real)));
+    const useReal = (src) => {
+      if (engine && active === engine) engine.stop();
+      active = real;
+      if (src !== undefined) real.src = src;
+    };
+    const f = {
+      addEventListener(type, fn, opts) { (L[type] = L[type] || []).push({ fn, once: Boolean(opts && opts.once) }); },
+      removeEventListener(type, fn) { L[type] = (L[type] || []).filter((x) => x.fn !== fn); },
+      setMix(on) { mixing = Boolean(on); if (!mixing && active !== real) useReal(); },
+      get mixing() { return active !== real; },
+      get src() { return active.src; },
+      set src(v) {
+        if (!mixing || v === silence) { useReal(v); return; }
+        want = v;
+        if (!real.paused) real.pause();
+        loadMix().then((e) => {
+          if (!engine) {
+            engine = e;
+            types.concat(["mixswap"]).forEach((t) => e.on(t, () => fire(t, e)));
+            e.on("loadfail", () => { if (active === e) { useReal(want); real.play().catch(() => {}); } }); // play it the usual way
+          }
+          if (want !== v || !mixing) return;
+          active = e;
+          real.removeAttribute("src"); real.load();
+          e.load(v);
+        }).catch(() => { if (want === v) { useReal(v); real.play().catch(() => {}); } });
+      },
+      play() { return active.play(); },
+      pause() { return active.pause(); },
+      get paused() { return active.paused; },
+      get ended() { return active.ended; },
+      get error() { return active.error; },
+      get duration() { return active.duration; },
+      get currentTime() { return active.currentTime; },
+      set currentTime(v) { active.currentTime = v; },
+      get preload() { return real.preload; }, set preload(v) { real.preload = v; },
+      get crossOrigin() { return real.crossOrigin; }, set crossOrigin(v) { real.crossOrigin = v; },
+    };
+    return f;
+  }
   // A tenth of a second of silence. Playing it during the tap unlocks the audio element on
   // iPads, so the real track (which arrives a moment later) can start by itself.
   function makeSilence() {
@@ -45,12 +115,12 @@
     return URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
   }
   // The Sound EQ for the player (Settings), made in the window that owns the audio.
-  function eqStarter(win, audio) {
+  function eqStarter(win, audio, getCtx) {
     let chain = null;
     return function () {
       if (chain) return chain;
       try {
-        const ctx = new (win.AudioContext || win.webkitAudioContext)();
+        const ctx = getCtx ? getCtx() : new (win.AudioContext || win.webkitAudioContext)();
         chain = win.SoundEQ.chain(ctx);
         ctx.createMediaElementSource(audio).connect(chain.input);
         chain.output.connect(ctx.destination);
@@ -573,14 +643,20 @@
     holder.appendChild(frame);
   }
 
+  const automixOn = () => { try { return localStorage.getItem("automix") !== "off"; } catch (e) { return true; } };
+  const mixable = () => Boolean(shell && audio.setMix && worker && current && current.dataset.radio && radioState() && automixOn());
   function loadTrack(n) {
     trackNo = n;
     const t = tracks[n];
+    if (shell && audio.setMix) audio.setMix(mixable());
     audio.src = streamUrl(t.url);
     setTimeout(paintSet, 0);
     audio.play().catch(() => paintToggle());
-    const artist = paintTrackName();
     paintTime();
+    nowPlayingMeta();
+  }
+  function nowPlayingMeta() {
+    const t = tracks[trackNo], artist = paintTrackName();
     if (shell && current) shell.state = { ref: currentRef, key: current.dataset.key, card: current.outerHTML, tracks, trackNo };
     if ("mediaSession" in nav && Metadata) {
       const img = current && current.querySelector("img");
@@ -670,6 +746,7 @@
     tracks = [];
     startEq();
     if (eqChain) eqChain.ctx.resume();
+    if (shell && shell.getCtx && card.dataset.radio && automixOn()) { try { shell.getCtx().resume(); } catch (e) { /* no Web Audio */ } }
     audio.src = silence;
     audio.play().catch(() => {}); // must happen during the tap itself
     document.getElementById("au-name").textContent = "Loading…";
@@ -778,7 +855,11 @@
   // Its state lives with the player (in the frame around the pages), so it carries on across pages.
   const radioHome = shell || window;
   function radioState() { try { const s = JSON.parse(radioHome.__radio || "null"); return s && s.on ? s : null; } catch (e) { return null; } }
-  function radioSave(s) { radioHome.__radio = s ? JSON.stringify(s) : ""; if (radioPaint) radioPaint(); }
+  function radioSave(s) {
+    radioHome.__radio = s ? JSON.stringify(s) : "";
+    if (radioPaint) radioPaint();
+    if (shell && shell.mix) shell.mix.poke();
+  }
   function radioOff() { const s = radioState(); if (s) { s.on = false; radioSave(s); } }
   let radioPaint = null; // set on the Radio page
   let radioData = null;
@@ -905,6 +986,45 @@
     if (spot) { spot.innerHTML = ""; spot.appendChild(card); cards.push(card); } else card.dataset.elsewhere = "1";
     play(card);
   }
+  // The auto-mixer has brought the next track in (halfway through the blend): it becomes what's playing, without
+  // loading anything. The two tracks are kept as the last mix, for 💡 Save this mix on the Radio page.
+  function mixedIn() {
+    let info = null;
+    try { info = JSON.parse(shell.mixSwap || "null"); } catch (e) { info = null; }
+    shell.mixSwap = null;
+    if (!info || !info.tracks || !info.tracks[info.n]) return;
+    const from = current && tracks.length ? trackInfo(trackNo) : null;
+    const tr = info.tracks[info.n];
+    const item = Object.assign({}, info.item, { n: info.n, title: info.item.title || tr.title || "" });
+    const s = radioState();
+    if (s) {
+      if (s.now) s.past.push(s.now);
+      s.past = s.past.slice(-200);
+      s.q = s.q.filter((x) => x.k !== item.k);
+      s.now = item;
+    }
+    const card = radioCard(item, () => play(card));
+    const spot = document.getElementById("radio-now");
+    if (spot) { spot.innerHTML = ""; spot.appendChild(card); cards.push(card); } else card.dataset.elsewhere = "1";
+    if (current) current.classList.remove("playing");
+    current = card; card.classList.add("playing");
+    currentRef = item.p; tracks = info.tracks; trackNo = info.n;
+    rememberPlayed(card);
+    document.getElementById("pl-title").textContent = card.querySelector("h3").textContent;
+    document.getElementById("pl-artist").textContent = card.querySelector(".artist").textContent;
+    document.getElementById("pl-up").hidden = false; document.getElementById("pl-down").hidden = false;
+    paintBar(); paintToggle(); paintTime(); paintSet();
+    nowPlayingMeta();
+    if (from) { try { shell.mixPair = JSON.stringify({ at: Date.now(), kind: info.kind, a: from, b: trackInfo(trackNo) }); } catch (e) { /* fine */ } }
+    if (s) loadRadioData().then(() => { radioFill(s); radioSave(s); });
+  }
+  // A track as the set crate files it.
+  function trackInfo(n) {
+    const t = tracks[n] || {}, link = current && current.querySelector("a.btn.bc");
+    return { id: setId(n), title: t.title || "", artist: t.artist || document.getElementById("pl-artist").textContent,
+      release: (current && current.dataset.release) || document.getElementById("pl-title").textContent,
+      rkey: (current && current.dataset.key) || "", url: link ? link.href : ((current && current.dataset.url) || ""), n };
+  }
   function radioFill(s) {
     while (s.q.length < 3) { const more = radioPick(s, s.q[s.q.length - 1] || s.now); if (!more) break; s.q.push(more); }
   }
@@ -950,6 +1070,65 @@
       section("radio-next", s.q, (item) => radioAdvance(item));
       section("radio-past", s.past.slice(-12).reverse(), (item) => radioAdvance(item));
     };
+    // 🎚 Auto-mix (on unless switched off) and how long each track plays before the mix.
+    const mixBox = document.getElementById("automix"), mixLen = document.getElementById("automix-length");
+    const mixNote = document.getElementById("radio-mix"), mixSave = document.getElementById("mix-save");
+    if (mixBox && shell) {
+      mixBox.checked = automixOn();
+      try { mixLen.value = localStorage.getItem("automix-length") || "medium"; } catch (e) { /* default */ }
+      mixBox.addEventListener("change", () => {
+        try { localStorage.setItem("automix", mixBox.checked ? "on" : "off"); } catch (e) { /* private mode */ }
+        if (!mixBox.checked && shell.mix) shell.mix.cancel();   // this track plays to its end, then the radio carries on as before
+        else if (shell.mix) shell.mix.poke();
+        say(mixBox.checked ? "Auto-mix on: from the next track the radio mixes like a DJ." : "Auto-mix off: each track plays to its end.");
+      });
+      mixLen.addEventListener("change", () => {
+        try { localStorage.setItem("automix-length", mixLen.value); } catch (e) { /* private mode */ }
+        if (shell.mix) { shell.mix.cancel(); shell.mix.poke(); }
+      });
+      const paintMix = () => {
+        mixNote.textContent = shell.mix && radioState() ? shell.mix.status() : "";
+        let pair = null;
+        try { pair = JSON.parse(shell.mixPair || "null"); } catch (e) { pair = null; }
+        mixSave.hidden = !pair || Date.now() - pair.at > 20 * 60000;
+        if (pair && !mixSave.dataset.busy) {
+          const label = "💡 Save this mix: " + pair.a.title + " → " + pair.b.title;
+          if (mixSave.textContent !== label && !mixSave.dataset.done) mixSave.textContent = label;
+          if (mixSave.dataset.done && mixSave.dataset.done !== String(pair.at)) { delete mixSave.dataset.done; mixSave.textContent = label; }
+        }
+      };
+      setInterval(paintMix, 1000);
+      paintMix();
+      // Both tracks into the set crate (and the set you're working on, one after the other).
+      mixSave.addEventListener("click", async () => {
+        let pair = null;
+        try { pair = JSON.parse(shell.mixPair || "null"); } catch (e) { pair = null; }
+        if (!pair || mixSave.dataset.busy) return;
+        if (!worker) { say("The set crate isn't set up yet."); return; }
+        if (!pin && !(await askPin())) return;
+        mixSave.dataset.busy = "1";
+        try {
+          for (const t of [pair.a, pair.b]) {
+            if (inCrate(t.id)) continue;
+            const r = await call("/set", { method: "POST", body: JSON.stringify(t) });
+            setItems[t.id] = r.item;
+          }
+          const lid = currentList();
+          if (lid) {
+            const have = setLists[lid].tracks, add = [pair.a.id, pair.b.id].filter((id) => !have.includes(id));
+            if (add.length) setLists[lid] = (await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, tracks: have.concat(add) }) })).list;
+          }
+          mixSave.textContent = "✓ Saved: " + pair.a.title + " → " + pair.b.title;
+          mixSave.dataset.done = String(pair.at);
+          say("Both tracks are in your set crate" + (lid ? " and in “" + setLists[lid].name + "”" : "") + ".");
+          paintSet();
+        } catch (e) {
+          if (e.message === "pin") { pin = null; say("PIN needed again — tap again to enter it."); }
+          else say("Couldn't save the mix just now.");
+        }
+        delete mixSave.dataset.busy;
+      });
+    } else if (mixBox) mixBox.closest("label").hidden = true;
     startBtn.addEventListener("click", () => radioStart(styleSel.value));
     stopBtn.addEventListener("click", () => { document.getElementById("pl-close").click(); radioSave(null); });
     styleSel.addEventListener("change", () => { const s = radioState(); if (s) { s.style = styleSel.value; s.widened = false; s.q = []; radioFill(s); radioSave(s); } });
@@ -1614,8 +1793,12 @@
       on("seekto", (d) => { if (tracks.length) audio.currentTime = d.seekTime; });
       if (shell) window.addEventListener("pagehide", () => actions.forEach((a) => on(a, null)));
     }
-    // Something playing from another page: pick it up here.
-    if (shell && shell.state && audio.src && !audio.ended && (shell.state.tracks || []).length) restorePlaying(shell.state);
+    if (shell) listen("mixswap", mixedIn);
+    // Something playing from another page: pick it up here (and a mix that swapped over while the page was changing).
+    if (shell && shell.state && audio.src && !audio.ended && (shell.state.tracks || []).length) {
+      restorePlaying(shell.state);
+      if (shell.mixSwap) mixedIn();
+    }
     // The radio's track ended while this page was loading: carry on with the next one.
     else if (shell && audio.ended && radioState()) radioAdvance();
   }
