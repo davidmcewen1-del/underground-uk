@@ -340,7 +340,7 @@ def _asset_version():
     """A short fingerprint of the script and styles. Added to their links so browsers (Safari
     on the iPad especially) fetch them again whenever they change, instead of a kept copy."""
     digest = hashlib.sha1()
-    for name in ("app.js", "style.css", "dj.js", "eq.js", "beats.js", "keylock-worklet.js", "mp3-worker.js", "chat.js"):
+    for name in ("app.js", "style.css", "dj.js", "eq.js", "beats.js", "keylock-worklet.js", "mp3-worker.js", "chat.js", "automix.js"):
         digest.update((ROOT / "static" / name).read_bytes())
     return digest.hexdigest()[:8]
 
@@ -553,7 +553,9 @@ def radio_page(cfg):
  <div>
   <h1>📻 Radio</h1>
   <p class="sub">Your liked records, one track at a time, non-stop. Each next track is picked to sit close in tempo and
-  key to the one before, with no artist or label twice in a row. It keeps playing while you look at other pages.</p>
+  key to the one before, with no artist or label twice in a row. It keeps playing while you look at other pages.
+  With 🎚 Auto-mix it mixes like a DJ: beat-matched 16-bar blends with a bass swap, at the end of a phrase.
+  💡 Save this mix puts a pairing that worked in your set crate.</p>
   <p class="sub" id="radio-progress"></p>
  </div>
 </header>
@@ -561,7 +563,15 @@ def radio_page(cfg):
  <button type="button" class="btn" id="radio-start">▶ Start radio</button>
  <label>Style <select id="radio-style"><option value="">All my likes</option></select></label>
  <button type="button" class="btn" id="radio-stop" hidden>■ Stop</button>
+ <label title="Mix each track into the next, like a DJ"><input type="checkbox" id="automix"> 🎚 Auto-mix</label>
+ <label>Mix after <select id="automix-length">
+  <option value="quick">Quick: about 1½ min</option><option value="medium">Medium: about 3 min</option><option value="full">The whole track</option>
+ </select></label>
  <span id="vote-status" class="status" role="status"></span>
+</section>
+<section class="radio-mix" aria-label="Auto-mix">
+ <span id="radio-mix" class="status" role="status"></span>
+ <button type="button" class="btn" id="mix-save" hidden>💡 Save this mix</button>
 </section>
 <main class="genres radio">
  <h2 class="radio-h" id="radio-now-h" hidden>Now playing</h2><div class="grid" id="radio-now"></div>
