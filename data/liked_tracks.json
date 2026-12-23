@@ -1154,6 +1154,75 @@
    }
   ]
  },
+ "bc:1791440980": {
+  "ref": "bc:album:1791440980",
+  "tracks": [
+   {
+    "bpm": 160.01,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 288,
+    "title": "Virtual Age"
+   },
+   {
+    "bpm": 115.03,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 1,
+    "seconds": 384,
+    "title": "Inner Focus"
+   },
+   {
+    "bpm": 106.31,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 2,
+    "seconds": 301,
+    "title": "Save Point"
+   },
+   {
+    "bpm": 115.02,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 3,
+    "seconds": 269,
+    "title": "Sounds Of Peace"
+   },
+   {
+    "bpm": 116.81,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 314,
+    "title": "Time Station"
+   },
+   {
+    "bpm": 149.99,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 5,
+    "seconds": 411,
+    "title": "Heal"
+   },
+   {
+    "bpm": 137.3,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 6,
+    "seconds": 451,
+    "title": "Private Paradise"
+   },
+   {
+    "bpm": 99.25,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 7,
+    "seconds": 156,
+    "title": "New Day"
+   }
+  ]
+ },
  "bc:1827391191": {
   "ref": "bc:album:1827391191",
   "tracks": [
@@ -1325,6 +1394,91 @@
     "n": 0,
     "seconds": 402,
     "title": "Peace Piece"
+   }
+  ]
+ },
+ "bc:19694214": {
+  "ref": "bc:album:19694214",
+  "tracks": [
+   {
+    "bpm": 126.43,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 256,
+    "title": "Black Pride - Kofi"
+   },
+   {
+    "bpm": 155.95,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 221,
+    "title": "Lion Youth - Jah Shaka"
+   },
+   {
+    "bpm": 139.0,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 2,
+    "seconds": 284,
+    "title": "Hippy John - Lee Perry"
+   },
+   {
+    "bpm": 128.36,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 3,
+    "seconds": 219,
+    "title": "Step Right In - Aquizim"
+   },
+   {
+    "bpm": 94.38,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 328,
+    "title": "Can You Feel It - Aisha"
+   },
+   {
+    "bpm": 154.45,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 5,
+    "seconds": 177,
+    "title": "Don't Try - Sane Inmates"
+   },
+   {
+    "bpm": 126.63,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 6,
+    "seconds": 203,
+    "title": "Mount Zion - Johnny Clarke"
+   },
+   {
+    "bpm": 120.47,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 7,
+    "seconds": 196,
+    "title": "Africa Is Zion - Tony Benjamin"
+   },
+   {
+    "bpm": 146.4,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 8,
+    "seconds": 341,
+    "title": "Daughter Of Israel - King Pin"
+   },
+   {
+    "bpm": 91.76,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 9,
+    "seconds": 224,
+    "title": "Authentic Leadership - Ranking Ann"
    }
   ]
  },
@@ -4298,6 +4452,19 @@
     "n": 0,
     "seconds": 249,
     "title": "Regulate (Robbie T Remix)"
+   }
+  ]
+ },
+ "bc:3888474248": {
+  "ref": "bc:track:3888474248",
+  "tracks": [
+   {
+    "bpm": 161.09,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 0,
+    "seconds": 434,
+    "title": "Good"
    }
   ]
  },

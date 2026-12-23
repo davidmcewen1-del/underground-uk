@@ -278,6 +278,26 @@
   "url": null,
   "vote": 1
  },
+ "bc:1078729421": {
+  "artist": "Atlantic Starr",
+  "at": "2026-12-23T22:29:56.672Z",
+  "kind": "radio",
+  "label": "RetroWave Nostalgia Records",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "70s electronic",
+   "electronic trance",
+   "indie dance pop",
+   "new gaze",
+   "new wave electronica",
+   "pop"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1080439932": {
   "artist": "B.N O'Sorraigh",
   "at": "2026-12-13T15:47:43.098Z",
@@ -2021,6 +2041,23 @@
   "url": null,
   "vote": -1
  },
+ "bc:1774370565": {
+  "artist": "Embassy Of Swing",
+  "at": "2026-12-23T22:51:24.603Z",
+  "kind": "because",
+  "label": "Swingers",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1775269396": {
   "artist": "Voltage vs Todd Terry",
   "at": "2026-12-13T15:46:14.744Z",
@@ -2050,6 +2087,17 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:1791440980": {
+  "artist": "Space Ghost",
+  "at": "2026-12-23T22:53:39.535Z",
+  "kind": "because",
+  "label": "Pacific Rhythm",
+  "radio": [],
+  "section": "other",
+  "tags": [],
+  "url": null,
+  "vote": 1
  },
  "bc:1804361967": {
   "artist": "Art Of Tones",
@@ -2568,6 +2616,19 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:19694214": {
+  "artist": "Various Artists",
+  "at": "2026-12-23T22:27:58.325Z",
+  "kind": "daily",
+  "label": "Ariwa",
+  "radio": [],
+  "section": "other",
+  "tags": [
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:1970268976": {
   "artist": "Cassius Select",
@@ -5881,7 +5942,7 @@
  },
  "bc:3236252989": {
   "artist": "Shalamar",
-  "at": "2026-12-23T21:23:10.478Z",
+  "at": "2026-12-23T23:01:36.577Z",
   "kind": "radio",
   "label": "DFS",
   "radio": [
@@ -5897,7 +5958,7 @@
    "rhythm and blues"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:3239087534": {
   "artist": "Jalen Ngonda",
@@ -5987,6 +6048,26 @@
    "groove armada",
    "late night tales",
    "tom findlay"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3278228088": {
+  "artist": "Manu Dibango",
+  "at": "2026-12-23T22:52:40.854Z",
+  "kind": "radio",
+  "label": "Manu Dibango",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "world",
+   "afrobeat",
+   "afrofunk",
+   "cameroonian",
+   "funk",
+   "jazz"
   ],
   "url": null,
   "vote": -1
@@ -6162,6 +6243,24 @@
    "private press",
    "reissue",
    "world music"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3394105920": {
+  "artist": "Various Artists",
+  "at": "2026-12-23T22:51:30.298Z",
+  "kind": "because",
+  "label": "Strictly Flava",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "2-step",
+   "electronic",
+   "garage",
+   "garage house",
+   "house",
+   "uk garage"
   ],
   "url": null,
   "vote": -1
@@ -6636,6 +6735,21 @@
    "renegade methodz",
    "techno",
    "underground techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3516158329": {
+  "artist": "bastard ashturd",
+  "at": "2026-12-23T22:54:01.503Z",
+  "kind": "radio",
+  "label": "bastard ashturd",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "experimental"
   ],
   "url": null,
   "vote": -1
@@ -7638,6 +7752,19 @@
   "url": null,
   "vote": -1
  },
+ "bc:3888474248": {
+  "artist": "Rekids",
+  "at": "2026-12-23T22:53:22.125Z",
+  "kind": "radio",
+  "label": "Rekids",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [],
+  "url": null,
+  "vote": 1
+ },
  "bc:3891547507": {
   "artist": "The Womack Sisters",
   "at": "2026-12-16T08:56:32.678Z",
@@ -8293,6 +8420,23 @@
   "url": null,
   "vote": -1
  },
+ "bc:4157692175": {
+  "artist": "Oldboy",
+  "at": "2026-12-23T22:51:15.923Z",
+  "kind": "because",
+  "label": "Swingers",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:416640462": {
   "artist": "Wah Wah 45s",
   "at": "2026-12-13T15:24:41.741Z",
@@ -8700,6 +8844,23 @@
    "electronic",
    "ambient electronic",
    "classical"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:480528334": {
+  "artist": "Fabio Santos",
+  "at": "2026-12-23T22:51:12.147Z",
+  "kind": "because",
+  "label": "Swingers",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "speed garage",
+   "tech house",
+   "uk garage"
   ],
   "url": null,
   "vote": -1
@@ -9510,6 +9671,19 @@
    "fusion",
    "house"
   ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:735279169": {
+  "artist": "Thakzin, Mpho.Wav, Atmos Blaq & Tete",
+  "at": "2026-12-23T22:53:29.661Z",
+  "kind": "radio",
+  "label": "Sondela Recordings",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [],
   "url": null,
   "vote": -1
  },
