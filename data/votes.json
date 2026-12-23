@@ -179,6 +179,24 @@
   "url": null,
   "vote": -1
  },
+ "bc:1056638060": {
+  "artist": "Meli'sa Morgan",
+  "at": "2026-12-23T21:17:08.467Z",
+  "kind": "radio",
+  "label": "Late Night Tales",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "automatic soul",
+   "groove armada",
+   "late night tales",
+   "tom findlay"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1059165017": {
   "artist": "Ben-Ur, Oxar Zero, nAX_Acid",
   "at": "2026-12-13T13:33:47.109Z",
@@ -4103,6 +4121,25 @@
   "url": null,
   "vote": 1
  },
+ "bc:2605007279": {
+  "artist": "Various Artists",
+  "at": "2026-12-23T21:08:49.251Z",
+  "kind": "because",
+  "label": "Soundway Records",
+  "radio": [],
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "ghana",
+   "funk",
+   "highlife",
+   "new release",
+   "world music",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:2614042847": {
   "artist": "Kublai",
   "at": "2026-12-13T14:03:45.871Z",
@@ -4176,6 +4213,26 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:2618154954": {
+  "artist": "DFS",
+  "at": "2026-12-23T21:14:25.641Z",
+  "kind": "radio",
+  "label": "DFS",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "soul",
+   "boogie",
+   "disco",
+   "rhythm and blues"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:2622405906": {
   "artist": "Finn Rees",
@@ -4829,6 +4886,22 @@
   "tags": [],
   "url": null,
   "vote": -1
+ },
+ "bc:2894603632": {
+  "artist": "Alex Attias Productions",
+  "at": "2026-12-23T21:16:39.584Z",
+  "kind": "radio",
+  "label": "Alex Attias Productions",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "disco house boogie jazz funk"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:2903353154": {
   "artist": "Dust Theory",
@@ -5555,6 +5628,24 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "bc:3268786946": {
+  "artist": "Donna Allen",
+  "at": "2026-12-23T21:17:09.136Z",
+  "kind": "radio",
+  "label": "Late Night Tales",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "automatic soul",
+   "groove armada",
+   "late night tales",
+   "tom findlay"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:3290309828": {
   "artist": "CAN",
@@ -7671,6 +7762,24 @@
   "url": null,
   "vote": -1
  },
+ "bc:4136661383": {
+  "artist": "The Flying Hats",
+  "at": "2026-12-23T21:16:59.231Z",
+  "kind": "because",
+  "label": "The Flying Hats",
+  "radio": [],
+  "section": "reggae",
+  "tags": [
+   "funky reggae",
+   "funky reggae",
+   "reggae",
+   "analogue",
+   "dub",
+   "hammond organ"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:4138098926": {
   "artist": "Rocafort Records",
   "at": "2026-12-13T16:00:34.016Z",
@@ -8185,6 +8294,26 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:500339931": {
+  "artist": "DFS",
+  "at": "2026-12-23T21:13:20.993Z",
+  "kind": "radio",
+  "label": "DFS",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "soul",
+   "boogie",
+   "disco",
+   "rhythm and blues"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:513870391": {
   "artist": "Cleo Reed",

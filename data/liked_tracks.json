@@ -1967,6 +1967,155 @@
    }
   ]
  },
+ "bc:2605007279": {
+  "ref": "bc:album:2605007279",
+  "tracks": [
+   {
+    "bpm": 108.4,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 0,
+    "seconds": 366,
+    "title": "Ebe Ye Yie Ni"
+   },
+   {
+    "bpm": 109.11,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 1,
+    "seconds": 324,
+    "title": "Gye Wani"
+   },
+   {
+    "bpm": 102.32,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 316,
+    "title": "M.C. Mambo"
+   },
+   {
+    "bpm": 113.15,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 3,
+    "seconds": 514,
+    "title": "Adjoa Amisa"
+   },
+   {
+    "bpm": 116.41,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 474,
+    "title": "Kaakyire Nua"
+   },
+   {
+    "bpm": 125.86,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 5,
+    "seconds": 409,
+    "title": "Obiara Bewu"
+   },
+   {
+    "bpm": 113.57,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 6,
+    "seconds": 559,
+    "title": "Anoma Koro"
+   },
+   {
+    "bpm": 113.82,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 7,
+    "seconds": 266,
+    "title": "Alaiye"
+   },
+   {
+    "bpm": 114.86,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 8,
+    "seconds": 286,
+    "title": "Asafo"
+   },
+   {
+    "bpm": 123.85,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 9,
+    "seconds": 610,
+    "title": "Barima Nsu"
+   },
+   {
+    "bpm": 122.83,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 10,
+    "seconds": 454,
+    "title": "Otanhunu"
+   },
+   {
+    "bpm": 102.94,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 11,
+    "seconds": 365,
+    "title": "Apple"
+   },
+   {
+    "bpm": 121.03,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 12,
+    "seconds": 298,
+    "title": "Jigi Jigi"
+   },
+   {
+    "bpm": 114.8,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 13,
+    "seconds": 381,
+    "title": "Fre Me (Call Me)"
+   },
+   {
+    "bpm": 95.07,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 14,
+    "seconds": 243,
+    "title": "New Dance"
+   },
+   {
+    "bpm": 119.03,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 15,
+    "seconds": 347,
+    "title": "Sii Nana"
+   },
+   {
+    "bpm": 128.95,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 16,
+    "seconds": 198,
+    "title": "Mumude"
+   },
+   {
+    "bpm": 95.67,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 17,
+    "seconds": 302,
+    "title": "Asobrachie"
+   }
+  ]
+ },
  "bc:2615485247": {
   "ref": "bc:album:2615485247",
   "tracks": [
@@ -2049,6 +2198,19 @@
     "n": 9,
     "seconds": 221,
     "title": "Follow Me"
+   }
+  ]
+ },
+ "bc:2618154954": {
+  "ref": "bc:track:2618154954",
+  "tracks": [
+   {
+    "bpm": 126.32,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 254,
+    "title": "Use It Up And Wear It Out (Single Version)"
    }
   ]
  },
@@ -2504,6 +2666,19 @@
     "n": 4,
     "seconds": 371,
     "title": "Back To The Source [Digtal Bonus]"
+   }
+  ]
+ },
+ "bc:2894603632": {
+  "ref": "bc:track:2894603632",
+  "tracks": [
+   {
+    "bpm": 127.99,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 238,
+    "title": "Moody (Instrumental)"
    }
   ]
  },
@@ -3857,6 +4032,83 @@
    }
   ]
  },
+ "bc:4136661383": {
+  "ref": "bc:album:4136661383",
+  "tracks": [
+   {
+    "bpm": 176.42,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 256,
+    "title": "Lightning Bottle"
+   },
+   {
+    "bpm": 102.99,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 1,
+    "seconds": 212,
+    "title": "Kick About"
+   },
+   {
+    "bpm": 83.41,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 2,
+    "seconds": 179,
+    "title": "Traffic Light"
+   },
+   {
+    "bpm": 107.96,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 3,
+    "seconds": 157,
+    "title": "Double Up"
+   },
+   {
+    "bpm": 104.96,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 214,
+    "title": "Market Day"
+   },
+   {
+    "bpm": 93.3,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 5,
+    "seconds": 255,
+    "title": "Pinball"
+   },
+   {
+    "bpm": 168.98,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 6,
+    "seconds": 204,
+    "title": "Stout"
+   },
+   {
+    "bpm": 149.82,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 7,
+    "seconds": 224,
+    "title": "So Long"
+   },
+   {
+    "bpm": 146.01,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 8,
+    "seconds": 309,
+    "title": "Step Up"
+   }
+  ]
+ },
  "bc:4219592761": {
   "ref": "bc:track:4219592761",
   "tracks": [
@@ -4111,6 +4363,19 @@
     "n": 1,
     "seconds": 315,
     "title": "Love Machine"
+   }
+  ]
+ },
+ "bc:500339931": {
+  "ref": "bc:track:500339931",
+  "tracks": [
+   {
+    "bpm": 107.62,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 220,
+    "title": "Cameo - The Sound Table"
    }
   ]
  },
