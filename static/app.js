@@ -1682,7 +1682,16 @@
         `<label class="set-menu-row"><input type="checkbox" value="${escH(p.id)}"> ${escH(p.name)}</label>`).join("")
         : '<p class="sub">No one else is on the site yet: add friends in Settings → People.</p>') +
       '<input type="text" class="set-menu-find send-note" maxlength="200" placeholder="Add a note (optional)" aria-label="Note">' +
-      '<div class="set-menu-foot"><button type="button" class="btn send-go">📨 Send</button></div>';
+      '<div class="set-menu-foot">' + (makeItem.item && makeItem.item.url ? '<button type="button" class="btn send-chat">💬 Post in chat</button>' : "") +
+      '<button type="button" class="btn send-go">📨 Send</button></div>';
+    const chatBtn = sendMenu.querySelector(".send-chat");
+    if (chatBtn) chatBtn.addEventListener("click", () => {  // the chat page offers it for the channel you're in
+      const pickWhat = sendMenu.querySelector('input[name="send-what"]:checked');
+      const item = choices.length ? choices[pickWhat ? Number(pickWhat.value) : 0].item : makeItem.item;
+      try { localStorage.setItem("chat-share", JSON.stringify(item)); } catch (e) { /* private mode */ }
+      sendMenu.hidden = true;
+      location.href = siteRoot + "chat.html";
+    });
     sendMenu.querySelector(".send-go").addEventListener("click", async () => {
       const to = Array.from(sendMenu.querySelectorAll('input[type="checkbox"]:checked')).map((x) => x.value);
       if (!to.length) { say("Tick who to send it to."); return; }

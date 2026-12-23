@@ -24,6 +24,14 @@ id = "5312ea17ce8743d9ba3e2465d22822f6"
 name = "SESSIONS"
 class_name = "Session"
 
+[[durable_objects.bindings]]
+name = "CHAT"
+class_name = "ChatRoom"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Session"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["ChatRoom"]

@@ -340,7 +340,7 @@ def _asset_version():
     """A short fingerprint of the script and styles. Added to their links so browsers (Safari
     on the iPad especially) fetch them again whenever they change, instead of a kept copy."""
     digest = hashlib.sha1()
-    for name in ("app.js", "style.css", "dj.js", "eq.js", "beats.js", "keylock-worklet.js", "mp3-worker.js"):
+    for name in ("app.js", "style.css", "dj.js", "eq.js", "beats.js", "keylock-worklet.js", "mp3-worker.js", "chat.js"):
         digest.update((ROOT / "static" / name).read_bytes())
     return digest.hexdigest()[:8]
 
@@ -348,7 +348,7 @@ def _asset_version():
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "The shop")]),
     ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "📻 Radio"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
-    ("Browse", [("labels.html", "Labels")]),
+    ("Browse", [("labels.html", "Labels"), ("chat.html", "💬 Chat")]),
 ]
 # Pages used now and then: listed on the Settings page (⚙) instead of the bar.
 MORE_PAGES = [("recent.html", "Played", "what you've played on this device"),
@@ -939,6 +939,41 @@ def dj_page(cfg):
     return _page("Decks", body, "", cfg["votes"]["worker_url"])
 
 
+def chat_page(cfg):
+    """The chat: IRC-style channels for the crew, and for everyone once the owner opens it (built by chat.js)."""
+    body = f"""<header class="top compact">
+ <div>
+  <h1>💬 Chat</h1>
+  <p class="sub">Channels like old-school IRC: talk records, post what you're playing (📨 in the player → Post in chat).
+  <strong>@</strong> is the operator, <strong>+</strong> the crew. Type <code>/help</code> for commands. Only Bandcamp links;
+  ⚑ reports a message to the operator.</p>
+ </div>
+</header>
+<main class="chat" id="chat">
+ <div class="chat-gate" hidden>
+  <p class="chat-gate-note">Pick a nickname to join in.</p>
+  <form><input type="text" maxlength="16" placeholder="Nickname" aria-label="Nickname" autocomplete="off" required minlength="2">
+  <button type="submit" class="btn">Join</button></form>
+ </div>
+ <div class="chat-bar">
+  <nav class="chat-chans" aria-label="Your channels"></nav>
+  <label class="chat-join"><select aria-label="Join a channel"></select></label>
+ </div>
+ <p class="chat-topic"></p>
+ <div class="chat-body">
+  <div class="chat-log" role="log" aria-live="polite"></div>
+  <aside class="chat-names" aria-label="Who's here"></aside>
+ </div>
+ <div class="chat-share" hidden><span class="chat-share-what"></span>
+  <button type="button" class="btn chat-share-post">Post</button><button type="button" class="btn chat-share-no">Not now</button></div>
+ <form class="chat-say"><input type="text" maxlength="400" placeholder="Message #lobby, or /help" aria-label="Message" autocomplete="off">
+  <button type="submit" class="btn">Send</button></form>
+ <p class="chat-status status" role="status"></p>
+</main>
+<script src="assets/chat.js?v={_asset_version()}"></script>"""
+    return _page("Chat", body, "", cfg["votes"]["worker_url"])
+
+
 def set_page(cfg):
     """The set crate: single tracks saved with + Set in the player. Built in the browser from
     the vote server (live) and docs/set-data.json (tempo, key, price: filled in hourly)."""
@@ -1186,6 +1221,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "backlog.html").write_text(_moved("index.html"), encoding="utf-8")  # Still to listen is part of the shop now
     (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "set.html").write_text(set_page(cfg), encoding="utf-8")
+    (DOCS / "chat.html").write_text(chat_page(cfg), encoding="utf-8")
     (DOCS / "dj.html").write_text(dj_page(cfg), encoding="utf-8")
     (DOCS / "radio.html").write_text(radio_page(cfg), encoding="utf-8")
     (DOCS / "settings.html").write_text(settings_page(cfg), encoding="utf-8")

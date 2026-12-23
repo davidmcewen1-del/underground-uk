@@ -110,11 +110,31 @@ export default {
       catch (e) { return reply({ error: String(e.message || e) }, 502); }
     }
 
+    // The chat (version 19) for visitors without a PIN: let in only when the owner has opened it (the room decides).
+    // Their address is kept only as a one-way fingerprint, for bans and the 3-connection limit.
+    const chatRoom = async (params) => {
+      if (request.headers.get("Upgrade") !== "websocket") return reply({ error: "needs a live connection" }, 426);
+      if (!env.CHAT) return reply({ error: "the chat isn't set up" }, 501);
+      const inner = new URL("https://chat/");
+      for (const [k, v] of Object.entries(params)) inner.searchParams.set(k, v);
+      inner.searchParams.set("ip", (await pinHash("ip:" + (request.headers.get("CF-Connecting-IP") || ""))).slice(0, 16));
+      return env.CHAT.get(env.CHAT.idFromName("main")).fetch(new Request(inner, { headers: request.headers }));
+    };
+    if (url.pathname === "/chat" && !url.searchParams.get("auth")) return chatRoom({ crew: "0", nick: url.searchParams.get("nick") || "" });
+    if (url.pathname === "/chat-check" && request.method === "GET") {  // before a visitor connects: open? that nickname free?
+      if (!env.CHAT) return reply({ open: false, why: "the chat isn't set up" });
+      const inner = new URL("https://chat/?check=1");
+      inner.searchParams.set("nick", url.searchParams.get("nick") || "");
+      inner.searchParams.set("ip", (await pinHash("ip:" + (request.headers.get("CF-Connecting-IP") || ""))).slice(0, 16));
+      const r = await env.CHAT.get(env.CHAT.idFromName("main")).fetch(inner);
+      return reply(await r.json());
+    }
+
     // Who is asking: the owner (VOTE_KEY) or a person the owner added (found by their PIN).
     const auth = request.headers.get("Authorization") || "";
     // A browser can't add headers to a live (WebSocket) connection, so a session sends its PIN in the address.
     const given = auth.startsWith("Bearer ") ? auth.slice(7)
-      : url.pathname === "/session" ? (url.searchParams.get("auth") || "") : "";
+      : (url.pathname === "/session" || url.pathname === "/chat") ? (url.searchParams.get("auth") || "") : "";
     let user = null, P = "";
     // Wrong PINs: after 10 different ones from one address in 15 minutes, stop checking for a while, so
     // a PIN can't be found by trying them all. Only different PINs count: a device still holding an old
@@ -158,6 +178,11 @@ export default {
       inner.searchParams.set("role", role); inner.searchParams.set("name", name); inner.searchParams.set("user", user);
       const stub = env.SESSIONS.get(env.SESSIONS.idFromName(code));
       return stub.fetch(new Request(inner, { headers: request.headers }));
+    }
+
+    if (path === "/chat") {  // the crew: always in, under their site name
+      const name = owner ? ((await env.VOTES.get("x:owner-name")) || "Site owner") : user;
+      return chatRoom({ crew: "1", user, nick: name });
     }
 
     // --- Sending to each other (version 9): each person's inbox is one key, "x:inbox" under their prefix.
@@ -253,7 +278,7 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 18, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 19, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -804,5 +829,220 @@ export class Session {
       this.tell({ t: "end" }, ws);
       for (const w of this.state.getWebSockets()) if (w !== ws) { try { w.close(1000, "session ended"); } catch (e) { /* gone */ } }
     } else this.tell({ t: "people", people: this.people().filter((p) => p.id !== me.id) }, ws);
+  }
+}
+
+// The chat (version 19): IRC-style channels in one live room. The crew (signed in with a PIN) can always come
+// in; anyone else only once the owner has typed /open on, and then with a nickname and the limits below.
+// The owner is the operator (@): /kick, /ban, /del, /topic, /filter, /reports, /open. Links may only point at
+// Bandcamp. Each channel keeps its last 200 messages. Hibernating WebSockets: no cost between messages.
+const CHAT_CHANNELS = ["#lobby", "#soul", "#jazz", "#disco", "#crate-digs", "#dnb"];
+const CHAT_KEEP = 200, CHAT_SEND = 100, CHAT_MAX_LEN = 400, CHAT_MAX_CHANNELS = 40;
+// Nicknames a visitor can't take, so nobody can pass as the operator or the site.
+const CHAT_RESERVED = /^(owner|admin|administrator|op|operator|mod|moderator|crew|server|system|crate[-_]?digging|chanserv|nickserv)$/i;
+const chatClean = (s, n) => String(s || "").replace(/[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e]/g, " ").trim().slice(0, n);
+
+export class ChatRoom {
+  constructor(state, env) { this.state = state; this.env = env; this.cfg = null; }
+
+  async settings() {
+    if (!this.cfg) this.cfg = (await this.state.storage.get("cfg")) || { open: false, bans: [], filter: [], topics: {}, channels: CHAT_CHANNELS, reports: [] };
+    return this.cfg;
+  }
+  async save() { await this.state.storage.put("cfg", this.cfg); }
+  socks() { return this.state.getWebSockets().filter((w) => w.readyState === 1); }
+  who(ws) { return ws.deserializeAttachment() || {}; }
+  send(ws, m) { try { ws.send(JSON.stringify(m)); } catch (e) { /* gone */ } }
+  tell(chan, m, except) { for (const w of this.socks()) if (w !== except && (!chan || (this.who(w).chans || []).includes(chan))) this.send(w, m); }
+  names(chan) { return this.socks().map((w) => this.who(w)).filter((a) => (a.chans || []).includes(chan)).map((a) => ({ nick: a.nick, crew: a.crew, op: a.owner })); }
+  async history(chan) { return (await this.state.storage.get("m:" + chan)) || []; }
+  async keep(chan, m) { const h = await this.history(chan); h.push(m); await this.state.storage.put("m:" + chan, h.slice(-CHAT_KEEP)); }
+  notice(ws, text) { this.send(ws, { t: "notice", text }); }
+
+  async fetch(request) {
+    const u = new URL(request.url), cfg = await this.settings();
+    const crew = u.searchParams.get("crew") === "1", owner = u.searchParams.get("user") === "owner";
+    const ip = u.searchParams.get("ip") || "";
+    let nick = chatClean(u.searchParams.get("nick"), 16);
+    const refuse = (why, status) => u.searchParams.get("check")
+      ? new Response(JSON.stringify({ open: cfg.open, ok: false, why }), { headers: { "Content-Type": "application/json" } })
+      : new Response(why, { status });
+    if (!crew && !cfg.open) return refuse("The chat is crew-only for now.", 403);
+    if (!crew) {
+      if (!/^[A-Za-z0-9_\-]{2,16}$/.test(nick)) return refuse("Pick a nickname: 2 to 16 letters, numbers, _ or -.", 400);
+      if (CHAT_RESERVED.test(nick)) return refuse("That nickname is reserved.", 409);
+      const crewNames = ((await this.state.storage.get("crew")) || []).map((n) => n.toLowerCase());
+      if (crewNames.includes(nick.toLowerCase())) return refuse("That nickname belongs to the crew.", 409);
+      if (cfg.bans.some((b) => b.ip === ip || b.nick === nick.toLowerCase())) return refuse("You're banned from the chat.", 403);
+      if (this.socks().some((w) => this.who(w).nick.toLowerCase() === nick.toLowerCase())) return refuse("That nickname is in use.", 409);
+      if (this.socks().filter((w) => this.who(w).ip === ip && !this.who(w).crew).length >= 3) return refuse("Too many connections.", 429);
+      if (u.searchParams.get("check")) return new Response(JSON.stringify({ open: true, ok: true }), { headers: { "Content-Type": "application/json" } });
+    } else {
+      const crewNames = (await this.state.storage.get("crew")) || [];
+      if (!crewNames.includes(nick)) { crewNames.push(nick); await this.state.storage.put("crew", crewNames); }
+    }
+    const [client, server] = Object.values(new WebSocketPair());
+    this.state.acceptWebSocket(server);
+    const me = { id: Math.random().toString(36).slice(2, 8), nick, crew, owner, user: u.searchParams.get("user") || "", ip, chans: [], last: 0 };
+    server.serializeAttachment(me);
+    this.send(server, { t: "hello", nick, crew, owner, open: cfg.open, channels: cfg.channels.map((c) => ({ name: c, topic: cfg.topics[c] || "" })),
+      reports: owner ? cfg.reports.length : undefined });
+    await this.join(server, "#lobby");
+    return new Response(null, { status: 101, webSocket: client });
+  }
+
+  async join(ws, chan) {
+    const me = this.who(ws), cfg = await this.settings();
+    if (!/^#[a-z0-9\-]{2,20}$/.test(chan)) { this.notice(ws, "Channel names look like #soul: 2 to 20 small letters, numbers or -."); return; }
+    if (!cfg.channels.includes(chan)) {
+      if (cfg.channels.length >= CHAT_MAX_CHANNELS) { this.notice(ws, "There are enough channels for now."); return; }
+      cfg.channels.push(chan); await this.save();
+      this.tell(null, { t: "channels", channels: cfg.channels.map((c) => ({ name: c, topic: cfg.topics[c] || "" })) });
+    }
+    if (!me.chans.includes(chan)) { me.chans.push(chan); ws.serializeAttachment(me); }
+    this.send(ws, { t: "joined", chan, topic: cfg.topics[chan] || "", history: (await this.history(chan)).slice(-CHAT_SEND), names: this.names(chan) });
+    this.tell(chan, { t: "join", chan, nick: me.nick, crew: me.crew, op: me.owner }, ws);
+  }
+
+  find(nick) { return this.socks().find((w) => this.who(w).nick.toLowerCase() === String(nick || "").toLowerCase()); }
+
+  async webSocketMessage(ws, data) {
+    let m;
+    try { m = JSON.parse(data); } catch (e) { return; }
+    if (!m || typeof m !== "object") return;
+    const me = this.who(ws), cfg = await this.settings();
+    const chan = String(m.chan || "");
+    if (m.t === "report") {
+      const h = await this.history(chan), msg = h.find((x) => x.id === m.id);
+      if (msg) {
+        cfg.reports.push({ chan, id: msg.id, nick: msg.nick, text: msg.text || (msg.rec && msg.rec.title) || "", by: me.nick, at: Date.now() });
+        cfg.reports = cfg.reports.slice(-100); await this.save();
+        for (const w of this.socks()) if (this.who(w).owner) this.notice(w, "⚑ " + me.nick + " reported a message by " + msg.nick + " in " + chan + ". /reports to see them.");
+      }
+      this.notice(ws, "Thanks, the operator has been told.");
+      return;
+    }
+    if (m.t !== "say" && m.t !== "rec") return;
+    let text = chatClean(m.text, CHAT_MAX_LEN);
+    if (m.t === "say" && text.startsWith("/")) { await this.command(ws, me, cfg, chan, text); return; }
+    if (!me.chans.includes(chan)) { this.notice(ws, "Join " + chan + " first."); return; }
+    const now = Date.now(), gap = me.crew ? 1000 : 8000;
+    if (now - me.last < gap) { this.notice(ws, "Slow down a little: one message every " + gap / 1000 + " seconds."); return; }
+    const links = text.match(/(https?:\/\/|www\.)\S+/gi) || [];
+    if (links.some((l) => !/^(https?:\/\/)?([a-z0-9-]+\.)*bandcamp\.com(\/|$)/i.test(l))) { this.notice(ws, "Only Bandcamp links can go in the chat."); return; }
+    const low = text.toLowerCase();
+    if (cfg.filter.some((w) => w && low.includes(w))) { this.notice(ws, "That message wasn't sent."); return; }
+    let rec;
+    if (m.t === "rec") {
+      const r = m.rec || {};
+      const url = String(r.url || "");
+      if (!/^https:\/\/([a-z0-9-]+\.)*bandcamp\.com\//i.test(url)) { this.notice(ws, "Only Bandcamp records can be posted."); return; }
+      const art = String(r.art || "");
+      rec = { key: chatClean(r.key, 40), title: chatClean(r.title, 120), artist: chatClean(r.artist, 120), url,
+        art: /^https:\/\/f4\.bcbits\.com\//.test(art) ? art : "", track: chatClean(r.track, 120) };
+    } else if (!text) return;
+    me.last = now; ws.serializeAttachment(me);
+    const msg = { id: now.toString(36) + Math.random().toString(36).slice(2, 5), at: now, chan, nick: me.nick, crew: me.crew, op: me.owner,
+      me: !!m.me, text, rec };
+    await this.keep(chan, msg);
+    this.tell(chan, { t: "msg", msg });
+  }
+
+  async command(ws, me, cfg, chan, line) {
+    const [cmd, ...rest] = line.slice(1).split(/\s+/);
+    const arg = rest.join(" ");
+    const op = me.owner;
+    const opOnly = () => { this.notice(ws, "Only the operator can do that."); };
+    switch ((cmd || "").toLowerCase()) {
+      case "join": case "j": await this.join(ws, (arg.startsWith("#") ? arg : "#" + arg).toLowerCase()); return;
+      case "part": case "leave": {
+        const c = (arg || chan).toLowerCase();
+        me.chans = me.chans.filter((x) => x !== c); ws.serializeAttachment(me);
+        this.send(ws, { t: "parted", chan: c }); this.tell(c, { t: "part", chan: c, nick: me.nick });
+        return;
+      }
+      case "me": {  // an action: "* Dave spins a record"
+        await this.webSocketMessage(ws, JSON.stringify({ t: "say", chan, text: arg, me: true }));
+        return;
+      }
+      case "nick": {
+        if (me.crew) { this.notice(ws, "Crew nicknames are your site name."); return; }
+        const n = chatClean(arg, 16), crewNames = ((await this.state.storage.get("crew")) || []).map((x) => x.toLowerCase());
+        if (!/^[A-Za-z0-9_\-]{2,16}$/.test(n) || CHAT_RESERVED.test(n) || crewNames.includes(n.toLowerCase()) || this.find(n)) { this.notice(ws, "That nickname can't be used."); return; }
+        const old = me.nick; me.nick = n; ws.serializeAttachment(me);
+        this.send(ws, { t: "you", nick: n });
+        for (const c of me.chans) this.tell(c, { t: "nick", chan: c, old, nick: n });
+        return;
+      }
+      case "names": this.send(ws, { t: "names", chan, names: this.names(chan) }); return;
+      case "list": this.notice(ws, "Channels: " + cfg.channels.map((c) => c + " (" + this.names(c).length + ")").join(", ")); return;
+      case "topic": {
+        if (!op && !me.crew) { opOnly(); return; }
+        cfg.topics[chan] = chatClean(arg, 160); await this.save();
+        this.tell(chan, { t: "topic", chan, topic: cfg.topics[chan], nick: me.nick });
+        return;
+      }
+      case "kick": case "ban": {
+        if (!op) { opOnly(); return; }
+        const target = this.find(rest[0]);
+        if (cmd.toLowerCase() === "ban") {
+          const a = target ? this.who(target) : null;
+          if (a && a.crew) { this.notice(ws, "The crew can't be banned here: remove them in Settings → People."); return; }
+          cfg.bans.push({ nick: String(rest[0] || "").toLowerCase(), ip: a ? a.ip : "", at: Date.now() }); await this.save();
+        }
+        if (target && !this.who(target).owner) {
+          this.notice(target, cmd.toLowerCase() === "ban" ? "You've been banned from the chat." : "You've been asked to leave the chat.");
+          try { target.close(1000, "bye"); } catch (e) { /* gone */ }
+        }
+        this.tell(null, { t: "notice", text: rest[0] + (cmd.toLowerCase() === "ban" ? " was banned." : " was asked to leave.") });
+        return;
+      }
+      case "unban": {
+        if (!op) { opOnly(); return; }
+        cfg.bans = cfg.bans.filter((b) => b.nick !== String(arg).toLowerCase()); await this.save();
+        this.notice(ws, arg + " can come back."); return;
+      }
+      case "del": {
+        if (!op) { opOnly(); return; }
+        const h = await this.history(chan);
+        await this.state.storage.put("m:" + chan, h.filter((x) => x.id !== arg));
+        this.tell(chan, { t: "del", chan, id: arg });
+        return;
+      }
+      case "open": {
+        if (!op) { opOnly(); return; }
+        cfg.open = /^(on|yes|1)$/i.test(arg); await this.save();
+        if (!cfg.open) for (const w of this.socks()) if (!this.who(w).crew) { this.notice(w, "The chat is crew-only again."); try { w.close(1000, "closed"); } catch (e) { /* gone */ } }
+        this.tell(null, { t: "notice", text: cfg.open ? "The chat is now open to everyone." : "The chat is crew-only now." });
+        return;
+      }
+      case "filter": {
+        if (!op) { opOnly(); return; }
+        const [what, ...w] = rest, word = w.join(" ").toLowerCase();
+        if (what === "add" && word) cfg.filter = [...new Set([...cfg.filter, word])];
+        else if (what === "remove") cfg.filter = cfg.filter.filter((x) => x !== word);
+        await this.save();
+        this.notice(ws, "Blocked words: " + (cfg.filter.length ? cfg.filter.length + " (/filter list to see them)" : "none"));
+        if (what === "list") this.notice(ws, cfg.filter.join(", ") || "none");
+        return;
+      }
+      case "reports": {
+        if (!op) { opOnly(); return; }
+        if (arg === "clear") { cfg.reports = []; await this.save(); this.notice(ws, "Reports cleared."); return; }
+        this.notice(ws, cfg.reports.length ? cfg.reports.slice(-20).map((r) => `⚑ ${r.chan} ${r.nick}: “${r.text}” (reported by ${r.by}; /del ${r.id} in that channel)`).join("\n") : "No reports.");
+        return;
+      }
+      case "help": default:
+        this.notice(ws, "Commands: /join #name, /part, /me does something, /nick newname, /names, /list, /topic text"
+          + (op ? ". Operator: /kick nick, /ban nick, /unban nick, /del id, /open on|off, /filter add|remove|list word, /reports [clear]" : ""));
+    }
+  }
+
+  webSocketClose(ws) { this.gone(ws); }
+  webSocketError(ws) { this.gone(ws); }
+  gone(ws) {
+    const me = this.who(ws);
+    try { ws.close(1000, "bye"); } catch (e) { /* already closed */ }
+    for (const c of me.chans || []) this.tell(c, { t: "part", chan: c, nick: me.nick }, ws);
   }
 }
