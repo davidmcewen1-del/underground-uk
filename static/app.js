@@ -772,6 +772,7 @@
     for (let i = playable.length - 1; i >= 0; i--) if (!playable[i].isConnected) playable.splice(i, 1);
     list.forEach((c) => { playable.push(c); hookPlay(c); });
   };
+  window.__siteCards = (list) => registerCards(list);   // the chat page's record cards play in the player too
 
   // --- Radio: liked records, one track at a time, each next one close in tempo and key -------
   // Its state lives with the player (in the frame around the pages), so it carries on across pages.

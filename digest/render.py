@@ -940,35 +940,41 @@ def dj_page(cfg):
 
 
 def chat_page(cfg):
-    """The chat: IRC-style channels for the crew, and for everyone once the owner opens it (built by chat.js)."""
+    """The chat, Messenger-style: rooms, bubbles, records that play here, reactions; all by tapping (built by chat.js).
+    For the crew, and for everyone once the owner flips the switch."""
     body = f"""<header class="top compact">
  <div>
   <h1>💬 Chat</h1>
-  <p class="sub">Channels like old-school IRC: talk records, post what you're playing (📨 in the player → Post in chat).
-  <strong>@</strong> is the operator, <strong>+</strong> the crew. Type <code>/help</code> for commands. Only Bandcamp links;
-  ⚑ reports a message to the operator.</p>
+  <p class="sub">Talk records with the crew. 🎵 shares what you're playing; tap a message to react, tap a name to see who it is.</p>
  </div>
+ <label class="chat-open" title="Let anyone who visits the site into the chat"><input type="checkbox"> Open to everyone</label>
 </header>
 <main class="chat" id="chat">
  <div class="chat-gate" hidden>
   <p class="chat-gate-note">Pick a nickname to join in.</p>
-  <form><input type="text" maxlength="16" placeholder="Nickname" aria-label="Nickname" autocomplete="off" required minlength="2">
-  <button type="submit" class="btn">Join</button></form>
+  <form><input type="text" maxlength="16" placeholder="Your nickname" aria-label="Nickname" autocomplete="off" required minlength="2">
+  <button type="submit" class="btn">Come in</button></form>
  </div>
- <div class="chat-bar">
-  <nav class="chat-chans" aria-label="Your channels"></nav>
-  <label class="chat-join"><select aria-label="Join a channel"></select></label>
+ <div class="chat-wrap">
+  <nav class="chat-rooms" aria-label="Rooms"></nav>
+  <section class="chat-main">
+   <div class="chat-head">
+    <div><h2 class="chat-room-name">The Lobby</h2><p class="chat-room-topic"></p></div>
+    <button type="button" class="chat-topic-edit" aria-label="Say what this room is for">✎</button>
+    <button type="button" class="chat-who btn">👥</button>
+   </div>
+   <div class="chat-log" role="log" aria-live="polite"></div>
+   <div class="chat-share" hidden><span class="chat-share-what"></span>
+    <button type="button" class="btn chat-share-post">Share</button><button type="button" class="btn chat-share-no">Not now</button></div>
+   <form class="chat-say">
+    <button type="button" class="chat-share-now" title="Share what's playing" aria-label="Share what's playing">🎵</button>
+    <input type="text" maxlength="400" placeholder="Message…" aria-label="Message" autocomplete="off">
+    <button type="submit" class="chat-send" aria-label="Send">➤</button>
+   </form>
+   <p class="chat-status status" role="status"></p>
+  </section>
  </div>
- <p class="chat-topic"></p>
- <div class="chat-body">
-  <div class="chat-log" role="log" aria-live="polite"></div>
-  <aside class="chat-names" aria-label="Who's here"></aside>
- </div>
- <div class="chat-share" hidden><span class="chat-share-what"></span>
-  <button type="button" class="btn chat-share-post">Post</button><button type="button" class="btn chat-share-no">Not now</button></div>
- <form class="chat-say"><input type="text" maxlength="400" placeholder="Message #lobby, or /help" aria-label="Message" autocomplete="off">
-  <button type="submit" class="btn">Send</button></form>
- <p class="chat-status status" role="status"></p>
+ <div class="chat-sheet" hidden></div>
 </main>
 <script src="assets/chat.js?v={_asset_version()}"></script>"""
     return _page("Chat", body, "", cfg["votes"]["worker_url"])

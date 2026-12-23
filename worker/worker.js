@@ -837,6 +837,7 @@ export class Session {
 // The owner is the operator (@): /kick, /ban, /del, /topic, /filter, /reports, /open. Links may only point at
 // Bandcamp. Each channel keeps its last 200 messages. Hibernating WebSockets: no cost between messages.
 const CHAT_CHANNELS = ["#lobby", "#soul", "#jazz", "#disco", "#crate-digs", "#dnb"];
+const CHAT_REACTS = ["🔥", "💿", "👍", "😍", "😂"];
 const CHAT_KEEP = 200, CHAT_SEND = 100, CHAT_MAX_LEN = 400, CHAT_MAX_CHANNELS = 40;
 // Nicknames a visitor can't take, so nobody can pass as the operator or the site.
 const CHAT_RESERVED = /^(owner|admin|administrator|op|operator|mod|moderator|crew|server|system|crate[-_]?digging|chanserv|nickserv)$/i;
@@ -922,6 +923,19 @@ export class ChatRoom {
       this.notice(ws, "Thanks, the operator has been told.");
       return;
     }
+    if (m.t === "react") {
+      if (!CHAT_REACTS.includes(m.emoji)) return;
+      const h = await this.history(chan), msg = h.find((x) => x.id === m.id);
+      if (!msg) return;
+      const r = msg.reacts = msg.reacts || {};
+      const list = r[m.emoji] = r[m.emoji] || [];
+      const at = list.indexOf(me.nick);
+      if (at >= 0) list.splice(at, 1); else list.push(me.nick);
+      if (!list.length) delete r[m.emoji];
+      await this.state.storage.put("m:" + chan, h);
+      this.tell(chan, { t: "react", chan, id: msg.id, reacts: r });
+      return;
+    }
     if (m.t !== "say" && m.t !== "rec") return;
     let text = chatClean(m.text, CHAT_MAX_LEN);
     if (m.t === "say" && text.startsWith("/")) { await this.command(ws, me, cfg, chan, text); return; }
@@ -939,7 +953,9 @@ export class ChatRoom {
       if (!/^https:\/\/([a-z0-9-]+\.)*bandcamp\.com\//i.test(url)) { this.notice(ws, "Only Bandcamp records can be posted."); return; }
       const art = String(r.art || "");
       rec = { key: chatClean(r.key, 40), title: chatClean(r.title, 120), artist: chatClean(r.artist, 120), url,
-        art: /^https:\/\/f4\.bcbits\.com\//.test(art) ? art : "", track: chatClean(r.track, 120) };
+        art: /^https:\/\/f4\.bcbits\.com\//.test(art) ? art : "", track: chatClean(r.track, 120),
+        ref: /^(bc|sp):(album|track):[A-Za-z0-9]{1,40}$/.test(String(r.ref || "")) ? String(r.ref) : "",
+        n: Number.isInteger(r.n) && r.n >= 0 && r.n < 200 ? r.n : undefined };
     } else if (!text) return;
     me.last = now; ws.serializeAttachment(me);
     const msg = { id: now.toString(36) + Math.random().toString(36).slice(2, 5), at: now, chan, nick: me.nick, crew: me.crew, op: me.owner,
