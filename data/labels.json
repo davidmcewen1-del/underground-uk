@@ -2770,6 +2770,7 @@
     "art": "https://f4.bcbits.com/img/a1625927374_2.jpg",
     "artist": "T.P. Orchestre Poly-Rythmo",
     "player": "bc:album:3848815824",
+    "streams": 1,
     "title": "Vol. 1",
     "url": "https://albarikastore.bandcamp.com/album/vol-1-2"
    },
@@ -2777,6 +2778,7 @@
     "art": "https://f4.bcbits.com/img/a0700149800_2.jpg",
     "artist": "Roots Records",
     "player": "bc:album:2400945354",
+    "streams": 10,
     "title": "Soul Revivers in the Vaults of Hit Sound, Vol. 1",
     "url": "https://rootsrecordslondon.bandcamp.com/album/soul-revivers-in-the-vaults-of-hit-sound-vol-1"
    },
@@ -2784,6 +2786,7 @@
     "art": "https://f4.bcbits.com/img/a4066699826_2.jpg",
     "artist": "Acid Jazz Records",
     "player": "bc:album:2983477644",
+    "streams": 10,
     "title": "Acid Jazz 2026 (Pt. 2)",
     "url": "https://acidjazz.bandcamp.com/album/acid-jazz-2026-pt-2"
    },
@@ -2791,6 +2794,7 @@
     "art": "https://f4.bcbits.com/img/a1228622882_2.jpg",
     "artist": "Billy Valentine & The Universal Truth",
     "player": "bc:album:767251657",
+    "streams": 11,
     "title": "Billy Valentine and The Universal Truth (Deluxe)",
     "url": "https://acidjazz.bandcamp.com/album/billy-valentine-and-the-universal-truth-deluxe"
    },
@@ -2798,6 +2802,7 @@
     "art": "https://f4.bcbits.com/img/a3592083840_2.jpg",
     "artist": "Family Tree",
     "player": "bc:album:3884411059",
+    "streams": 3,
     "title": "Family Tree (12\")",
     "url": "https://acidjazz.bandcamp.com/album/family-tree-12"
    },
@@ -2805,6 +2810,7 @@
     "art": "https://f4.bcbits.com/img/a1697375781_2.jpg",
     "artist": "Roots Records",
     "player": "bc:album:1232631337",
+    "streams": 2,
     "title": "Peace & Love / Adapter Chapter",
     "url": "https://rootsrecordslondon.bandcamp.com/album/peace-love-adapter-chapter"
    },
@@ -2812,6 +2818,7 @@
     "art": "https://f4.bcbits.com/img/a1878234156_2.jpg",
     "artist": "Soul Revivers",
     "player": "bc:album:3627530493",
+    "streams": 2,
     "title": "Come Back To Me (feat. Johnny Clarke)",
     "url": "https://soulrevivers.bandcamp.com/album/come-back-to-me-feat-johnny-clarke"
    },
@@ -2819,6 +2826,7 @@
     "art": "https://f4.bcbits.com/img/a4121944432_2.jpg",
     "artist": "The Third Degree",
     "player": "bc:album:250677839",
+    "streams": 3,
     "title": "Mercy",
     "url": "https://acidjazz.bandcamp.com/album/mercy"
    },
@@ -2826,6 +2834,7 @@
     "art": "https://f4.bcbits.com/img/a3010985335_2.jpg",
     "artist": "Millie Jackson; Natasha Diggs",
     "player": "bc:album:1549793967",
+    "streams": 2,
     "title": "What Went Wrong Last Night (Natasha Diggs Remixes)",
     "url": "https://acidjazz.bandcamp.com/album/what-went-wrong-last-night-natasha-diggs-remixes"
    },
@@ -2833,6 +2842,7 @@
     "art": "https://f4.bcbits.com/img/a3497707176_2.jpg",
     "artist": "The Ballistic Brothers",
     "player": "bc:album:59045940",
+    "streams": 5,
     "title": "The Ballistic Brothers x Dub Flex EP",
     "url": "https://theballisticbrothers.bandcamp.com/album/the-ballistic-brothers-x-dub-flex-ep"
    },
@@ -2840,6 +2850,7 @@
     "art": "https://f4.bcbits.com/img/a2628245738_2.jpg",
     "artist": "The James Taylor Trio",
     "player": "bc:album:2263028926",
+    "streams": 8,
     "title": "The Truth",
     "url": "https://acidjazz.bandcamp.com/album/the-truth"
    },
@@ -2847,6 +2858,7 @@
     "art": "https://f4.bcbits.com/img/a3647149514_2.jpg",
     "artist": "Steve White Trio",
     "player": "bc:album:3125003605",
+    "streams": 2,
     "title": "Mandrake Root (A Tribute To Jon)",
     "url": "https://acidjazz.bandcamp.com/album/mandrake-root-a-tribute-to-jon"
    },
@@ -2854,6 +2866,7 @@
     "art": "https://f4.bcbits.com/img/a3032958311_2.jpg",
     "artist": "Soul Revivers",
     "player": "bc:album:3785760890",
+    "streams": 9,
     "title": "Holding It Down",
     "url": "https://soulrevivers.bandcamp.com/album/holding-it-down-2"
    },
@@ -2861,6 +2874,7 @@
     "art": "https://f4.bcbits.com/img/a1673211983_2.jpg",
     "artist": "Spring Revisited",
     "player": "bc:album:859554517",
+    "streams": 2,
     "title": "The Fatback Band – ‘(Do The) Spanish Hustle’. The Joaquin ‘Joe’ Claussell Versions",
     "url": "https://acidjazz.bandcamp.com/album/the-fatback-band-do-the-spanish-hustle-the-joaquin-joe-claussell-versions"
    },
@@ -2868,6 +2882,7 @@
     "art": "https://f4.bcbits.com/img/a1250381899_2.jpg",
     "artist": "Dicky Continental; Ariadne; New Street Adventure",
     "player": "bc:track:4238116521",
+    "streams": 1,
     "title": "Didn't I (Dicky Continental Rework)",
     "url": "https://acidjazz.bandcamp.com/track/didnt-i-dicky-continental-rework"
    },
@@ -2875,6 +2890,7 @@
     "art": "https://f4.bcbits.com/img/a1071244849_2.jpg",
     "artist": "Soul Revivers",
     "player": "bc:album:3774152423",
+    "streams": 2,
     "title": "No Place (feat. Susan Cadogan)",
     "url": "https://acidjazz.bandcamp.com/album/no-place-feat-susan-cadogan"
    },
@@ -2882,6 +2898,7 @@
     "art": "https://f4.bcbits.com/img/a3282123250_2.jpg",
     "artist": "Mama Terra",
     "player": "bc:album:2605318559",
+    "streams": 9,
     "title": "Inner Space",
     "url": "https://acidjazz.bandcamp.com/album/inner-space"
    },
@@ -2889,6 +2906,7 @@
     "art": "https://f4.bcbits.com/img/a2863396237_2.jpg",
     "artist": "Matt Berry Trio",
     "player": "bc:album:3399978054",
+    "streams": 12,
     "title": "Everything's Peachy",
     "url": "https://mattberry.bandcamp.com/album/everythings-peachy"
    },
@@ -2896,6 +2914,7 @@
     "art": "https://f4.bcbits.com/img/a1288738123_2.jpg",
     "artist": "Ariadne | New Street Adventure",
     "player": "bc:album:471391830",
+    "streams": 2,
     "title": "Didn't I",
     "url": "https://acidjazz.bandcamp.com/album/didnt-i"
    },
@@ -2903,6 +2922,7 @@
     "art": "https://f4.bcbits.com/img/a3952225374_2.jpg",
     "artist": "Mama Terra",
     "player": "bc:track:3394145415",
+    "streams": 1,
     "title": "Best Laid Plans",
     "url": "https://acidjazz.bandcamp.com/track/best-laid-plans-2"
    },
@@ -2910,6 +2930,7 @@
     "art": "https://f4.bcbits.com/img/a4070537220_2.jpg",
     "artist": "Soul Revivers",
     "player": "bc:album:2060038045",
+    "streams": 1,
     "title": "The Good Book (feat. Johnny Clarke)",
     "url": "https://soulrevivers.bandcamp.com/album/the-good-book-feat-johnny-clarke"
    },
@@ -2917,6 +2938,7 @@
     "art": "https://f4.bcbits.com/img/a4007202826_2.jpg",
     "artist": "The James Taylor Quartet | Benenden Chapel Choir",
     "player": "bc:album:1248540545",
+    "streams": 8,
     "title": "Te Deum",
     "url": "https://acidjazz.bandcamp.com/album/te-deum"
    },
@@ -2924,6 +2946,7 @@
     "art": "https://f4.bcbits.com/img/a1099583937_2.jpg",
     "artist": "Jo Ann Hamilton | The Kevin Fingier Collective",
     "player": "bc:album:757573196",
+    "streams": 2,
     "title": "Nothing Like Be Present",
     "url": "https://kevinfingiercollective.bandcamp.com/album/nothing-like-be-present"
    },
@@ -2931,6 +2954,7 @@
     "art": "https://f4.bcbits.com/img/a2453697009_2.jpg",
     "artist": "Various Artists",
     "player": "bc:album:244770181",
+    "streams": 10,
     "title": "Acid Jazz 2026 (Pt. 1)",
     "url": "https://acidjazz.bandcamp.com/album/acid-jazz-2026-pt-1"
    },
@@ -2938,6 +2962,7 @@
     "art": "https://f4.bcbits.com/img/a1514061202_2.jpg",
     "artist": "Mama Terra",
     "player": "bc:track:3425461384",
+    "streams": 1,
     "title": "Inner Space (Narration By Conrad Roberts)",
     "url": "https://acidjazz.bandcamp.com/track/inner-space-narration-by-conrad-roberts"
    },
@@ -2945,6 +2970,7 @@
     "art": "https://f4.bcbits.com/img/a1851299089_2.jpg",
     "artist": "Spring Revisited",
     "player": "bc:album:1840861498",
+    "streams": 2,
     "title": "Spring Revisited vs. Kenny Dope: The 45 Mixes",
     "url": "https://acidjazz.bandcamp.com/album/spring-revisited-vs-kenny-dope-the-45-mixes"
    },
@@ -2952,6 +2978,7 @@
     "art": "https://f4.bcbits.com/img/a1027793745_2.jpg",
     "artist": "T.P. Orchestre Poly-Rythmo",
     "player": "bc:album:258463621",
+    "streams": 16,
     "title": "West African Beat: Rare 7s and EPs from  Benin and Niger",
     "url": "https://albarikastore.bandcamp.com/album/west-african-beat-rare-7s-and-eps-from-benin-and-niger"
    },
@@ -2959,6 +2986,7 @@
     "art": "https://f4.bcbits.com/img/a2202805004_2.jpg",
     "artist": "Carmy Love | PM Warson",
     "player": "bc:album:1049915403",
+    "streams": 2,
     "title": "You Gotta Understand / Thinking Of Leaving",
     "url": "https://pmwarson.bandcamp.com/album/you-gotta-understand-thinking-of-leaving"
    },
@@ -2966,6 +2994,7 @@
     "art": "https://f4.bcbits.com/img/a0042650012_2.jpg",
     "artist": "New Street Adventure",
     "player": "bc:album:2105444968",
+    "streams": 2,
     "title": "A Taste Of Love (Bustin' Loose remix)",
     "url": "https://acidjazz.bandcamp.com/album/a-taste-of-love-bustin-loose-remix"
    },
@@ -2973,6 +3002,7 @@
     "art": "https://f4.bcbits.com/img/a1614134084_2.jpg",
     "artist": "Steve White Trio",
     "player": "bc:album:935865831",
+    "streams": 12,
     "title": "Soul Drums",
     "url": "https://acidjazz.bandcamp.com/album/soul-drums"
    },
@@ -2980,6 +3010,7 @@
     "art": "https://f4.bcbits.com/img/a0175669595_2.jpg",
     "artist": "Quiet Fire",
     "player": "bc:track:3357802001",
+    "streams": 1,
     "title": "Easy",
     "url": "https://acidjazz.bandcamp.com/track/easy"
    },
@@ -2987,6 +3018,7 @@
     "art": "https://f4.bcbits.com/img/a0413534835_2.jpg",
     "artist": "The James Taylor Quartet",
     "player": "bc:album:3654191052",
+    "streams": 9,
     "title": "Shadows and Dreams",
     "url": "https://acidjazz.bandcamp.com/album/shadows-and-dreams"
    },
@@ -2994,6 +3026,7 @@
     "art": "https://f4.bcbits.com/img/a3579653593_2.jpg",
     "artist": "Toffo Housso Gilles | Orchestre Les Volcans Du Benin",
     "player": "bc:album:2625887995",
+    "streams": 3,
     "title": "Toffo Housso \"Miguelito\" (Vol 1)",
     "url": "https://albarikastore.bandcamp.com/album/toffo-housso-miguelito-vol-1"
    },
@@ -3001,6 +3034,7 @@
     "art": "https://f4.bcbits.com/img/a0152879305_2.jpg",
     "artist": "Bangs & Talbot",
     "player": "bc:album:3217019232",
+    "streams": 12,
     "title": "Smokin' Aces",
     "url": "https://acidjazz.bandcamp.com/album/smokin-aces"
    },
@@ -3008,6 +3042,7 @@
     "art": "https://f4.bcbits.com/img/a0454087402_2.jpg",
     "artist": "Matt Berry",
     "player": "bc:album:2940522851",
+    "streams": 28,
     "title": "Heard Noises 'Super Deluxe'",
     "url": "https://mattberry.bandcamp.com/album/heard-noises-super-deluxe"
    },
@@ -3015,6 +3050,7 @@
     "art": "https://f4.bcbits.com/img/a2620231032_2.jpg",
     "artist": "Santa Fiebre",
     "player": "bc:album:3182174939",
+    "streams": 2,
     "title": "Waterfalls / Pain of Sights",
     "url": "https://kevinfingiercollective.bandcamp.com/album/waterfalls-pain-of-sights"
    },
@@ -3022,6 +3058,7 @@
     "art": "https://f4.bcbits.com/img/a1731912128_2.jpg",
     "artist": "Fleur De Lys",
     "player": "bc:album:3017966337",
+    "streams": 2,
     "title": "Mud In Your Eye / I've Been Trying",
     "url": "https://countdown-records.bandcamp.com/album/mud-in-your-eye-ive-been-trying"
    },
@@ -3029,6 +3066,7 @@
     "art": "https://f4.bcbits.com/img/a2747753757_2.jpg",
     "artist": "Acid Jazz Records",
     "player": "bc:album:2628752742",
+    "streams": 11,
     "title": "Spring Revisited",
     "url": "https://acidjazz.bandcamp.com/album/spring-revisited"
    },
@@ -3036,6 +3074,7 @@
     "art": "https://f4.bcbits.com/img/a1344583481_2.jpg",
     "artist": "Bangs & Talbot",
     "player": "bc:album:2836009574",
+    "streams": 2,
     "title": "K-Jee",
     "url": "https://acidjazz.bandcamp.com/album/k-jee"
    },
@@ -3043,6 +3082,7 @@
     "art": "https://f4.bcbits.com/img/a1913628916_2.jpg",
     "artist": "Acid Jazz Records",
     "player": "bc:album:420599912",
+    "streams": 11,
     "title": "Gratuitous",
     "url": "https://acidjazz.bandcamp.com/album/gratuitous"
    },
@@ -3050,6 +3090,7 @@
     "art": "https://f4.bcbits.com/img/a2574063215_2.jpg",
     "artist": "The Fatback Band",
     "player": "bc:album:2792839718",
+    "streams": 2,
     "title": "Night Fever / (Hey) I Feel Real Good (Spring Revisited Mixes)",
     "url": "https://acidjazz.bandcamp.com/album/night-fever-hey-i-feel-real-good-spring-revisited-mixes"
    },
@@ -3057,6 +3098,7 @@
     "art": "https://f4.bcbits.com/img/a4103772311_2.jpg",
     "artist": "New Street Adventure",
     "player": "bc:album:3725011486",
+    "streams": 10,
     "title": "What Kind Of World?",
     "url": "https://acidjazz.bandcamp.com/album/what-kind-of-world"
    },
@@ -3064,6 +3106,7 @@
     "art": "https://f4.bcbits.com/img/a0183200132_2.jpg",
     "artist": "Acid Jazz Records",
     "player": "bc:album:4153784371",
+    "streams": 2,
     "title": "Wildflower / Guiding Light",
     "url": "https://acidjazz.bandcamp.com/album/wildflower-guiding-light"
    },
@@ -3071,6 +3114,7 @@
     "art": "https://f4.bcbits.com/img/a3345429354_2.jpg",
     "artist": "T.P. Orchestre Poly-Rythmo",
     "player": "bc:album:899957656",
+    "streams": 2,
     "title": "Trop Parler C'est Maladie",
     "url": "https://albarikastore.bandcamp.com/album/trop-parler-cest-maladie"
    },
@@ -3078,6 +3122,7 @@
     "art": "https://f4.bcbits.com/img/a0006638773_2.jpg",
     "artist": "The Kevin Fingier Collective",
     "player": "bc:album:3108065806",
+    "streams": 2,
     "title": "Comin' Home Baby / Leaving Samsara",
     "url": "https://kevinfingiercollective.bandcamp.com/album/comin-home-baby-leaving-samsara"
    },
@@ -3085,6 +3130,7 @@
     "art": "https://f4.bcbits.com/img/a3181740169_2.jpg",
     "artist": "Fatback Band",
     "player": "bc:album:581883178",
+    "streams": 2,
     "title": "Snake / Chillin' Out (Spring Revisited Mixes)",
     "url": "https://acidjazz.bandcamp.com/album/snake-chillin-out-spring-revisited-mixes"
    },
@@ -3092,6 +3138,7 @@
     "art": "https://f4.bcbits.com/img/a2434487658_2.jpg",
     "artist": "Tidiani Kone | T.P. Orchestre Poly-Rythmo",
     "player": "bc:album:332023239",
+    "streams": 2,
     "title": "Tidiani Kone et le T.P. Orchestre Poly-Rythmo",
     "url": "https://albarikastore.bandcamp.com/album/tidiani-kone-et-le-t-p-orchestre-poly-rythmo"
    },
@@ -3099,6 +3146,7 @@
     "art": "https://f4.bcbits.com/img/a1883723193_2.jpg",
     "artist": "Millie Jackson",
     "player": "bc:album:1425852044",
+    "streams": 2,
     "title": "We Got To Hit It Off (Dimitri From Paris Liberated Woman Edit)",
     "url": "https://acidjazz.bandcamp.com/album/we-got-to-hit-it-off-dimitri-from-paris-liberated-woman-edit-2"
    },
@@ -3106,6 +3154,7 @@
     "art": "https://f4.bcbits.com/img/a3765898399_2.jpg",
     "artist": "T.P. Orchestre Poly-Rythmo",
     "player": "bc:album:596804098",
+    "streams": 3,
     "title": "Vol. 5 - Lohento Eskill Chanteur Principal",
     "url": "https://albarikastore.bandcamp.com/album/vol-5-lohento-eskill-chanteur-principal"
    },
@@ -3113,6 +3162,7 @@
     "art": "https://f4.bcbits.com/img/a4077738341_2.jpg",
     "artist": "Ski",
     "player": "bc:album:1191462640",
+    "streams": 4,
     "title": "Ain't Gonna Justify (feat. Chezere)",
     "url": "https://acidjazz.bandcamp.com/album/aint-gonna-justify-feat-chezere"
    },
@@ -3120,6 +3170,7 @@
     "art": "https://f4.bcbits.com/img/a1448662710_2.jpg",
     "artist": "Early B | Super Cat",
     "player": "bc:album:2025077434",
+    "streams": 10,
     "title": "Early B Meets Super Cat",
     "url": "https://rootsrecordslondon.bandcamp.com/album/early-b-meets-super-cat"
    },
@@ -3127,6 +3178,7 @@
     "art": "https://f4.bcbits.com/img/a0821046671_2.jpg",
     "artist": "Acid Jazz Records",
     "player": "bc:album:171972143",
+    "streams": 10,
     "title": "Totally Wired... A New Collection From Acid Jazz",
     "url": "https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz"
    },
@@ -3134,6 +3186,7 @@
     "art": "https://f4.bcbits.com/img/a1475607423_2.jpg",
     "artist": "The Joneses | Street People",
     "player": "bc:album:3757641521",
+    "streams": 0,
     "title": "Love Contest / I Wanna Get Over (Remixes)",
     "url": "https://acidjazz.bandcamp.com/album/love-contest-i-wanna-get-over-remixes"
    },
@@ -3141,6 +3194,7 @@
     "art": "https://f4.bcbits.com/img/a2679946976_2.jpg",
     "artist": "T.P. Orchestre Poly-Rythmo",
     "player": "bc:album:1612723279",
+    "streams": 2,
     "title": "T.P. Orchestre Poly-Rythmo De Cotonou - Benin Avec Zoundegnon Bernard 'Papillon'",
     "url": "https://albarikastore.bandcamp.com/album/t-p-orchestre-poly-rythmo-de-cotonou-benin-avec-zoundegnon-bernard-papillon"
    },
@@ -3148,6 +3202,7 @@
     "art": "https://f4.bcbits.com/img/a2338630450_2.jpg",
     "artist": "Matt Berry",
     "player": "bc:album:3186306899",
+    "streams": 3,
     "title": "Stay On The Ground (Project Gemini Versions)",
     "url": "https://mattberry.bandcamp.com/album/stay-on-the-ground-project-gemini-versions"
    },
@@ -3155,6 +3210,7 @@
     "art": "https://f4.bcbits.com/img/a0785737135_2.jpg",
     "artist": "New Street Adventure",
     "player": "bc:track:68908830",
+    "streams": 1,
     "title": "Get You Back",
     "url": "https://acidjazz.bandcamp.com/track/get-you-back"
    },
@@ -3162,6 +3218,7 @@
     "art": "https://f4.bcbits.com/img/a3429002487_2.jpg",
     "artist": "Chris Bangs",
     "player": "bc:album:3174263374",
+    "streams": 3,
     "title": "You Are My Starship (Remixes)",
     "url": "https://acidjazz.bandcamp.com/album/you-are-my-starship-remixes-2"
    },
@@ -3169,6 +3226,7 @@
     "art": "https://f4.bcbits.com/img/a1671126924_2.jpg",
     "artist": "The Kevin Fingier Collective",
     "player": "bc:album:3051592478",
+    "streams": 4,
     "title": "The Boogaloo EP",
     "url": "https://kevinfingiercollective.bandcamp.com/album/the-boogaloo-ep"
    },
@@ -3176,6 +3234,7 @@
     "art": "https://f4.bcbits.com/img/a2473355773_2.jpg",
     "artist": "Countdown Records",
     "player": "bc:album:1833076179",
+    "streams": 13,
     "title": "5,4,3,2,1... The Countdown Records Story - 1985-88",
     "url": "https://countdown-records.bandcamp.com/album/54321-the-countdown-records-story-1985-88"
    },
@@ -3183,6 +3242,7 @@
     "art": "https://f4.bcbits.com/img/a1047408445_2.jpg",
     "artist": "Millie Jackson",
     "player": "bc:album:2649299834",
+    "streams": 4,
     "title": "We Got To Hit It Off (Dimitri From Paris & Opolopo Remixes)",
     "url": "https://acidjazz.bandcamp.com/album/we-got-to-hit-it-off-dimitri-from-paris-opolopo-remixes"
    },
@@ -3190,6 +3250,7 @@
     "art": "https://f4.bcbits.com/img/a1241315541_2.jpg",
     "artist": "The Ballistic Brothers",
     "player": "bc:album:300403494",
+    "streams": 9,
     "title": "The Ballistic Brothers vs. The Eccentric Afros (Vol. 2)",
     "url": "https://theballisticbrothers.bandcamp.com/album/the-ballistic-brothers-vs-the-eccentric-afros-vol-2"
    },
@@ -3197,6 +3258,7 @@
     "art": "https://f4.bcbits.com/img/a1664863948_2.jpg",
     "artist": "Matt Berry, New Street Adventure",
     "player": "bc:album:649528609",
+    "streams": 2,
     "title": "Silver Rings",
     "url": "https://mattberry.bandcamp.com/album/silver-rings"
    },
@@ -3204,6 +3266,7 @@
     "art": "https://f4.bcbits.com/img/a1600205289_2.jpg",
     "artist": "Earth-o-Naut",
     "player": "bc:track:934356197",
+    "streams": 1,
     "title": "This Is Day One",
     "url": "https://acidjazz.bandcamp.com/track/this-is-day-one"
    },
@@ -3211,6 +3274,7 @@
     "art": "https://f4.bcbits.com/img/a3025741237_2.jpg",
     "artist": "Graham Dee",
     "player": "bc:album:3220693358",
+    "streams": 10,
     "title": "Mr. Super Cool",
     "url": "https://acidjazz.bandcamp.com/album/mr-super-cool-3"
    },
@@ -3218,6 +3282,7 @@
     "art": "https://f4.bcbits.com/img/a0832518443_2.jpg",
     "artist": "Chris Bangs feat. Rita Campbell",
     "player": "bc:album:2407281087",
+    "streams": 8,
     "title": "Warm Weather",
     "url": "https://acidjazz.bandcamp.com/album/warm-weather"
    },
@@ -3225,6 +3290,7 @@
     "art": "https://f4.bcbits.com/img/a2982517543_2.jpg",
     "artist": "Terry Callier",
     "player": "bc:album:3582877222",
+    "streams": 2,
     "title": "I Don't Want To See Myself (Without You)",
     "url": "https://acidjazz.bandcamp.com/album/i-dont-want-to-see-myself-without-you"
    },
@@ -3232,6 +3298,7 @@
     "art": "https://f4.bcbits.com/img/a1814931879_2.jpg",
     "artist": "The James Taylor Quartet",
     "player": "bc:album:2085534643",
+    "streams": 15,
     "title": "In The Hand Of The Inevitable (30th Anniversary Edition)",
     "url": "https://acidjazz.bandcamp.com/album/in-the-hand-of-the-inevitable-30th-anniversary-edition"
    },
@@ -3239,6 +3306,7 @@
     "art": "https://f4.bcbits.com/img/a0779781029_2.jpg",
     "artist": "Mama Terra",
     "player": "bc:album:4202147214",
+    "streams": 6,
     "title": "Chameleons: Live Interpretations of Herbie Hancock",
     "url": "https://acidjazz.bandcamp.com/album/chameleons-live-interpretations-of-herbie-hancock"
    },
@@ -3246,6 +3314,7 @@
     "art": "https://f4.bcbits.com/img/a0218282852_2.jpg",
     "artist": "Matt Berry",
     "player": "bc:album:4194580933",
+    "streams": 14,
     "title": "Heard Noises",
     "url": "https://mattberry.bandcamp.com/album/heard-noises"
    },
@@ -3253,6 +3322,7 @@
     "art": "https://f4.bcbits.com/img/a3874424781_2.jpg",
     "artist": "Chris Bangs",
     "player": "bc:track:2336927969",
+    "streams": 1,
     "title": "You Are My Starship (Radio Mix)",
     "url": "https://acidjazz.bandcamp.com/track/you-are-my-starship-radio-mix"
    },
@@ -3260,6 +3330,7 @@
     "art": "https://f4.bcbits.com/img/a0769526955_2.jpg",
     "artist": "Matt Berry",
     "player": "bc:track:3325083050",
+    "streams": 1,
     "title": "Wedding Photo Stranger",
     "url": "https://mattberry.bandcamp.com/track/wedding-photo-stranger-2"
    },
@@ -3267,6 +3338,7 @@
     "art": "https://f4.bcbits.com/img/a2582268284_2.jpg",
     "artist": "Night Trains",
     "player": "bc:album:1858485639",
+    "streams": 2,
     "title": "Lovesick",
     "url": "https://acidjazz.bandcamp.com/album/lovesick"
    },
@@ -3274,6 +3346,7 @@
     "art": "https://f4.bcbits.com/img/a0275974518_2.jpg",
     "artist": "Matt Berry",
     "player": "bc:album:3376445117",
+    "streams": 2,
     "title": "I Gotta Limit (feat. Kitty Liv)",
     "url": "https://mattberry.bandcamp.com/album/i-gotta-limit-feat-kitty-liv"
    },
@@ -3281,6 +3354,7 @@
     "art": "https://f4.bcbits.com/img/a2099560287_2.jpg",
     "artist": "Albarika Store",
     "player": "bc:album:501600042",
+    "streams": 12,
     "title": "The Albarika Story",
     "url": "https://albarikastore.bandcamp.com/album/the-albarika-story"
    },
@@ -3288,6 +3362,7 @@
     "art": "https://f4.bcbits.com/img/a2168561570_2.jpg",
     "artist": "Mighty Baby",
     "player": "bc:album:994498497",
+    "streams": 2,
     "title": "'Egyptian Tomb' / 'House Without Windows'",
     "url": "https://countdown-records.bandcamp.com/album/egyptian-tomb-house-without-windows"
    },
@@ -3295,6 +3370,7 @@
     "art": "https://f4.bcbits.com/img/a3899379044_2.jpg",
     "artist": "Mama Terra",
     "player": "bc:album:3419511098",
+    "streams": 12,
     "title": "The Summoned (Digital Deluxe)",
     "url": "https://acidjazz.bandcamp.com/album/the-summoned-digital-deluxe"
    },
@@ -3302,6 +3378,7 @@
     "art": "https://f4.bcbits.com/img/a0336642943_2.jpg",
     "artist": "Santa Fiebre",
     "player": "bc:album:1711513355",
+    "streams": 2,
     "title": "'That's Where We Go' / 'Earthplosion'",
     "url": "https://kevinfingiercollective.bandcamp.com/album/thats-where-we-go-earthplosion"
    },
@@ -3309,6 +3386,7 @@
     "art": "https://f4.bcbits.com/img/a0393563710_2.jpg",
     "artist": "Bo Street Runners",
     "player": "bc:album:2977172084",
+    "streams": 2,
     "title": "'Bo Street Runner' / 'Baby Never Say Goodbye'",
     "url": "https://countdown-records.bandcamp.com/album/bo-street-runner-baby-never-say-goodbye"
    },
@@ -3316,6 +3394,7 @@
     "art": "https://f4.bcbits.com/img/a3053529104_2.jpg",
     "artist": "Chris Bangs",
     "player": "bc:album:3720218349",
+    "streams": 9,
     "title": "Chris Bangs - 'Dream World'",
     "url": "https://acidjazz.bandcamp.com/album/chris-bangs-dream-world"
    },
@@ -3323,6 +3402,7 @@
     "art": "https://f4.bcbits.com/img/a2285825357_2.jpg",
     "artist": "Dee C Lee",
     "player": "bc:album:2420606157",
+    "streams": 4,
     "title": "Extended Versions",
     "url": "https://acidjazz.bandcamp.com/album/extended-versions"
    },
@@ -3330,6 +3410,7 @@
     "art": "https://f4.bcbits.com/img/a2769728768_2.jpg",
     "artist": "X-Press 2",
     "player": "bc:track:1143041045",
+    "streams": 1,
     "title": "Zeven (Generalisation Dub)",
     "url": "https://acidjazz.bandcamp.com/track/zeven-generalisation-dub"
    },
@@ -3337,6 +3418,7 @@
     "art": "https://f4.bcbits.com/img/a1705904398_2.jpg",
     "artist": "The Ballistic Brothers",
     "player": "bc:album:394030905",
+    "streams": 8,
     "title": "The Ballistic Brothers vs. The Eccentric Afros (Vol. 1)",
     "url": "https://theballisticbrothers.bandcamp.com/album/the-ballistic-brothers-vs-the-eccentric-afros-vol-1"
    },
@@ -3344,6 +3426,7 @@
     "art": "https://f4.bcbits.com/img/a3461581152_2.jpg",
     "artist": "Jah Thomas",
     "player": "bc:album:3286235466",
+    "streams": 12,
     "title": "Music Maker From Jamaica",
     "url": "https://rootsrecordslondon.bandcamp.com/album/music-maker-from-jamaica"
    },
@@ -3351,6 +3434,7 @@
     "art": "https://f4.bcbits.com/img/a0297206761_2.jpg",
     "artist": "Fleur De Lys",
     "player": "bc:album:2494160062",
+    "streams": 2,
     "title": "'Circles' / 'You've Got To Earn It'",
     "url": "https://countdown-records.bandcamp.com/album/circles-youve-got-to-earn-it"
    },
@@ -3358,6 +3442,7 @@
     "art": "https://f4.bcbits.com/img/a4086653161_2.jpg",
     "artist": "X-Press 2 feat. Sailor & I",
     "player": "bc:track:557533769",
+    "streams": 1,
     "title": "The Rain (Beating Cells Remix)",
     "url": "https://acidjazz.bandcamp.com/track/the-rain-beating-cells-remix"
    },
@@ -3365,6 +3450,7 @@
     "art": "https://f4.bcbits.com/img/a0752939425_2.jpg",
     "artist": "Soul Revivers feat. Ash Walker",
     "player": "bc:album:4222614629",
+    "streams": 2,
     "title": "Holding It Down",
     "url": "https://soulrevivers.bandcamp.com/album/holding-it-down"
    },
@@ -3372,6 +3458,7 @@
     "art": "https://f4.bcbits.com/img/a3131164869_2.jpg",
     "artist": "Mama Terra",
     "player": "bc:track:3420635204",
+    "streams": 1,
     "title": "Incredulous",
     "url": "https://acidjazz.bandcamp.com/track/incredulous"
    },
@@ -3379,6 +3466,7 @@
     "art": "https://f4.bcbits.com/img/a0192620973_2.jpg",
     "artist": "Family Tree",
     "player": "bc:album:1356263208",
+    "streams": 2,
     "title": "Family Tree",
     "url": "https://acidjazz.bandcamp.com/album/family-tree"
    },
@@ -3386,6 +3474,7 @@
     "art": "https://f4.bcbits.com/img/a1317094148_2.jpg",
     "artist": "Sean Khan presents the Modern Jazz & Folk Ensemble",
     "player": "bc:album:2427011095",
+    "streams": 8,
     "title": "Sean Khan presents the Modern Jazz & Folk Ensemble",
     "url": "https://acidjazz.bandcamp.com/album/sean-khan-presents-the-modern-jazz-folk-ensemble"
    },
@@ -3393,6 +3482,7 @@
     "art": "https://f4.bcbits.com/img/a2051838843_2.jpg",
     "artist": "X-Press 2",
     "player": "bc:album:2475832591",
+    "streams": 2,
     "title": "Muzik X-Press / London X-Press",
     "url": "https://acidjazz.bandcamp.com/album/muzik-x-press-london-x-press"
    },
@@ -3400,6 +3490,7 @@
     "art": "https://f4.bcbits.com/img/a3620315713_2.jpg",
     "artist": "PM Warson",
     "player": "bc:album:1898417143",
+    "streams": 2,
     "title": "'Right Here, Last Night' / 'Retrace The Steps",
     "url": "https://pmwarson.bandcamp.com/album/right-here-last-night-retrace-the-steps"
    },
@@ -101154,6 +101245,7 @@
   "source": "discogs"
  },
  "dg:140545": {
+  "about_checked": "2026-12-23",
   "city": "York, UK",
   "city_checked": true,
   "discogs_id": 140545,
@@ -101206,6 +101298,43 @@
   "parents": [
    "Partisan Records LLC"
   ],
+  "profile": {
+   "bio": "Global independent record label born in Brooklyn, New York.\nOffices in New York, London and LA.\n\nDistributed worldwide by Universal's Virgin Music Group.\n\nPresident + Co-Founder: Tim Putnam",
+   "image": "https://i.discogs.com/WqGu9v1XuZSzx_ex22Swcv2zpxLBTMHRNvJGMRUDZy8/rs:fit/g:sm/q:90/h:384/w:362/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MDU0/NS0xNjAzMTU0MTgz/LTc0MDcuanBlZw.jpeg",
+   "location": null,
+   "parent": "Partisan Records LLC",
+   "websites": [
+    {
+     "text": "partisanrecords.com",
+     "url": "https://partisanrecords.com/"
+    },
+    {
+     "text": "facebook.com/partisanrecords",
+     "url": "https://www.facebook.com/partisanrecords"
+    },
+    {
+     "text": "twitter.com/partisanrecords",
+     "url": "https://twitter.com/partisanrecords"
+    },
+    {
+     "text": "instagram.com/partisanrecords",
+     "url": "https://instagram.com/partisanrecords"
+    },
+    {
+     "text": "myspace.com/partisanrecordsnyc",
+     "url": "https://myspace.com/partisanrecordsnyc"
+    },
+    {
+     "text": "partisanrecords.tumblr.com",
+     "url": "https://partisanrecords.tumblr.com/"
+    }
+   ],
+   "wiki": {
+    "extract": "Partisan Records is an American independent record label. The company was co-founded in 2007 by Tim Putnam and Ian Wheeler in Brooklyn, New York.",
+    "title": "Partisan Records",
+    "url": "https://en.wikipedia.org/wiki/Partisan_Records"
+   }
+  },
   "source": "discogs"
  },
  "dg:140604": {
@@ -185747,6 +185876,7 @@
   "source": "discogs"
  },
  "dg:4834814": {
+  "about_checked": "2026-12-23",
   "city": "France",
   "discogs_id": 4834814,
   "excluded": null,
@@ -185755,6 +185885,14 @@
   "last_checked": null,
   "name": "Hark Catalogue",
   "parents": [],
+  "profile": {
+   "bio": "",
+   "image": null,
+   "location": null,
+   "parent": null,
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:4855": {
@@ -185853,6 +185991,7 @@
   "source": "discogs"
  },
  "dg:48629": {
+  "about_checked": "2026-12-23",
   "city": "Japan",
   "discogs_id": 48629,
   "excluded": null,
@@ -185863,6 +186002,14 @@
   "parents": [
    "Victor Entertainment, Inc."
   ],
+  "profile": {
+   "bio": "Japanese sublabel of Victor/JVC mainly for pop/rock founded in 1977. \n\nSee also XEO Invitation.",
+   "image": "https://i.discogs.com/9h-U0Bu528yGYeBfBLfNi74haAvEEzkf0UH_fZ7ZlNk/rs:fit/g:sm/q:90/h:249/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4NjI5/LTE0MzgzMDk3OTQt/MzQ5Ny5wbmc.jpeg",
+   "location": null,
+   "parent": "Victor Entertainment, Inc.",
+   "websites": [],
+   "wiki": null
+  },
   "source": "discogs"
  },
  "dg:486755": {
