@@ -884,6 +884,30 @@
   "url": null,
   "vote": -1
  },
+ "bc:1362531148": {
+  "artist": "Various Artists",
+  "at": "2026-12-23T21:22:19.852Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "burger highlife",
+   "crossover",
+   "disco",
+   "funk",
+   "ghana",
+   "highlife",
+   "synth",
+   "world music"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:1364332774": {
   "artist": "PARA",
   "at": "2026-12-13T15:47:07.611Z",
@@ -2382,6 +2406,26 @@
    "popcorn soul",
    "rnb instrumental",
    "vocal jazz"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:1933105287": {
+  "artist": "DFS",
+  "at": "2026-12-23T21:23:44.190Z",
+  "kind": "radio",
+  "label": "DFS",
+  "radio": [
+   "Craig Charles"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "soul",
+   "boogie",
+   "disco",
+   "rhythm and blues"
   ],
   "url": null,
   "vote": -1
@@ -4730,6 +4774,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:2842873304": {
+  "artist": "DJ Sprinter",
+  "at": "2026-12-23T21:23:31.641Z",
+  "kind": "because",
+  "label": "DJ Sprinter",
+  "radio": [],
+  "section": "breaks",
+  "tags": [
+   "electronic",
+   "bass",
+   "breakbeats",
+   "breaks",
+   "electro",
+   "garage",
+   "grime",
+   "rave"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2851612638": {
   "artist": "Russell Nash",
   "at": "2026-12-13T15:23:52.993Z",
@@ -5551,6 +5615,26 @@
    "funk",
    "salsa",
    "soul"
+  ],
+  "url": null,
+  "vote": 1
+ },
+ "bc:3236252989": {
+  "artist": "Shalamar",
+  "at": "2026-12-23T21:23:10.478Z",
+  "kind": "radio",
+  "label": "DFS",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "funk",
+   "jazz",
+   "soul",
+   "boogie",
+   "disco",
+   "rhythm and blues"
   ],
   "url": null,
   "vote": 1
@@ -7575,6 +7659,30 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:4033123183": {
+  "artist": "DJ Sprinter",
+  "at": "2026-12-23T21:24:24.033Z",
+  "kind": "because",
+  "label": "DJ Sprinter",
+  "radio": [],
+  "section": "garage & bass",
+  "tags": [
+   "electronic",
+   "uk bass",
+   "bass",
+   "breakbeats",
+   "breaks",
+   "dubstep",
+   "electro",
+   "garage",
+   "grime",
+   "jungle",
+   "rave",
+   "techno"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:4038488665": {
   "artist": "Headhigh, Jude Bradshaw",

@@ -526,6 +526,99 @@
    }
   ]
  },
+ "bc:1362531148": {
+  "ref": "bc:album:1362531148",
+  "tracks": [
+   {
+    "bpm": 111.93,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 0,
+    "seconds": 355,
+    "title": "Bepo So Dua"
+   },
+   {
+    "bpm": 129.73,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 1,
+    "seconds": 443,
+    "title": "Soca For Your Pleasure"
+   },
+   {
+    "bpm": 116.35,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 2,
+    "seconds": 377,
+    "title": "Mame Dwen Meho"
+   },
+   {
+    "bpm": 89.87,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 3,
+    "seconds": 459,
+    "title": "Ohia Kan Nye Ya (Medley)"
+   },
+   {
+    "bpm": 109.94,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 364,
+    "title": "Onua Gyae"
+   },
+   {
+    "bpm": 129.76,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 5,
+    "seconds": 199,
+    "title": "I Think You Are Right (Jepense Que Tu A Raison)"
+   },
+   {
+    "bpm": 111.09,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 6,
+    "seconds": 321,
+    "title": "Yaako"
+   },
+   {
+    "bpm": 127.62,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 7,
+    "seconds": 399,
+    "title": "Obae"
+   },
+   {
+    "bpm": 127.85,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 8,
+    "seconds": 419,
+    "title": "Mawu Nafako Nam"
+   },
+   {
+    "bpm": 132.05,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 9,
+    "seconds": 432,
+    "title": "Sikyi (Medley)"
+   },
+   {
+    "bpm": 120.28,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 10,
+    "seconds": 721,
+    "title": "Yebi/Fontonfrom"
+   }
+  ]
+ },
  "bc:1364332774": {
   "ref": "bc:album:1364332774",
   "tracks": [
@@ -3197,6 +3290,211 @@
    }
   ]
  },
+ "bc:3236252989": {
+  "ref": "bc:album:3236252989",
+  "tracks": [
+   {
+    "bpm": 108.56,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 0,
+    "seconds": 313,
+    "title": "A Night To Remember"
+   },
+   {
+    "bpm": 117.0,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 1,
+    "seconds": 252,
+    "title": "Don't Try To Change Me"
+   },
+   {
+    "bpm": 88.43,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 313,
+    "title": "Help Me"
+   },
+   {
+    "bpm": 116.49,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 3,
+    "seconds": 249,
+    "title": "On Top Of The World"
+   },
+   {
+    "bpm": 153.4,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 4,
+    "seconds": 241,
+    "title": "I Don't Wanna Be The Last To Know"
+   },
+   {
+    "bpm": 119.74,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 5,
+    "seconds": 302,
+    "title": "Friends"
+   },
+   {
+    "bpm": 117.53,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 6,
+    "seconds": 267,
+    "title": "Playing To Win"
+   },
+   {
+    "bpm": 135.54,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 7,
+    "seconds": 251,
+    "title": "I Just Stopped By Because I Had To"
+   },
+   {
+    "bpm": 102.8,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 8,
+    "seconds": 269,
+    "title": "There It Is"
+   },
+   {
+    "bpm": 112.69,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 9,
+    "seconds": 262,
+    "title": "I Can Make You Feel Good"
+   },
+   {
+    "bpm": 116.76,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 10,
+    "seconds": 373,
+    "title": "Talk To Me"
+   },
+   {
+    "bpm": 91.0,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 11,
+    "seconds": 258,
+    "title": "Good Feelings"
+   },
+   {
+    "bpm": 89.77,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 12,
+    "seconds": 226,
+    "title": "Sweeter As The Days Go By"
+   },
+   {
+    "bpm": 104.61,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 13,
+    "seconds": 537,
+    "title": "A Night To Remember (12\" M+M Mix)"
+   },
+   {
+    "bpm": 102.39,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 14,
+    "seconds": 333,
+    "title": "There It Is (12\" M+M Instrumental Mix)"
+   },
+   {
+    "bpm": 119.73,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 15,
+    "seconds": 448,
+    "title": "Friends (Extended Version)"
+   },
+   {
+    "bpm": 112.84,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 16,
+    "seconds": 222,
+    "title": "I Can Make You Feel Good (Single Version)"
+   },
+   {
+    "bpm": 109.09,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 17,
+    "seconds": 212,
+    "title": "A Night To Remember (Single Version)"
+   },
+   {
+    "bpm": 103.41,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 18,
+    "seconds": 210,
+    "title": "There It Is (Single Version)"
+   },
+   {
+    "bpm": 88.43,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 19,
+    "seconds": 218,
+    "title": "Help Me (Single Version)"
+   },
+   {
+    "bpm": 119.41,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 20,
+    "seconds": 194,
+    "title": "Friends (Single Version)"
+   },
+   {
+    "bpm": 108.48,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 21,
+    "seconds": 332,
+    "title": "A Night To Remember (UK 12\" Mix)"
+   },
+   {
+    "bpm": 102.79,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 22,
+    "seconds": 382,
+    "title": "There It Is (Extended Version)"
+   },
+   {
+    "bpm": 107.39,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 23,
+    "seconds": 459,
+    "title": "Megamix - A Mix To Remember"
+   },
+   {
+    "bpm": 109.29,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 24,
+    "seconds": 262,
+    "title": "A Night To Remember (12\" M+M Instrumental Mix)"
+   }
+  ]
+ },
  "bc:3239087534": {
   "ref": "bc:track:3239087534",
   "tracks": [
@@ -3958,6 +4256,43 @@
     "n": 3,
     "seconds": 301,
     "title": "Spread Luv"
+   }
+  ]
+ },
+ "bc:4033123183": {
+  "ref": "bc:album:4033123183",
+  "tracks": [
+   {
+    "bpm": 136.19,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 0,
+    "seconds": 229,
+    "title": "Huhh"
+   },
+   {
+    "bpm": 132.0,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 1,
+    "seconds": 251,
+    "title": "Like This"
+   },
+   {
+    "bpm": 137.07,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 2,
+    "seconds": 256,
+    "title": "Cube 11"
+   },
+   {
+    "bpm": 121.17,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 3,
+    "seconds": 199,
+    "title": "Slowburn"
    }
   ]
  },
