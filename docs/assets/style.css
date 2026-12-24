@@ -974,3 +974,5 @@ body:has(main.home) .site-nav { display: none; }
 .dj-battle { min-width: 44px; justify-content: center; }
 .dj-battle[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
 .dj-battle-all { display: block; width: 100%; margin: 0 0 8px; justify-content: center; }
+
+.people-seen.idle { color: var(--down); }

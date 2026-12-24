@@ -342,6 +342,14 @@ window.keyName = (cam) => {
         names.forEach((name) => {
           const li = document.createElement("li");
           li.appendChild(document.createTextNode(name + " "));
+          // When they were last on: anyone away a month or more stands out, for taking their place back.
+          const p = people[name] || {}, days = (d) => Math.floor((Date.now() - Date.parse(d)) / 864e5);
+          const away = p.seen ? days(p.seen) : (p.at ? days(p.at) : 0);
+          const when = !p.seen ? "not on yet" : away <= 0 ? "on today" : away === 1 ? "on yesterday" : "last on " + away + " days ago";
+          const tag = document.createElement("span");
+          tag.className = "sub people-seen" + (away >= 30 ? " idle" : "");
+          tag.textContent = (away >= 30 ? "⚠ " : "") + when + " ";
+          li.appendChild(tag);
           const pinBtn = document.createElement("button");
           pinBtn.type = "button"; pinBtn.className = "btn"; pinBtn.textContent = "New PIN";
           pinBtn.addEventListener("click", () => {
