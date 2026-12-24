@@ -22,7 +22,7 @@
   const BASS_CUT = -26;                       // dB, the lowshelf on the track whose bass is out
   const setting = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   // Off unless switched on, except on the site owner's devices (as app.js's automixOn).
-  const mixDefault = () => { try { return (localStorage.getItem("vote-user") || "owner") === "owner" ? "on" : "off"; } catch (e) { return "off"; } };
+  const mixDefault = () => { try { return ((localStorage.getItem("vote-user") || "owner") === "owner" || localStorage.getItem("vote-admin") === "1") ? "on" : "off"; } catch (e) { return "off"; } };
   const on = {};
   const emit = (t) => (on[t] || []).slice().forEach((f) => { try { f(); } catch (e) { /* a page that's gone */ } });
 

@@ -300,13 +300,25 @@
     return JSON.parse(text);
   }
 
+  // Who this device is, checked again once a day (a name or admin change since signing in shows up).
+  try {
+    const today = new Date().toISOString().slice(0, 10);
+    if (pin && worker && localStorage.getItem("who-checked") !== today) {
+      localStorage.setItem("who-checked", today);
+      call("/check").then((who) => {
+        localStorage.setItem("vote-user", (who && who.user) || "owner");
+        localStorage.setItem("vote-admin", who && who.admin ? "1" : "");
+      }).catch(() => {});
+    }
+  } catch (e) { /* private mode */ }
+
   // Checks a PIN with the vote server. iPads capitalise the first letter in a PIN box, so a PIN that isn't
   // accepted as typed is tried with that capital undone, then all in small letters. Returns {pin, user}.
   async function checkPin(entered) {
     const tries = [...new Set([entered, entered.charAt(0).toLowerCase() + entered.slice(1), entered.toLowerCase()])];
     for (const p of tries) {
       pin = p;
-      try { const who = await call("/check"); return { pin: p, user: (who && who.user) || "owner" }; }
+      try { const who = await call("/check"); return { pin: p, user: (who && who.user) || "owner", admin: Boolean(who && who.admin) }; }
       catch (e) { if (e.message !== "pin") { pin = null; throw e; } }
     }
     pin = null;
@@ -334,7 +346,7 @@
       try {
         const ok = await checkPin(entered);
         store(false, ok.pin);
-        try { localStorage.setItem("vote-user", ok.user); } catch (err) { /* private mode */ }
+        try { localStorage.setItem("vote-user", ok.user); localStorage.setItem("vote-admin", ok.admin ? "1" : ""); } catch (err) { /* private mode */ }
         note.textContent = "In you come.";
         onward();
       } catch (err) {
@@ -351,7 +363,7 @@
     try {
       const who = await checkPin(entered.trim());
       store(false, who.pin);
-      try { localStorage.setItem("vote-user", who.user); localStorage.removeItem("styles-done"); } catch (e) { /* private mode */ }
+      try { localStorage.setItem("vote-user", who.user); localStorage.setItem("vote-admin", who.admin ? "1" : ""); localStorage.removeItem("styles-done"); } catch (e) { /* private mode */ }
       say("PIN saved on this device.");
       onPin(); // fetch your votes now, so ones you've already voted on drop out
       return true;
@@ -703,7 +715,7 @@
   // Auto-mix: off unless switched on (version 22: each mixed track comes through the vote server, so it's
   // opt-in for members); the site owner's devices start with it on.
   const automixOn = () => {
-    try { const v = localStorage.getItem("automix"); return v ? v !== "off" : (localStorage.getItem("vote-user") || "owner") === "owner"; } catch (e) { return false; }
+    try { const v = localStorage.getItem("automix"); return v ? v !== "off" : (localStorage.getItem("vote-user") || "owner") === "owner" || localStorage.getItem("vote-admin") === "1"; } catch (e) { return false; }
   };
   const mixable = () => Boolean(shell && audio.setMix && worker && current && current.dataset.radio && radioState() && automixOn());
   function loadTrack(n) {

@@ -29,7 +29,8 @@ window.keyName = (cam) => {
   const clone = (o) => JSON.parse(JSON.stringify(o));
   // Sound EQ is the site owner's (version 22): for members it's always off, so their listening comes straight
   // from Bandcamp rather than through the vote server.
-  const ownerHere = () => { try { return (localStorage.getItem("vote-user") || "owner") === "owner"; } catch (e) { return false; } };
+  // The owner, or an admin the owner made (version 22).
+  const ownerHere = () => { try { return (localStorage.getItem("vote-user") || "owner") === "owner" || localStorage.getItem("vote-admin") === "1"; } catch (e) { return false; } };
   function load() {
     try {
       const s = JSON.parse(localStorage.getItem(KEY) || "null");
@@ -339,7 +340,7 @@ window.keyName = (cam) => {
       body: body ? JSON.stringify(body) : undefined,
     }).then(async (r) => { const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "http " + r.status); return d; });
     const paintPeople = () => {
-      const owner = localStorage.getItem("vote-pin") && (localStorage.getItem("vote-user") || "owner") === "owner";
+      const owner = localStorage.getItem("vote-pin") && ownerHere();
       peopleCard.hidden = !owner;
       if (!owner) return;
       ask("/people").then((people) => {
@@ -369,6 +370,18 @@ window.keyName = (cam) => {
             if (!confirm("Remove " + name + "? Their likes and bags are kept, but their PIN stops working.")) return;
             ask("/people", { name, remove: true }).then(() => { say(name + " removed"); paintPeople(); }).catch((e) => say(e.message));
           });
+          {  // co-owners
+            const adm = document.createElement("button");
+            adm.type = "button"; adm.className = "btn"; adm.setAttribute("aria-pressed", String(Boolean(p.admin)));
+            adm.textContent = p.admin ? "★ Co-owner" : "Make co-owner";
+            adm.addEventListener("click", () => {
+              const on = !p.admin;
+              if (on && !confirm("Make " + name + " a co-owner? They get the same controls as you: adding and removing people, PINs, co-owners, the chat's host powers and Sound EQ. Their likes and bags stay their own.")) return;
+              if (!on && !confirm(name + " stops being a co-owner?")) return;
+              ask("/people", { name, admin: on }).then(() => { say(name + (on ? " is a co-owner" : " is no longer a co-owner")); paintPeople(); }).catch((e) => say(e.message));
+            });
+            li.appendChild(adm);
+          }
           li.appendChild(pinBtn); li.appendChild(rm);
           peopleList.appendChild(li);
         });
@@ -406,6 +419,7 @@ window.keyName = (cam) => {
         const d = await r.json().catch(() => ({}));
         localStorage.setItem("vote-pin", used);
         localStorage.setItem("vote-user", d.user || "owner");
+        localStorage.setItem("vote-admin", d.admin ? "1" : "");
         localStorage.removeItem("styles-done");
         pinBox.value = "";
         paintPin();
