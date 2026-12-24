@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141412">
+<meta name="robots" content="noindex, nofollow">
+<title>Crate Digging</title>
+<link rel="stylesheet" href="assets/style.css?v=15142b01">
+</head>
+<body data-worker="https://underground-votes.lab-works.workers.dev">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">The shop</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="radio.html" data-page="radio.html">🎧 The Selector</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a><a href="chat.html" data-page="chat.html">💬 Chat</a></div></div><a class="nav-settings nav-search" href="search.html" data-page="search.html" aria-label="Search">🔍</a><a class="nav-settings nav-inbox" href="inbox.html" data-page="inbox.html" aria-label="Inbox">📬<span class="nav-count" hidden></span></a><a class="nav-settings nav-gear" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
+<main class="home">
+ <p class="home-mark" aria-hidden="true">💿</p>
+ <h1>Crate Digging</h1>
+ <p class="home-lede">A record shop that's always open: about a thousand records, old and new, restocked every week.
+ Soul, jazz, funk, disco, broken beat, reissues and label digs, records off the radio and from the shops, picked by ear and by taste.</p>
+ <ul class="home-points">
+  <li><strong>The shop</strong> puts what suits you at the front, and learns from every 👍 and 👎.</li>
+  <li><strong>The Selector</strong> plays your likes non-stop and mixes them like a DJ.</li>
+  <li><strong>The Decks</strong> and the set crate for working out your sets.</li>
+  <li><strong>The chat</strong>: rooms for dropping records, and messages between the crew.</li>
+ </ul>
+ <form id="home-pin" class="home-pin">
+  <label for="home-pin-in">Your PIN</label>
+  <div><input id="home-pin-in" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+  <button type="submit" class="btn play">Come in</button></div>
+ </form>
+ <p id="home-in" class="home-in" hidden>You're in on this device. <a class="btn" href="index.html">Go to the shop</a></p>
+ <p id="home-note" class="status" role="status"></p>
+ <p class="home-small">Invite only for now. No PIN? Ask whoever told you about it.</p>
+ <p id="home-chat" hidden><a class="btn" href="chat.html">💬 The chat is open: come and drop a record</a></p>
+</main>
+<div id="player" class="player" hidden>
+ <div class="player-head">
+  <button type="button" id="pl-prev" class="pl-btn pl-rel" aria-label="Previous release">‹ Release</button>
+  <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
+  <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
+  <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
+  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
+  <button type="button" id="pl-send" class="pl-btn pl-rel" aria-label="Send to a friend" hidden>📨</button>
+  <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
+  <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
+ </div>
+ <div id="pl-audio" class="au" hidden>
+  <div class="au-row">
+   <button type="button" id="au-prev" class="pl-btn" aria-label="Previous track">⏮</button>
+   <button type="button" id="au-toggle" class="pl-btn au-main" aria-label="Pause">⏸</button>
+   <button type="button" id="au-next" class="pl-btn" aria-label="Next track">⏭</button>
+   <div class="au-info">
+    <button type="button" id="au-name" class="au-name" aria-expanded="false" aria-controls="au-list"></button>
+    <div class="au-seek-row">
+     <span id="au-at" class="au-time">0:00</span>
+     <input id="au-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Position in track">
+     <span id="au-len" class="au-time">0:00</span>
+    </div>
+   </div>
+  </div>
+  <ol id="au-list" class="au-list" hidden></ol>
+ </div>
+ <div id="pl-frame"></div>
+</div>
+<script src="assets/eq.js?v=15142b01"></script>
+<script src="assets/app.js?v=15142b01"></script>
+</body>
+</html>
