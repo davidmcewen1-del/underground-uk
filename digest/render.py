@@ -827,8 +827,12 @@ def settings_page(cfg):
  <section class="set-card">
   <h2>General</h2>
   <div class="gen-row"><span>Your PIN</span><span id="pin-state" class="sub"></span>
-   <input type="password" id="set-pin" placeholder="PIN" aria-label="PIN" autocomplete="off">
+   <input type="password" id="set-pin" placeholder="PIN" aria-label="PIN" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false">
    <button type="button" class="btn" id="pin-save">Sign in</button><button type="button" class="btn" id="pin-forget">Sign out</button></div>
+  <div class="gen-row" id="pin-change-row" hidden><span>Change my PIN</span><span class="sub" id="pin-change-note">6 to 20 letters or numbers</span>
+   <input type="password" id="pin-new" placeholder="New PIN" aria-label="New PIN" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20">
+   <input type="password" id="pin-new2" placeholder="Again" aria-label="New PIN again" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20">
+   <button type="button" class="btn" id="pin-change">Change</button></div>
   <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option><option value="covers">Covers</option></select></label>
   <label class="gen-row"><span>Weekly pages show at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
    <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>

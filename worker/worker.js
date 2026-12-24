@@ -250,6 +250,22 @@ export default {
       } while (cursor);
       return reply(out);
     }
+    // Change your own PIN (version 22), for anyone the owner added. (The owner's PIN is the VOTE_KEY secret.)
+    if (path === "/mypin" && request.method === "POST") {
+      if (owner) return reply({ error: "The owner's PIN is the vote server's VOTE_KEY: it's changed in Cloudflare, not here." }, 400);
+      let b;
+      try { b = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const pin = String((b || {}).pin || "");
+      if (!/^[0-9A-Za-z]{6,20}$/.test(pin)) return reply({ error: "PINs: 6 to 20 letters or numbers." }, 400);
+      if (pin === env.VOTE_KEY) return reply({ error: "That PIN is taken." }, 400);
+      const hash = await pinHash(pin), taken = await env.VOTES.get("k:" + hash);
+      if (taken && taken !== user) return reply({ error: "That PIN is taken." }, 400);
+      const old = await env.VOTES.getWithMetadata("u:" + user);
+      if (old.metadata && old.metadata.hash && old.metadata.hash !== hash) await env.VOTES.delete("k:" + old.metadata.hash);
+      await env.VOTES.put("k:" + hash, user);
+      await env.VOTES.put("u:" + user, "", { metadata: Object.assign({}, old.metadata || {}, { hash }) });
+      return reply({ ok: true });
+    }
     if (path === "/people" && request.method === "POST") {
       if (!owner) return reply({ error: "owner only" }, 403);
       let body;

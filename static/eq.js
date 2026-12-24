@@ -362,6 +362,13 @@ window.keyName = (cam) => {
     const paintPin = () => {
       const p = localStorage.getItem("vote-pin"), who = localStorage.getItem("vote-user");
       pinState.textContent = !p ? "Not signed in on this device." : who && who !== "owner" ? "Signed in as " + who + "." : "Signed in (the owner).";
+      const row = document.getElementById("pin-change-row");
+      if (row) {
+        row.hidden = !p;
+        const own = (who || "owner") === "owner";
+        document.getElementById("pin-change-note").textContent = own ? "yours is the vote server's key: changed in Cloudflare" : "6 to 20 letters or numbers";
+        ["pin-new", "pin-new2", "pin-change"].forEach((id) => { document.getElementById(id).hidden = own; });
+      }
       paintPeople();
     };
     paintPin();
@@ -373,16 +380,35 @@ window.keyName = (cam) => {
       const value = pinBox.value.trim();
       if (!value) return;
       try {
-        const r = await fetch(worker + "/check", { headers: { Authorization: "Bearer " + value } });
+        let r = null, used = value;
+        for (const p of [...new Set([value, value.charAt(0).toLowerCase() + value.slice(1), value.toLowerCase()])]) {
+          r = await fetch(worker + "/check", { headers: { Authorization: "Bearer " + p } });
+          used = p;
+          if (r.status !== 401) break;
+        }
+        if (r.status === 429) { say("Too many wrong PINs from this connection: wait 15 minutes, then try again."); return; }
         if (!r.ok) { say("That PIN wasn't accepted."); return; }
         const d = await r.json().catch(() => ({}));
-        localStorage.setItem("vote-pin", value);
+        localStorage.setItem("vote-pin", used);
         localStorage.setItem("vote-user", d.user || "owner");
         localStorage.removeItem("styles-done");
         pinBox.value = "";
         paintPin();
         say(d.user && d.user !== "owner" ? "Signed in as " + d.user + "." : "Signed in.");
       } catch (e) { say("Couldn't reach the vote server — try again."); }
+    });
+    const changeBtn = document.getElementById("pin-change");
+    if (changeBtn) changeBtn.addEventListener("click", async () => {
+      const a = document.getElementById("pin-new"), b = document.getElementById("pin-new2");
+      const v = a.value.trim();
+      if (!/^[0-9A-Za-z]{6,20}$/.test(v)) { say("A PIN is 6 to 20 letters or numbers."); return; }
+      if (v !== b.value.trim()) { say("The two don't match: type the new PIN twice the same."); return; }
+      try {
+        await ask("/mypin", { pin: v });
+        localStorage.setItem("vote-pin", v);
+        a.value = ""; b.value = "";
+        say("PIN changed. Use the new one on your other devices.");
+      } catch (e) { say(e.message === "http 401" ? "Sign in again first." : e.message); }
     });
     document.getElementById("pin-forget").addEventListener("click", () => {
       if (!confirm("Sign out on this device? Likes and sets stay on the server.")) return;
