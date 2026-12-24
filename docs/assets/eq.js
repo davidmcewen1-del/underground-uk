@@ -27,10 +27,15 @@ window.keyName = (cam) => {
     low: { f: 100, g: 0 }, b1: { f: 250, g: 0, q: 1 }, b2: { f: 2500, g: 0, q: 1 }, high: { f: 8000, g: 0 },
   };
   const clone = (o) => JSON.parse(JSON.stringify(o));
+  // Sound EQ is the site owner's (version 22): for members it's always off, so their listening comes straight
+  // from Bandcamp rather than through the vote server.
+  const ownerHere = () => { try { return (localStorage.getItem("vote-user") || "owner") === "owner"; } catch (e) { return false; } };
   function load() {
     try {
       const s = JSON.parse(localStorage.getItem(KEY) || "null");
-      return s ? Object.assign(clone(FLAT), s) : clone(FLAT);
+      const out = s ? Object.assign(clone(FLAT), s) : clone(FLAT);
+      if (!ownerHere()) out.on = false;
+      return out;
     } catch (e) { return clone(FLAT); }
   }
   function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* ignore */ } }
@@ -133,6 +138,8 @@ window.keyName = (cam) => {
   document.addEventListener("DOMContentLoaded", () => {
     const page = document.getElementById("settings");
     if (!page) return;
+    const eqCard = document.getElementById("eq-on") && document.getElementById("eq-on").closest(".set-card");
+    if (eqCard && !ownerHere()) eqCard.hidden = true;
     const worker = (document.body.dataset.worker || "").replace(/\/$/, "");
     const status = document.getElementById("vote-status");
     const say = (t) => { if (status) status.textContent = t; };
