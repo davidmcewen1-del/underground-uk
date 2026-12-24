@@ -143,7 +143,7 @@ export default {
     const slot = new Request("https://wrong-pins.invalid/" + encodeURIComponent(request.headers.get("CF-Connecting-IP") || "unknown"));
     const seen = await caches.default.match(slot);
     const wrong = seen ? await seen.json().catch(() => []) : [];
-    if (wrong.length >= 10) return reply({ error: "too many wrong PINs: wait 15 minutes" }, 429);
+    if (wrong.length >= 20) return reply({ error: "too many wrong PINs: wait 15 minutes" }, 429);
     if (env.VOTE_KEY && given === env.VOTE_KEY) user = "owner";
     else if (given.length >= 4 && given.length <= 40) {
       const name = await env.VOTES.get("k:" + await pinHash(given));

@@ -954,3 +954,18 @@ body.chat-owner .chat-open { display: flex; }
 .chat:not(.in-dm) .chat-say input, .chat:not(.in-dm) .chat-send { display: none; }
 .chat.in-dm .chat-room-hint { display: none; }
 @media (max-width: 700px) { .chat-rooms-h { display: none; } .chat-room.dm { border: 1px solid var(--line); } }
+
+/* The home page (welcome.html): the door */
+body:has(main.home) .site-nav { display: none; }
+.home { max-width: 640px; margin: 0 auto; padding: 48px 24px 64px; }
+.home-mark { font-size: 3rem; margin: 0; }
+.home h1 { font-size: 2.6rem; margin: 4px 0 12px; }
+.home-lede { font-size: 1.15rem; line-height: 1.5; }
+.home-points { padding-left: 1.2em; color: var(--muted); line-height: 1.7; }
+.home-points strong { color: var(--text); }
+.home-pin { margin-top: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.home-pin label { display: block; font-weight: 600; margin-bottom: 8px; }
+.home-pin div { display: flex; gap: 8px; }
+.home-pin input { flex: 1; min-width: 0; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font: inherit; }
+.home-small { color: var(--muted); font-size: 0.9rem; }
+.home-in .btn, #home-chat .btn { text-decoration: none; }

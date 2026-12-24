@@ -1,6 +1,19 @@
 // Filters and thumbs up/down. Votes go to your Cloudflare Worker, protected by a PIN
 // you type once on each device (remembered in that browser).
 (function () {
+  // --- The door (version 22): without a PIN on this device, every page but the home page and the chat sends you to
+  // the home page (welcome.html), which asks for one. Only a curtain: the files themselves are public on GitHub.
+  if ((function gate() {
+    try {
+      if (/^(welcome|chat)\.html$/.test(location.pathname.split("/").pop())) return false;
+      if (localStorage.getItem("vote-pin")) return false;
+      const css = document.querySelector('link[rel="stylesheet"]');
+      const root = css ? css.href.replace(/assets\/[^/]*$/, "") : "";
+      location.replace(root + "welcome.html?next=" + encodeURIComponent(location.href));
+      return true;
+    } catch (e) { return false; }
+  })()) return;
+
   // --- Music that keeps playing between pages --------------------------------------
   // Opened directly, a page turns itself into a thin frame that holds the music (the audio,
   // the EQ and what's playing), and the site's pages load inside it. Moving between pages then
@@ -287,20 +300,64 @@
     return JSON.parse(text);
   }
 
+  // Checks a PIN with the vote server. iPads capitalise the first letter in a PIN box, so a PIN that isn't
+  // accepted as typed is tried with that capital undone, then all in small letters. Returns {pin, user}.
+  async function checkPin(entered) {
+    const tries = [...new Set([entered, entered.charAt(0).toLowerCase() + entered.slice(1), entered.toLowerCase()])];
+    for (const p of tries) {
+      pin = p;
+      try { const who = await call("/check"); return { pin: p, user: (who && who.user) || "owner" }; }
+      catch (e) { if (e.message !== "pin") { pin = null; throw e; } }
+    }
+    pin = null;
+    throw new Error("pin");
+  }
+  const pinTrouble = (e) => (e.message === "pin" ? "That PIN wasn't accepted."
+    : e.message === "http 429" ? "Too many wrong PINs from this connection: wait 15 minutes, then try again."
+      : "Couldn't reach the vote server.");
+
+  // The home page: enter your PIN, then on to the page you were going to (or the shop).
+  const homeForm = document.getElementById("home-pin");
+  if (homeForm) {
+    const note = document.getElementById("home-note"), field = homeForm.querySelector("input");
+    const onward = () => {
+      let next = new URLSearchParams(location.search).get("next") || "";
+      try { if (!next || new URL(next, location.href).origin !== location.origin) next = "index.html"; } catch (e) { next = "index.html"; }
+      location.replace(next);
+    };
+    if (pin) { homeForm.hidden = true; document.getElementById("home-in").hidden = false; }
+    homeForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const entered = field.value.trim();
+      if (!entered) return;
+      note.textContent = "Checking…";
+      try {
+        const ok = await checkPin(entered);
+        store(false, ok.pin);
+        try { localStorage.setItem("vote-user", ok.user); } catch (err) { /* private mode */ }
+        note.textContent = "In you come.";
+        onward();
+      } catch (err) {
+        note.textContent = err.message === "pin" ? "That PIN wasn't right. Try again, or ask whoever told you about the shop." : pinTrouble(err);
+      }
+    });
+    const chatLink = document.getElementById("home-chat");
+    if (chatLink && worker) fetch(worker + "/chat-check").then((r) => r.json()).then((c) => { chatLink.hidden = !c.open; }).catch(() => {});
+  }
+
   async function askPin() {
     const entered = window.prompt("Enter your PIN (you only need to do this once on this device):");
     if (!entered) return false;
-    pin = entered.trim();
     try {
-      const who = await call("/check");
-      store(false, pin);
-      try { localStorage.setItem("vote-user", (who && who.user) || "owner"); localStorage.removeItem("styles-done"); } catch (e) { /* private mode */ }
+      const who = await checkPin(entered.trim());
+      store(false, who.pin);
+      try { localStorage.setItem("vote-user", who.user); localStorage.removeItem("styles-done"); } catch (e) { /* private mode */ }
       say("PIN saved on this device.");
       onPin(); // fetch your votes now, so ones you've already voted on drop out
       return true;
     } catch (e) {
       pin = null;
-      alert(e.message === "pin" ? "That PIN wasn't accepted." : "Couldn't reach the vote server.");
+      alert(pinTrouble(e));
       return false;
     }
   }
@@ -322,7 +379,7 @@
       <h2 id="welcome-h">${again ? "Styles you like" : "Welcome, " + String(who).replace(/[&<>"]/g, "")}</h2>
       ${again ? "" : `<p>A record shop of about 1000 records, old and new, restocked every week. Tap 👍 or 👎 on what you hear and it
       learns your taste: the shelves put what suits you at the front and get better with every vote. Your 👍 go in
-      <strong>Liked</strong>, and <strong>Radio</strong> plays them non-stop.</p>`}
+      <strong>Liked</strong>, and <strong>The Selector</strong> plays them non-stop.</p>`}
       <p>To get you started, tick the styles you like (as many as you want). Your own likes take over after a dozen or so.</p>
       <div class="welcome-styles">${STYLES.map(([v, t]) => `<button type="button" class="chip" data-style="${v}" aria-pressed="${ticked.includes(v)}">${t}</button>`).join("")}</div>
       <p class="sub">Your pages pick them up at the next hourly update.</p>

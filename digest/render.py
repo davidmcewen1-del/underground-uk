@@ -949,6 +949,33 @@ def dj_page(cfg):
     return _page("Decks", body, "", cfg["votes"]["worker_url"])
 
 
+def welcome_page(cfg):
+    """The home page and the door: what the shop is, and a PIN box (version 22). Every other page sends visitors
+    without a PIN here (app.js); the chat is the one other page they can reach, when it's open to everyone."""
+    body = """<main class="home">
+ <p class="home-mark" aria-hidden="true">💿</p>
+ <h1>Crate Digging</h1>
+ <p class="home-lede">A record shop that's always open: about a thousand records, old and new, restocked every week.
+ Soul, jazz, funk, disco, broken beat, reissues and label digs, records off the radio and from the shops, picked by ear and by taste.</p>
+ <ul class="home-points">
+  <li><strong>The shop</strong> puts what suits you at the front, and learns from every 👍 and 👎.</li>
+  <li><strong>The Selector</strong> plays your likes non-stop and mixes them like a DJ.</li>
+  <li><strong>The Decks</strong> and the set crate for working out your sets.</li>
+  <li><strong>The chat</strong>: rooms for dropping records, and messages between the crew.</li>
+ </ul>
+ <form id="home-pin" class="home-pin">
+  <label for="home-pin-in">Your PIN</label>
+  <div><input id="home-pin-in" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+  <button type="submit" class="btn play">Come in</button></div>
+ </form>
+ <p id="home-in" class="home-in" hidden>You're in on this device. <a class="btn" href="index.html">Go to the shop</a></p>
+ <p id="home-note" class="status" role="status"></p>
+ <p class="home-small">Invite only for now. No PIN? Ask whoever told you about it.</p>
+ <p id="home-chat" hidden><a class="btn" href="chat.html">💬 The chat is open: come and drop a record</a></p>
+</main>"""
+    return _page("Crate Digging", body, "", cfg["votes"]["worker_url"])
+
+
 def chat_page(cfg):
     """The chat, Messenger-style: rooms, bubbles, records that play here, reactions; all by tapping (built by chat.js).
     For the crew, and for everyone once the owner flips the switch."""
@@ -1240,6 +1267,7 @@ def write_site(cfg, week, label, releases, playlists, digests, saved=None, all_v
     (DOCS / "liked.html").write_text(liked_page(cfg, digests, all_votes or {}), encoding="utf-8")
     (DOCS / "set.html").write_text(set_page(cfg), encoding="utf-8")
     (DOCS / "chat.html").write_text(chat_page(cfg), encoding="utf-8")
+    (DOCS / "welcome.html").write_text(welcome_page(cfg), encoding="utf-8")
     (DOCS / "dj.html").write_text(dj_page(cfg), encoding="utf-8")
     (DOCS / "radio.html").write_text(radio_page(cfg), encoding="utf-8")
     (DOCS / "settings.html").write_text(settings_page(cfg), encoding="utf-8")
