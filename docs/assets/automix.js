@@ -21,6 +21,8 @@
   const LENGTH = { quick: 90, medium: 180 };
   const BASS_CUT = -26;                       // dB, the lowshelf on the track whose bass is out
   const setting = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
+  // Off unless switched on, except on the site owner's devices (as app.js's automixOn).
+  const mixDefault = () => { try { return (localStorage.getItem("vote-user") || "owner") === "owner" ? "on" : "off"; } catch (e) { return "off"; } };
   const on = {};
   const emit = (t) => (on[t] || []).slice().forEach((f) => { try { f(); } catch (e) { /* a page that's gone */ } });
 
@@ -175,7 +177,7 @@
   // The next track (first in the radio's queue): fetched, decoded and its beats found while this one plays.
   async function prepare() {
     const s = radio(), item = s && s.q && s.q[0];
-    if (setting("automix", "on") === "off" || !item || !String(item.p || "").startsWith("bc:")) { next = null; return; }
+    if (setting("automix", mixDefault()) === "off" || !item || !String(item.p || "").startsWith("bc:")) { next = null; return; }
     if (next && next.item.k === item.k && next.loading) return;
     if (next && next.item.k === item.k && (item.n < 0 || next.n === item.n)) { makePlan(); return; }
     if (failed[item.k] && Date.now() - failed[item.k] < 60000) return;
@@ -230,7 +232,7 @@
   }
 
   function makePlan() {
-    if (plan || paused || !cur || !cur.src || !next || !next.buf || setting("automix", "on") === "off") return;
+    if (plan || paused || !cur || !cur.src || !next || !next.buf || setting("automix", mixDefault()) === "off") return;
     const s = radio();
     if (!s || !s.q[0] || s.q[0].k !== next.item.k) { prepare(); return; }
     if (!cur.settled()) return;                      // still drifting back to its own tempo: try again shortly
@@ -375,7 +377,7 @@
     debug() { return { plan: plan && Object.assign({ kind: plan.kind, inS: plan.t0 - ctx.currentTime, swapped: plan.swapped }, plan.info), next: next && { k: next.item && next.item.k, ready: Boolean(next.buf), grid: next.grid && next.grid.bpm }, cur: cur && { pos: cur.posAt(ctx.currentTime), rate: cur.rateNow(), grid: cur.t.grid && cur.t.grid.bpm, lag: cur.lag }, keylock, state: ctx.state }; },
     // For the Radio page: what the mixer is doing.
     status() {
-      if (setting("automix", "on") === "off") return "";
+      if (setting("automix", mixDefault()) === "off") return "";
       if (!cur) return "";
       if (plan && !plan.swapped) {
         const left = plan.t0 - ctx.currentTime;
