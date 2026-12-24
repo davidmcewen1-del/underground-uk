@@ -66,7 +66,7 @@ export default {
     const cors = {
       "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
       "Access-Control-Allow-Headers": "Content-Type, Authorization, Range",
-      "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges",
+      "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges, X-Copy",
       "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
       "Access-Control-Max-Age": "86400",
     };
@@ -81,15 +81,40 @@ export default {
     if (url.pathname === "/audio" && request.method === "GET") {
       const src = url.searchParams.get("u") || "";
       if (!/^https:\/\/t\d+\.bcbits\.com\/stream\/[^\s"<>]{1,400}$/.test(src)) return reply({ error: "bad link" }, 400);
-      const headers = { "User-Agent": "Mozilla/5.0", Referer: "https://bandcamp.com/" };
-      if (request.headers.get("Range")) headers.Range = request.headers.get("Range");
-      const res = await fetch(src, { headers });
-      const out = new Headers(cors);
-      for (const h of ["Content-Type", "Content-Length", "Content-Range", "Accept-Ranges"]) {
-        if (res.headers.get(h)) out.set(h, res.headers.get(h));
+      // A day-long copy (version 22), in Cloudflare's own cache: however many people play a track that day,
+      // Bandcamp sends it once. Keyed by the track's own path (the link's sign-in part changes). Whole-file
+      // fetches (Decks, auto-mix) fill it; the player's part-requests (Range) are answered from it when it's there.
+      const range = request.headers.get("Range") || "";
+      const copyKey = new Request("https://audio-copy.invalid" + new URL(src).pathname);
+      const send = (res, status, extra) => {
+        const out = new Headers(cors);
+        for (const h of ["Content-Type", "Content-Length", "Content-Range", "Accept-Ranges"]) if (res.headers.get(h)) out.set(h, res.headers.get(h));
+        if (extra) for (const [k, v] of Object.entries(extra)) out.set(k, v);
+        out.set("Cache-Control", "private, max-age=3600");
+        return new Response(res.body, { status, headers: out });
+      };
+      const copy = await caches.default.match(copyKey);
+      if (copy) {
+        const r = /^bytes=(\d*)-(\d*)$/.exec(range.trim());
+        if (!r) return send(copy, 200, { "X-Copy": "hit" });
+        const bytes = await copy.arrayBuffer(), size = bytes.byteLength;
+        let from = r[1] === "" ? Math.max(0, size - Number(r[2])) : Number(r[1]);
+        let to = r[1] === "" || r[2] === "" ? size - 1 : Math.min(size - 1, Number(r[2]));
+        if (from >= size || from > to) return new Response(null, { status: 416, headers: { ...cors, "Content-Range": "bytes */" + size } });
+        return new Response(bytes.slice(from, to + 1), { status: 206, headers: { ...cors, "Content-Type": copy.headers.get("Content-Type") || "audio/mpeg",
+          "Content-Length": String(to - from + 1), "Content-Range": `bytes ${from}-${to}/${size}`, "Accept-Ranges": "bytes",
+          "Cache-Control": "private, max-age=3600", "X-Copy": "hit" } });
       }
-      out.set("Cache-Control", "private, max-age=3600");
-      return new Response(res.body, { status: res.status, headers: out });
+      const headers = { "User-Agent": "Mozilla/5.0", Referer: "https://bandcamp.com/" };
+      if (range) headers.Range = range;
+      const res = await fetch(src, { headers });
+      if (!range && res.status === 200 && res.body) {
+        const [mine, keep] = res.body.tee();
+        ctx.waitUntil(caches.default.put(copyKey, new Response(keep, { headers: {
+          "Content-Type": res.headers.get("Content-Type") || "audio/mpeg", "Cache-Control": "public, max-age=86400" } })).catch(() => {}));
+        return send(new Response(mine, { headers: res.headers }), 200, { "X-Copy": "new" });
+      }
+      return send(res, res.status);
     }
 
     if (url.pathname === "/tracks" && request.method === "GET") {
