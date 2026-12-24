@@ -717,7 +717,8 @@
   const automixOn = () => {
     try { const v = localStorage.getItem("automix"); return v ? v !== "off" : (localStorage.getItem("vote-user") || "owner") === "owner" || localStorage.getItem("vote-admin") === "1"; } catch (e) { return false; }
   };
-  const mixable = () => Boolean(shell && audio.setMix && worker && current && current.dataset.radio && radioState() && automixOn());
+  const mixable = () => Boolean(shell && audio.setMix && worker && current && current.dataset.radio && radioState() && automixOn()
+    && !(shell.mix && shell.mix.busy && shell.mix.busy()));
   function loadTrack(n) {
     trackNo = n;
     const t = tracks[n];

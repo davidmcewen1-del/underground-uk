@@ -904,12 +904,19 @@
             // saved for offline: no internet needed
           } else {
             const ref = newId.split(":").slice(0, 3).join(":"), n = Number(newId.split(":")[3]);
-            const data = await fetch(worker + "/tracks?ref=" + encodeURIComponent(ref)).then((r) => r.json());
+            // Busy (version 22): the vote server or Bandcamp says not now (or no internet).
+            const get = async (u) => {
+              let r;
+              try { r = await fetch(u); } catch (err) { throw new Error("busy"); }
+              if (r.status === 429 || r.status === 503) throw new Error("busy");
+              return r;
+            };
+            const data = await get(worker + "/tracks?ref=" + encodeURIComponent(ref)).then((r) => r.json());
             const track = (data.tracks || [])[n];
             if (!a.art && data.art && id === newId) $(".d-art").replaceWith(cover(data.art, "d-art")); // not analysed yet
             if (!track) throw new Error("this track can't be streamed");
-            const res = await fetch(worker + "/audio?u=" + encodeURIComponent(track.url));
-            if (!res.ok) throw new Error("audio " + res.status + " (has the vote server been updated?)");
+            const res = await get(worker + "/audio?u=" + encodeURIComponent(track.url));
+            if (!res.ok) throw new Error("audio " + res.status);
             bytes = await res.arrayBuffer();
           }
           if (id !== newId) return; // another track was loaded meanwhile
@@ -938,7 +945,10 @@
           }
           $(".d-artist").textContent = t.artist + (hasGrid() ? "" : " · couldn't find a beat");
         } catch (e) {
-          $(".d-artist").textContent = t.artist + " · couldn't load: " + e.message;
+          if (e.message === "busy") {
+            $(".d-artist").textContent = t.artist + " · 🎧 the decks are busy: try again in a while";
+            say("🎧 The decks are busy right now (or the internet's down). Try again in a while.");
+          } else $(".d-artist").textContent = t.artist + " · couldn't load: " + e.message;
         }
         renderLib();
       },

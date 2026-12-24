@@ -43,8 +43,15 @@
 
   // --- A track: downloaded, decoded, levelled, beats found ---------------------------------------
   const audioUrl = (u) => (u.indexOf(worker + "/audio") === 0 ? u : worker + "/audio?u=" + encodeURIComponent(u));
+  // Busy (version 22): the vote server or Bandcamp says not now. Auto-mix rests 20 minutes; the music carries on
+  // without it (straight from Bandcamp).
+  let busyUntil = 0;
+  const isBusy = () => Date.now() < busyUntil;
+  const restFor = () => { busyUntil = Date.now() + 20 * 60000; return new Error("busy"); };
   async function fetchTrack(url) {
-    const res = await fetch(audioUrl(url));
+    let res;
+    try { res = await fetch(audioUrl(url)); } catch (e) { throw restFor(); }
+    if (res.status === 429 || res.status === 503) throw restFor();
     if (!res.ok) throw new Error("audio " + res.status);
     const buf = await ctx.decodeAudioData(await res.arrayBuffer());
     // Level: about the same loudness for every track (RMS of a sample of the middle), within ±6 dB.
@@ -177,14 +184,15 @@
   // The next track (first in the radio's queue): fetched, decoded and its beats found while this one plays.
   async function prepare() {
     const s = radio(), item = s && s.q && s.q[0];
-    if (setting("automix", mixDefault()) === "off" || !item || !String(item.p || "").startsWith("bc:")) { next = null; return; }
+    if (setting("automix", mixDefault()) === "off" || isBusy() || !item || !String(item.p || "").startsWith("bc:")) { next = null; return; }
     if (next && next.item.k === item.k && next.loading) return;
     if (next && next.item.k === item.k && (item.n < 0 || next.n === item.n)) { makePlan(); return; }
     if (failed[item.k] && Date.now() - failed[item.k] < 60000) return;
     const my = ++prepId;
     next = { item, loading: true };
     try {
-      const data = await fetch(worker + "/tracks?ref=" + encodeURIComponent(item.p)).then((r) => r.json());
+      const data = await fetch(worker + "/tracks?ref=" + encodeURIComponent(item.p)).catch(() => { throw restFor(); })
+        .then((r) => { if (r.status === 429 || r.status === 503) throw restFor(); return r.json(); });
       const tracks = data.tracks || [];
       if (!tracks.length) throw new Error("no tracks");
       const n = item.n >= 0 ? Math.min(item.n, tracks.length - 1) : Math.floor(Math.random() * tracks.length);
@@ -374,10 +382,12 @@
       }, 50);
     },
     cancel() { cancelPlan(true); },
+    busy: isBusy,
     debug() { return { plan: plan && Object.assign({ kind: plan.kind, inS: plan.t0 - ctx.currentTime, swapped: plan.swapped }, plan.info), next: next && { k: next.item && next.item.k, ready: Boolean(next.buf), grid: next.grid && next.grid.bpm }, cur: cur && { pos: cur.posAt(ctx.currentTime), rate: cur.rateNow(), grid: cur.t.grid && cur.t.grid.bpm, lag: cur.lag }, keylock, state: ctx.state }; },
     // For the Radio page: what the mixer is doing.
     status() {
       if (setting("automix", mixDefault()) === "off") return "";
+      if (isBusy()) return "🎧 The decks are busy right now: auto-mix is resting and tracks play to their end. It tries again in a while.";
       if (!cur) return "";
       if (plan && !plan.swapped) {
         const left = plan.t0 - ctx.currentTime;
