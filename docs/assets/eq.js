@@ -351,7 +351,7 @@ window.keyName = (cam) => {
           const rm = document.createElement("button");
           rm.type = "button"; rm.className = "btn"; rm.textContent = "Remove";
           rm.addEventListener("click", () => {
-            if (!confirm("Remove " + name + "? Their likes and sets are kept, but their PIN stops working.")) return;
+            if (!confirm("Remove " + name + "? Their likes and bags are kept, but their PIN stops working.")) return;
             ask("/people", { name, remove: true }).then(() => { say(name + " removed"); paintPeople(); }).catch((e) => say(e.message));
           });
           li.appendChild(pinBtn); li.appendChild(rm);
@@ -411,7 +411,7 @@ window.keyName = (cam) => {
       } catch (e) { say(e.message === "http 401" ? "Sign in again first." : e.message); }
     });
     document.getElementById("pin-forget").addEventListener("click", () => {
-      if (!confirm("Sign out on this device? Likes and sets stay on the server.")) return;
+      if (!confirm("Sign out on this device? Likes and bags stay on the server.")) return;
       localStorage.removeItem("vote-pin");
       localStorage.removeItem("vote-user");
       paintPin();

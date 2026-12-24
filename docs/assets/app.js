@@ -1175,7 +1175,7 @@
         let pair = null;
         try { pair = JSON.parse(shell.mixPair || "null"); } catch (e) { pair = null; }
         if (!pair || mixSave.dataset.busy) return;
-        if (!worker) { say("The set crate isn't set up yet."); return; }
+        if (!worker) { say("Saving tracks isn't set up yet."); return; }
         if (!pin && !(await askPin())) return;
         mixSave.dataset.busy = "1";
         try {
@@ -1191,7 +1191,7 @@
           }
           mixSave.textContent = "✓ Saved: " + pair.a.title + " → " + pair.b.title;
           mixSave.dataset.done = String(pair.at);
-          say("Both tracks are in your set crate" + (lid ? " and in “" + setLists[lid].name + "”" : "") + ".");
+          say("Both tracks are in your crate" + (lid ? " and in “" + setLists[lid].name + "”" : "") + ".");
           paintSet();
         } catch (e) {
           if (e.message === "pin") { pin = null; say("PIN needed again — tap again to enter it."); }
@@ -1372,7 +1372,7 @@
       if (tracksFound.length) {
         const copy = document.createElement("button");
         copy.type = "button"; copy.className = "btn sp-copy";
-        copy.textContent = "+ Copy the " + tracksFound.length + " found into a new set";
+        copy.textContent = "+ Copy the " + tracksFound.length + " found into a new record bag";
         copy.addEventListener("click", () => copyToSet(d.name, tracksFound.map((f) => f.r), copy));
         bcNote.appendChild(copy);
       }
@@ -1404,8 +1404,8 @@
         }
         const res = await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, name: setName, tracks: ids, run: true }) });
         setLists[lid] = res.list;
-        button.textContent = "✓ Copied into the set “" + setName + "”";
-        say("Set made: " + setName + " (" + ids.length + " tracks). Tempo and key come with the next update.");
+        button.textContent = "✓ Copied into the bag “" + setName + "”";
+        say("Bag made: " + setName + " (" + ids.length + " tracks). Tempo and key come with the next update.");
       } catch (e) {
         button.disabled = false;
         button.textContent = "Try again (" + ids.length + " added so far)";
@@ -1478,7 +1478,7 @@
       const add = li.querySelector(".au-add");
       if (add) {
         const inSet = Boolean(setItems[setId(i)]);
-        add.textContent = inSet ? "✓" : "+ Set";
+        add.textContent = inSet ? "✓" : "+ Bag";
         add.setAttribute("aria-pressed", String(inSet));
         add.setAttribute("aria-label", (inSet ? "Take out of the set crate: " : "Add to the set crate: ") + tracks[i].title);
       }
@@ -1498,7 +1498,7 @@
     mergeShared();
     const id = setId(), inSet = inCrate(id);
     const sets = Object.values(setLists).filter((l) => l.tracks.includes(id));
-    b.textContent = !inSet ? "+ Set" : sets.length === 1 ? "✓ " + sets[0].name : sets.length ? "✓ " + sets.length + " sets" : "✓ In crate";
+    b.textContent = !inSet ? "+ Bag" : sets.length === 1 ? "✓ " + sets[0].name : sets.length ? "✓ " + sets.length + " bags" : "✓ In crate";
     b.setAttribute("aria-pressed", String(inSet));
     if (setMenu && !setMenu.hidden) fillSetMenu();
   }
@@ -1506,7 +1506,7 @@
   async function toggleSet(n) {
     if (typeof n !== "number") n = trackNo;
     if (!tracks.length || !current) return;
-    if (!worker) { say("The set crate isn't set up yet."); return; }
+    if (!worker) { say("Saving tracks isn't set up yet."); return; }
     if (!pin && !(await askPin())) return;
     const id = setId(n);
     const t = tracks[n];
@@ -1515,7 +1515,7 @@
         await call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) });
         delete setItems[id];
         mergeShared();
-        say("Taken out of your set crate");
+        say("Taken out of your crate");
       } else {
         const link = current.querySelector("a.btn.bc");
         const artist = document.getElementById("pl-artist").textContent;
@@ -1529,13 +1529,13 @@
           const res = await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, tracks: setLists[lid].tracks.concat([id]) }) });
           setLists[lid] = res.list;
           say("Added to your crate and to “" + setLists[lid].name + "”: " + t.title);
-        } else say("Added to your set crate: " + t.title);
+        } else say("Added to your crate: " + t.title);
       }
       paintSet();
       if (renderSet) renderSet();
     } catch (e) {
       if (e.message === "pin") { pin = null; say("PIN needed again — tap again to enter it."); }
-      else say("Couldn't change the set crate — has the vote server been updated?");
+      else say("Couldn't change your crate — has the vote server been updated?");
     }
   }
   // + Set in the player: a list of tick boxes, the crate and each set, to file the playing track in several.
@@ -1560,14 +1560,14 @@
     const n = trackNo, id = setId(n), name = (tracks[n] || {}).title || "this track";
     try {
       if (!lid) {
-        if (on) { await addToCrate(n); say("Added to your set crate: " + name); }
+        if (on) { await addToCrate(n); say("Added to your crate: " + name); }
         else {
           await call("/set", { method: "POST", body: JSON.stringify({ id: id, remove: true }) });
           delete setItems[id];
           for (const [l, list] of Object.entries(setLists)) {
             if (list.tracks.includes(id)) setLists[l] = (await call("/lists", { method: "POST", body: JSON.stringify({ id: l, tracks: list.tracks.filter((x) => x !== id) }) })).list;
           }
-          say("Taken out of your crate and every set");
+          say("Taken out of your crate and every bag");
         }
       } else {
         if (on) await addToCrate(n);
@@ -1578,7 +1578,7 @@
       }
     } catch (e) {
       if (e.message === "pin") { pin = null; say("PIN needed again — tap again to enter it."); }
-      else say("Couldn't change your sets — try again.");
+      else say("Couldn't change your bags — try again.");
     }
     paintSet();
     if (renderSet) renderSet();
@@ -1610,27 +1610,27 @@
     shown.forEach(([lid, l]) => { tick(l.name, inCrate && l.tracks.includes(id), (on) => fileIn(lid, on)); rows.push([l.name.toLowerCase(), setMenu.lastChild]); });
     if (setMenuAll && all.length > 6) {  // a box to find a set by name
       const find = document.createElement("input");
-      find.type = "search"; find.className = "set-menu-find"; find.placeholder = "Find a set…";
+      find.type = "search"; find.className = "set-menu-find"; find.placeholder = "Find a bag…";
       find.addEventListener("input", () => { const q = find.value.trim().toLowerCase(); rows.forEach(([n, row]) => { row.hidden = Boolean(q) && !n.includes(q); }); });
       setMenu.insertBefore(find, setMenu.children[2]);
     } else if (shown.length < all.length) {
       const more = document.createElement("button");
-      more.type = "button"; more.className = "btn set-menu-more"; more.textContent = "More sets (" + (all.length - shown.length) + ")…";
+      more.type = "button"; more.className = "btn set-menu-more"; more.textContent = "More bags (" + (all.length - shown.length) + ")…";
       more.addEventListener("click", () => { setMenuAll = true; fillSetMenu(); });
       setMenu.appendChild(more);
     }
     const foot = document.createElement("div");
     foot.className = "set-menu-foot";
     const make = document.createElement("button");
-    make.type = "button"; make.className = "btn"; make.textContent = "+ New set…";
+    make.type = "button"; make.className = "btn"; make.textContent = "+ New bag…";
     make.addEventListener("click", async () => {
-      const name = (prompt("Name for the new set (e.g. Warm-up, Peak time):") || "").trim();
+      const name = (prompt("Name for the new record bag (e.g. Warm-up, Peak time):") || "").trim();
       if (!name) return;
       const lid = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + "-" + Math.random().toString(36).slice(2, 6);
       try {
         setLists[lid] = (await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, name: name, tracks: [] }) })).list;
         await fileIn(lid, true);
-      } catch (e) { say("Couldn't make the set — try again."); }
+      } catch (e) { say("Couldn't make the bag — try again."); }
     });
     const done = document.createElement("button");
     done.type = "button"; done.className = "btn"; done.textContent = "Done";
@@ -1641,7 +1641,7 @@
   if (setButton) setButton.addEventListener("click", async (e) => {
     e.stopPropagation();
     if (!tracks.length || !current) return;
-    if (!worker) { say("The set crate isn't set up yet."); return; }
+    if (!worker) { say("Saving tracks isn't set up yet."); return; }
     if (!pin && !(await askPin())) return;
     if (!setMenu) {
       setMenu = document.createElement("div");
@@ -1882,7 +1882,7 @@
   // Copies tracks into the set crate quietly, then makes a set of them with one tempo-and-key update.
   async function copyTracksToSet(name, items, button) {
     if (!pin && !(await askPin())) return false;
-    const setName = (name || "Shared set").slice(0, 60);
+    const setName = (name || "Shared bag").slice(0, 60);
     const lid = (setName.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "set") +
       "-" + Math.random().toString(36).slice(2, 5);
     if (button) button.disabled = true;
@@ -1898,8 +1898,8 @@
       }
       const res = await call("/lists", { method: "POST", body: JSON.stringify({ id: lid, name: setName, tracks: ids, run: true }) });
       setLists[lid] = res.list;
-      if (button) button.textContent = "✓ In your sets as “" + setName + "”";
-      say("Set made: " + setName + " (" + ids.length + " tracks). Tempo and key come with the next update.");
+      if (button) button.textContent = "✓ In your bags as “" + setName + "”";
+      say("Bag made: " + setName + " (" + ids.length + " tracks). Tempo and key come with the next update.");
       return true;
     } catch (e) {
       if (button) { button.disabled = false; button.textContent = "Try again (" + ids.length + " added so far)"; }
@@ -1999,7 +1999,7 @@
     function renderInbox(box) {
       paintInboxCount({ items: [], seen: "" });
       const items = box.items || [];
-      if (!items.length) { inboxList.innerHTML = '<p class="none">Nothing yet. When a friend sends you a record, track or set, it shows here.</p>'; return; }
+      if (!items.length) { inboxList.innerHTML = '<p class="none">Nothing yet. When a friend sends you a record, track or record bag, it shows here.</p>'; return; }
       inboxList.innerHTML = "";
       const made = [];
       items.forEach((x) => {
@@ -2007,9 +2007,9 @@
         const el = document.createElement("article");
         if (it.kind === "set") {
           el.className = "card sent-set" + (isNew ? " new" : "");
-          el.innerHTML = `<div class="body"><h3>🎛 ${escH(it.name)}</h3><p class="meta">A set of ${it.tracks.length} tracks</p>${from(x)}
+          el.innerHTML = `<div class="body"><h3>🎛 ${escH(it.name)}</h3><p class="meta">A record bag of ${it.tracks.length} tracks</p>${from(x)}
             <ol class="sent-tracks">${it.tracks.slice(0, 8).map((t) => `<li>${escH(t.title)} · ${escH(t.artist)}</li>`).join("")}${it.tracks.length > 8 ? `<li class="sub">and ${it.tracks.length - 8} more</li>` : ""}</ol>
-            <div class="links"><button type="button" class="btn sent-copy">+ Copy to my sets</button><button type="button" class="btn sent-remove">Remove</button></div></div>`;
+            <div class="links"><button type="button" class="btn sent-copy">+ Copy to my bags</button><button type="button" class="btn sent-remove">Remove</button></div></div>`;
           el.querySelector(".sent-copy").addEventListener("click", (e) => copyTracksToSet(it.name, it.tracks, e.currentTarget));
         } else {
           el.className = "card" + (isNew ? " new" : "");
@@ -2153,7 +2153,7 @@
         if (l && l.shared) whoBox.textContent = "👥 Shared: " + l.members.map((m) => m.name).join(", ") + (l.edited ? " · last change by " + l.edited.by : "");
       }
       const del = document.getElementById("set-delete"), collab = document.getElementById("set-collab");
-      if (del) del.textContent = l && l.shared && !l.mine ? "Leave set" : "Delete set";
+      if (del) del.textContent = l && l.shared && !l.mine ? "Leave bag" : "Delete bag";
       if (collab) { collab.textContent = l && l.shared ? "👥 Who's in it" : "👥 Make it shared"; if (l && l.shared && !l.mine) collab.hidden = true; }
       sortBox.hidden = inList;
     }
@@ -2168,7 +2168,7 @@
         const x = setItems[t];
         return { id: t, title: x.title || "", artist: x.artist || "", release: x.release || "", rkey: x.rkey || "", url: x.url || "", n: x.n || 0 };
       });
-      if (!tracks.length) { say("This set is empty."); return; }
+      if (!tracks.length) { say("This bag is empty."); return; }
       openSend({ item: { kind: "set", name: l.name, tracks } }, 24, "Share “" + l.name + "” with…");
     });
 
@@ -2179,7 +2179,7 @@
       const lid = pick.value, l = setLists[lid];
       if (!l) return;
       let list;
-      try { list = await who(); } catch (err) { say("Shared sets need the vote server updated (version 10)."); return; }
+      try { list = await who(); } catch (err) { say("Shared bags need the vote server updated (version 10)."); return; }
       if (!list.people.length) { say("No one else is on the site yet: add friends in Settings → People."); return; }
       const now = new Set((l.members || []).map((m) => m.id));
       const box = document.createElement("div");
@@ -2188,7 +2188,7 @@
       box.style.bottom = "24px";
       box.innerHTML = '<p class="set-menu-head">' + (l.shared ? "Who can edit “" : "Share “") + escH(l.name) + '” with…</p>' +
         list.people.map((p) => `<label class="set-menu-row"><input type="checkbox" value="${escH(p.id)}"${now.has(p.id) ? " checked" : ""}> ${escH(p.name)}</label>`).join("") +
-        '<p class="sub">They see it in their Set crate and Decks, and can add, move and take out tracks.</p>' +
+        '<p class="sub">They see it in their Record bags and Decks, and can add, move and take out tracks.</p>' +
         '<div class="set-menu-foot"><button type="button" class="btn collab-go">' + (l.shared ? "Save" : "👥 Share it") + '</button><button type="button" class="btn collab-no">Cancel</button></div>';
       box.addEventListener("click", (ev) => ev.stopPropagation());
       document.body.appendChild(box);
@@ -2214,7 +2214,7 @@
     function saveList(id, fields) {
       return call("/lists", { method: "POST", body: JSON.stringify(Object.assign({ id: id }, fields)) })
         .then((r) => { setLists[id] = r.list; renderSet(); })
-        .catch(() => say("Couldn't save the set — has the vote server been updated?"));
+        .catch(() => say("Couldn't save the bag — has the vote server been updated?"));
     }
 
     // A new order for the tracks showing; tracks hidden by the filter keep their places.
@@ -2351,11 +2351,11 @@
         };
         const up = button("move", "↑", () => move(-1)); up.disabled = pos === 0; up.setAttribute("aria-label", "Move up");
         const down = button("move", "↓", () => move(1)); down.disabled = pos === count - 1; down.setAttribute("aria-label", "Move down");
-        row.append(up, down, button("remove", "Take out of set",
+        row.append(up, down, button("remove", "Take out of bag",
           () => saveList(listId, { tracks: setLists[listId].tracks.filter((x) => x !== id) })));
       } else {
         const add = el("select", "add-to");
-        add.appendChild(new Option("Add to a set…", ""));
+        add.appendChild(new Option("Add to a bag…", ""));
         Object.entries(setLists).forEach(([lid, l]) => add.appendChild(new Option((l.tracks.includes(id) ? "✓ " : "") + l.name, lid)));
         add.addEventListener("change", () => {
           const lid = add.value;
@@ -2378,7 +2378,7 @@
       note.maxLength = 200;
       note.placeholder = "Note, e.g. opener, into the dub";
       note.value = item.note || "";
-      if (item._shared) { note.disabled = true; note.placeholder = "A friend's track: + Set it to keep it in your crate"; }
+      if (item._shared) { note.disabled = true; note.placeholder = "A friend's track: + Bag it to keep it in your crate"; }
       else note.addEventListener("change", () => save(id, { note: note.value }));
       row.appendChild(note);
       if (!listId) {
@@ -2415,10 +2415,10 @@
       setList.innerHTML = "";
       setList.classList.toggle("ordered", Boolean(listId));
       if (!ids.length) {
-        const msg = !pin ? "Tap here to enter your PIN and see your set crate."
-          : listId ? "This set is empty: go to All saved tracks and use “Add to a set…”, or tap + Set in the player while this set is chosen."
+        const msg = !pin ? "Tap here to enter your PIN and see your record bags."
+          : listId ? "This bag is empty: go to All saved tracks and use “Add to a bag…”, or tap + Bag in the player while this bag is chosen."
           : crateIds().length ? "Nothing here with this filter."
-          : "Empty so far: play a Bandcamp record and tap + Set on the track you want.";
+          : "Empty so far: play a Bandcamp record and tap + Bag on the track you want.";
         setList.appendChild(el("p", "none", msg));
         if (!pin) setList.firstChild.addEventListener("click", () => askPin());
       }
@@ -2439,13 +2439,13 @@
     ["set-sort", "set-show"].forEach((x) => document.getElementById(x).addEventListener("change", renderSet));
     document.getElementById("set-new").addEventListener("click", async () => {
       if (!pin && !(await askPin())) return;
-      const name = (prompt("Name for the new set (e.g. Warm-up, Peak time):") || "").trim();
+      const name = (prompt("Name for the new record bag (e.g. Warm-up, Peak time):") || "").trim();
       if (!name) return;
       const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + "-" + Math.random().toString(36).slice(2, 6);
       await saveList(id, { name: name, tracks: [] });
       localStorage.setItem("set-list", id);
       renderSet();
-      say("Made “" + name + "”. Tap + Set in the player to file tracks in it.");
+      say("Made “" + name + "”. Tap + Bag in the player to put tracks in it.");
     });
     document.getElementById("set-rename").addEventListener("click", () => {
       const id = pick.value;
@@ -2454,8 +2454,8 @@
     });
     document.getElementById("set-delete").addEventListener("click", () => {
       const id = pick.value, l = setLists[id];
-      const q = !l.shared ? "Delete the set “" + l.name + "”? The tracks stay in your crate."
-        : l.mine ? "Delete the shared set “" + l.name + "” for everyone in it?" : "Leave the shared set “" + l.name + "”? It carries on for the others.";
+      const q = !l.shared ? "Delete the bag “" + l.name + "”? The tracks stay in your crate."
+        : l.mine ? "Delete the shared bag “" + l.name + "” for everyone in it?" : "Leave the shared bag “" + l.name + "”? It carries on for the others.";
       if (!confirm(q)) return;
       call("/lists", { method: "POST", body: JSON.stringify({ id: id, remove: true }) })
         .then(() => { delete setLists[id]; localStorage.setItem("set-list", ""); renderSet(); });
@@ -2585,7 +2585,7 @@
           const add = el("button", "btn t-set");
           add.type = "button";
           const id = r.player + ":" + i;
-          const paintAdd = () => { add.textContent = setItems[id] ? "✓ In set" : "+ Set"; };
+          const paintAdd = () => { add.textContent = setItems[id] ? "✓ In set" : "+ Bag"; };
           paintAdd();
           add.addEventListener("click", async () => {
             if (!pin && !(await askPin())) return;
@@ -2600,7 +2600,7 @@
               }
               paintAdd();
               paintSetButton();
-            } catch (e) { say("Couldn't change the set crate — try again."); }
+            } catch (e) { say("Couldn't change your crate — try again."); }
           });
           li.append(play, name, len, add);
           ol.appendChild(li);
