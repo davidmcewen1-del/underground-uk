@@ -93,18 +93,9 @@ export default {
         out.set("Cache-Control", "private, max-age=3600");
         return new Response(res.body, { status, headers: out });
       };
-      const copy = await caches.default.match(copyKey);
-      if (copy) {
-        const r = /^bytes=(\d*)-(\d*)$/.exec(range.trim());
-        if (!r) return send(copy, 200, { "X-Copy": "hit" });
-        const bytes = await copy.arrayBuffer(), size = bytes.byteLength;
-        let from = r[1] === "" ? Math.max(0, size - Number(r[2])) : Number(r[1]);
-        let to = r[1] === "" || r[2] === "" ? size - 1 : Math.min(size - 1, Number(r[2]));
-        if (from >= size || from > to) return new Response(null, { status: 416, headers: { ...cors, "Content-Range": "bytes */" + size } });
-        return new Response(bytes.slice(from, to + 1), { status: 206, headers: { ...cors, "Content-Type": copy.headers.get("Content-Type") || "audio/mpeg",
-          "Content-Length": String(to - from + 1), "Content-Range": `bytes ${from}-${to}/${size}`, "Accept-Ranges": "bytes",
-          "Cache-Control": "private, max-age=3600", "X-Copy": "hit" } });
-      }
+      // Cloudflare's cache cuts out the part asked for by itself (no loading the whole track here).
+      const copy = await caches.default.match(range ? new Request(copyKey.url, { headers: { Range: range } }) : copyKey);
+      if (copy) return send(copy, copy.status, { "X-Copy": "hit" });
       const headers = { "User-Agent": "Mozilla/5.0", Referer: "https://bandcamp.com/" };
       if (range) headers.Range = range;
       const res = await fetch(src, { headers });
