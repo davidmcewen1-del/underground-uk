@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#141412">
 <meta name="robots" content="noindex, nofollow">
 <title>Settings</title>
-<link rel="stylesheet" href="assets/style.css?v=55b305ae">
+<link rel="stylesheet" href="assets/style.css?v=b4250de4">
 </head>
 <body data-worker="https://underground-votes.lab-works.workers.dev">
 <nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">The shop</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="radio.html" data-page="radio.html">🎧 My Selector</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a><a href="chat.html" data-page="chat.html">💬 Chat</a></div></div><a class="nav-settings nav-search" href="search.html" data-page="search.html" aria-label="Search">🔍</a><a class="nav-settings nav-inbox" href="inbox.html" data-page="inbox.html" aria-label="Inbox">📬<span class="nav-count" hidden></span></a><a class="nav-settings nav-gear" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
@@ -39,8 +39,12 @@
  <section class="set-card">
   <h2>General</h2>
   <div class="gen-row"><span>Your PIN</span><span id="pin-state" class="sub"></span>
-   <input type="password" id="set-pin" placeholder="PIN" aria-label="PIN" autocomplete="off">
+   <input type="password" id="set-pin" placeholder="PIN" aria-label="PIN" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false">
    <button type="button" class="btn" id="pin-save">Sign in</button><button type="button" class="btn" id="pin-forget">Sign out</button></div>
+  <div class="gen-row" id="pin-change-row" hidden><span>Change my PIN</span><span class="sub" id="pin-change-note">6 to 20 letters or numbers</span>
+   <input type="password" id="pin-new" placeholder="New PIN" aria-label="New PIN" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20">
+   <input type="password" id="pin-new2" placeholder="Again" aria-label="New PIN again" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20">
+   <button type="button" class="btn" id="pin-change">Change</button></div>
   <label class="gen-row"><span>Releases show as</span><select id="set-view"><option value="cards">Cards</option><option value="list">List</option><option value="covers">Covers</option></select></label>
   <label class="gen-row"><span>Weekly pages show at first</span><select id="set-show"><option value="unvoted">Not voted yet</option>
    <option value="">Everything</option><option value="liked">👍 Liked</option><option value="for-you">For you</option></select></label>
@@ -104,7 +108,7 @@
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="assets/eq.js?v=55b305ae"></script>
-<script src="assets/app.js?v=55b305ae"></script>
+<script src="assets/eq.js?v=b4250de4"></script>
+<script src="assets/app.js?v=b4250de4"></script>
 </body>
 </html>
