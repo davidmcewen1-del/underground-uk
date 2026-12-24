@@ -974,7 +974,7 @@ def welcome_page(cfg):
  </form>
  <p id="home-in" class="home-in" hidden>You're in on this device. <a class="btn" href="index.html">Go to the shop</a></p>
  <p id="home-note" class="status" role="status"></p>
- <p class="home-small">No PIN? Ask whoever told you about it.</p>
+ <p class="home-small">Invite only. No PIN? Ask whoever told you about it.</p>
  <p id="home-chat" hidden><a class="btn" href="chat.html">💬 The chat is open: come and drop a record</a></p>
 </main>"""
     return _page("Crate Digging", body, "", cfg["votes"]["worker_url"])
