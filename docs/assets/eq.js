@@ -370,7 +370,7 @@ window.keyName = (cam) => {
             if (!confirm("Remove " + name + "? Their likes and bags are kept, but their PIN stops working.")) return;
             ask("/people", { name, remove: true }).then(() => { say(name + " removed"); paintPeople(); }).catch((e) => say(e.message));
           });
-          {  // co-owners
+          if ((localStorage.getItem("vote-user") || "owner") === "owner") {  // only the site owner makes co-owners
             const adm = document.createElement("button");
             adm.type = "button"; adm.className = "btn"; adm.setAttribute("aria-pressed", String(Boolean(p.admin)));
             adm.textContent = p.admin ? "★ Co-owner" : "Make co-owner";
@@ -381,7 +381,7 @@ window.keyName = (cam) => {
               ask("/people", { name, admin: on }).then(() => { say(name + (on ? " is a co-owner" : " is no longer a co-owner")); paintPeople(); }).catch((e) => say(e.message));
             });
             li.appendChild(adm);
-          }
+          } else if (p.admin) li.appendChild(Object.assign(document.createElement("span"), { className: "sub", textContent: "★ co-owner " }));
           li.appendChild(pinBtn); li.appendChild(rm);
           peopleList.appendChild(li);
         });
