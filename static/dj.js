@@ -28,6 +28,23 @@
     return d.load(id);
   }
   const loadedBy = {};
+  // A place on the decks (version 22): taken on the first track fetched from Bandcamp, kept while the page is
+  // open and awake, given back when it closes. Guests in a session share the speaker device's place.
+  const deviceId = (() => { try { let d = localStorage.getItem("device-id"); if (!d) { d = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); localStorage.setItem("device-id", d); } return d; } catch (e) { return "nodevice" + Date.now().toString(36); } })();
+  let placeAt = 0, placeFull = null;
+  const placeCall = (action, keepalive) => fetch(worker + "/place", { method: "POST", keepalive: Boolean(keepalive),
+    headers: { Authorization: "Bearer " + pin, "Content-Type": "application/json" }, body: JSON.stringify({ action, device: deviceId, kind: "decks" }) });
+  async function placeOk(force) {
+    if (sessRole === "guest" || !worker || !pin) return;
+    if (!force && placeAt && Date.now() - placeAt < 60000) return;
+    let d;
+    try { d = await (await placeCall("take")).json(); } catch (e) { return; } // can't ask: carry on (the fetch says if it's busy)
+    if (d && d.ok === false) { placeAt = 0; placeFull = d; throw new Error("full"); }
+    if (d && d.ok) { placeAt = Date.now(); placeFull = null; }
+  }
+  setInterval(() => { if (placeAt && document.visibilityState === "visible") placeOk(true).catch(() => say(fullText())); }, 60000);
+  window.addEventListener("pagehide", () => { if (placeAt) { placeAt = 0; try { placeCall("leave", true); } catch (e) { /* gone */ } } });
+  const fullText = () => "🎧 The decks are full: " + ((placeFull && placeFull.max) || 10) + " people are on. Try again when someone comes off.";
   let callIt = () => {}, myName = () => "";
   const el = (tag, cls, text) => {
     const e = document.createElement(tag);
@@ -911,6 +928,7 @@
               if (r.status === 429 || r.status === 503) throw new Error("busy");
               return r;
             };
+            await placeOk();
             const data = await get(worker + "/tracks?ref=" + encodeURIComponent(ref)).then((r) => r.json());
             const track = (data.tracks || [])[n];
             if (!a.art && data.art && id === newId) $(".d-art").replaceWith(cover(data.art, "d-art")); // not analysed yet
@@ -945,7 +963,10 @@
           }
           $(".d-artist").textContent = t.artist + (hasGrid() ? "" : " · couldn't find a beat");
         } catch (e) {
-          if (e.message === "busy") {
+          if (e.message === "full") {
+            $(".d-artist").textContent = t.artist + " · 🎧 the decks are full: try again when someone comes off";
+            say(fullText());
+          } else if (e.message === "busy") {
             $(".d-artist").textContent = t.artist + " · 🎧 the decks are busy: try again in a while";
             say("🎧 The decks are busy right now (or the internet's down). Try again in a while.");
           } else $(".d-artist").textContent = t.artist + " · couldn't load: " + e.message;

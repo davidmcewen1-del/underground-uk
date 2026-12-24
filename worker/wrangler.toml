@@ -28,6 +28,10 @@ class_name = "Session"
 name = "CHAT"
 class_name = "ChatRoom"
 
+[[durable_objects.bindings]]
+name = "PLACES"
+class_name = "Places"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Session"]
@@ -35,3 +39,7 @@ new_sqlite_classes = ["Session"]
 [[migrations]]
 tag = "v2"
 new_sqlite_classes = ["ChatRoom"]
+
+[[migrations]]
+tag = "v3"
+new_sqlite_classes = ["Places"]

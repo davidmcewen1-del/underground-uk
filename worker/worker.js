@@ -200,6 +200,20 @@ export default {
 
     if (path === "/check" && request.method === "GET") return reply({ ok: true, user, admin });
 
+    // Places on the decks (version 22): the Decks and auto-mix pull music through here, so only DECK_PLACES
+    // devices at once; the owner and co-owners always get in. A place lapses 2 minutes after its last sign of life.
+    if (path === "/place" && request.method === "POST") {
+      if (!env.PLACES) return reply({ ok: true, taken: 0, max: DECK_PLACES });
+      let b;
+      try { b = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
+      const device = String((b || {}).device || "").slice(0, 40), action = (b || {}).action === "leave" ? "leave" : "take";
+      if (!/^[a-z0-9]{6,40}$/.test(device)) return reply({ error: "bad device" }, 400);
+      const stub = env.PLACES.get(env.PLACES.idFromName("main"));
+      const res = await stub.fetch(new Request("https://places/", { method: "POST", body: JSON.stringify({
+        key: user + ":" + device, user, action, kind: String(b.kind || "").slice(0, 10), boss: admin, max: DECK_PLACES }) }));
+      return reply(await res.json());
+    }
+
     // A deck session (version 11): every device in it joins one live room (a Durable Object named by the
     // session's code). The device that plays the speaker starts it ("host"); the others join ("guest").
     if (path === "/session") {
@@ -823,6 +837,24 @@ async function bandcampFind(q) {
 
 // Reads the track list from Bandcamp's own embedded player page for one release.
 const MEMBER_CAP = 50;
+const DECK_PLACES = 10;
+
+// Who has a place on the decks: written down (the room is put away when nobody's asked for a while).
+export class Places {
+  constructor(state) { this.state = state; this.held = null; }
+  async fetch(request) {
+    const b = await request.json();
+    if (!this.held) this.held = (await this.state.storage.get("held")) || {};
+    const now = Date.now();
+    for (const [k, v] of Object.entries(this.held)) if (now - v.at > 120000) delete this.held[k];
+    const out = (ok) => new Response(JSON.stringify({ ok, taken: Object.keys(this.held).length, max: b.max }), { headers: { "Content-Type": "application/json" } });
+    if (b.action === "leave") { delete this.held[b.key]; await this.state.storage.put("held", this.held); return out(true); }
+    if (!this.held[b.key] && !b.boss && Object.keys(this.held).length >= b.max) return out(false);
+    this.held[b.key] = { at: now, user: b.user, kind: b.kind };
+    await this.state.storage.put("held", this.held);
+    return out(true);
+  }
+}
 
 // The admins' names, kept a minute in this copy of the worker (one read a minute, not one a request).
 const adminCache = { at: 0, list: [] };
