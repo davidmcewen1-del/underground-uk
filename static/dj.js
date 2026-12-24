@@ -86,6 +86,16 @@
 
   // --- Library: the set crate, its sets and the tempo/key analysis ---------------------
   let crate = {}, lists = {}, info = {};
+  // Your liked tracks (version 22), from the same list My Selector plays: loaded when first chosen. They load and
+  // play like the crate's tracks but aren't in it ("_like"), so "All saved tracks" stays what you saved.
+  let likeIds = null, likesLoading = null;
+  // The battle crate (version 22): in a session everyone puts in the tracks they choose (from a bag or their
+  // likes) and anyone can load them. The speaker device keeps it and it's emptied when the session ends;
+  // your bags stay private. A friend's track is "_battle" until you + Bag it.
+  let battleList = [];   // [{ id, item, inf, by (name), who (user) }]
+  const BATTLE_MAX = 600;
+  const own = (id) => Boolean(crate[id]) && !crate[id]._shared && !crate[id]._like && !crate[id]._battle;
+  let battlePaint = () => {};
   // Hot cues and grid fixes: kept on this device (localStorage) and on the vote server, so clearing the
   // browser or changing device loses nothing. Each change is stamped; the newest wins, track by track.
   const djData = (() => {
@@ -200,8 +210,35 @@
   }
 
   // The chosen set in its order, or every saved track by tempo.
-  const setIds = () => (source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x])
-    : Object.keys(crate).filter((x) => !crate[x]._shared).sort((x, y) => ((info[x] || {}).bpm || 999) - ((info[y] || {}).bpm || 999)));
+  const byTempo = (x, y) => ((info[x] || {}).bpm || 999) - ((info[y] || {}).bpm || 999);
+  const setIds = () => (source.value === "__battle" ? battleList.map((b) => b.id).filter((x) => crate[x])
+    : source.value === "__likes" ? (likeIds || []).slice()
+      : source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x])
+        : Object.keys(crate).filter(own).sort(byTempo));
+  function loadLikes() {
+    if (likesLoading) return likesLoading;
+    const who = localStorage.getItem("vote-user");
+    const src = who && who !== "owner"
+      ? call("/personal?part=radio").then(async (d) => {
+        if (!d || !d.zip) return { releases: [] };
+        const bytes = Uint8Array.from(atob(d.zip), (c) => c.charCodeAt(0));
+        return JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text());
+      })
+      : fetch("radio-data.json?v=" + Math.floor(Date.now() / 3.6e6)).then((r) => (r.ok ? r.json() : { releases: [] }));
+    likesLoading = src.then((d) => {
+      const ids = [];
+      (d.releases || []).forEach((r) => (r.tr || []).filter((t) => !t[2] || t[2] >= 60).forEach((t) => {
+        const id = (r.p || "") + ":" + t[0];
+        if (!/^bc:(album|track):\d{1,15}:\d{1,3}$/.test(id)) return;
+        if (!crate[id]) crate[id] = { title: t[1] || r.t, artist: r.a, release: r.t, rkey: r.k, url: "", n: t[0], art: r.art || "", _like: true };
+        if (!info[id]) info[id] = { bpm: t[3] || 0, camelot: t[4] || "", art: r.art || "" };
+        ids.push(id);
+      }));
+      likeIds = ids.sort(byTempo);
+      return likeIds;
+    }).catch(() => { likesLoading = null; likeIds = []; return []; });
+    return likesLoading;
+  }
   // Loading over a playing deck: a second tap within 3 seconds, not the browser's confirm box (on the iPad
   // that box pauses all web audio, so both decks stopped).
   function sure(button, deck, go) {
@@ -293,10 +330,22 @@
     // Mark what mixes with the deck that's playing and loudest on the crossfader.
     const live = decks.filter((d) => d.playing()).sort((d1, d2) => d2.level() - d1.level())[0];
     libBox.innerHTML = "";
+    const inBattle = source.value === "__battle";
+    if (source.value === "__likes" && !likeIds) { libBox.appendChild(el("p", "none", "Getting your liked tracks…")); return; }
     if (!ids.length) {
-      libBox.appendChild(el("p", "none", Object.keys(crate).length ? "No tracks here." :
-        "Your Set crate is empty: tap + Set in the player on any Bandcamp record to add tracks."));
+      libBox.appendChild(el("p", "none", inBattle ? "The battle crate is empty. Pick tracks from your bags or your liked tracks and tap ⚔ to put them in: everyone in the session can load them."
+        : source.value === "__likes" ? "No liked tracks to play yet: 👍 records in the shop, and their tracks come here."
+          : Object.keys(crate).length ? "No tracks here." : "Your crate is empty: tap + Bag in the player on any Bandcamp record to add tracks."));
       return;
+    }
+    if (sessRole && !inBattle && !q) {
+      const room = BATTLE_MAX - battleList.length, n = Math.min(room, ids.filter((x) => !battleList.some((b) => b.id === x)).length);
+      if (n > 0) {
+        const all = el("button", "btn dj-battle-all", "⚔ Put all " + n + " in the battle crate");
+        all.type = "button";
+        all.addEventListener("click", () => battlePut(ids));
+        libBox.appendChild(all);
+      }
     }
     ids.forEach((id) => {
       const t = crate[id], a = info[id] || {};
@@ -314,7 +363,8 @@
       row.appendChild(cover(a.art || t.art, "dj-art"));
       const names = el("div", "dj-names");
       names.appendChild(el("strong", "", t.title));
-      names.appendChild(el("span", "", t.artist));
+      const inB = battleList.find((b) => b.id === id);
+      names.appendChild(el("span", "", t.artist + (inBattle && inB ? " · ⚔ " + inB.by : "")));
       row.appendChild(names);
       row.appendChild(el("span", "dj-meta", (offline.has(id) ? "⬇ " : "") + (a.bpm ? Math.round(a.bpm) + " · " + keyName(a.camelot) : "…")));
       const call = el("button", "btn dj-call", "📣");
@@ -322,6 +372,23 @@
       call.setAttribute("aria-label", "Call it: tell everyone in the session this is next");
       call.addEventListener("click", () => callIt(id));
       row.appendChild(call);
+      if (sessRole && inB && inB.who === meWho() && inBattle) {
+        const out = el("button", "btn dj-battle", "✕");
+        out.type = "button"; out.setAttribute("aria-label", "Take out of the battle crate");
+        out.addEventListener("click", () => battleDrop([id]));
+        row.appendChild(out);
+      } else if (sessRole && inBattle && !own(id)) {
+        const keep = el("button", "btn dj-battle", "+ Bag");
+        keep.type = "button"; keep.setAttribute("aria-label", "Keep it: add to your crate");
+        keep.addEventListener("click", () => keepTrack(id, keep));
+        row.appendChild(keep);
+      } else if (sessRole && !inBattle) {
+        const put = el("button", "btn dj-battle", "⚔");
+        put.type = "button"; put.setAttribute("aria-pressed", String(Boolean(inB)));
+        put.setAttribute("aria-label", inB ? "In the battle crate" + (inB.who === meWho() ? ": tap to take it out" : "") : "Put in the battle crate");
+        put.addEventListener("click", () => (inB ? (inB.who === meWho() && battleDrop([id])) : battlePut([id])));
+        row.appendChild(put);
+      }
       decks.forEach((d) => {
         const b = el("button", "btn dj-load", d.letter);
         b.type = "button";
@@ -349,7 +416,7 @@
     const refBpm = live ? live.bpmNow() : 0;
     let picks = [];
     if (live && refBpm) {
-      const pool = source.value && lists[source.value] ? lists[source.value].tracks.filter((x) => crate[x]) : Object.keys(crate).filter((x) => !crate[x]._shared);
+      const pool = setIds();
       picks = pool.filter((x) => !playedNow.has(x) && !decks.some((d) => d.id === x) && (info[x] || {}).bpm)
         .map((x) => {
           const a = info[x];
@@ -411,7 +478,7 @@
     offNote.textContent = note;
   }
   async function saveOffline() {
-    const ids = (source.value && lists[source.value] ? lists[source.value].tracks : Object.keys(crate)).filter((x) => crate[x]);
+    const ids = setIds();
     if (!ids.length) return;
     offBtn.disabled = true;
     try {
@@ -1716,7 +1783,7 @@
   }
   async function autoStart() {
     const ids = setIds();
-    if (ids.length < 2) { say("Auto mix needs at least two tracks in the chosen set."); return; }
+    if (ids.length < 2) { say("Auto mix needs at least two tracks in the chosen bag."); return; }
     audio();
     let live = decks.find((d) => d.playing() && ids.includes(d.id));
     const me = auto = { ids, live: null, i: 0, plan: null, loading: null, drift: null };
@@ -1857,7 +1924,7 @@
     const count = " (" + (auto.i + 1) + " of " + auto.ids.length + ")";
     if (!nextId) {
       autoNote.textContent = "Auto mix: last track" + count;
-      if (!L.playing() && L.duration() && t >= L.duration() - 0.3) autoStop("Auto mix: the set has finished.");
+      if (!L.playing() && L.duration() && t >= L.duration() - 0.3) autoStop("Auto mix: the bag has finished.");
       return;
     }
     if (!p) { autoNote.textContent = "Auto mix: getting “" + nameOf(nextId) + "” ready" + count; return; }
@@ -2139,7 +2206,11 @@
       return;
     }
     if (m.t === "hello") { sess.me = m.you; sess.offset = m.s - localNow(); return; }
-    if (m.t === "people") { sess.people = m.people; m.people.forEach((p) => p.user && sess.everyone.set(p.user, p.name)); micPeople(); paintSess(); return; }
+    if (m.t === "people") {
+      sess.people = m.people; m.people.forEach((p) => p.user && sess.everyone.set(p.user, p.name)); micPeople(); paintSess();
+      if (sessRole === "host" && battleList.length) battleShare(); // someone new: they get the battle crate too
+      return;
+    }
     if (m.t === "rtc") { if (m.to === sess.me) micSignal(m); return; }
     if (m.t === "micinfo") { if (m.to === sess.me) micNote(m.text); return; }
     if (m.t === "call") { showCall(m); return; }
@@ -2154,7 +2225,8 @@
         if (m.item && !crate[m.id]) crate[m.id] = m.item;
         if (m.inf && !info[m.id]) info[m.id] = m.inf;
         if (crate[m.id]) { loadedBy[d.letter] = m.name; d.load(m.id).then(hostDecks); say(m.name + " loaded deck " + d.letter + ": " + crate[m.id].title); }
-      } else if (m.t === "auto") autoBtn.click();
+      } else if (m.t === "bput" || m.t === "bdrop") battleChange(m, m.name);
+      else if (m.t === "auto") autoBtn.click();
       else if (m.t === "siren") sirenSet(m);
       else if (m.t === "mic") micSet(m);
       else if (m.t === "click") { audio(); const w = ctxAt(m.at); if (w > ctx.currentTime) click(master, w, 0.5); }
@@ -2164,6 +2236,7 @@
       if (m.t === "full" && m.version && VERSION && m.version !== VERSION) say("The speaker device has a different version of Decks: pull down to refresh on both.");
       if (m.t === "ctl" || m.t === "full") applyControls(m.v);
       if ((m.t === "deck" || m.t === "full") && m.d) follow(m.s, m.d);
+      if (m.t === "battle" && Array.isArray(m.list)) { battleList = m.list; battleTook(); }
     }
   }
 
@@ -2215,6 +2288,7 @@
     finally { sess.starting = false; }
     sessRole = role; sess.code = code; sess.retries = 0; sess.best = 1e9; sess.last = new Map();
     sess.everyone = new Map(); sess.played = []; sess.playing = {}; sess.saved = 0;
+    battleList = []; battlePaint(); renderLib();
     document.body.classList.add("in-sess");
     mixer.classList.add("in-session");
     document.body.classList.toggle("sess-guest", role === "guest");
@@ -2235,6 +2309,7 @@
     sess.timers.forEach(clearInterval); sess.timers = [];
     if (sess.ws) { try { sess.ws.close(1000, "left"); } catch (e) { /* gone */ } }
     sess.ws = null; sess.people = [];
+    battleList = []; battlePaint(); renderLib();
     mixer.classList.remove("in-session");
     document.body.classList.remove("sess-guest", "in-sess");
     showCall(null);
@@ -2248,6 +2323,59 @@
     route();
     paintSess();
     if (why) { say(why); sessNote(why); }
+  }
+
+  // The battle crate: a guest asks the speaker device, which keeps the list and sends it to everyone.
+  const meWho = () => localStorage.getItem("vote-user") || "owner";
+  function battleItem(id) {
+    const item = Object.assign({}, crate[id]);
+    delete item._like; delete item._shared; delete item._battle;
+    return { id, item, inf: info[id] || null };
+  }
+  function battlePut(ids) {
+    const add = ids.filter((id) => crate[id] && !battleList.some((b) => b.id === id)).slice(0, Math.max(0, BATTLE_MAX - battleList.length)).map(battleItem);
+    if (!add.length) { say(battleList.length >= BATTLE_MAX ? "The battle crate is full (" + BATTLE_MAX + " tracks)." : "Already in the battle crate."); return; }
+    const m = { t: "bput", items: add, who: meWho() };
+    if (sessRole === "host") battleChange(m, myName()); else sessSend(m);
+    say(add.length === 1 ? "⚔ In the battle crate: " + add[0].item.title : "⚔ " + add.length + " tracks in the battle crate");
+  }
+  function battleDrop(ids) {
+    const m = { t: "bdrop", ids, who: meWho() };
+    if (sessRole === "host") battleChange(m, myName()); else sessSend(m);
+  }
+  function battleChange(m, name) { // the speaker device
+    if (m.t === "bput") (m.items || []).forEach((x) => {
+      if (!x || typeof x.id !== "string" || !x.item || battleList.length >= BATTLE_MAX || battleList.some((b) => b.id === x.id)) return;
+      battleList.push({ id: x.id, item: x.item, inf: x.inf || null, by: String(name || "Someone").slice(0, 30), who: String(m.who || "") });
+    });
+    if (m.t === "bdrop") { const out = new Set(m.ids || []); battleList = battleList.filter((b) => !(out.has(b.id) && b.who === m.who)); }
+    battleShare();
+    battleTook();
+  }
+  function battleShare() { sessSend({ t: "battle", list: battleList }); }
+  function battleTook() {
+    battleList.forEach((b) => {
+      if (!crate[b.id]) crate[b.id] = Object.assign({ _battle: true }, b.item);
+      if (b.inf && !info[b.id]) info[b.id] = b.inf;
+    });
+    battlePaint();
+    renderLib();
+  }
+  battlePaint = () => {
+    let o = source.querySelector('option[value="__battle"]');
+    if (sessRole && !o) { o = new Option("", "__battle"); source.insertBefore(o, source.options[1] || null); }
+    if (!sessRole && o) { if (source.value === "__battle") source.value = ""; o.remove(); o = null; }
+    if (o) o.textContent = "⚔ Battle crate (" + battleList.length + ")";
+  };
+  // + Bag on a friend's track: into your own crate.
+  function keepTrack(id, button) {
+    const t = battleItem(id).item;
+    button.disabled = true;
+    fetch(worker + "/set", { method: "POST", headers: { Authorization: "Bearer " + pin, "Content-Type": "application/json" },
+      body: JSON.stringify({ id, title: t.title, artist: t.artist, release: t.release || "", rkey: t.rkey || "", url: t.url || "", n: Number(id.split(":")[3]) || 0 }) })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http " + r.status))))
+      .then((r) => { crate[id] = Object.assign({ art: t.art }, r.item || t); say("+ In your crate: " + t.title); renderLib(); })
+      .catch(() => { button.disabled = false; say("Couldn't add it — try again."); });
   }
 
   // Who this device is, by its name in the session.
@@ -2287,8 +2415,8 @@
           tracks: sess.played.map((t) => ({ id: t.id, title: t.title, artist: t.artist, release: t.release, rkey: t.rkey, url: t.url, n: t.n, by: t.by })) }) });
       if (!r.ok) throw new Error("http " + r.status);
       sess.saved = sess.played.length;
-      say("Saved the tracklist (" + sess.saved + " tracks) as a shared set: it's in Set crate for everyone who played.");
-      sessNote("Saved: it's in Set crate for everyone who played.");
+      say("Saved the tracklist (" + sess.saved + " tracks) as a shared bag: it's in Record bags for everyone who played.");
+      sessNote("Saved: it's in Record bags for everyone who played.");
     } catch (e) { sessNote("Couldn't save the tracklist (" + e.message + "). Try again."); }
   }
   // A link that opens Decks with the code filled in.
@@ -2864,7 +2992,7 @@
     if (!sessRole) {
       sessBox.innerHTML = `<button type="button" class="pop-x" aria-label="Close">✕</button><h2>👥 Back to back</h2>
         <details class="howto"><summary>How?</summary><p class="sub">One device plays the speaker and starts the session; everyone else joins with its code, on their own
-          phone or tablet with headphones in. Everyone sees both decks and the mixer and can play them; each loads from their own record bag.</p></details>
+          phone or tablet with headphones in. Everyone sees both decks and the mixer and can play them; each loads from their own bags, and the ⚔ Battle crate holds what you share.</p></details>
         <div class="sess-row"><button type="button" class="btn" id="sess-start">🔊 Start a session on this device</button></div>
         <div class="sess-row"><input type="text" id="sess-code" maxlength="6" placeholder="Code" autocomplete="off" autocapitalize="characters" aria-label="Session code">
           <button type="button" class="btn" id="sess-join">🎧 Join</button></div>
@@ -2886,8 +3014,8 @@
       sessBox.querySelector("#sess-end").addEventListener("click", async () => {
         if (!confirm("End the session for everyone?")) return;
         const fresh = sess.played.length - sess.saved;
-        if (fresh > 0 && confirm("Save the tracklist (" + sess.played.length + " tracks) as a shared set for everyone who played?")) await saveTracklist();
-        endSession(sess.saved ? "Session ended. The tracklist is in Set crate for everyone who played." : "Session ended.");
+        if (fresh > 0 && confirm("Save the tracklist (" + sess.played.length + " tracks) as a shared bag for everyone who played?")) await saveTracklist();
+        endSession(sess.saved ? "Session ended. The tracklist is in Record bags for everyone who played." : "Session ended.");
       });
       sessBox.querySelector("#sess-save").addEventListener("click", saveTracklist);
       sessBox.querySelector("#sess-copy").addEventListener("click", () => shareLink());
@@ -2973,10 +3101,13 @@
   setInterval(() => decks.forEach((d) => d.tick()), 5); // tight loops even between frames
 
   // --- Start: load the crate --------------------------------------------------------------
-  source.addEventListener("change", renderLib);
+  source.addEventListener("change", () => {
+    if (source.value === "__likes" && !likeIds) loadLikes().then(renderLib);
+    renderLib();
+  });
   find.addEventListener("input", renderLib);
   if (!worker || !pin) {
-    libBox.innerHTML = '<p class="none">Enter your PIN first: open <a href="set.html">Set crate</a> and tap it to enter your PIN, then come back.</p>';
+    libBox.innerHTML = '<p class="none">Enter your PIN first: open <a href="set.html">Record bags</a> and tap it to enter your PIN, then come back.</p>';
     return;
   }
   call("/dj").then((doc) => djData.merge(doc)).catch(() => {});
@@ -2992,6 +3123,8 @@
       nextSig = "";
       Object.entries(lists).sort((x, y) => x[1].name.localeCompare(y[1].name))
         .forEach(([lid, li]) => source.appendChild(new Option((li.shared ? "👥 " : "") + li.name, lid)));
+      source.insertBefore(new Option("👍 My liked tracks", "__likes"), source.options[1] || null);
+      battlePaint();
       const chosen = localStorage.getItem("set-list");
       if (chosen && lists[chosen]) source.value = chosen;
       renderLib();

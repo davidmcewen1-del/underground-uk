@@ -347,7 +347,7 @@ def _asset_version():
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "The shop")]),
-    ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "🎧 My Selector"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "🎧 My Selector"), ("set.html", "🎒 Record bags"), ("dj.html", "Decks")]),
     ("Browse", [("labels.html", "Labels"), ("chat.html", "💬 Chat")]),
 ]
 # Pages used now and then: listed on the Settings page (⚙) instead of the bar.
@@ -402,7 +402,7 @@ PLAYER = """<div id="player" class="player" hidden>
   <div class="now"><strong id="pl-title"></strong><span id="pl-artist"></span></div>
   <button type="button" id="pl-up" class="pl-btn" aria-label="Thumbs up" aria-pressed="false">👍</button>
   <button type="button" id="pl-down" class="pl-btn" aria-label="Thumbs down" aria-pressed="false">👎</button>
-  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Set</button>
+  <button type="button" id="pl-set" class="pl-btn pl-rel" aria-pressed="false" hidden>+ Bag</button>
   <button type="button" id="pl-send" class="pl-btn pl-rel" aria-label="Send to a friend" hidden>📨</button>
   <button type="button" id="pl-next" class="pl-btn pl-rel" aria-label="Next release">Release ›</button>
   <button type="button" id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
@@ -509,7 +509,7 @@ def inbox_page(cfg):
  <div>
   <h1>📬 Inbox</h1>
   <p class="sub">What friends on the site have sent you. To send something, play it and tap <strong>📨</strong> in the
-  player; to share a set, pick it in Set crate and tap <strong>📨 Share</strong>.</p>
+  player; to share a record bag, pick it in Record bags and tap <strong>📨 Share</strong>.</p>
  </div>
 </header>
 <section class="filters" aria-label="Inbox">
@@ -529,7 +529,7 @@ def search_page(cfg):
   <p class="sub">Every record from every week: type part of a title, artist or label. Bandcamp's own search
   shows below, for records that never came up here.</p>
   <p class="sub search-tip"><strong>Got it on Spotify?</strong> In Spotify tap <strong>Share → Copy link</strong> on a track,
-  album or playlist and paste it here: it finds the records on Bandcamp, and a playlist can be copied into a set.</p>
+  album or playlist and paste it here: it finds the records on Bandcamp, and a playlist can be copied into a record bag.</p>
  </div>
 </header>
 <section class="filters search-bar" aria-label="Search">
@@ -555,7 +555,7 @@ def radio_page(cfg):
   <p class="sub">Ask My Selector to play your records: your likes, one track at a time, non-stop. Each next track is picked
   to sit close in tempo and key to the one before, with no artist or label twice in a row. It keeps playing while you look
   at other pages. With 🎚 Auto-mix it mixes like a DJ: beat-matched 16-bar blends with a bass swap, at the end of a phrase.
-  💡 Save this mix puts a pairing that worked in your set crate.</p>
+  💡 Save this mix puts a pairing that worked in your crate.</p>
   <p class="sub" id="radio-progress"></p>
  </div>
 </header>
@@ -847,9 +847,9 @@ def settings_page(cfg):
  </section>
  <section class="set-card" id="people-card" hidden>
   <h2>People</h2>
-  <p class="sub">Everyone you add gets their own PIN, likes, saved labels, set crate and sets. Tell them their PIN:
+  <p class="sub">Everyone you add gets their own PIN, likes, saved labels, crate and record bags. Tell them their PIN:
   they type it in Settings (or when they first tap 👍) on their own device. Removing someone locks them out; their
-  likes and sets are kept, so adding them again with a PIN brings it all back.</p>
+  likes and bags are kept, so adding them again with a PIN brings it all back.</p>
   <div class="gen-row"><span>Your name</span><span class="sub">what friends see on things you send</span>
    <input type="text" id="owner-name" maxlength="20" placeholder="Your name" aria-label="Your name" autocomplete="off">
    <button type="button" class="btn" id="owner-name-save">Save</button></div>
@@ -879,8 +879,8 @@ def dj_page(cfg):
     body = f"""<header class="top compact">
  <div>
   <h1>Decks</h1>
-  <p class="sub">Practise mixes with your Set crate: tempo with master tempo (keylock), sync, EQ, crossfader, headphone cue,
-  and record the mix. 🎧 Outputs sets where the master and the cue go. Auto mix plays the set chosen below in its
+  <p class="sub">Practise mixes with your record bags: tempo with master tempo (keylock), sync, EQ, crossfader, headphone cue,
+  and record the mix. 🎧 Outputs sets where the master and the cue go. Auto mix plays the bag chosen below in its
   order and mixes each track into the next, for when you just want to listen.</p>
  </div>
  <nav class="tabs-in" id="dj-tools"><button type="button" class="btn" id="dj-fullbtn">⛶ Full screen</button>
@@ -964,7 +964,7 @@ def welcome_page(cfg):
  <ul class="home-points">
   <li><strong>The shop</strong> puts what suits you at the front, and learns from every 👍 and 👎.</li>
   <li><strong>My Selector</strong> plays your likes non-stop and mixes them like a DJ.</li>
-  <li><strong>The Decks</strong> and the set crate for working out your sets.</li>
+  <li><strong>The Decks</strong> and your record bags for working out your sets.</li>
   <li><strong>The chat</strong>: rooms for dropping records, and messages between the crew.</li>
  </ul>
  <form id="home-pin" class="home-pin">
@@ -1028,17 +1028,17 @@ def set_page(cfg):
     the vote server (live) and docs/set-data.json (tempo, key, price: filled in hourly)."""
     body = f"""<header class="top">
  <div>
-  <h1>Set crate</h1>
-  <p class="sub">Every track you save with <strong>+ Set</strong>, and the sets you build from them. Tempo and key come
+  <h1>🎒 Record bags</h1>
+  <p class="sub">Every track you save with <strong>+ Bag</strong>, and the record bags you pack from them (they're private to you). Tempo and key come
   from the Bandcamp audio at the next hourly update (estimates: check them in your DJ software).</p>
  </div>
 </header>
-<section class="set-bar" aria-label="Sets">
+<section class="set-bar" aria-label="Record bags">
  <label>Showing <select id="set-pick"><option value="">All saved tracks</option></select></label>
  <button type="button" class="btn play-set" id="set-play">▶ Play</button>
- <button type="button" class="btn" id="set-new">+ New set</button>
+ <button type="button" class="btn" id="set-new">+ New bag</button>
  <button type="button" class="btn" id="set-rename" hidden>Rename</button>
- <button type="button" class="btn" id="set-delete" hidden>Delete set</button>
+ <button type="button" class="btn" id="set-delete" hidden>Delete bag</button>
  <button type="button" class="btn" id="set-collab" hidden>👥 Make it shared</button>
  <button type="button" class="btn" id="set-share" hidden>📨 Send a copy</button>
  <span id="set-who" class="status set-who" hidden></span>
@@ -1054,7 +1054,7 @@ def set_page(cfg):
 </section>
 <main class="genres"><div id="set-list" class="set-list"></div></main>
 {PLAYER}"""
-    return _page("Set crate", body, "", cfg["votes"]["worker_url"])
+    return _page("Record bags", body, "", cfg["votes"]["worker_url"])
 
 
 def liked_page(cfg, digests, all_votes):
