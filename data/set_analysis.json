@@ -12,6 +12,15 @@
   "key": "A minor",
   "seconds": 397
  },
+ "bc:album:1753641707:3": {
+  "art": "https://f4.bcbits.com/img/a3818580990_2.jpg",
+  "bpm": 109.56,
+  "camelot": "8A",
+  "checked": "2026-12-24",
+  "grid": 0.466,
+  "key": "A minor",
+  "seconds": 236
+ },
  "bc:album:2379588995:1": {
   "art": "https://f4.bcbits.com/img/a0927406751_2.jpg",
   "bpm": 120.0,
@@ -119,6 +128,15 @@
   "grid": 0.037,
   "key": "B minor",
   "seconds": 342
+ },
+ "bc:track:2148435995:0": {
+  "art": "https://f4.bcbits.com/img/a0248289823_2.jpg",
+  "bpm": 135.0,
+  "camelot": "2A",
+  "checked": "2026-12-24",
+  "grid": 0.419,
+  "key": "Eb minor",
+  "seconds": 336
  },
  "bc:track:3199065818:0": {
   "art": "https://f4.bcbits.com/img/a3756548607_2.jpg",

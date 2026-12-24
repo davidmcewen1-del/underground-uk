@@ -10,6 +10,17 @@
   "title": "Chicago",
   "url": "https://aotns.bandcamp.com/album/chicago"
  },
+ "bc:album:1753641707:3": {
+  "artist": "Desmond Chambers",
+  "at": "2026-12-24T00:42:23.136Z",
+  "bought": false,
+  "n": 3,
+  "note": "",
+  "release": "Haly Gully B/W The Morning Show",
+  "rkey": "bc:1753641707",
+  "title": "The Morning Show (Instrumental)",
+  "url": ""
+ },
  "bc:album:2379588995:1": {
   "artist": "FM Attack",
   "at": "2026-12-15T21:55:20.703Z",
@@ -108,6 +119,17 @@
   "rkey": "bc:1870249745",
   "title": "Go Berry",
   "url": "https://paurro.bandcamp.com/track/go-berry"
+ },
+ "bc:track:2148435995:0": {
+  "artist": "Zouratié Koné & The Astral Synth Transmitters",
+  "at": "2026-12-24T00:42:22.922Z",
+  "bought": false,
+  "n": 0,
+  "note": "",
+  "release": "Myhaka Mousso",
+  "rkey": "bc:2148435995",
+  "title": "Myhaka Mousso",
+  "url": ""
  },
  "bc:track:3199065818:0": {
   "artist": "Kléo",
