@@ -947,3 +947,10 @@ body.chat-owner .chat-open { display: flex; }
 /* Radio: auto-mix status and Save this mix */
 .radio-mix { max-width: 1400px; margin: 0 auto; padding: 0 20px 8px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .radio-mix:has(#radio-mix:empty):has(#mix-save[hidden]) { display: none; }
+
+/* Chat: records-only rooms (no message box), private messages */
+.chat-rooms-h { margin: 8px 12px 2px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.chat-room-hint { flex: 1; color: var(--muted); font-size: 0.9rem; }
+.chat:not(.in-dm) .chat-say input, .chat:not(.in-dm) .chat-send { display: none; }
+.chat.in-dm .chat-room-hint { display: none; }
+@media (max-width: 700px) { .chat-rooms-h { display: none; } .chat-room.dm { border: 1px solid var(--line); } }

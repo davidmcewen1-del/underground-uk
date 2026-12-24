@@ -955,7 +955,8 @@ def chat_page(cfg):
     body = f"""<header class="top compact">
  <div>
   <h1>💬 Chat</h1>
-  <p class="sub">Talk records with the crew. 🎵 shares what you're playing; tap a message to react, tap a name to see who it is.</p>
+  <p class="sub">Drop records in the rooms: 🎵 shares what you're playing, and everyone can react. To talk, message someone in
+  the crew privately (Messages). Tap a name to see who it is.</p>
  </div>
  <label class="chat-open" title="Let anyone who visits the site into the chat"><input type="checkbox"> Open to everyone</label>
 </header>
@@ -978,7 +979,8 @@ def chat_page(cfg):
     <button type="button" class="btn chat-share-post">Share</button><button type="button" class="btn chat-share-no">Not now</button></div>
    <form class="chat-say">
     <button type="button" class="chat-share-now" title="Share what's playing" aria-label="Share what's playing">🎵</button>
-    <input type="text" maxlength="400" placeholder="Message…" aria-label="Message" autocomplete="off">
+    <span class="chat-room-hint"></span>
+    <input type="text" maxlength="1000" placeholder="Message…" aria-label="Message" autocomplete="off">
     <button type="submit" class="chat-send" aria-label="Send">➤</button>
    </form>
    <p class="chat-status status" role="status"></p>

@@ -1,4 +1,5 @@
 // The chat page (chat.html), Messenger-style: rooms, bubbles, records you can play right here, reactions.
+// The rooms are for records only (version 21); talking is in private messages between the crew ("@name" here).
 // Everything is a tap: no commands to type (the room on the vote server still knows them; the buttons send them).
 // The crew come in with their PIN under their site name; visitors pick a nickname once the owner has opened it.
 // Everything people type goes on the page as text (textContent), never as HTML.
@@ -28,6 +29,21 @@
   function colour(nick) { let h = 0; for (const c of String(nick)) h = (h * 31 + c.charCodeAt(0)) % 360; return "hsl(" + h + " 70% 68%)"; }
   const send = (m) => { if (ws && ws.readyState === 1) ws.send(JSON.stringify(m)); else say("Not connected: trying again…"); };
   const command = (text) => send({ t: "say", chan: current, text });
+  const isDm = (name) => name.charAt(0) === "@";
+  const sendRecord = (rec) => send(isDm(current) ? { t: "dm", to: current.slice(1), rec } : { t: "rec", chan: current, rec });
+  // When you last looked at each private conversation (this device), for the unread counts.
+  const seen = (() => { try { return JSON.parse(localStorage.getItem("chat-seen") || "{}"); } catch (e) { return {}; } })();
+  const markSeen = (name) => { seen[name] = Date.now(); try { localStorage.setItem("chat-seen", JSON.stringify(seen)); } catch (e) { /* private mode */ } };
+  let people = [];
+  function dmRoom(nick) {
+    const key = "@" + nick;
+    return rooms[key] || (rooms[key] = { dm: true, joined: true, names: [], nodes: [], unread: 0, msgs: {}, loaded: false, at: 0, last: "" });
+  }
+  function openDm(nick) {
+    const r = dmRoom(nick);
+    if (!r.loaded) { r.loaded = true; send({ t: "dmhist", with: nick }); }
+    show("@" + nick);
+  }
 
   function textWithLinks(parent, text) {   // only Bandcamp links get through the room, so only those become links
     const re = /(https?:\/\/(?:[a-z0-9-]+\.)*bandcamp\.com\/\S*)/gi;
@@ -118,6 +134,30 @@
   // --- The rooms list --------------------------------------------------------------------------
   function paintRooms() {
     roomsEl.textContent = "";
+    if (me.crew) {
+      roomsEl.appendChild(el("h3", "chat-rooms-h", "Messages"));
+      const dms = Object.keys(rooms).filter(isDm).sort((a, b) => rooms[b].at - rooms[a].at);
+      for (const key of dms) {
+        const c = rooms[key];
+        const b = el("button", "chat-room dm" + (key === current ? " on" : ""));
+        b.type = "button";
+        const label = el("span", "chat-room-label", key.slice(1)); label.style.color = colour(key.slice(1));
+        b.appendChild(label);
+        if (c.unread) b.appendChild(el("span", "chat-unread", String(c.unread)));
+        b.title = c.last || "";
+        b.addEventListener("click", () => openDm(key.slice(1)));
+        roomsEl.appendChild(b);
+      }
+      const nb = el("button", "chat-room new", "＋ New message"); nb.type = "button";
+      nb.addEventListener("click", () => openSheet("Message someone in the crew", (box) => {
+        const here = Object.values(rooms).flatMap((r) => r.names || []).filter((n) => n.crew).map((n) => n.nick);
+        const list = [...new Set(people.concat(here))].filter((n) => n !== me.nick).sort((a, b) => a.localeCompare(b));
+        if (!list.length) box.appendChild(el("p", "chat-sheet-note", "Nobody else in the crew has been in the chat yet."));
+        for (const n of list) action(box, n, () => openDm(n));
+      }));
+      roomsEl.appendChild(nb);
+      roomsEl.appendChild(el("h3", "chat-rooms-h", "Rooms"));
+    }
     for (const { name } of allRooms) {
       const c = rooms[name] || {};
       const b = el("button", "chat-room" + (name === current ? " on" : ""));
@@ -141,10 +181,15 @@
     logEl.textContent = "";
     for (const n of c.nodes) logEl.appendChild(n);
     logEl.scrollTop = logEl.scrollHeight;
-    titleEl.textContent = roomName(name);
-    topicEl.textContent = c.topic || (me.crew ? "Tap ✎ to say what this room is for" : "");
+    const dm = isDm(name);
+    root.classList.toggle("in-dm", dm);
+    titleEl.textContent = dm ? name.slice(1) : roomName(name);
+    topicEl.textContent = dm ? "Private: only the two of you see this." : c.topic || (me.crew ? "Tap ✎ to say what this room is for" : "");
     whoBtn.textContent = "👥 " + c.names.length;
-    input.placeholder = "Message " + roomName(name) + "…";
+    whoBtn.hidden = dm; $(".chat-topic-edit").hidden = dm;
+    input.placeholder = dm ? "Message " + name.slice(1) + "…" : "";
+    $(".chat-room-hint").textContent = dm ? "" : "The rooms are for records: tap 🎵 to drop in what's playing." + (me.crew ? " To talk, message someone." : "");
+    if (dm) { markSeen(name); setTimeout(() => input.focus(), 0); }
     paintRooms();
     offerShare();
   }
@@ -166,6 +211,7 @@
   function action(box, label, fn, cls) { const b = el("button", "btn " + (cls || ""), label); b.type = "button"; b.addEventListener("click", () => { closeSheet(); fn(); }); box.appendChild(b); }
 
   function messageSheet(m) {
+    if (isDm(current)) return;
     openSheet(m.nick === me.nick ? "Your message" : m.nick + "'s message", (box) => {
       const row = el("div", "chat-sheet-reacts");
       for (const e of REACTS) {
@@ -181,6 +227,7 @@
   function personSheet(p) {
     openSheet(p.nick + badge(p), (box) => {
       box.appendChild(el("p", "chat-sheet-note", p.op ? "The host of the chat." : p.crew ? "In the crew: has a PIN for the site." : "A visitor."));
+      if (me.crew && p.crew && p.nick !== me.nick) action(box, "💬 Message " + p.nick, () => openDm(p.nick));
       if (me.owner && !p.op && p.nick !== me.nick) {
         action(box, "👋 Ask them to leave", () => command("/kick " + p.nick));
         if (!p.crew) action(box, "🚫 Ban from the chat", () => { if (confirm("Ban " + p.nick + "? They won't be able to come back from this address.")) command("/ban " + p.nick); }, "warn");
@@ -230,8 +277,7 @@
     const r = nowPlaying();
     if (!r) { say("Play something first (from the shop or anywhere), then tap 🎵 to share it."); return; }
     if (!/bandcamp\.com\//.test(r.url)) { say("Only records on Bandcamp can be shared here."); return; }
-    send({ t: "rec", chan: current, rec: r, text: input.value.trim() });
-    input.value = "";
+    sendRecord(r);
   });
   // A record sent here from the player's 📨 menu ("Post in chat").
   function offerShare() {
@@ -246,8 +292,7 @@
   $(".chat-share-post").addEventListener("click", () => {
     let rec = null;
     try { rec = JSON.parse(localStorage.getItem("chat-share") || "null"); } catch (e) { rec = null; }
-    if (rec) send({ t: "rec", chan: current, rec, text: input.value.trim() });
-    input.value = "";
+    if (rec) sendRecord(rec);
     dropShare();
   });
   $(".chat-share-no").addEventListener("click", dropShare);
@@ -264,6 +309,12 @@
         allRooms = m.channels;
         document.body.classList.toggle("chat-owner", !!m.owner);
         openSwitch.checked = m.open;
+        people = m.people || [];
+        for (const [nick, d] of Object.entries(m.dms || {})) {
+          const r = dmRoom(nick);
+          r.at = d.at; r.last = d.last;
+          r.unread = d.at > (seen["@" + nick] || 0) && !/^You: /.test(d.last) ? 1 : 0;
+        }
         say(m.owner && m.reports ? "⚑ " + m.reports + " report(s) waiting" : "You're " + m.nick + badge({ op: m.owner, crew: m.crew }));
         break;
       case "channels": allRooms = m.channels; paintRooms(); break;
@@ -275,6 +326,23 @@
         break;
       }
       case "parted": if (c) c.joined = false; show("#lobby"); break;
+      case "dm": {
+        const other = m.msg.from === me.nick ? m.msg.to : m.msg.from, key = "@" + other, r = dmRoom(other);
+        if (!people.includes(other)) people.push(other);
+        r.at = m.msg.at; r.last = m.msg.text || "🎵";
+        add(key, bubble(Object.assign({ nick: m.msg.from, crew: true }, m.msg)));
+        if (current === key) markSeen(key);
+        paintRooms();
+        break;
+      }
+      case "dmhist": {
+        const r = dmRoom(m.with);
+        r.nodes = m.history.length ? m.history.map((h) => bubble(Object.assign({ nick: h.from, crew: true }, h)))
+          : [note("Say hello, or send them a record with 🎵.")];
+        r.unread = 0;
+        if (current === "@" + m.with) show(current);
+        break;
+      }
       case "msg": if (rooms[m.msg.chan]) rooms[m.msg.chan].msgs[m.msg.id] = m.msg; add(m.msg.chan, bubble(m.msg)); break;
       case "react":
         if (c && c.msgs[m.id]) c.msgs[m.id].reacts = m.reacts;
@@ -321,9 +389,8 @@
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const text = input.value.trim();
-    if (!text) return;
-    // Plain chat only: a typed "/" is just text, so nobody runs a command by accident.
-    send({ t: "say", chan: current, text: text.replace(/^\/+/, "") });
+    if (!text || !isDm(current)) return;     // the rooms take records only: the box is only there in private messages
+    send({ t: "dm", to: current.slice(1), text });
     input.value = "";
   });
   window.addEventListener("pagehide", () => { closing = true; try { ws && ws.close(); } catch (e) { /* gone */ } });

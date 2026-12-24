@@ -843,6 +843,18 @@ const CHAT_KEEP = 200, CHAT_SEND = 100, CHAT_MAX_LEN = 400, CHAT_MAX_CHANNELS = 
 const CHAT_RESERVED = /^(owner|admin|administrator|op|operator|mod|moderator|crew|server|system|crate[-_]?digging|chanserv|nickserv)$/i;
 const chatClean = (s, n) => String(s || "").replace(/[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e]/g, " ").trim().slice(0, n);
 
+// A record as the chat keeps it: Bandcamp only, every field cleaned. null if it isn't one.
+function chatRecord(r) {
+  r = r || {};
+  const url = String(r.url || "");
+  if (!/^https:\/\/([a-z0-9-]+\.)*bandcamp\.com\//i.test(url)) return null;
+  const art = String(r.art || "");
+  return { key: chatClean(r.key, 40), title: chatClean(r.title, 120), artist: chatClean(r.artist, 120), url,
+    art: /^https:\/\/f4\.bcbits\.com\//.test(art) ? art : "", track: chatClean(r.track, 120),
+    ref: /^(bc|sp):(album|track):[A-Za-z0-9]{1,40}$/.test(String(r.ref || "")) ? String(r.ref) : "",
+    n: Number.isInteger(r.n) && r.n >= 0 && r.n < 200 ? r.n : undefined };
+}
+
 export class ChatRoom {
   constructor(state, env) { this.state = state; this.env = env; this.cfg = null; }
 
@@ -887,7 +899,8 @@ export class ChatRoom {
     const me = { id: Math.random().toString(36).slice(2, 8), nick, crew, owner, user: u.searchParams.get("user") || "", ip, chans: [], last: 0 };
     server.serializeAttachment(me);
     this.send(server, { t: "hello", nick, crew, owner, open: cfg.open, channels: cfg.channels.map((c) => ({ name: c, topic: cfg.topics[c] || "" })),
-      reports: owner ? cfg.reports.length : undefined });
+      reports: owner ? cfg.reports.length : undefined,
+      people: crew ? (await this.crewNames()).filter((n) => n !== nick) : undefined, dms: crew ? await this.dmIndex(nick) : undefined });
     await this.join(server, "#lobby");
     return new Response(null, { status: 101, webSocket: client });
   }
@@ -918,7 +931,7 @@ export class ChatRoom {
       if (msg) {
         cfg.reports.push({ chan, id: msg.id, nick: msg.nick, text: msg.text || (msg.rec && msg.rec.title) || "", by: me.nick, at: Date.now() });
         cfg.reports = cfg.reports.slice(-100); await this.save();
-        for (const w of this.socks()) if (this.who(w).owner) this.notice(w, "⚑ " + me.nick + " reported a message by " + msg.nick + " in " + chan + ". /reports to see them.");
+        for (const w of this.socks()) if (this.who(w).owner) this.notice(w, "⚑ " + me.nick + " reported “" + ((msg.rec && msg.rec.title) || msg.text || "") + "”, posted by " + msg.nick + " in " + chan + ". Tap it to delete it, or tap their name.");
       }
       this.notice(ws, "Thanks, the operator has been told.");
       return;
@@ -936,32 +949,52 @@ export class ChatRoom {
       this.tell(chan, { t: "react", chan, id: msg.id, reacts: r });
       return;
     }
+    if (m.t === "dm") { await this.dm(ws, me, m); return; }
+    if (m.t === "dmhist") { await this.dmHistory(ws, me, String(m.with || "")); return; }
     if (m.t !== "say" && m.t !== "rec") return;
     let text = chatClean(m.text, CHAT_MAX_LEN);
     if (m.t === "say" && text.startsWith("/")) { await this.command(ws, me, cfg, chan, text); return; }
+    // The rooms are for records only (version 21): no talk to look after. Talking is in private messages, crew only.
+    if (m.t === "say") { this.notice(ws, "The rooms are for records: share one with 🎵." + (me.crew ? " To talk, message someone in the crew." : "")); return; }
     if (!me.chans.includes(chan)) { this.notice(ws, "Join " + chan + " first."); return; }
     const now = Date.now(), gap = me.crew ? 1000 : 8000;
     if (now - me.last < gap) { this.notice(ws, "Slow down a little: one message every " + gap / 1000 + " seconds."); return; }
-    const links = text.match(/(https?:\/\/|www\.)\S+/gi) || [];
-    if (links.some((l) => !/^(https?:\/\/)?([a-z0-9-]+\.)*bandcamp\.com(\/|$)/i.test(l))) { this.notice(ws, "Only Bandcamp links can go in the chat."); return; }
-    const low = text.toLowerCase();
-    if (cfg.filter.some((w) => w && low.includes(w))) { this.notice(ws, "That message wasn't sent."); return; }
-    let rec;
-    if (m.t === "rec") {
-      const r = m.rec || {};
-      const url = String(r.url || "");
-      if (!/^https:\/\/([a-z0-9-]+\.)*bandcamp\.com\//i.test(url)) { this.notice(ws, "Only Bandcamp records can be posted."); return; }
-      const art = String(r.art || "");
-      rec = { key: chatClean(r.key, 40), title: chatClean(r.title, 120), artist: chatClean(r.artist, 120), url,
-        art: /^https:\/\/f4\.bcbits\.com\//.test(art) ? art : "", track: chatClean(r.track, 120),
-        ref: /^(bc|sp):(album|track):[A-Za-z0-9]{1,40}$/.test(String(r.ref || "")) ? String(r.ref) : "",
-        n: Number.isInteger(r.n) && r.n >= 0 && r.n < 200 ? r.n : undefined };
-    } else if (!text) return;
+    const rec = chatRecord(m.rec);
+    if (!rec) { this.notice(ws, "Only Bandcamp records can be posted."); return; }
     me.last = now; ws.serializeAttachment(me);
     const msg = { id: now.toString(36) + Math.random().toString(36).slice(2, 5), at: now, chan, nick: me.nick, crew: me.crew, op: me.owner,
-      me: !!m.me, text, rec };
+      text: "", rec };
     await this.keep(chan, msg);
     this.tell(chan, { t: "msg", msg });
+  }
+
+  // Private messages (version 21): between two of the crew, kept for the two of them (last 200 each pair).
+  dmKey(a, b) { return "d:" + [a.toLowerCase(), b.toLowerCase()].sort().join("|"); }
+  async crewNames() { return (await this.state.storage.get("crew")) || []; }
+  async dmIndex(nick) { return (await this.state.storage.get("di:" + nick.toLowerCase())) || {}; }
+  async dm(ws, me, m) {
+    if (!me.crew) { this.notice(ws, "Private messages are for the crew."); return; }
+    const to = (await this.crewNames()).find((n) => n.toLowerCase() === String(m.to || "").toLowerCase());
+    if (!to || to === me.nick) { this.notice(ws, "They can't be messaged here."); return; }
+    const now = Date.now();
+    if (now - (me.lastDm || 0) < 700) { this.notice(ws, "Slow down a little."); return; }
+    const text = chatClean(m.text, 1000), rec = m.rec ? chatRecord(m.rec) : null;
+    if (!text && !rec) return;
+    me.lastDm = now; ws.serializeAttachment(me);
+    const msg = { id: now.toString(36) + Math.random().toString(36).slice(2, 5), at: now, from: me.nick, to, text, rec: rec || undefined };
+    const key = this.dmKey(me.nick, to), h = (await this.state.storage.get(key)) || [];
+    h.push(msg);
+    await this.state.storage.put(key, h.slice(-CHAT_KEEP));
+    for (const [a, b] of [[me.nick, to], [to, me.nick]]) {
+      const ix = await this.dmIndex(a);
+      ix[b] = { at: now, last: (msg.from === a ? "You: " : "") + (text || "🎵 " + rec.title).slice(0, 60) };
+      await this.state.storage.put("di:" + a.toLowerCase(), ix);
+    }
+    for (const w of this.socks()) { const a = this.who(w); if (a.crew && (a.nick === me.nick || a.nick === to)) this.send(w, { t: "dm", msg }); }
+  }
+  async dmHistory(ws, me, other) {
+    if (!me.crew || !other) return;
+    this.send(ws, { t: "dmhist", with: other, history: ((await this.state.storage.get(this.dmKey(me.nick, other))) || []).slice(-CHAT_SEND) });
   }
 
   async command(ws, me, cfg, chan, line) {
