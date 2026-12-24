@@ -292,8 +292,8 @@ export default {
       let body;
       try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
       const b = body || {};
-      if (typeof b.admin === "boolean") {  // co-owners: the owner or a co-owner makes (or unmakes) them
-        if (b.name === user && !b.admin) return reply({ error: "You can't take your own co-owner rights away." }, 400);
+      if (typeof b.admin === "boolean") {  // co-owners: only the site owner makes (or unmakes) them
+        if (!owner) return reply({ error: "Only the site owner can make co-owners." }, 403);
         if (!(await env.VOTES.getWithMetadata("u:" + b.name)).metadata) return reply({ error: "no one called " + b.name }, 400);
         const list = (await adminList(env, true)).filter((n) => n !== b.name);
         if (b.admin) list.push(b.name);
@@ -302,6 +302,9 @@ export default {
         return reply({ ok: true, admins: list });
       }
       if (b.remove && b.name === user) return reply({ error: "You can't remove yourself." }, 400);
+      if (!owner && (await adminList(env)).includes(b.name) && (b.remove || typeof b.pin === "string")) {
+        return reply({ error: "Only the site owner can remove a co-owner or change their PIN." }, 403);
+      }
       if (typeof b.name !== "string" || !/^[A-Za-z][A-Za-z0-9 _-]{0,19}$/.test(b.name) || b.name.toLowerCase() === "owner") {
         return reply({ error: "Names: letters, numbers, spaces, - or _, up to 20, starting with a letter." }, 400);
       }
