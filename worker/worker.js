@@ -176,6 +176,7 @@ export default {
       return reply({ error: "unauthorised" }, 401);
     }
     const owner = user === "owner";
+    if (!owner) ctx.waitUntil(markSeen(env, user).catch(() => {}));
 
     const path = new URL(request.url).pathname;
 
@@ -261,7 +262,7 @@ export default {
       let cursor;
       do {
         const page = await env.VOTES.list({ prefix: "u:", cursor });
-        for (const k of page.keys) out[k.name.slice(2)] = { at: (k.metadata || {}).at || "" };
+        for (const k of page.keys) out[k.name.slice(2)] = { at: (k.metadata || {}).at || "", seen: (k.metadata || {}).seen || "" };
         cursor = page.list_complete ? undefined : page.cursor;
       } while (cursor);
       return reply(out);
@@ -303,7 +304,7 @@ export default {
       if (taken && taken !== b.name) return reply({ error: "That PIN is taken." }, 400);
       if (old.metadata && old.metadata.hash && old.metadata.hash !== hash) await env.VOTES.delete("k:" + old.metadata.hash);
       await env.VOTES.put("k:" + hash, b.name);
-      await env.VOTES.put("u:" + b.name, "", { metadata: { hash, at: (old.metadata && old.metadata.at) || new Date().toISOString() } });
+      await env.VOTES.put("u:" + b.name, "", { metadata: Object.assign({}, old.metadata || {}, { hash, at: (old.metadata && old.metadata.at) || new Date().toISOString() }) });
       return reply({ ok: true });
     }
 
@@ -781,6 +782,17 @@ async function bandcampFind(q) {
 }
 
 // Reads the track list from Bandcamp's own embedded player page for one release.
+// The day each person was last on (version 22), for the owner's People list: one save a day at most.
+const seenHere = new Map();
+async function markSeen(env, user) {
+  const day = new Date().toISOString().slice(0, 10);
+  if (seenHere.get(user) === day) return;
+  seenHere.set(user, day);
+  const u = await env.VOTES.getWithMetadata("u:" + user);
+  if (!u.metadata || u.metadata.seen === day) return;
+  await env.VOTES.put("u:" + user, "", { metadata: Object.assign({}, u.metadata, { seen: day }) });
+}
+
 async function bandcampTracks(ref, fresh) {
   const m = /^bc:(album|track):(\d{1,15})$/.exec(ref || "");
   if (!m) throw new Error("bad ref");
