@@ -45,10 +45,27 @@
   const audioUrl = (u) => (u.indexOf(worker + "/audio") === 0 ? u : worker + "/audio?u=" + encodeURIComponent(u));
   // Busy (version 22): the vote server or Bandcamp says not now. Auto-mix rests 20 minutes; the music carries on
   // without it (straight from Bandcamp).
-  let busyUntil = 0;
+  let busyUntil = 0, busyFull = null;
   const isBusy = () => Date.now() < busyUntil;
-  const restFor = () => { busyUntil = Date.now() + 20 * 60000; return new Error("busy"); };
+  const restFor = () => { busyUntil = Date.now() + 20 * 60000; busyFull = null; return new Error("busy"); };
+  // A place on the decks (version 22), as on the Decks page: auto-mix pulls music through the vote server too.
+  // No place: auto-mix rests 2 minutes, then asks again; the music carries on without it.
+  const pin = (() => { try { return localStorage.getItem("vote-pin") || ""; } catch (e) { return ""; } })();
+  const deviceId = (() => { try { let d = localStorage.getItem("device-id"); if (!d) { d = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); localStorage.setItem("device-id", d); } return d; } catch (e) { return "nodevice" + Date.now().toString(36); } })();
+  let placeAt = 0;
+  const placeCall = (action, keepalive) => fetch(worker + "/place", { method: "POST", keepalive: Boolean(keepalive),
+    headers: { Authorization: "Bearer " + (localStorage.getItem("vote-pin") || pin), "Content-Type": "application/json" }, body: JSON.stringify({ action, device: deviceId, kind: "mix" }) });
+  async function placeOk(force) {
+    if (!force && placeAt && Date.now() - placeAt < 60000) return;
+    let d;
+    try { d = await (await placeCall("take")).json(); } catch (e) { return; }
+    if (d && d.ok === false) { placeAt = 0; busyUntil = Date.now() + 2 * 60000; busyFull = d; throw new Error("busy"); }
+    if (d && d.ok) placeAt = Date.now();
+  }
+  function placeLeave(keepalive) { if (placeAt) { placeAt = 0; try { placeCall("leave", keepalive).catch(() => {}); } catch (e) { /* gone */ } } }
+  window.addEventListener("pagehide", () => placeLeave(true));
   async function fetchTrack(url) {
+    await placeOk();
     let res;
     try { res = await fetch(audioUrl(url)); } catch (e) { throw restFor(); }
     if (res.status === 429 || res.status === 503) throw restFor();
@@ -342,6 +359,7 @@
   setInterval(() => {
     if (plan && !plan.swapped && ctx.currentTime >= plan.tSwap) swap();
     if (!paused) { emit("timeupdate"); if (!plan) makePlan(); if (!next) prepare(); }
+    if (!paused && cur && placeAt && Date.now() - placeAt >= 60000) placeOk(true).catch(() => {});   // still here
   }, 1000);
 
   const api = {
@@ -372,7 +390,7 @@
       paused = true;
       emit("pause");
     },
-    stop() { loadId++; prepId++; cancelPlan(); if (cur) cur.drop(); cur = null; curUrl = ""; paused = true; next = null; },
+    stop() { loadId++; prepId++; cancelPlan(); if (cur) cur.drop(); cur = null; curUrl = ""; paused = true; next = null; placeLeave(); },
     poke() {
       setTimeout(() => {
         if (!cur || paused) return;
@@ -387,7 +405,8 @@
     // For the Radio page: what the mixer is doing.
     status() {
       if (setting("automix", mixDefault()) === "off") return "";
-      if (isBusy()) return "🎧 The decks are busy right now: auto-mix is resting and tracks play to their end. It tries again in a while.";
+      if (isBusy()) return busyFull ? "🎧 The decks are full (" + busyFull.max + " people on): auto-mix is resting and tracks play to their end. It tries again in a couple of minutes."
+        : "🎧 The decks are busy right now: auto-mix is resting and tracks play to their end. It tries again in a while.";
       if (!cur) return "";
       if (plan && !plan.swapped) {
         const left = plan.t0 - ctx.currentTime;
