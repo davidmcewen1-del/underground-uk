@@ -4022,6 +4022,99 @@
    }
   ]
  },
+ "bc:3363821385": {
+  "ref": "bc:album:3363821385",
+  "tracks": [
+   {
+    "bpm": 119.89,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 260,
+    "title": "Eshe Wo Kon Ho"
+   },
+   {
+    "bpm": 119.25,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 1,
+    "seconds": 390,
+    "title": "Mada Meho So"
+   },
+   {
+    "bpm": 124.98,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 2,
+    "seconds": 346,
+    "title": "Odo San Bra Fie"
+   },
+   {
+    "bpm": 121.69,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 3,
+    "seconds": 381,
+    "title": "Medo Menuanom (12\" Version)"
+   },
+   {
+    "bpm": 114.01,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 4,
+    "seconds": 216,
+    "title": "Mabre Agu"
+   },
+   {
+    "bpm": 120.12,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 5,
+    "seconds": 542,
+    "title": "Odo Refre Wo"
+   },
+   {
+    "bpm": 107.67,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 6,
+    "seconds": 492,
+    "title": "Efie Nnye"
+   },
+   {
+    "bpm": 118.94,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 7,
+    "seconds": 280,
+    "title": "Asew Watchman"
+   },
+   {
+    "bpm": 119.85,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 8,
+    "seconds": 330,
+    "title": "Mr. D.J."
+   },
+   {
+    "bpm": 107.06,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 9,
+    "seconds": 345,
+    "title": "Obi Abayewa"
+   },
+   {
+    "bpm": 119.26,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 10,
+    "seconds": 840,
+    "title": "Damfo Agoo / David Akofo / Obegyaa Nowa / Okwantuni Moboro (Medley)"
+   }
+  ]
+ },
  "bc:3367091013": {
   "ref": "bc:album:3367091013",
   "tracks": [

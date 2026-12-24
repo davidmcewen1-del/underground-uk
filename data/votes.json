@@ -3299,6 +3299,25 @@
   "url": null,
   "vote": -1
  },
+ "bc:2286170052": {
+  "artist": "Various Artists",
+  "at": "2026-12-24T01:09:05.496Z",
+  "kind": "because",
+  "label": "Soundway Records",
+  "radio": [],
+  "section": "electronic",
+  "tags": [
+   "electronic",
+   "funk",
+   "highlife",
+   "new release",
+   "nigeria",
+   "world music",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2286875319": {
   "artist": "Cerrero y la Marea",
   "at": "2026-12-13T16:03:06.381Z",
@@ -4352,7 +4371,7 @@
  },
  "bc:2605007279": {
   "artist": "Various Artists",
-  "at": "2026-12-23T21:08:49.251Z",
+  "at": "2026-12-24T01:12:06.979Z",
   "kind": "because",
   "label": "Soundway Records",
   "radio": [],
@@ -4367,7 +4386,7 @@
    "united kingdom"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:2614042847": {
   "artist": "Kublai",
@@ -6177,6 +6196,30 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:3363821385": {
+  "artist": "Various Artists",
+  "at": "2026-12-24T01:08:15.043Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "burger highlife",
+   "crossover",
+   "disco",
+   "funk",
+   "ghana",
+   "highlife",
+   "synth",
+   "world music"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:3364054093": {
   "artist": "The Womack Sisters",
