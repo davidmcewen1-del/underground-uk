@@ -847,7 +847,7 @@ def settings_page(cfg):
  </section>
  <section class="set-card" id="people-card" hidden>
   <h2>People</h2>
-  <p class="sub">Everyone you add gets their own PIN, likes, saved labels, crate and record bags. Tell them their PIN:
+  <p class="sub">Up to 50 members. Everyone you add gets their own PIN, likes, saved labels, crate and record bags. Tell them their PIN:
   they type it in Settings (or when they first tap 👍) on their own device. Removing someone locks them out; their
   likes and bags are kept, so adding them again with a PIN brings it all back.</p>
   <div class="gen-row"><span>Your name</span><span class="sub">what friends see on things you send</span>

@@ -318,6 +318,12 @@ export default {
       }
       if (typeof b.pin !== "string" || !/^[0-9A-Za-z]{6,20}$/.test(b.pin)) return reply({ error: "PINs: 6 to 20 letters or numbers." }, 400);
       if (b.pin === env.VOTE_KEY) return reply({ error: "That PIN is taken." }, 400);
+      // At most 50 members (version 22), co-owners included: Cloudflare's free lock and Bandcamp's goodwill.
+      if (!old.metadata) {
+        let count = 0, cursor;
+        do { const page = await env.VOTES.list({ prefix: "u:", cursor }); count += page.keys.length; cursor = page.list_complete ? undefined : page.cursor; } while (cursor);
+        if (count >= MEMBER_CAP) return reply({ error: "The site is full: " + MEMBER_CAP + " members. Remove someone who isn't using it to make room." }, 400);
+      }
       const hash = await pinHash(b.pin);
       const taken = await env.VOTES.get("k:" + hash);
       if (taken && taken !== b.name) return reply({ error: "That PIN is taken." }, 400);
@@ -801,6 +807,8 @@ async function bandcampFind(q) {
 }
 
 // Reads the track list from Bandcamp's own embedded player page for one release.
+const MEMBER_CAP = 50;
+
 // The admins' names, kept a minute in this copy of the worker (one read a minute, not one a request).
 const adminCache = { at: 0, list: [] };
 async function adminList(env, fresh) {
