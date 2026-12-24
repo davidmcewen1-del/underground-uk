@@ -177,10 +177,13 @@ export default {
     }
     const owner = user === "owner";
     if (!owner) ctx.waitUntil(markSeen(env, user).catch(() => {}));
+    // Co-owners ("admins", version 22): people given the owner's controls (People, the chat's host powers, Sound
+    // EQ). Their own likes and bags stay their own; the first owner's PIN (VOTE_KEY) can't be changed from here.
+    const admin = owner || (await adminList(env)).includes(user);
 
     const path = new URL(request.url).pathname;
 
-    if (path === "/check" && request.method === "GET") return reply({ ok: true, user });
+    if (path === "/check" && request.method === "GET") return reply({ ok: true, user, admin });
 
     // A deck session (version 11): every device in it joins one live room (a Durable Object named by the
     // session's code). The device that plays the speaker starts it ("host"); the others join ("guest").
@@ -199,7 +202,7 @@ export default {
 
     if (path === "/chat") {  // the crew: always in, under their site name
       const name = owner ? ((await env.VOTES.get("x:owner-name")) || "Site owner") : user;
-      return chatRoom({ crew: "1", user, nick: name });
+      return chatRoom({ crew: "1", user, nick: name, admin: admin ? "1" : "0" });
     }
 
     // --- Sending to each other (version 9): each person's inbox is one key, "x:inbox" under their prefix.
@@ -257,12 +260,13 @@ export default {
 
     // People: owner only.
     if (path === "/people" && request.method === "GET") {
-      if (!owner) return reply({ error: "owner only" }, 403);
+      if (!admin) return reply({ error: "owner only" }, 403);
+      const admins = await adminList(env);
       const out = {};
       let cursor;
       do {
         const page = await env.VOTES.list({ prefix: "u:", cursor });
-        for (const k of page.keys) out[k.name.slice(2)] = { at: (k.metadata || {}).at || "", seen: (k.metadata || {}).seen || "" };
+        for (const k of page.keys) out[k.name.slice(2)] = { at: (k.metadata || {}).at || "", seen: (k.metadata || {}).seen || "", admin: admins.includes(k.name.slice(2)) };
         cursor = page.list_complete ? undefined : page.cursor;
       } while (cursor);
       return reply(out);
@@ -284,10 +288,20 @@ export default {
       return reply({ ok: true });
     }
     if (path === "/people" && request.method === "POST") {
-      if (!owner) return reply({ error: "owner only" }, 403);
+      if (!admin) return reply({ error: "owner only" }, 403);
       let body;
       try { body = await request.json(); } catch { return reply({ error: "bad json" }, 400); }
       const b = body || {};
+      if (typeof b.admin === "boolean") {  // co-owners: the owner or a co-owner makes (or unmakes) them
+        if (b.name === user && !b.admin) return reply({ error: "You can't take your own co-owner rights away." }, 400);
+        if (!(await env.VOTES.getWithMetadata("u:" + b.name)).metadata) return reply({ error: "no one called " + b.name }, 400);
+        const list = (await adminList(env, true)).filter((n) => n !== b.name);
+        if (b.admin) list.push(b.name);
+        await env.VOTES.put("x:admins", JSON.stringify(list));
+        adminCache.at = 0;
+        return reply({ ok: true, admins: list });
+      }
+      if (b.remove && b.name === user) return reply({ error: "You can't remove yourself." }, 400);
       if (typeof b.name !== "string" || !/^[A-Za-z][A-Za-z0-9 _-]{0,19}$/.test(b.name) || b.name.toLowerCase() === "owner") {
         return reply({ error: "Names: letters, numbers, spaces, - or _, up to 20, starting with a letter." }, 400);
       }
@@ -295,6 +309,8 @@ export default {
       if (b.remove) {  // their votes and crate stay (add them again with a PIN to get it all back)
         if (old.metadata && old.metadata.hash) await env.VOTES.delete("k:" + old.metadata.hash);
         await env.VOTES.delete("u:" + b.name);
+        const admins = await adminList(env, true);
+        if (admins.includes(b.name)) { await env.VOTES.put("x:admins", JSON.stringify(admins.filter((n) => n !== b.name))); adminCache.at = 0; }
         return reply({ ok: true });
       }
       if (typeof b.pin !== "string" || !/^[0-9A-Za-z]{6,20}$/.test(b.pin)) return reply({ error: "PINs: 6 to 20 letters or numbers." }, 400);
@@ -782,6 +798,15 @@ async function bandcampFind(q) {
 }
 
 // Reads the track list from Bandcamp's own embedded player page for one release.
+// The admins' names, kept a minute in this copy of the worker (one read a minute, not one a request).
+const adminCache = { at: 0, list: [] };
+async function adminList(env, fresh) {
+  if (!fresh && Date.now() - adminCache.at < 60000) return adminCache.list;
+  adminCache.list = (await env.VOTES.get("x:admins", "json")) || [];
+  adminCache.at = Date.now();
+  return adminCache.list;
+}
+
 // The day each person was last on (version 22), for the owner's People list: one save a day at most.
 const seenHere = new Map();
 async function markSeen(env, user) {
@@ -918,7 +943,7 @@ export class ChatRoom {
 
   async fetch(request) {
     const u = new URL(request.url), cfg = await this.settings();
-    const crew = u.searchParams.get("crew") === "1", owner = u.searchParams.get("user") === "owner";
+    const crew = u.searchParams.get("crew") === "1", owner = crew && (u.searchParams.get("user") === "owner" || u.searchParams.get("admin") === "1");
     const ip = u.searchParams.get("ip") || "";
     let nick = chatClean(u.searchParams.get("nick"), 16);
     const refuse = (why, status) => u.searchParams.get("check")
