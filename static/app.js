@@ -700,7 +700,11 @@
     holder.appendChild(frame);
   }
 
-  const automixOn = () => { try { return localStorage.getItem("automix") !== "off"; } catch (e) { return true; } };
+  // Auto-mix: off unless switched on (version 22: each mixed track comes through the vote server, so it's
+  // opt-in for members); the site owner's devices start with it on.
+  const automixOn = () => {
+    try { const v = localStorage.getItem("automix"); return v ? v !== "off" : (localStorage.getItem("vote-user") || "owner") === "owner"; } catch (e) { return false; }
+  };
   const mixable = () => Boolean(shell && audio.setMix && worker && current && current.dataset.radio && radioState() && automixOn());
   function loadTrack(n) {
     trackNo = n;
