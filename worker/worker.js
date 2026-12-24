@@ -62,7 +62,18 @@ export default {
     else if (hour >= 8) ctx.waitUntil(startRun(env, { rebuild_only: "true" }));
   },
 
+  // "Busy" (version 22): when Cloudflare's daily limit is reached (a save refused) the pages get a plain
+  // 503 {error: "busy"} they can explain, instead of a crash.
   async fetch(request, env, ctx) {
+    try { return await this.handle(request, env, ctx); }
+    catch (e) {
+      if (!/limit|quota|too many/i.test(String((e && e.message) || e))) throw e;
+      return new Response(JSON.stringify({ error: "busy" }), { status: 503, headers: {
+        "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*", "Content-Type": "application/json" } });
+    }
+  },
+
+  async handle(request, env, ctx) {
     const cors = {
       "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
       "Access-Control-Allow-Headers": "Content-Type, Authorization, Range",
@@ -99,6 +110,7 @@ export default {
       const headers = { "User-Agent": "Mozilla/5.0", Referer: "https://bandcamp.com/" };
       if (range) headers.Range = range;
       const res = await fetch(src, { headers });
+      if (res.status === 403 || res.status === 429 || res.status === 503) return reply({ error: "busy" }, 503);  // Bandcamp says slow down
       if (!range && res.status === 200 && res.body) {
         const [mine, keep] = res.body.tee();
         ctx.waitUntil(caches.default.put(copyKey, new Response(keep, { headers: {
@@ -110,7 +122,10 @@ export default {
 
     if (url.pathname === "/tracks" && request.method === "GET") {
       try { return reply(await bandcampTracks(url.searchParams.get("ref"), url.searchParams.has("fresh"))); }
-      catch (e) { return reply({ error: String(e.message || e) }, 502); }
+      catch (e) {
+        if (/bandcamp (403|429|503)/.test(String(e.message))) return reply({ error: "busy" }, 503);  // Bandcamp says slow down
+        return reply({ error: String(e.message || e) }, 502);
+      }
     }
 
     // A Spotify link pasted in Search: what it is (track, album or playlist and its tracks), from Spotify's
