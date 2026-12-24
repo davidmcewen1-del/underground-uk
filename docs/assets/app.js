@@ -379,7 +379,7 @@
       <h2 id="welcome-h">${again ? "Styles you like" : "Welcome, " + String(who).replace(/[&<>"]/g, "")}</h2>
       ${again ? "" : `<p>A record shop of about 1000 records, old and new, restocked every week. Tap 👍 or 👎 on what you hear and it
       learns your taste: the shelves put what suits you at the front and get better with every vote. Your 👍 go in
-      <strong>Liked</strong>, and <strong>The Selector</strong> plays them non-stop.</p>`}
+      <strong>Liked</strong>, and <strong>My Selector</strong> plays them non-stop.</p>`}
       <p>To get you started, tick the styles you like (as many as you want). Your own likes take over after a dozen or so.</p>
       <div class="welcome-styles">${STYLES.map(([v, t]) => `<button type="button" class="chip" data-style="${v}" aria-pressed="${ticked.includes(v)}">${t}</button>`).join("")}</div>
       <p class="sub">Your pages pick them up at the next hourly update.</p>
@@ -1034,7 +1034,7 @@
     s.past = s.past.slice(-200);
     if (item) s.q = s.q.filter((x) => !(x.k === item.k && x.n === item.n));
     const next = item || s.q.shift() || radioPick(s, s.now);
-    if (!next) { radioOff(); say("The selector has nothing left to play" + (s.style ? " in “" + s.style + "”" : "") + "."); return; }
+    if (!next) { radioOff(); say("My Selector has nothing left to play" + (s.style ? " in “" + s.style + "”" : "") + "."); return; }
     s.now = next;
     radioFill(s);
     radioSave(s);
@@ -1137,7 +1137,7 @@
         try { localStorage.setItem("automix", mixBox.checked ? "on" : "off"); } catch (e) { /* private mode */ }
         if (!mixBox.checked && shell.mix) shell.mix.cancel();   // this track plays to its end, then the radio carries on as before
         else if (shell.mix) shell.mix.poke();
-        say(mixBox.checked ? "Auto-mix on: from the next track the selector mixes like a DJ." : "Auto-mix off: each track plays to its end.");
+        say(mixBox.checked ? "Auto-mix on: from the next track My Selector mixes like a DJ." : "Auto-mix off: each track plays to its end.");
       });
       mixLen.addEventListener("change", () => {
         try { localStorage.setItem("automix-length", mixLen.value); } catch (e) { /* private mode */ }
@@ -2511,7 +2511,7 @@
         links.appendChild(p);
       }
       if (r.player && r.player.startsWith("bc:") && worker) {
-        const rb = el("button", "btn", "🎧 Selector: play from this");
+        const rb = el("button", "btn", "🎧 My Selector: play from this");
         rb.type = "button";
         rb.title = "Play this record, then your likes that sit close to it in tempo and key";
         rb.addEventListener("click", () => radioStart("", { k: key, n: -1, title: "", rt: r.title, a: r.artist, l: r.label || "",
