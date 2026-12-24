@@ -896,12 +896,12 @@ export class ChatRoom {
     const refuse = (why, status) => u.searchParams.get("check")
       ? new Response(JSON.stringify({ open: cfg.open, ok: false, why }), { headers: { "Content-Type": "application/json" } })
       : new Response(why, { status });
-    if (!crew && !cfg.open) return refuse("The chat is crew-only for now.", 403);
+    if (!crew && !cfg.open) return refuse("The chat is for members only for now.", 403);
     if (!crew) {
       if (!/^[A-Za-z0-9_\-]{2,16}$/.test(nick)) return refuse("Pick a nickname: 2 to 16 letters, numbers, _ or -.", 400);
       if (CHAT_RESERVED.test(nick)) return refuse("That nickname is reserved.", 409);
       const crewNames = ((await this.state.storage.get("crew")) || []).map((n) => n.toLowerCase());
-      if (crewNames.includes(nick.toLowerCase())) return refuse("That nickname belongs to the crew.", 409);
+      if (crewNames.includes(nick.toLowerCase())) return refuse("That nickname belongs to a member.", 409);
       if (cfg.bans.some((b) => b.ip === ip || b.nick === nick.toLowerCase())) return refuse("You're banned from the chat.", 403);
       if (this.socks().some((w) => this.who(w).nick.toLowerCase() === nick.toLowerCase())) return refuse("That nickname is in use.", 409);
       if (this.socks().filter((w) => this.who(w).ip === ip && !this.who(w).crew).length >= 3) return refuse("Too many connections.", 429);
@@ -971,7 +971,7 @@ export class ChatRoom {
     let text = chatClean(m.text, CHAT_MAX_LEN);
     if (m.t === "say" && text.startsWith("/")) { await this.command(ws, me, cfg, chan, text); return; }
     // The rooms are for records only (version 21): no talk to look after. Talking is in private messages, crew only.
-    if (m.t === "say") { this.notice(ws, "The rooms are for records: share one with 🎵." + (me.crew ? " To talk, message someone in the crew." : "")); return; }
+    if (m.t === "say") { this.notice(ws, "The rooms are for records: share one with 🎵." + (me.crew ? " To talk, message another member." : "")); return; }
     if (!me.chans.includes(chan)) { this.notice(ws, "Join " + chan + " first."); return; }
     const now = Date.now(), gap = me.crew ? 1000 : 8000;
     if (now - me.last < gap) { this.notice(ws, "Slow down a little: one message every " + gap / 1000 + " seconds."); return; }
@@ -989,7 +989,7 @@ export class ChatRoom {
   async crewNames() { return (await this.state.storage.get("crew")) || []; }
   async dmIndex(nick) { return (await this.state.storage.get("di:" + nick.toLowerCase())) || {}; }
   async dm(ws, me, m) {
-    if (!me.crew) { this.notice(ws, "Private messages are for the crew."); return; }
+    if (!me.crew) { this.notice(ws, "Private messages are for members."); return; }
     const to = (await this.crewNames()).find((n) => n.toLowerCase() === String(m.to || "").toLowerCase());
     if (!to || to === me.nick) { this.notice(ws, "They can't be messaged here."); return; }
     const now = Date.now();
@@ -1031,7 +1031,7 @@ export class ChatRoom {
         return;
       }
       case "nick": {
-        if (me.crew) { this.notice(ws, "Crew nicknames are your site name."); return; }
+        if (me.crew) { this.notice(ws, "Members' nicknames are their site name."); return; }
         const n = chatClean(arg, 16), crewNames = ((await this.state.storage.get("crew")) || []).map((x) => x.toLowerCase());
         if (!/^[A-Za-z0-9_\-]{2,16}$/.test(n) || CHAT_RESERVED.test(n) || crewNames.includes(n.toLowerCase()) || this.find(n)) { this.notice(ws, "That nickname can't be used."); return; }
         const old = me.nick; me.nick = n; ws.serializeAttachment(me);
@@ -1052,7 +1052,7 @@ export class ChatRoom {
         const target = this.find(rest[0]);
         if (cmd.toLowerCase() === "ban") {
           const a = target ? this.who(target) : null;
-          if (a && a.crew) { this.notice(ws, "The crew can't be banned here: remove them in Settings → People."); return; }
+          if (a && a.crew) { this.notice(ws, "Members can't be banned here: remove them in Settings → People."); return; }
           cfg.bans.push({ nick: String(rest[0] || "").toLowerCase(), ip: a ? a.ip : "", at: Date.now() }); await this.save();
         }
         if (target && !this.who(target).owner) {
@@ -1077,8 +1077,8 @@ export class ChatRoom {
       case "open": {
         if (!op) { opOnly(); return; }
         cfg.open = /^(on|yes|1)$/i.test(arg); await this.save();
-        if (!cfg.open) for (const w of this.socks()) if (!this.who(w).crew) { this.notice(w, "The chat is crew-only again."); try { w.close(1000, "closed"); } catch (e) { /* gone */ } }
-        this.tell(null, { t: "notice", text: cfg.open ? "The chat is now open to everyone." : "The chat is crew-only now." });
+        if (!cfg.open) for (const w of this.socks()) if (!this.who(w).crew) { this.notice(w, "The chat is for members only again."); try { w.close(1000, "closed"); } catch (e) { /* gone */ } }
+        this.tell(null, { t: "notice", text: cfg.open ? "The chat is now open to everyone." : "The chat is for members only now." });
         return;
       }
       case "filter": {

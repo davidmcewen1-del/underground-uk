@@ -149,10 +149,10 @@
         roomsEl.appendChild(b);
       }
       const nb = el("button", "chat-room new", "＋ New message"); nb.type = "button";
-      nb.addEventListener("click", () => openSheet("Message someone in the crew", (box) => {
+      nb.addEventListener("click", () => openSheet("Message another member", (box) => {
         const here = Object.values(rooms).flatMap((r) => r.names || []).filter((n) => n.crew).map((n) => n.nick);
         const list = [...new Set(people.concat(here))].filter((n) => n !== me.nick).sort((a, b) => a.localeCompare(b));
-        if (!list.length) box.appendChild(el("p", "chat-sheet-note", "Nobody else in the crew has been in the chat yet."));
+        if (!list.length) box.appendChild(el("p", "chat-sheet-note", "No other member has been in the chat yet."));
         for (const n of list) action(box, n, () => openDm(n));
       }));
       roomsEl.appendChild(nb);
@@ -226,7 +226,7 @@
   }
   function personSheet(p) {
     openSheet(p.nick + badge(p), (box) => {
-      box.appendChild(el("p", "chat-sheet-note", p.op ? "The host of the chat." : p.crew ? "In the crew: has a PIN for the site." : "A visitor."));
+      box.appendChild(el("p", "chat-sheet-note", p.op ? "The host of the chat." : p.crew ? "A member: has a PIN for the site." : "A visitor."));
       if (me.crew && p.crew && p.nick !== me.nick) action(box, "💬 Message " + p.nick, () => openDm(p.nick));
       if (me.owner && !p.op && p.nick !== me.nick) {
         action(box, "👋 Ask them to leave", () => command("/kick " + p.nick));
@@ -249,7 +249,7 @@
     });
   });
   $(".chat-topic-edit").addEventListener("click", () => {
-    if (!me.crew) { say("Only the crew can say what a room is for."); return; }
+    if (!me.crew) { say("Only members can say what a room is for."); return; }
     const t = prompt("What's " + roomName(current) + " for?", (rooms[current] || {}).topic || "");
     if (t !== null) command("/topic " + t);
   });
@@ -363,7 +363,7 @@
       case "topic": if (c) { c.topic = m.topic; add(m.chan, note(m.nick + " says this room is for: " + m.topic)); if (m.chan === current) topicEl.textContent = m.topic; } break;
       case "names": if (c) c.names = m.names; break;
       case "notice":
-        if (/^The chat is (now open|crew-only)/.test(m.text)) openSwitch.checked = /open/.test(m.text);
+        if (/^The chat is (now open|for members only)/.test(m.text)) openSwitch.checked = /open/.test(m.text);
         add(current, note(m.text, "notice"));
         break;
     }
@@ -401,7 +401,7 @@
   const nickIn = gate.querySelector("input"), gateNote = gate.querySelector(".chat-gate-note");
   try { nickIn.value = localStorage.getItem("chat-nick") || ""; } catch (e) { /* private mode */ }
   fetch(worker + "/chat-check").then((r) => r.json()).then((s) => {
-    if (!s.open) { gateNote.textContent = "The chat is just for the crew at the moment. In the crew? Tap any 👍 in the shop to enter your PIN, then come back."; gate.querySelector("form").hidden = true; }
+    if (!s.open) { gateNote.textContent = "The chat is just for members at the moment. A member? Sign in with your PIN on the home page, then come back."; gate.querySelector("form").hidden = true; }
   }).catch(() => { gateNote.textContent = "Can't reach the chat right now."; });
   gate.querySelector("form").addEventListener("submit", async (e) => {
     e.preventDefault();

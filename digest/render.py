@@ -965,7 +965,7 @@ def welcome_page(cfg):
   <li><strong>The shop</strong> puts what suits you at the front, and learns from every 👍 and 👎.</li>
   <li><strong>My Selector</strong> plays your likes non-stop and mixes them like a DJ.</li>
   <li><strong>The Decks</strong> and your record bags for working out your sets.</li>
-  <li><strong>The chat</strong>: rooms for dropping records, and messages between the crew.</li>
+  <li><strong>The chat</strong>: rooms for dropping records, and private messages between members.</li>
  </ul>
  <form id="home-pin" class="home-pin">
   <label for="home-pin-in">Your PIN</label>
@@ -986,8 +986,8 @@ def chat_page(cfg):
     body = f"""<header class="top compact">
  <div>
   <h1>💬 Chat</h1>
-  <p class="sub">Drop records in the rooms: 🎵 shares what you're playing, and everyone can react. To talk, message someone in
-  the crew privately (Messages). Tap a name to see who it is.</p>
+  <p class="sub">Drop records in the rooms: 🎵 shares what you're playing, and everyone can react. To talk, send another
+  member a private message (Messages). Tap a name to see who it is.</p>
  </div>
  <label class="chat-open" title="Let anyone who visits the site into the chat"><input type="checkbox"> Open to everyone</label>
 </header>
