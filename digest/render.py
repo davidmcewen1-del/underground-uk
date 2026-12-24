@@ -959,8 +959,8 @@ def welcome_page(cfg):
     body = """<main class="home">
  <p class="home-mark" aria-hidden="true">💿</p>
  <h1>Crate Digging</h1>
- <p class="home-lede">A record shop that's always open: about a thousand records, old and new, restocked every week.
- Soul, jazz, funk, disco, broken beat, reissues and label digs, records off the radio and from the shops, picked by ear and by taste.</p>
+ <p class="home-lede">A record shop that's always open: about a thousand records, old and new, restocked every week
+ from the radio, the shops and label digs. It learns what you like as you listen, so the shelves end up yours.</p>
  <ul class="home-points">
   <li><strong>The shop</strong> puts what suits you at the front, and learns from every 👍 and 👎.</li>
   <li><strong>My Selector</strong> plays your likes non-stop and mixes them like a DJ.</li>
