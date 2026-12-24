@@ -949,6 +949,14 @@
     if (la === lb) return steps === 0 ? 0 : steps === 1 ? 1 : 2 + steps;
     return steps === 0 ? 1 : 3 + steps;
   };
+  // What My Selector has played lately on this device (records' keys, newest last), kept between visits, so a new
+  // start doesn't go back over the same records: each start is a fresh, random order.
+  const heardKey = "radio-heard";
+  const heardList = () => { try { return JSON.parse(localStorage.getItem(heardKey) || "[]"); } catch (e) { return []; } };
+  function heard(k) {
+    if (!k) return;
+    try { const l = heardList().filter((x) => x !== k); l.push(k); localStorage.setItem(heardKey, JSON.stringify(l.slice(-400))); } catch (e) { /* private mode */ }
+  }
   function radioPick(s, prev) {
     const items = radioData && radioData.items || [];
     const chain = s.past.concat(s.now ? [s.now] : [], s.q); // everything played, playing and queued, in order
@@ -965,6 +973,10 @@
       return items.filter((x) => filter(x) && !recent.has(x.k) && !lastArtists.has(x.a.toLowerCase()) && !lastLabels.has((x.l || "").toLowerCase()));
     };
     let pool = fresh((x) => liked(x) && inStyle(x), s.style && !s.widened ? 1 : 0.75);
+    // Leave out what was played in earlier visits too, as long as about a quarter of the choice is left.
+    const before = heardList(), recentBefore = new Set(before.slice(-Math.floor(new Set(items.map((x) => x.k)).size * 0.75)));
+    const unheard = pool.filter((x) => !recentBefore.has(x.k));
+    if (unheard.length >= Math.max(3, pool.length / 4)) pool = unheard;
     if (!pool.length && s.style && !s.widened) {
       // Everything in the style has played: carry on with the rest of your likes (similar tags still win, below).
       s.widened = true;
@@ -982,7 +994,7 @@
     if (!pool.length) return null;
     let flow = "relaxed";
     try { flow = localStorage.getItem("radio-flow") || "relaxed"; } catch (e) { /* default */ }
-    if (flow === "shuffle") return pool[Math.floor(Math.random() * pool.length)];
+    if (flow === "shuffle" || !prev) return pool[Math.floor(Math.random() * pool.length)]; // a start: anywhere at all
     const scored = pool.map((x) => {
       let pen = Math.random() * (flow === "tight" ? 1.5 : 6);
       if (prev && prev.bpm && x.bpm) {
@@ -1036,6 +1048,7 @@
     const next = item || s.q.shift() || radioPick(s, s.now);
     if (!next) { radioOff(); say("My Selector has nothing left to play" + (s.style ? " in “" + s.style + "”" : "") + "."); return; }
     s.now = next;
+    heard(next.k);
     radioFill(s);
     radioSave(s);
     const card = radioCard(next, () => play(card));
@@ -1059,6 +1072,7 @@
       s.past = s.past.slice(-200);
       s.q = s.q.filter((x) => x.k !== item.k);
       s.now = item;
+      heard(item.k);
     }
     const card = radioCard(item, () => play(card));
     const spot = document.getElementById("radio-now");
