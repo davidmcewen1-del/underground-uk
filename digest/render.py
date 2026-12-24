@@ -347,7 +347,7 @@ def _asset_version():
 
 SITE_NAV = [  # (group, [(page, label)]): the same bar on every page
     ("Listen", [("index.html", "The shop")]),
-    ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "📻 Radio"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
+    ("Mine", [("liked.html", "👍 Liked"), ("radio.html", "🎧 The Selector"), ("set.html", "Set crate"), ("dj.html", "Decks")]),
     ("Browse", [("labels.html", "Labels"), ("chat.html", "💬 Chat")]),
 ]
 # Pages used now and then: listed on the Settings page (⚙) instead of the bar.
@@ -551,16 +551,16 @@ def radio_page(cfg):
     tempo and key (the page script reads radio-data.json, made by the hourly update)."""
     body = f"""<header class="top">
  <div>
-  <h1>📻 Radio</h1>
-  <p class="sub">Your liked records, one track at a time, non-stop. Each next track is picked to sit close in tempo and
-  key to the one before, with no artist or label twice in a row. It keeps playing while you look at other pages.
-  With 🎚 Auto-mix it mixes like a DJ: beat-matched 16-bar blends with a bass swap, at the end of a phrase.
+  <h1>🎧 The Selector</h1>
+  <p class="sub">Ask the selector to play your records: your likes, one track at a time, non-stop. Each next track is picked
+  to sit close in tempo and key to the one before, with no artist or label twice in a row. It keeps playing while you look
+  at other pages. With 🎚 Auto-mix it mixes like a DJ: beat-matched 16-bar blends with a bass swap, at the end of a phrase.
   💡 Save this mix puts a pairing that worked in your set crate.</p>
   <p class="sub" id="radio-progress"></p>
  </div>
 </header>
-<section class="filters radio-bar" aria-label="Radio">
- <button type="button" class="btn" id="radio-start">▶ Start radio</button>
+<section class="filters radio-bar" aria-label="The Selector">
+ <button type="button" class="btn" id="radio-start">▶ Select for me</button>
  <label>Style <select id="radio-style"><option value="">All my likes</option></select></label>
  <button type="button" class="btn" id="radio-stop" hidden>■ Stop</button>
  <label title="Mix each track into the next, like a DJ"><input type="checkbox" id="automix"> 🎚 Auto-mix</label>
@@ -576,10 +576,10 @@ def radio_page(cfg):
 <main class="genres radio">
  <h2 class="radio-h" id="radio-now-h" hidden>Now playing</h2><div class="grid" id="radio-now"></div>
  <h2 class="radio-h" id="radio-next-h" hidden>Up next</h2><div class="grid" id="radio-next"></div>
- <h2 class="radio-h" id="radio-past-h" hidden>Played on the radio</h2><div class="grid" id="radio-past"></div>
+ <h2 class="radio-h" id="radio-past-h" hidden>Already played</h2><div class="grid" id="radio-past"></div>
 </main>
 {PLAYER}"""
-    return _page("Radio", body, "", cfg["votes"]["worker_url"])
+    return _page("The Selector", body, "", cfg["votes"]["worker_url"])
 
 
 def search_index(digests):
@@ -836,7 +836,7 @@ def settings_page(cfg):
    <option value="off">Keep playing this one</option></select></label>
   <label class="gen-row"><span>Records only on Spotify</span><select id="set-bconly"><option value="off">Show them (marked Spotify)</option>
    <option value="on">Hide them (Bandcamp only)</option></select></label>
-  <label class="gen-row"><span>Radio flow</span><select id="set-flow"><option value="tight">Tight: closest tempo and key</option>
+  <label class="gen-row"><span>Selector flow</span><select id="set-flow"><option value="tight">Tight: closest tempo and key</option>
    <option value="relaxed">Relaxed: close, with some surprises</option><option value="shuffle">Shuffle: any order</option></select></label>
   <label class="gen-row"><span>Keys shown as</span><select id="set-keys"><option value="camelot">Camelot (8A)</option>
    <option value="musical">Musical (A minor)</option><option value="both">Both (8A (A minor))</option></select></label>
@@ -1082,7 +1082,7 @@ def liked_parts(digests, all_votes):
     sections = sections or '<p class="none">Nothing liked yet: tap 👍 on a release you love.</p>'
     subs = f"""<p class="sub">{sum(1 for r in releases if r.get("spotify_url"))} of {len(releases)} found on Spotify (the Spotify button opens
   the album there, to add it); the rest have a Find on Spotify search. Each new like is looked up within the hour.</p>
-  <p class="sub"><a href="radio.html">📻 Radio</a> plays them non-stop, one track at a time, matched by tempo and key.</p>
+  <p class="sub"><a href="radio.html">🎧 The Selector</a> plays them non-stop, one track at a time, matched by tempo and key.</p>
   <p class="sub">{len(releases)} releases you've liked ({playable} playable here), newest first: all of them, then a
   playlist for each style tag on 3 or more (a record can be in several). ▶ Play all plays one playlist through.
   Updated every hour from 8am to midnight.</p>"""

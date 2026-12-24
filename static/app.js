@@ -977,7 +977,7 @@
     s.past = s.past.slice(-200);
     if (item) s.q = s.q.filter((x) => !(x.k === item.k && x.n === item.n));
     const next = item || s.q.shift() || radioPick(s, s.now);
-    if (!next) { radioOff(); say("The radio has nothing left to play" + (s.style ? " in “" + s.style + "”" : "") + "."); return; }
+    if (!next) { radioOff(); say("The selector has nothing left to play" + (s.style ? " in “" + s.style + "”" : "") + "."); return; }
     s.now = next;
     radioFill(s);
     radioSave(s);
@@ -1057,7 +1057,7 @@
     radioPaint = () => {
       const s = radioState();
       stopBtn.hidden = !s;
-      startBtn.textContent = s ? "↻ Start again" : "▶ Start radio";
+      startBtn.textContent = s ? "↻ Start again" : "▶ Select for me";
       if (!s) { ["radio-now", "radio-next"].forEach((id) => section(id, [])); return; }
       if (s.style) styleSel.value = s.style;
       const playing = current && current.dataset.radio && current.dataset.key === (s.now || {}).k;
@@ -1080,7 +1080,7 @@
         try { localStorage.setItem("automix", mixBox.checked ? "on" : "off"); } catch (e) { /* private mode */ }
         if (!mixBox.checked && shell.mix) shell.mix.cancel();   // this track plays to its end, then the radio carries on as before
         else if (shell.mix) shell.mix.poke();
-        say(mixBox.checked ? "Auto-mix on: from the next track the radio mixes like a DJ." : "Auto-mix off: each track plays to its end.");
+        say(mixBox.checked ? "Auto-mix on: from the next track the selector mixes like a DJ." : "Auto-mix off: each track plays to its end.");
       });
       mixLen.addEventListener("change", () => {
         try { localStorage.setItem("automix-length", mixLen.value); } catch (e) { /* private mode */ }
@@ -2454,7 +2454,7 @@
         links.appendChild(p);
       }
       if (r.player && r.player.startsWith("bc:") && worker) {
-        const rb = el("button", "btn", "📻 Radio from this");
+        const rb = el("button", "btn", "🎧 Selector: play from this");
         rb.type = "button";
         rb.title = "Play this record, then your likes that sit close to it in tempo and key";
         rb.addEventListener("click", () => radioStart("", { k: key, n: -1, title: "", rt: r.title, a: r.artist, l: r.label || "",
