@@ -6,14 +6,15 @@
 <meta name="theme-color" content="#141412">
 <meta name="robots" content="noindex, nofollow">
 <title>Chat</title>
-<link rel="stylesheet" href="assets/style.css?v=a2921815">
+<link rel="stylesheet" href="assets/style.css?v=bb123071">
 </head>
 <body data-worker="https://underground-votes.lab-works.workers.dev">
 <nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Crate Digging</a><div class="nav-links"><div class="nav-group"><span class="nav-head">Listen</span><a href="index.html" data-page="index.html">The shop</a></div><div class="nav-group"><span class="nav-head">Mine</span><a href="liked.html" data-page="liked.html">👍 Liked</a><a href="radio.html" data-page="radio.html">🎧 The Selector</a><a href="set.html" data-page="set.html">Set crate</a><a href="dj.html" data-page="dj.html">Decks</a></div><div class="nav-group"><span class="nav-head">Browse</span><a href="labels.html" data-page="labels.html">Labels</a><a href="chat.html" data-page="chat.html">💬 Chat</a></div></div><a class="nav-settings nav-search" href="search.html" data-page="search.html" aria-label="Search">🔍</a><a class="nav-settings nav-inbox" href="inbox.html" data-page="inbox.html" aria-label="Inbox">📬<span class="nav-count" hidden></span></a><a class="nav-settings nav-gear" href="settings.html" data-page="settings.html" aria-label="Settings">⚙</a></nav>
 <header class="top compact">
  <div>
   <h1>💬 Chat</h1>
-  <p class="sub">Talk records with the crew. 🎵 shares what you're playing; tap a message to react, tap a name to see who it is.</p>
+  <p class="sub">Drop records in the rooms: 🎵 shares what you're playing, and everyone can react. To talk, message someone in
+  the crew privately (Messages). Tap a name to see who it is.</p>
  </div>
  <label class="chat-open" title="Let anyone who visits the site into the chat"><input type="checkbox"> Open to everyone</label>
 </header>
@@ -36,7 +37,8 @@
     <button type="button" class="btn chat-share-post">Share</button><button type="button" class="btn chat-share-no">Not now</button></div>
    <form class="chat-say">
     <button type="button" class="chat-share-now" title="Share what's playing" aria-label="Share what's playing">🎵</button>
-    <input type="text" maxlength="400" placeholder="Message…" aria-label="Message" autocomplete="off">
+    <span class="chat-room-hint"></span>
+    <input type="text" maxlength="1000" placeholder="Message…" aria-label="Message" autocomplete="off">
     <button type="submit" class="chat-send" aria-label="Send">➤</button>
    </form>
    <p class="chat-status status" role="status"></p>
@@ -44,7 +46,7 @@
  </div>
  <div class="chat-sheet" hidden></div>
 </main>
-<script src="assets/chat.js?v=a2921815"></script>
+<script src="assets/chat.js?v=bb123071"></script>
 <div id="player" class="player" hidden>
  <div class="player-head">
   <button type="button" id="pl-prev" class="pl-btn pl-rel" aria-label="Previous release">‹ Release</button>
@@ -74,7 +76,7 @@
  </div>
  <div id="pl-frame"></div>
 </div>
-<script src="assets/eq.js?v=a2921815"></script>
-<script src="assets/app.js?v=a2921815"></script>
+<script src="assets/eq.js?v=bb123071"></script>
+<script src="assets/app.js?v=bb123071"></script>
 </body>
 </html>
