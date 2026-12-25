@@ -20,27 +20,6 @@
   "title": "FREEDOMPLATE10 Bopper Ranking - Majestic & Proud (Hand Cut 7'') *PRE ORDER ITEM",
   "upcoming": true
  },
- "bc:1020819048": {
-  "artist": "Margin Walkers",
-  "artwork": "https://f4.bcbits.com/img/a3979230939_2.jpg",
-  "bandcamp_url": "https://marginwalkers1.bandcamp.com/album/margin-walkers",
-  "city": "Glasgow, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "rock",
-  "key": "bc:1020819048",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "rock"
-  ],
-  "title": "Margin Walkers",
-  "upcoming": true
- },
  "bc:1023038909": {
   "artist": "Cardinal Black",
   "artwork": "https://f4.bcbits.com/img/a3417550009_2.jpg",
@@ -314,6 +293,25 @@
   "title": "Back to Life: Live At Moth Club",
   "upcoming": true
  },
+ "bc:1125742452": {
+  "artist": "YosH",
+  "artwork": "https://f4.bcbits.com/img/a0065929687_2.jpg",
+  "bandcamp_url": "https://yoshcrew.bandcamp.com/album/subhava-auricula-2",
+  "city": "Southampton, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:1125742452",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-15",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "Subhava - Auricula",
+  "upcoming": true
+ },
  "bc:1140128245": {
   "artist": "GANS",
   "artwork": "https://f4.bcbits.com/img/a2501844336_2.jpg",
@@ -440,6 +438,27 @@
   "title": "Catch The light",
   "upcoming": true
  },
+ "bc:1239013018": {
+  "artist": "Rameses B",
+  "artwork": "https://f4.bcbits.com/img/a1840878912_2.jpg",
+  "bandcamp_url": "https://ramesesb.bandcamp.com/album/nightwalker",
+  "city": "Leeds, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:1239013018",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-15",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Nightwalker",
+  "upcoming": true
+ },
  "bc:1276883837": {
   "artist": "Alex Nut, Sean Mccabe, Donsurf & Domu",
   "artwork": "https://f4.bcbits.com/img/a2482234428_2.jpg",
@@ -544,25 +563,25 @@
   "title": "ENGLAND TIL I CRY",
   "upcoming": true
  },
- "bc:1338960131": {
-  "artist": "Count Florida",
-  "artwork": "https://f4.bcbits.com/img/a2409326225_2.jpg",
-  "bandcamp_url": "https://countflorida.bandcamp.com/album/love-without-alarm",
+ "bc:1325767820": {
+  "artist": "PRZDNT",
+  "artwork": "https://f4.bcbits.com/img/a3169787662_2.jpg",
+  "bandcamp_url": "https://przdnt.bandcamp.com/album/il-diamante",
   "city": "Glasgow, UK",
   "discogs_url": null,
   "enriched": false,
-  "genre": "alternative",
-  "key": "bc:1338960131",
+  "genre": "electronic",
+  "key": "bc:1325767820",
   "label": null,
   "label_url": null,
-  "release_date": "2026-12-22",
+  "release_date": "2027-01-15",
   "self_released": true,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "alternative"
+   "electronic"
   ],
-  "title": "Love Without Alarm",
+  "title": "Il Diamante",
   "upcoming": true
  },
  "bc:1343265362": {
@@ -684,27 +703,6 @@
   ],
   "title": "MISANTHROPIC NIHILIST FRONT"
  },
- "bc:13961133": {
-  "artist": "Narotam Horn",
-  "artwork": "https://f4.bcbits.com/img/a2148520674_2.jpg",
-  "bandcamp_url": "https://narotamhorn.bandcamp.com/album/no-mud-no-lotus-live-session",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "jazz",
-  "key": "bc:13961133",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-23",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "jazz"
-  ],
-  "title": "No Mud, No Lotus (Live Session)",
-  "upcoming": true
- },
  "bc:1411057210": {
   "artist": "The Ninth Wave",
   "artwork": "https://f4.bcbits.com/img/a4168189786_2.jpg",
@@ -745,6 +743,46 @@
    "electronic"
   ],
   "title": "026_Bigchoc_Extrasensory",
+  "upcoming": true
+ },
+ "bc:1427534223": {
+  "artist": "Mums",
+  "artwork": "https://f4.bcbits.com/img/a4042714436_2.jpg",
+  "bandcamp_url": "https://yoshcrew.bandcamp.com/album/mums-get-up-extended-mix",
+  "city": "Southampton, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:1427534223",
+  "label": "YosH",
+  "label_key": "bc:yoshcrew",
+  "label_url": "https://yoshcrew.bandcamp.com",
+  "release_date": "2027-02-05",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "Mums - Get Up [Extended Mix]",
+  "upcoming": true
+ },
+ "bc:1428913532": {
+  "artist": "snaeb",
+  "artwork": "https://f4.bcbits.com/img/a3348515087_2.jpg",
+  "bandcamp_url": "https://gravitypleasure.bandcamp.com/album/online",
+  "city": "Glasgow, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:1428913532",
+  "label": "Gravity Pleasure",
+  "label_key": "bc:gravitypleasure",
+  "label_url": "https://gravitypleasure.bandcamp.com",
+  "release_date": "2027-02-11",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "online",
   "upcoming": true
  },
  "bc:143966319": {
@@ -814,6 +852,27 @@
   ],
   "title": "TARIM"
  },
+ "bc:1457949853": {
+  "artist": "Wilson Noir",
+  "artwork": "https://f4.bcbits.com/img/a1466265762_2.jpg",
+  "bandcamp_url": "https://wilsonnoir.bandcamp.com/album/between-states",
+  "city": "Cardiff, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:1457949853",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-12-30",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Between States",
+  "upcoming": true
+ },
  "bc:1471582002": {
   "artist": "The Slow Country",
   "artwork": "https://f4.bcbits.com/img/a0887194571_2.jpg",
@@ -833,27 +892,6 @@
    "alternative"
   ],
   "title": "Where We All Be",
-  "upcoming": true
- },
- "bc:1471863949": {
-  "artist": "Symternal",
-  "artwork": "https://f4.bcbits.com/img/a2805360820_2.jpg",
-  "bandcamp_url": "https://symternal.bandcamp.com/album/doors-of-perception",
-  "city": "Liverpool, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:1471863949",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-22",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Doors of Perception",
   "upcoming": true
  },
  "bc:1483507919": {
@@ -876,25 +914,47 @@
   "title": "Dispatch Blueprints 030",
   "upcoming": true
  },
- "bc:1487566541": {
-  "artist": "TROXY",
-  "artwork": "https://f4.bcbits.com/img/a2602095709_2.jpg",
-  "bandcamp_url": "https://troxyuk.bandcamp.com/album/divergent",
-  "city": "London, UK",
+ "bc:1485077867": {
+  "artist": "Rumps",
+  "artwork": "https://f4.bcbits.com/img/a1598988615_2.jpg",
+  "bandcamp_url": "https://yumyumrecords.bandcamp.com/album/no-more-troubles-ep-2",
+  "city": "Wales, UK",
   "discogs_url": null,
   "enriched": false,
   "genre": "electronic",
-  "key": "bc:1487566541",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-24",
-  "self_released": true,
+  "key": "bc:1485077867",
+  "label": "Yumyum Records",
+  "label_key": "bc:yumyumrecords",
+  "label_url": "https://yumyumrecords.bandcamp.com",
+  "release_date": "2027-02-05",
+  "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
    "electronic"
   ],
-  "title": "DIVERGENT",
+  "title": "No More Troubles Ep",
+  "upcoming": true
+ },
+ "bc:149593329": {
+  "artist": "Iron Altar",
+  "artwork": "https://f4.bcbits.com/img/a3363893551_2.jpg",
+  "bandcamp_url": "https://ironaltar.bandcamp.com/album/from-the-bones-of-the-earth",
+  "city": "Edinburgh, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "metal",
+  "key": "bc:149593329",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-29",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "metal"
+  ],
+  "title": "From the Bones of the Earth",
   "upcoming": true
  },
  "bc:154344470": {
@@ -935,27 +995,6 @@
    "alternative"
   ],
   "title": "Tiger's Eye",
-  "upcoming": true
- },
- "bc:1563731058": {
-  "artist": "Moon Moth",
-  "artwork": "https://f4.bcbits.com/img/a1737354629_2.jpg",
-  "bandcamp_url": "https://moonmoth.bandcamp.com/album/live-at-beckview-studios",
-  "city": "England, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "acoustic",
-  "key": "bc:1563731058",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-25",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "acoustic"
-  ],
-  "title": "Live At Beckview Studios",
   "upcoming": true
  },
  "bc:1571160434": {
@@ -1111,27 +1150,6 @@
   "title": "Stand Strong EP",
   "upcoming": true
  },
- "bc:1661345504": {
-  "artist": "Casey Spillman",
-  "artwork": "https://f4.bcbits.com/img/a3640321088_2.jpg",
-  "bandcamp_url": "https://caseyspillman.bandcamp.com/album/under-the-streetlight-ep-temp004",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:1661345504",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-23",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Under The Streetlight EP (TEMP004)",
-  "upcoming": true
- },
  "bc:1762036248": {
   "artist": "Yannis G",
   "artwork": "https://f4.bcbits.com/img/a1297726226_2.jpg",
@@ -1173,6 +1191,48 @@
    "experimental"
   ],
   "title": "In the Garden, In the Evening of Time",
+  "upcoming": true
+ },
+ "bc:1774852096": {
+  "artist": "The Newborn Spiders",
+  "artwork": "https://f4.bcbits.com/img/a3011452021_2.jpg",
+  "bandcamp_url": "https://thenewbornspiders.bandcamp.com/album/raw-psychosis",
+  "city": "Manchester, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "rock",
+  "key": "bc:1774852096",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-03-10",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "rock"
+  ],
+  "title": "Raw Psychosis",
+  "upcoming": true
+ },
+ "bc:1794665397": {
+  "artist": "Cymarshall Law & Slimline Mutha",
+  "artwork": "https://f4.bcbits.com/img/a4079219302_2.jpg",
+  "bandcamp_url": "https://slimlinemutha.bandcamp.com/album/the-peaceful-warrior-4-full-circle",
+  "city": "Rochester, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:1794665397",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-09",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "The Peaceful Warrior 4: Full Circle",
   "upcoming": true
  },
  "bc:1823371917": {
@@ -1217,6 +1277,27 @@
   "title": "Glued into the room",
   "upcoming": true
  },
+ "bc:1833412930": {
+  "artist": "Unknown Menace",
+  "artwork": "https://f4.bcbits.com/img/a2779435915_2.jpg",
+  "bandcamp_url": "https://unknownmenace.bandcamp.com/album/arc",
+  "city": "UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:1833412930",
+  "label": null,
+  "label_url": null,
+  "release_date": "2026-12-30",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Arc",
+  "upcoming": true
+ },
  "bc:1859221019": {
   "artist": "Mudd",
   "artwork": "https://f4.bcbits.com/img/a0321297941_2.jpg",
@@ -1258,27 +1339,6 @@
    "electronic"
   ],
   "title": "Homeland — Death",
-  "upcoming": true
- },
- "bc:1903864087": {
-  "artist": "Real Unicorns",
-  "artwork": "https://f4.bcbits.com/img/a2582399752_2.jpg",
-  "bandcamp_url": "https://realunicorns.bandcamp.com/album/kbtheginger-suite",
-  "city": "Leeds, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:1903864087",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-23",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "KBtheGINGER suite",
   "upcoming": true
  },
  "bc:1913138369": {
@@ -1513,6 +1573,27 @@
   "title": "Live Meditations",
   "upcoming": true
  },
+ "bc:2095790540": {
+  "artist": "Xybots",
+  "artwork": "https://f4.bcbits.com/img/a2930329948_2.jpg",
+  "bandcamp_url": "https://xybotsofficial.bandcamp.com/album/nebula",
+  "city": "Sheffield, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:2095790540",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-01",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Nebula",
+  "upcoming": true
+ },
  "bc:2107162740": {
   "artist": "Ectoplague",
   "artwork": "https://f4.bcbits.com/img/a1896910504_2.jpg",
@@ -1574,27 +1655,6 @@
    "jazz"
   ],
   "title": "At The Unity Theatre",
-  "upcoming": true
- },
- "bc:2200817443": {
-  "artist": "Nicola Madill",
-  "artwork": "https://f4.bcbits.com/img/a0265590336_2.jpg",
-  "bandcamp_url": "https://nicolamadill.bandcamp.com/album/winter-solstice",
-  "city": "Dundee, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "folk",
-  "key": "bc:2200817443",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "folk"
-  ],
-  "title": "Winter Solstice",
   "upcoming": true
  },
  "bc:2209438623": {
@@ -1660,6 +1720,28 @@
   "title": "Guilty Buildings",
   "upcoming": true
  },
+ "bc:2274699425": {
+  "artist": "Fenex",
+  "artwork": "https://f4.bcbits.com/img/a1131731109_2.jpg",
+  "bandcamp_url": "https://outsourcemusic.bandcamp.com/album/ferae-noctis-ep",
+  "city": "Bristol, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:2274699425",
+  "label": "Outsource Music",
+  "label_key": "bc:outsourcemusic",
+  "label_url": "https://outsourcemusic.bandcamp.com",
+  "release_date": "2026-12-27",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Ferae Noctis EP",
+  "upcoming": true
+ },
  "bc:2288175616": {
   "artist": "Ova Doce",
   "artwork": "https://f4.bcbits.com/img/a4009885108_2.jpg",
@@ -1681,27 +1763,6 @@
   "title": "Can'tcha Understand",
   "upcoming": true
  },
- "bc:229611917": {
-  "artist": "Become Ungovernable",
-  "artwork": "https://f4.bcbits.com/img/a2390867833_2.jpg",
-  "bandcamp_url": "https://becomeungovernable.bandcamp.com/album/butcher-gardener-singersongwriter",
-  "city": "Manchester, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "acoustic",
-  "key": "bc:229611917",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "acoustic"
-  ],
-  "title": "Butcher/Gardener/Singersongwriter",
-  "upcoming": true
- },
  "bc:2308171402": {
   "artist": "Jay McCore",
   "artwork": "https://f4.bcbits.com/img/a2837494420_2.jpg",
@@ -1721,27 +1782,6 @@
    "pop"
   ],
   "title": "Beautifully out of Sync",
-  "upcoming": true
- },
- "bc:2322691518": {
-  "artist": "Jaxx",
-  "artwork": "https://f4.bcbits.com/img/a1370456050_2.jpg",
-  "bandcamp_url": "https://jaxxdnb.bandcamp.com/album/jaxx-dr-kick-motives-lets-go-vamos",
-  "city": "Hertfordshire, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:2322691518",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-25",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Jaxx & Dr. Kick - Motives / Lets Go (Vamos)",
   "upcoming": true
  },
  "bc:2329185385": {
@@ -1786,25 +1826,25 @@
   "title": "Six Pints and Intimacy: Stripped Back and Live at the Glad Café",
   "upcoming": true
  },
- "bc:2343773402": {
-  "artist": "Brejner & The Teacher",
-  "artwork": "https://f4.bcbits.com/img/a1215889295_2.jpg",
-  "bandcamp_url": "https://brejnertheteacher-apparelmusic.bandcamp.com/album/hold-up-evm128-remix",
-  "city": "London, UK",
+ "bc:2338482586": {
+  "artist": "Primal",
+  "artwork": "https://f4.bcbits.com/img/a2689503603_2.jpg",
+  "bandcamp_url": "https://primaldnb.bandcamp.com/album/pulse08-lifetime",
+  "city": "UK",
   "discogs_url": null,
   "enriched": false,
   "genre": "electronic",
-  "key": "bc:2343773402",
+  "key": "bc:2338482586",
   "label": null,
   "label_url": null,
-  "release_date": "2026-12-25",
+  "release_date": "2027-01-01",
   "self_released": true,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
    "electronic"
   ],
-  "title": "Hold Up (EVM128 Remix)",
+  "title": "PULSE08 - Lifetime",
   "upcoming": true
  },
  "bc:2360340173": {
@@ -1913,26 +1953,32 @@
   "title": "Sour Tooth",
   "upcoming": true
  },
- "bc:2405668481": {
-  "artist": "Jason Baker & Ravi Verma",
-  "artwork": "https://f4.bcbits.com/img/a4091259530_2.jpg",
-  "bandcamp_url": "https://jasonbakeruk.bandcamp.com/album/beltane",
-  "city": "England, UK",
+ "bc:2407836721": {
+  "artist": "Samiel",
+  "artwork": "https://f4.bcbits.com/img/a0092172823_2.jpg",
+  "bandcamp_url": "https://ldhrecords.bandcamp.com/album/9mm-ldhq004",
+  "city": "Liverpool, UK",
   "discogs_url": null,
-  "enriched": false,
+  "enriched": true,
   "genre": "electronic",
-  "key": "bc:2405668481",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
+  "key": "bc:2407836721",
+  "label": "LDH Records",
+  "label_key": "bc:ldhrecords",
+  "label_url": "https://ldhrecords.bandcamp.com",
+  "release_date": "2027-01-05",
+  "self_released": false,
   "source": "bandcamp",
   "spotify_url": null,
+  "streams": 0,
   "tags": [
-   "electronic"
+   "140bpm",
+   "electronic",
+   "ukg",
+   "dub",
+   "dubstep",
+   "grime"
   ],
-  "title": "Beltane",
-  "upcoming": true
+  "title": "9MM [LDHQ004]"
  },
  "bc:2413532990": {
   "artist": "Mither",
@@ -2017,30 +2063,6 @@
   "title": "Eventually",
   "upcoming": true
  },
- "bc:2484522429": {
-  "artist": "Ghettofix Revolution, George Palmer",
-  "artwork": "https://f4.bcbits.com/img/a3315589204_2.jpg",
-  "bandcamp_url": "https://ghettofixrevolution.bandcamp.com/album/mr-babylon-lies-propaganda-riddim",
-  "city": "Norwich, UK",
-  "discogs_url": null,
-  "enriched": true,
-  "genre": "reggae",
-  "key": "bc:2484522429",
-  "label": "Ghettofix Revolution Records",
-  "label_key": "bc:ghettofixrevolution",
-  "label_url": "https://ghettofixrevolution.bandcamp.com",
-  "release_date": "2026-12-24",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "dancehall",
-   "dub",
-   "reggae",
-   "roots"
-  ],
-  "title": "Mr Babylon (Lies & Propaganda Riddim)"
- },
  "bc:2499740097": {
   "artist": "Scare Bears",
   "artwork": "https://f4.bcbits.com/img/a3986444396_2.jpg",
@@ -2060,6 +2082,27 @@
    "punk"
   ],
   "title": "The Leopards Will Eat Your Face",
+  "upcoming": true
+ },
+ "bc:2520675284": {
+  "artist": "Hale Zero",
+  "artwork": "https://f4.bcbits.com/img/a2896441513_2.jpg",
+  "bandcamp_url": "https://halezero.bandcamp.com/album/nobody-feat-alanya",
+  "city": "London, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:2520675284",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-01",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Nobody (feat. Alanya)",
   "upcoming": true
  },
  "bc:2554590685": {
@@ -2125,6 +2168,28 @@
   "title": "Triangle reshapes the O of my mouth",
   "upcoming": true
  },
+ "bc:2565432153": {
+  "artist": "KVN",
+  "artwork": "https://f4.bcbits.com/img/a1063056653_2.jpg",
+  "bandcamp_url": "https://darksideunleashed.bandcamp.com/album/talkin-the-loudest",
+  "city": "Glasgow, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:2565432153",
+  "label": "Darkside Unleashed",
+  "label_key": "bc:darksideunleashed",
+  "label_url": "https://darksideunleashed.bandcamp.com",
+  "release_date": "2027-01-08",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Talkin' The Loudest",
+  "upcoming": true
+ },
  "bc:2568089174": {
   "artist": "Various Artists",
   "artwork": "https://f4.bcbits.com/img/a1809942409_2.jpg",
@@ -2150,6 +2215,27 @@
    "liquid dnb"
   ],
   "title": "DNB Essentials Vol. 2 (Mixed & Curated By Diode)"
+ },
+ "bc:2568629142": {
+  "artist": "Kushtah",
+  "artwork": "https://f4.bcbits.com/img/a1326760281_2.jpg",
+  "bandcamp_url": "https://kushtah.bandcamp.com/album/spartan-ep",
+  "city": "UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:2568629142",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-08",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Spartan EP",
+  "upcoming": true
  },
  "bc:2583513473": {
   "artist": "Dave Stapleton",
@@ -2191,47 +2277,6 @@
    "rock"
   ],
   "title": "Magical Dayze",
-  "upcoming": true
- },
- "bc:2662588928": {
-  "artist": "TORMENTED",
-  "artwork": "https://f4.bcbits.com/img/a3974570287_2.jpg",
-  "bandcamp_url": "https://clandestinerecords.bandcamp.com/album/torment-mixxx",
-  "city": "Glasgow, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "alternative",
-  "key": "bc:2662588928",
-  "label": "Clan Destine Records",
-  "label_key": "bc:clandestinerecords",
-  "label_url": "https://clandestinerecords.bandcamp.com",
-  "release_date": "2026-12-23",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "alternative"
-  ],
-  "title": "TORMENT MIXXX",
-  "upcoming": true
- },
- "bc:2718000234": {
-  "artist": "Flexout Audio",
-  "artwork": "https://f4.bcbits.com/img/a2352961452_2.jpg",
-  "bandcamp_url": "https://flexoutaudio.bandcamp.com/album/15-years-of-flexout",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": null,
-  "key": "bc:2718000234",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-25",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [],
-  "title": "15 Years Of Flexout",
   "upcoming": true
  },
  "bc:2726428795": {
@@ -2296,48 +2341,6 @@
    "electronic"
   ],
   "title": "Do I See You There?",
-  "upcoming": true
- },
- "bc:2752614465": {
-  "artist": "4Real",
-  "artwork": "https://f4.bcbits.com/img/a4018355079_2.jpg",
-  "bandcamp_url": "https://4real-records.bandcamp.com/album/4rr002",
-  "city": "Norwich, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:2752614465",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-24",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "4RR002",
-  "upcoming": true
- },
- "bc:2772673794": {
-  "artist": "Martin Iveson",
-  "artwork": "https://f4.bcbits.com/img/a3680335076_2.jpg",
-  "bandcamp_url": "https://martiniveson.bandcamp.com/album/thought-e",
-  "city": "UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:2772673794",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-25",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Thought E",
   "upcoming": true
  },
  "bc:2787494656": {
@@ -2465,32 +2468,6 @@
   ],
   "title": "Beginnings vol2 (vinyl only)",
   "upcoming": true
- },
- "bc:2833589034": {
-  "artist": "Grinda",
-  "artwork": "https://f4.bcbits.com/img/a3227091344_2.jpg",
-  "bandcamp_url": "https://moceanrecords.bandcamp.com/album/mourning-dawn",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": true,
-  "genre": "electronic",
-  "key": "bc:2833589034",
-  "label": "M Ocean Records",
-  "label_key": "bc:moceanrecords",
-  "label_url": "https://moceanrecords.bandcamp.com",
-  "release_date": "2026-12-23",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "d&b",
-   "drum and bass",
-   "electronic",
-   "jungle",
-   "liquid drum & bass",
-   "pop"
-  ],
-  "title": "Mourning Dawn"
  },
  "bc:2866148846": {
   "artist": "Barney Ross-Smith",
@@ -2620,6 +2597,25 @@
   "title": "Midnight Fear - EP",
   "upcoming": true
  },
+ "bc:2930522396": {
+  "artist": "M Leonard",
+  "artwork": "https://f4.bcbits.com/img/a1516829431_2.jpg",
+  "bandcamp_url": "https://mleonard.bandcamp.com/album/son-of-man-of-quirk",
+  "city": "Manchester, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:2930522396",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-01",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "Son Of Man Of Quirk",
+  "upcoming": true
+ },
  "bc:293591609": {
   "artist": "Sister Wives",
   "artwork": "https://f4.bcbits.com/img/a0471535438_2.jpg",
@@ -2702,6 +2698,27 @@
    "metal"
   ],
   "title": "Homines Ex Machina",
+  "upcoming": true
+ },
+ "bc:2979601420": {
+  "artist": "Ruzz Guitar's Blues Revue",
+  "artwork": "https://f4.bcbits.com/img/a2610657229_2.jpg",
+  "bandcamp_url": "https://thebluesrevue.bandcamp.com/album/nowhere-to-hide",
+  "city": "Bristol, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "blues",
+  "key": "bc:2979601420",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-02-10",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "blues"
+  ],
+  "title": "Nowhere To Hide",
   "upcoming": true
  },
  "bc:2992144308": {
@@ -2790,27 +2807,6 @@
    "electronic"
   ],
   "title": "Stars Above",
-  "upcoming": true
- },
- "bc:3025304700": {
-  "artist": "samwooddoowmas",
-  "artwork": "https://f4.bcbits.com/img/a1306557162_2.jpg",
-  "bandcamp_url": "https://samwooddoowmas.bandcamp.com/album/the-longest-night",
-  "city": "Edinburgh, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:3025304700",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "The Longest Night",
   "upcoming": true
  },
  "bc:3048263528": {
@@ -3115,27 +3111,6 @@
   "title": "Long For You / Conversation",
   "upcoming": true
  },
- "bc:3217475776": {
-  "artist": "Dark Utopia",
-  "artwork": "https://f4.bcbits.com/img/a1478215704_2.jpg",
-  "bandcamp_url": "https://darkutopia.bandcamp.com/album/chuggers-rock",
-  "city": "Manchester, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:3217475776",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Chuggers Rock",
-  "upcoming": true
- },
  "bc:3223338917": {
   "artist": "James Chadwick Project",
   "artwork": "https://f4.bcbits.com/img/a3138632426_2.jpg",
@@ -3224,32 +3199,26 @@
   ],
   "title": "Three Years of Banished Beats"
  },
- "bc:3289687945": {
-  "artist": "Scheiß auf die Welt",
-  "artwork": "https://f4.bcbits.com/img/a0808885266_2.jpg",
-  "bandcamp_url": "https://clandestinerecords.bandcamp.com/album/schei-auf-die-welt",
-  "city": "Glasgow, UK",
+ "bc:3277131878": {
+  "artist": "Jimpster",
+  "artwork": "https://f4.bcbits.com/img/a0899205429_2.jpg",
+  "bandcamp_url": "https://jimpster.bandcamp.com/album/into-your-mind-ep",
+  "city": "England, UK",
   "discogs_url": null,
-  "enriched": true,
-  "genre": "alternative",
-  "key": "bc:3289687945",
-  "label": "Clan Destine Records",
-  "label_key": "bc:clandestinerecords",
-  "label_url": "https://clandestinerecords.bandcamp.com",
-  "release_date": "2026-12-23",
-  "self_released": false,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:3277131878",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-29",
+  "self_released": true,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "alternative",
-   "clan destine",
-   "clan destine records",
-   "clan destine traxx",
-   "cut up noise",
-   "harsh noise",
-   "noise"
+   "electronic"
   ],
-  "title": "Scheiß auf die Welt"
+  "title": "Into Your Mind EP",
+  "upcoming": true
  },
  "bc:329675960": {
   "artist": "Alasdair Roberts & Fredrik Rasten",
@@ -3406,6 +3375,90 @@
   "title": "Shed Seven",
   "upcoming": true
  },
+ "bc:339143188": {
+  "artist": "Bovine Boy",
+  "artwork": "https://f4.bcbits.com/img/a1647812955_2.jpg",
+  "bandcamp_url": "https://bovineboy.bandcamp.com/album/moorbital",
+  "city": "London, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:339143188",
+  "label": null,
+  "label_url": null,
+  "release_date": "2026-12-26",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Moorbital",
+  "upcoming": true
+ },
+ "bc:3402899657": {
+  "artist": "Concrete Age",
+  "artwork": "https://f4.bcbits.com/img/a3514136460_2.jpg",
+  "bandcamp_url": "https://concreteage.bandcamp.com/album/nine-lives-before-the-world-ends",
+  "city": "London, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "metal",
+  "key": "bc:3402899657",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-27",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "metal"
+  ],
+  "title": "Nine Lives Before The World Ends",
+  "upcoming": true
+ },
+ "bc:3413042388": {
+  "artist": "Theophilus Oluwafifehami Ajayi",
+  "artwork": "https://f4.bcbits.com/img/a1602999708_2.jpg",
+  "bandcamp_url": "https://theophilusoluwafifehamiajayi7.bandcamp.com/album/the-new-destinations-vol-1-2027-special-edition",
+  "city": "London, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "rock",
+  "key": "bc:3413042388",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-07",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "rock"
+  ],
+  "title": "The New Destinations Vol 1 - 2027 Special Edition",
+  "upcoming": true
+ },
+ "bc:3443962536": {
+  "artist": "Flake Records",
+  "artwork": "https://f4.bcbits.com/img/a2014787732_2.jpg",
+  "bandcamp_url": "https://flakerecordss.bandcamp.com/album/various-artists-flk001",
+  "city": "Edinburgh, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:3443962536",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-29",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Various Artists - FLK001",
+  "upcoming": true
+ },
  "bc:3453302227": {
   "artist": "Android Glitch",
   "artwork": "https://f4.bcbits.com/img/a3274490624_2.jpg",
@@ -3494,6 +3547,28 @@
   "title": "If I'm Alive Now, Then I Was Dead",
   "upcoming": true
  },
+ "bc:3475099995": {
+  "artist": "Madcap Laughs",
+  "artwork": "https://f4.bcbits.com/img/a2302615412_2.jpg",
+  "bandcamp_url": "https://palmyra-thelabel.bandcamp.com/album/ptl-005-atm-musicks-15-years-older-mixes",
+  "city": "Liverpool, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:3475099995",
+  "label": "Palmyra, The Label",
+  "label_key": "bc:palmyra-thelabel",
+  "label_url": "https://palmyra-thelabel.bandcamp.com",
+  "release_date": "2027-01-29",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "PTL-005 ATM Musick's 15 years older mixes",
+  "upcoming": true
+ },
  "bc:3491965353": {
   "artist": "Lambrini Girls",
   "artwork": "https://f4.bcbits.com/img/a1640593567_2.jpg",
@@ -3513,27 +3588,6 @@
    "punk"
   ],
   "title": "No Refunds",
-  "upcoming": true
- },
- "bc:3505335053": {
-  "artist": "end measure",
-  "artwork": "https://f4.bcbits.com/img/a3529823205_2.jpg",
-  "bandcamp_url": "https://endmeasure.bandcamp.com/album/love-songs-not-all-about-you",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:3505335053",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-20",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Love Songs, Not all about You",
   "upcoming": true
  },
  "bc:3506495627": {
@@ -3602,27 +3656,6 @@
    "punk"
   ],
   "title": "GET A REAL JOB!",
-  "upcoming": true
- },
- "bc:3545589890": {
-  "artist": "Blonde Reptile",
-  "artwork": "https://f4.bcbits.com/img/a2711017170_2.jpg",
-  "bandcamp_url": "https://blondereptile.bandcamp.com/album/hexagon-altar",
-  "city": "England, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "rock",
-  "key": "bc:3545589890",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "rock"
-  ],
-  "title": "Hexagon Altar",
   "upcoming": true
  },
  "bc:3551718760": {
@@ -3940,6 +3973,27 @@
   "title": "PND (Patterns and Delusions)",
   "upcoming": true
  },
+ "bc:3722711136": {
+  "artist": "Stephen Lopkin",
+  "artwork": "https://f4.bcbits.com/img/a2358415620_2.jpg",
+  "bandcamp_url": "https://stephen-lopkin.bandcamp.com/album/g-7-5",
+  "city": "Glasgow, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:3722711136",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-08",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "G-7-5",
+  "upcoming": true
+ },
  "bc:3722797810": {
   "artist": "Apofatic Records",
   "artwork": "https://f4.bcbits.com/img/a3964478761_2.jpg",
@@ -4023,6 +4077,26 @@
   "title": "Tides",
   "upcoming": true
  },
+ "bc:3792987841": {
+  "artist": "East Coast Love Affair",
+  "artwork": "https://f4.bcbits.com/img/a2685493707_2.jpg",
+  "bandcamp_url": "https://aotns.bandcamp.com/album/things-as-they-are-no-games-no-games",
+  "city": "Edinburgh, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:3792987841",
+  "label": "Athens Of The North",
+  "label_key": "bc:aotns",
+  "label_url": "https://aotns.bandcamp.com",
+  "release_date": "2027-01-15",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "Things As They Are / No Games, No Games",
+  "upcoming": true
+ },
  "bc:3804948699": {
   "artist": "Mighty Dub Katz",
   "artwork": "https://f4.bcbits.com/img/a2749973104_2.jpg",
@@ -4044,28 +4118,6 @@
   "title": "Back from the DAT's",
   "upcoming": true
  },
- "bc:380509123": {
-  "artist": "Dunk",
-  "artwork": "https://f4.bcbits.com/img/a3671292249_2.jpg",
-  "bandcamp_url": "https://welovethatbass.bandcamp.com/album/stabbers-ep",
-  "city": "London, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:380509123",
-  "label": "LoveThatBass",
-  "label_key": "bc:welovethatbass",
-  "label_url": "https://welovethatbass.bandcamp.com",
-  "release_date": "2026-12-25",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Stabbers EP",
-  "upcoming": true
- },
  "bc:3835372967": {
   "artist": "Wyatt",
   "artwork": "https://f4.bcbits.com/img/a3840028463_2.jpg",
@@ -4085,6 +4137,27 @@
    "alternative"
   ],
   "title": "A Shout In The Road",
+  "upcoming": true
+ },
+ "bc:3847366905": {
+  "artist": "ILL GROOVE SOCIETY",
+  "artwork": "https://f4.bcbits.com/img/a0661093958_2.jpg",
+  "bandcamp_url": "https://illgroovesociety1.bandcamp.com/album/12-grooves-of-christmas",
+  "city": "Bournemouth, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:3847366905",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-06",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "12 Grooves of Christmas",
   "upcoming": true
  },
  "bc:3850747106": {
@@ -4194,27 +4267,6 @@
   "title": "The Opheniem Compilation",
   "upcoming": true
  },
- "bc:3951402721": {
-  "artist": "Through the Gloom",
-  "artwork": "https://f4.bcbits.com/img/a0956252601_2.jpg",
-  "bandcamp_url": "https://throughthegloom.bandcamp.com/album/how-to-start-a-cult-part-iv-the-ruin",
-  "city": "Manchester, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "experimental",
-  "key": "bc:3951402721",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "experimental"
-  ],
-  "title": "How to Start a Cult (Part IV: The Ruin)",
-  "upcoming": true
- },
  "bc:3959212077": {
   "artist": "Cashell",
   "artwork": "https://f4.bcbits.com/img/a3599645585_2.jpg",
@@ -4236,6 +4288,27 @@
   "title": "If, by chance, estranged...",
   "upcoming": true
  },
+ "bc:3963622280": {
+  "artist": "Spincycle",
+  "artwork": "https://f4.bcbits.com/img/a1638932771_2.jpg",
+  "bandcamp_url": "https://spincyclehouse.bandcamp.com/album/deepmost-energy-ep",
+  "city": "UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:3963622280",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-02-26",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Deepmost Energy EP",
+  "upcoming": true
+ },
  "bc:3985729283": {
   "artist": "christian fitness",
   "artwork": "https://f4.bcbits.com/img/a1726160396_2.jpg",
@@ -4255,6 +4328,25 @@
    "rock"
   ],
   "title": "future of the left - curses 20th anniversary repress",
+  "upcoming": true
+ },
+ "bc:4005482401": {
+  "artist": "YosH",
+  "artwork": "https://f4.bcbits.com/img/a2583443037_2.jpg",
+  "bandcamp_url": "https://yoshcrew.bandcamp.com/album/flex-r-can-you-feel-it-extended-mix",
+  "city": "Southampton, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:4005482401",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-22",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "FLEX:R - Can You Feel It [Extended Mix]",
   "upcoming": true
  },
  "bc:4019434558": {
@@ -4284,6 +4376,40 @@
    "industrial"
   ],
   "title": "KALI YUGA - NOISEINVOCATION"
+ },
+ "bc:4041683068": {
+  "artist": "Android Glitch",
+  "artwork": "https://f4.bcbits.com/img/a0093968306_2.jpg",
+  "bandcamp_url": "https://passingphase.bandcamp.com/album/robotarian-ep",
+  "city": "UK",
+  "discogs_url": null,
+  "enriched": true,
+  "genre": "electronic",
+  "key": "bc:4041683068",
+  "label": "Passing Phase Media Productions UK",
+  "label_key": "bc:passingphase",
+  "label_url": "https://passingphase.bandcamp.com",
+  "release_date": "2027-03-05",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "streams": 4,
+  "tags": [
+   "electronic",
+   "electronic music",
+   "soundtrack music",
+   "spoken word",
+   "ambient electronic",
+   "cinematic electronic",
+   "darkwave",
+   "electronic",
+   "electronica",
+   "retrofuturism",
+   "science fiction",
+   "synthpop",
+   "united kingdom"
+  ],
+  "title": "ROBOTARIAN - EP"
  },
  "bc:4049517156": {
   "artist": "Phoenix City All-stars",
@@ -4350,6 +4476,27 @@
   "title": "DARK CORNERS / ALL YOU NEED",
   "upcoming": true
  },
+ "bc:4070129011": {
+  "artist": "Calm Stiege",
+  "artwork": "https://f4.bcbits.com/img/a0853059536_2.jpg",
+  "bandcamp_url": "https://calmstiege.bandcamp.com/album/going-loopy",
+  "city": "London, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:4070129011",
+  "label": null,
+  "label_url": null,
+  "release_date": "2026-12-27",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Going Loopy",
+  "upcoming": true
+ },
  "bc:4085476777": {
   "artist": "Various Artists",
   "artwork": "https://f4.bcbits.com/img/a3891005206_2.jpg",
@@ -4414,27 +4561,6 @@
    "experimental"
   ],
   "title": "More Noise Than Work",
-  "upcoming": true
- },
- "bc:4148422775": {
-  "artist": "OPR8",
-  "artwork": "https://f4.bcbits.com/img/a2116022505_2.jpg",
-  "bandcamp_url": "https://opr8.bandcamp.com/album/everytime-gorgon",
-  "city": "Bristol, UK",
-  "discogs_url": null,
-  "enriched": false,
-  "genre": "electronic",
-  "key": "bc:4148422775",
-  "label": null,
-  "label_url": null,
-  "release_date": "2026-12-21",
-  "self_released": true,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "electronic"
-  ],
-  "title": "Everytime//Gorgon",
   "upcoming": true
  },
  "bc:417552660": {
@@ -4607,6 +4733,26 @@
   "title": "Dopamine Hits",
   "upcoming": true
  },
+ "bc:4273811584": {
+  "artist": "Dicky Continental, Laila Woodward",
+  "artwork": "https://f4.bcbits.com/img/a0833049627_2.jpg",
+  "bandcamp_url": "https://ramrock.bandcamp.com/album/rrr105-dicky-continental-ft-laila-woodward-yeah-we-do",
+  "city": "Ramsgate, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:4273811584",
+  "label": "Ramrock",
+  "label_key": "bc:ramrock",
+  "label_url": "https://ramrock.bandcamp.com",
+  "release_date": "2027-01-15",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "RRR105 Dicky Continental ft Laila Woodward 'Yeah We Do'",
+  "upcoming": true
+ },
  "bc:4285224973": {
   "artist": "sxxnt.",
   "artwork": "https://f4.bcbits.com/img/a1855998652_2.jpg",
@@ -4671,25 +4817,25 @@
   "title": "Highway To Heaven",
   "upcoming": true
  },
- "bc:448637694": {
-  "artist": "Sivani Mata",
-  "artwork": "https://f4.bcbits.com/img/a1946984172_2.jpg",
-  "bandcamp_url": "https://sivanimata.bandcamp.com/album/music-as-medicine-live-in-london-2",
-  "city": "London, UK",
+ "bc:45740351": {
+  "artist": "Miles Grindey",
+  "artwork": "https://f4.bcbits.com/img/a4133230715_2.jpg",
+  "bandcamp_url": "https://milesgrindey.bandcamp.com/album/the-grindep",
+  "city": "Southampton, UK",
   "discogs_url": null,
   "enriched": false,
-  "genre": "devotional",
-  "key": "bc:448637694",
+  "genre": "rock",
+  "key": "bc:45740351",
   "label": null,
   "label_url": null,
-  "release_date": "2026-12-21",
+  "release_date": "2027-01-11",
   "self_released": true,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "devotional"
+   "rock"
   ],
-  "title": "Music as Medicine: Live in London",
+  "title": "The GrindEP",
   "upcoming": true
  },
  "bc:492961534": {
@@ -4710,6 +4856,27 @@
   "spotify_url": null,
   "tags": [],
   "title": "Oracular Body",
+  "upcoming": true
+ },
+ "bc:506912215": {
+  "artist": "Lewis Pugh",
+  "artwork": "https://f4.bcbits.com/img/a1551904547_2.jpg",
+  "bandcamp_url": "https://lewispugh.bandcamp.com/album/live-at-homefire",
+  "city": "Leeds, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "country",
+  "key": "bc:506912215",
+  "label": null,
+  "label_url": null,
+  "release_date": "2026-12-31",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "country"
+  ],
+  "title": "Live at Homefire",
   "upcoming": true
  },
  "bc:51000912": {
@@ -5009,6 +5176,25 @@
   "title": "West London Darkside",
   "upcoming": true
  },
+ "bc:667126286": {
+  "artist": "M Leonard",
+  "artwork": "https://f4.bcbits.com/img/a3876268301_2.jpg",
+  "bandcamp_url": "https://mleonard.bandcamp.com/album/son-of-quirk",
+  "city": "Manchester, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": null,
+  "key": "bc:667126286",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-01",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [],
+  "title": "Son Of Quirk",
+  "upcoming": true
+ },
  "bc:668926145": {
   "artist": "Chairman Maf",
   "artwork": "https://f4.bcbits.com/img/a1285690066_2.jpg",
@@ -5247,25 +5433,25 @@
   "title": "Jozi Diaries",
   "upcoming": true
  },
- "bc:854254990": {
-  "artist": "beatrix//null",
-  "artwork": "https://f4.bcbits.com/img/a3412733700_2.jpg",
-  "bandcamp_url": "https://beatrixnull.bandcamp.com/album/anhedonia",
-  "city": "UK",
+ "bc:849205706": {
+  "artist": "Anguish of Gods",
+  "artwork": "https://f4.bcbits.com/img/a4246604175_2.jpg",
+  "bandcamp_url": "https://anguishofgods.bandcamp.com/album/anguish-of-gods",
+  "city": "Sheffield, UK",
   "discogs_url": null,
   "enriched": false,
-  "genre": "electronic",
-  "key": "bc:854254990",
+  "genre": "metal",
+  "key": "bc:849205706",
   "label": null,
   "label_url": null,
-  "release_date": "2026-12-21",
+  "release_date": "2027-02-12",
   "self_released": true,
   "source": "bandcamp",
   "spotify_url": null,
   "tags": [
-   "electronic"
+   "metal"
   ],
-  "title": "anhedonia",
+  "title": "Anguish of Gods",
   "upcoming": true
  },
  "bc:898181106": {
@@ -5306,6 +5492,70 @@
    "hip-hop/rap"
   ],
   "title": "My Neighbour, My Hood",
+  "upcoming": true
+ },
+ "bc:913869307": {
+  "artist": "Kipsy",
+  "artwork": "https://f4.bcbits.com/img/a1455158332_2.jpg",
+  "bandcamp_url": "https://defaultrecordings.bandcamp.com/album/kipsy-some-love-ep",
+  "city": "Milton Keynes, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "electronic",
+  "key": "bc:913869307",
+  "label": "Default Recordings",
+  "label_key": "bc:defaultrecordings",
+  "label_url": "https://defaultrecordings.bandcamp.com",
+  "release_date": "2027-01-01",
+  "self_released": false,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "electronic"
+  ],
+  "title": "Kipsy - Some Love EP",
+  "upcoming": true
+ },
+ "bc:926762786": {
+  "artist": "New Eyes Each Year",
+  "artwork": "https://f4.bcbits.com/img/a0315417729_2.jpg",
+  "bandcamp_url": "https://neweyeseachyear.bandcamp.com/album/fever-bridge",
+  "city": "Manchester, UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "experimental",
+  "key": "bc:926762786",
+  "label": null,
+  "label_url": null,
+  "release_date": "2027-01-01",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "experimental"
+  ],
+  "title": "Fever Bridge",
+  "upcoming": true
+ },
+ "bc:929837563": {
+  "artist": "P.A.B MC & CONSTANTINO",
+  "artwork": "https://f4.bcbits.com/img/a2971993853_2.jpg",
+  "bandcamp_url": "https://pabmc.bandcamp.com/album/kids-in-buildings",
+  "city": "UK",
+  "discogs_url": null,
+  "enriched": false,
+  "genre": "experimental",
+  "key": "bc:929837563",
+  "label": null,
+  "label_url": null,
+  "release_date": "2026-12-26",
+  "self_released": true,
+  "source": "bandcamp",
+  "spotify_url": null,
+  "tags": [
+   "experimental"
+  ],
+  "title": "KIDS IN BUILDINGS",
   "upcoming": true
  },
  "bc:946191360": {
@@ -5372,29 +5622,6 @@
   "title": "BRKN HRTZ & BLCLVS",
   "upcoming": true
  },
- "bc:96956172": {
-  "artist": "Dharma Collective",
-  "artwork": "https://f4.bcbits.com/img/a0948381431_2.jpg",
-  "bandcamp_url": "https://gammenterprises.bandcamp.com/album/island-edits",
-  "city": "Manchester, UK",
-  "discogs_url": null,
-  "enriched": true,
-  "genre": null,
-  "key": "bc:96956172",
-  "label": "G.A.M.M. Enterprises",
-  "label_key": "bc:gammenterprises",
-  "label_url": "https://gammenterprises.bandcamp.com",
-  "release_date": "2026-12-25",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "afrobeat",
-   "edits",
-   "world music"
-  ],
-  "title": "Island Edits"
- },
  "bc:970595904": {
   "artist": "We Be Many",
   "artwork": "https://f4.bcbits.com/img/a3123956095_2.jpg",
@@ -5415,30 +5642,6 @@
   ],
   "title": "We Be Many (Vol. 1)",
   "upcoming": true
- },
- "bc:985147749": {
-  "artist": "Truesounds, George Palmer",
-  "artwork": "https://f4.bcbits.com/img/a0179922598_2.jpg",
-  "bandcamp_url": "https://ghettofixrevolution.bandcamp.com/album/get-up-natty-enemies-riddim",
-  "city": "Norwich, UK",
-  "discogs_url": null,
-  "enriched": true,
-  "genre": "reggae",
-  "key": "bc:985147749",
-  "label": "Ghettofix Revolution Records",
-  "label_key": "bc:ghettofixrevolution",
-  "label_url": "https://ghettofixrevolution.bandcamp.com",
-  "release_date": "2026-12-25",
-  "self_released": false,
-  "source": "bandcamp",
-  "spotify_url": null,
-  "tags": [
-   "dancehall",
-   "dub",
-   "reggae",
-   "roots"
-  ],
-  "title": "Get Up Natty (Enemies Riddim)"
  },
  "dg:39142026": {
   "added": "2026-11-24",
@@ -5466,29 +5669,30 @@
   ],
   "title": "Flowing Mud EP"
  },
- "dg:39213270": {
-  "added": "2026-12-02",
-  "artist": "Zenmonkey",
-  "artwork": "https://i.discogs.com/GRySzrd1I1GtBQrxNAU1ip40xrf_6jCO5CpkVdjJ9vg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjEz/MjcwLTE3OTYyMjQz/MTItODM2Ny5qcGVn.jpeg",
+ "dg:39510713": {
+  "added": "2026-12-22",
+  "artist": "Bruckner, BBC Symphony Orchestra, Günter Wand",
+  "artwork": "https://i.discogs.com/hfydb9dHVlgwb48N4diIdb7b2Evy9CuRrjJ6kp7cliw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTEw/NzEzLTE3OTc5NTUw/NTctMTQ0OC5qcGVn.jpeg",
   "bandcamp_url": null,
   "city": "UK",
-  "discogs_label_id": 3679462,
-  "discogs_url": "https://www.discogs.com/release/39213270-Zenmonkey-The-System-Hardcore-Tricks",
+  "crate": false,
+  "discogs_label_id": 90812,
+  "discogs_url": "https://www.discogs.com/release/39510713-Bruckner-BBC-Symphony-Orchestra-Günter-Wand-Symphony-No-9-In-D-Minor",
   "enriched": true,
-  "genre": "electronic",
-  "have": 0,
-  "key": "dg:39213270",
-  "label": "Dirty Kitchen Rave",
-  "label_key": "dg:3679462",
-  "release_date": "2026-12-22",
+  "genre": "classical",
+  "have": 1,
+  "key": "dg:39510713",
+  "label": "BBC Music Magazine",
+  "label_key": "dg:90812",
+  "release_date": "2026-12-31",
   "self_released": false,
   "source": "discogs",
   "spotify_url": null,
   "tags": [
-   "breaks",
-   "breakbeat",
-   "electronic"
+   "late romantic",
+   "symphony",
+   "classical"
   ],
-  "title": "The System / Hardcore Tricks"
+  "title": "Symphony No. 9 In D Minor"
  }
 }
