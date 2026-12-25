@@ -788,12 +788,7 @@
   "bc:995388221": "2026-12-16"
  },
  "spotify_blocked_until": "2026-10-16T11:15+00:00",
- "spotify_searches": [
-  {
-   "at": "2026-12-24T01:21+00:00",
-   "n": 1
-  }
- ],
+ "spotify_searches": [],
  "week": "2026-W51",
  "week_discogs_min_id": 39402502,
  "week_since": "2026-12-10"
