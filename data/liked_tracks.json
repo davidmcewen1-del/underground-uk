@@ -3337,6 +3337,43 @@
    }
   ]
  },
+ "bc:2925742809": {
+  "ref": "bc:album:2925742809",
+  "tracks": [
+   {
+    "bpm": 131.99,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 0,
+    "seconds": 377,
+    "title": "Cuz I Like It"
+   },
+   {
+    "bpm": 88.78,
+    "camelot": "10B",
+    "key": "D major",
+    "n": 1,
+    "seconds": 362,
+    "title": "Gary's Riddem"
+   },
+   {
+    "bpm": 89.13,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 2,
+    "seconds": 347,
+    "title": "Afro Puffs"
+   },
+   {
+    "bpm": 128.28,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 3,
+    "seconds": 315,
+    "title": "Papi's House"
+   }
+  ]
+ },
  "bc:294154274": {
   "ref": "bc:album:294154274",
   "tracks": [
@@ -4542,6 +4579,123 @@
    }
   ]
  },
+ "bc:3369848311": {
+  "ref": "bc:album:3369848311",
+  "tracks": [
+   {
+    "bpm": 118.06,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 389,
+    "title": "Once You Got Me Going"
+   },
+   {
+    "bpm": 105.74,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 1,
+    "seconds": 302,
+    "title": "Music Trance"
+   },
+   {
+    "bpm": 120.46,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 2,
+    "seconds": 214,
+    "title": "Crystalized"
+   },
+   {
+    "bpm": 118.51,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 3,
+    "seconds": 220,
+    "title": "State Of The Art"
+   },
+   {
+    "bpm": 111.13,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 4,
+    "seconds": 261,
+    "title": "Jazz Is The Teacher, Funk Is The Preacher"
+   },
+   {
+    "bpm": 92.71,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 5,
+    "seconds": 386,
+    "title": "Where Pathways Meet (Unreleased Acetate Mix)"
+   },
+   {
+    "bpm": 105.95,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 6,
+    "seconds": 457,
+    "title": "Itching For Love (Unreleased Segio Munzabai M+M Mix)"
+   },
+   {
+    "bpm": 110.36,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 7,
+    "seconds": 307,
+    "title": "Over Like A Fat Rat"
+   },
+   {
+    "bpm": 118.06,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 8,
+    "seconds": 411,
+    "title": "It's A Better Than Good Time (Walter Gibbons Mix)"
+   },
+   {
+    "bpm": 122.36,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 9,
+    "seconds": 439,
+    "title": "Together Forever"
+   },
+   {
+    "bpm": 104.82,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 10,
+    "seconds": 507,
+    "title": "Wax The Van (Jon's Dub)"
+   },
+   {
+    "bpm": 144.64,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 11,
+    "seconds": 402,
+    "title": "Emile (Night Rate)"
+   },
+   {
+    "bpm": 114.84,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 12,
+    "seconds": 484,
+    "title": "Huevo Dancing (Vocal Version)"
+   },
+   {
+    "bpm": 114.82,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 13,
+    "seconds": 350,
+    "title": "Lovin' Your Good Thing Away"
+   }
+  ]
+ },
  "bc:3398513380": {
   "ref": "bc:album:3398513380",
   "tracks": [
@@ -4654,6 +4808,27 @@
     "n": 0,
     "seconds": 177,
     "title": "Workinonit"
+   }
+  ]
+ },
+ "bc:3482141282": {
+  "ref": "bc:album:3482141282",
+  "tracks": [
+   {
+    "bpm": 129.1,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 0,
+    "seconds": 529,
+    "title": "Motivation"
+   },
+   {
+    "bpm": 125.94,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 1,
+    "seconds": 322,
+    "title": "Extract"
    }
   ]
  },
@@ -5156,6 +5331,43 @@
     "n": 8,
     "seconds": 309,
     "title": "Step Up"
+   }
+  ]
+ },
+ "bc:4141580110": {
+  "ref": "bc:album:4141580110",
+  "tracks": [
+   {
+    "bpm": 134.94,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 318,
+    "title": "Bound 4"
+   },
+   {
+    "bpm": 134.87,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 1,
+    "seconds": 317,
+    "title": "Over Me"
+   },
+   {
+    "bpm": 135.01,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 2,
+    "seconds": 319,
+    "title": "Pop No Style"
+   },
+   {
+    "bpm": 135.74,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 3,
+    "seconds": 314,
+    "title": "Dangerous"
    }
   ]
  },
@@ -6229,6 +6441,27 @@
     "n": 2,
     "seconds": 281,
     "title": "Nude Photo"
+   }
+  ]
+ },
+ "bc:823260628": {
+  "ref": "bc:album:823260628",
+  "tracks": [
+   {
+    "bpm": 127.48,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 573,
+    "title": "Dancing In Outer Space"
+   },
+   {
+    "bpm": 116.56,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 1,
+    "seconds": 366,
+    "title": "Outer Space"
    }
   ]
  },
@@ -9136,6 +9369,27 @@
     "n": 10,
     "seconds": 250,
     "title": "Friday Pt.1"
+   }
+  ]
+ },
+ "dg:39405565": {
+  "ref": "bc:album:4168421159",
+  "tracks": [
+   {
+    "bpm": 139.99,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 0,
+    "seconds": 195,
+    "title": "Jah The Creator"
+   },
+   {
+    "bpm": 70.08,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 213,
+    "title": "Jah The Creator Dub"
    }
   ]
  },

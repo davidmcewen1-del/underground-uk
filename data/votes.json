@@ -593,6 +593,24 @@
   "url": null,
   "vote": -1
  },
+ "bc:1172315178": {
+  "artist": "Michael Gray, Barbara Tucker",
+  "at": "2026-12-30T17:24:28.301Z",
+  "kind": "radio",
+  "label": "Fool's Paradise Records",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "dance",
+   "electronic",
+   "house",
+   "disco"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1173303875": {
   "artist": "Dave Kurtis",
   "at": "2026-12-13T15:25:47.632Z",
@@ -712,6 +730,25 @@
   "section": "on the radio",
   "tags": [
    "ambient"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:1213871770": {
+  "artist": "Disco Police",
+  "at": "2026-12-30T17:28:37.256Z",
+  "kind": "radio",
+  "label": "Disco Police",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "dance",
+   "disco",
+   "electronic",
+   "funk",
+   "soul"
   ],
   "url": null,
   "vote": -1
@@ -3183,6 +3220,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:2018484043": {
+  "artist": "Chic, Steven VAZquez",
+  "at": "2026-12-30T17:27:44.243Z",
+  "kind": "radio",
+  "label": "djsvazquez_nyc",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "nu disco",
+   "rework",
+   "tech house",
+   "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2021596179": {
   "artist": "Monasterios",
   "at": "2026-12-13T15:06:18.485Z",
@@ -3344,6 +3401,28 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "bc:2072432276": {
+  "artist": "The Whispers",
+  "at": "2026-12-30T17:22:35.690Z",
+  "kind": "radio",
+  "label": "Westlake72",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "boogie",
+   "classic disco",
+   "deep house",
+   "disco",
+   "disco re-edit",
+   "electronic",
+   "nu-disco",
+   "space house"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:2089197162": {
   "artist": "Cleo Reed",
@@ -4199,6 +4278,24 @@
    "jazz",
    "retro",
    "retro pop"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2399959305": {
+  "artist": "Spooky",
+  "at": "2026-12-30T17:25:19.242Z",
+  "kind": "because",
+  "label": "Spooky",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "tech house",
+   "ambient",
+   "deephouse",
+   "electronica",
+   "techno"
   ],
   "url": null,
   "vote": -1
@@ -5686,6 +5783,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:2857923908": {
+  "artist": "Calvin Harris",
+  "at": "2026-12-30T17:25:01.457Z",
+  "kind": "radio",
+  "label": "Technickel Music",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "hip hop",
+   "house",
+   "dance",
+   "funky",
+   "sampledelica"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2862701707": {
   "artist": "Klubfiller x Yannis G",
   "at": "2026-12-13T15:27:24.380Z",
@@ -5875,6 +5992,23 @@
   "url": null,
   "vote": -1
  },
+ "bc:2925742809": {
+  "artist": "Captain Wallop",
+  "at": "2026-12-30T17:24:38.650Z",
+  "kind": "because",
+  "label": "Ba Dum Tish",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "garage house",
+   "house",
+   "tech house",
+   "uk garage"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:294154274": {
   "artist": "immortal replicator",
   "at": "2026-12-16T08:59:50.217Z",
@@ -6031,6 +6165,29 @@
    "dream pop",
    "indie pop",
    "japan"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3011015483": {
+  "artist": "Lynden David Hall",
+  "at": "2026-12-30T17:22:39.544Z",
+  "kind": "radio",
+  "label": "Jay Ru",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "disco",
+   "edit",
+   "electronic",
+   "funk",
+   "house",
+   "nu disco",
+   "r&b",
+   "re-edit",
+   "soul"
   ],
   "url": null,
   "vote": -1
@@ -6250,6 +6407,28 @@
   "tags": [],
   "url": null,
   "vote": 1
+ },
+ "bc:3131879716": {
+  "artist": "Lionel Richie",
+  "at": "2026-12-30T17:24:44.906Z",
+  "kind": "radio",
+  "label": "Shalvoy",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "80's",
+   "disco",
+   "electronic",
+   "house",
+   "nu disco",
+   "edits",
+   "lionel richie",
+   "shalvoy"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:3135049798": {
   "artist": "Andrew Leslie Hooker & Emil Karlsen",
@@ -6918,6 +7097,20 @@
   "url": null,
   "vote": -1
  },
+ "bc:3369848311": {
+  "artist": "Various Artists",
+  "at": "2026-12-30T17:22:27.009Z",
+  "kind": "daily",
+  "label": "Bob Blank",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "disco"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:3376061202": {
   "artist": "Equiknoxx",
   "at": "2026-12-30T16:53:14.007Z",
@@ -7116,6 +7309,29 @@
    "nu-disco",
    "disco",
    "funk"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:341919232": {
+  "artist": "Sly & The Family Stone",
+  "at": "2026-12-30T17:22:30.699Z",
+  "kind": "radio",
+  "label": "DJ John Culture Reworks Official",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "70s",
+   "electronic",
+   "funk",
+   "house",
+   "psychedelic soul",
+   "r&b",
+   "rework",
+   "house",
+   "house progressive"
   ],
   "url": null,
   "vote": -1
@@ -7355,6 +7571,25 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:3482141282": {
+  "artist": "Atmosfear",
+  "at": "2026-12-30T17:20:40.260Z",
+  "kind": "daily",
+  "label": "MR BONGO",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "disco",
+   "electronic",
+   "funk",
+   "fusion",
+   "house",
+   "jazz",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:3486591602": {
   "artist": "R+R, Roland Leesker, Ricardo Villalobos",
@@ -7811,6 +8046,24 @@
   "url": null,
   "vote": 1
  },
+ "bc:3666685860": {
+  "artist": "Luther Vandross",
+  "at": "2026-12-30T17:27:54.218Z",
+  "kind": "radio",
+  "label": "Groove Society",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "house",
+   "disco",
+   "piano"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3670113927": {
   "artist": "David Delarre",
   "at": "2026-12-13T15:34:39.373Z",
@@ -7843,6 +8096,27 @@
    "french pop",
    "garage rock",
    "indie"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:368084200": {
+  "artist": "DeBarge",
+  "at": "2026-12-30T17:24:53.218Z",
+  "kind": "radio",
+  "label": "DJ John Culture Reworks Official",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "80s",
+   "dance-pop. r&b",
+   "electronic",
+   "house",
+   "rework",
+   "house",
+   "house progressive"
   ],
   "url": null,
   "vote": -1
@@ -8062,6 +8336,25 @@
    "electronica",
    "jungle",
    "united kingdom"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3738503252": {
+  "artist": "Disco Police",
+  "at": "2026-12-30T17:22:39.735Z",
+  "kind": "radio",
+  "label": "Disco Police",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "dance",
+   "disco",
+   "electronic",
+   "funk",
+   "soul"
   ],
   "url": null,
   "vote": -1
@@ -9311,6 +9604,47 @@
   "url": null,
   "vote": -1
  },
+ "bc:4141580110": {
+  "artist": "Skeptic",
+  "at": "2026-12-30T17:24:19.278Z",
+  "kind": "because",
+  "label": "Skeptic",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "4x4 garage",
+   "electronic",
+   "house",
+   "tech house",
+   "uk garage",
+   "ukg",
+   "dub",
+   "garage",
+   "house",
+   "speed garage",
+   "ukgarage"
+  ],
+  "url": null,
+  "vote": 1
+ },
+ "bc:4146492599": {
+  "artist": "Inner City",
+  "at": "2026-12-30T17:25:05.773Z",
+  "kind": "radio",
+  "label": "Inner City",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "dance",
+   "electronic",
+   "dance",
+   "house"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:4153112182": {
   "artist": "Unlawful Beats",
   "at": "2026-12-13T15:32:54.565Z",
@@ -9394,6 +9728,25 @@
   "section": "on the radio",
   "tags": [
    "r&b/soul"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:41864350": {
+  "artist": "Michael Jackson, Justin Timberlake",
+  "at": "2026-12-30T17:25:11.741Z",
+  "kind": "radio",
+  "label": "Choppe Davila",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "clubhouse",
+   "dance",
+   "disco",
+   "pop"
   ],
   "url": null,
   "vote": -1
@@ -9691,6 +10044,29 @@
   "url": null,
   "vote": -1
  },
+ "bc:4288748387": {
+  "artist": "Shai",
+  "at": "2026-12-30T17:25:30.726Z",
+  "kind": "radio",
+  "label": "Butter Factory Records",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "electronic",
+   "if i ever fall in love",
+   "shai",
+   "afro house",
+   "butter factory",
+   "deep house",
+   "house",
+   "remix",
+   "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:429164081": {
   "artist": "2 Bit Orchestra",
   "at": "2026-12-13T15:08:08.296Z",
@@ -9969,6 +10345,29 @@
    "electronic",
    "james ruskin",
    "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:531215098": {
+  "artist": "The Brand New Heavies",
+  "at": "2026-12-30T17:27:59.329Z",
+  "kind": "radio",
+  "label": "DJ John Culture Reworks Official",
+  "radio": [
+   "DJ Spoony"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "90s",
+   "acid jazz",
+   "electronic",
+   "funk",
+   "house",
+   "rework",
+   "soul",
+   "house",
+   "house progressive"
   ],
   "url": null,
   "vote": -1
@@ -10956,6 +11355,26 @@
   "tags": [],
   "url": null,
   "vote": -1
+ },
+ "bc:823260628": {
+  "artist": "Atmosfear",
+  "at": "2026-12-30T17:28:07.632Z",
+  "kind": "daily",
+  "label": "Atmosfear",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "atmosfear",
+   "boogie",
+   "brit funk",
+   "disco",
+   "funk",
+   "fusion",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": 1
  },
  "bc:829376135": {
   "artist": "Heist",
@@ -14984,6 +15403,21 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "dg:39405565": {
+  "artist": "RSD",
+  "at": "2026-12-30T17:33:28.829Z",
+  "kind": "crate",
+  "label": "Reggae Archive Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "dub",
+   "electronic",
+   "reggae"
+  ],
+  "url": null,
+  "vote": 1
  },
  "dg:39405667": {
   "artist": "Various",
