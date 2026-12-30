@@ -51,6 +51,19 @@ async function startRun(env, inputs) {
     answer: res.ok ? "" : (await res.text()).slice(0, 300) }));
 }
 
+// The hourly rebuild only when something changed (version 22): a like, save, bag, style or person since the
+// last one; and once each morning anyway. Saves GitHub's minutes (a private repository gets 2,000 a month).
+const CHANGES = new Set(["/vote", "/save", "/set", "/lists", "/styles", "/share-set", "/session-set", "/people"]);
+const placesRoom = (env) => env.PLACES.get(env.PLACES.idFromName("main"));
+const roomAsk = async (env, body) => (await placesRoom(env).fetch(new Request("https://places/", { method: "POST", body: JSON.stringify(body) }))).json();
+async function rebuildIfChanged(env, hour) {
+  let due = true;
+  if (env.PLACES && hour !== 8) { try { due = (await roomAsk(env, { action: "due" })).due; } catch (e) { due = true; } }
+  if (!due) return;
+  await startRun(env, { rebuild_only: "true" });
+  if (env.PLACES) await roomAsk(env, { action: "ran" }).catch(() => {});
+}
+
 export default {
   async scheduled(event, env, ctx) {
     const hour = Number(new Intl.DateTimeFormat("en-GB", { hour: "numeric", hourCycle: "h23", timeZone: "Europe/London" })
@@ -59,7 +72,7 @@ export default {
     // Friday 07:17: the new week (GitHub's own Friday timer often fires hours late; whichever comes second
     // finds the week made and only rebuilds). Every hour from 08:17: the rebuild.
     if (day === "Fri" && hour === 7) ctx.waitUntil(startRun(env, { weekly: "true" }));
-    else if (hour >= 8) ctx.waitUntil(startRun(env, { rebuild_only: "true" }));
+    else if (hour >= 8) ctx.waitUntil(rebuildIfChanged(env, hour));
   },
 
   // "Busy" (version 22): when Cloudflare's daily limit is reached (a save refused) the pages get a plain
@@ -197,6 +210,7 @@ export default {
     const admin = owner || (await adminList(env)).includes(user);
 
     const path = new URL(request.url).pathname;
+    if (request.method === "POST" && CHANGES.has(path) && env.PLACES) ctx.waitUntil(roomAsk(env, { action: "changed" }).catch(() => {}));
 
     if (path === "/check" && request.method === "GET") return reply({ ok: true, user, admin });
 
@@ -365,7 +379,8 @@ export default {
     // Is the GitHub key there, and does GitHub accept it? (Reads only; starts nothing.)
     if (path === "/github" && request.method === "GET") {
       if (!owner) return reply({ error: "owner only" }, 403);
-      const out = { version: 19, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json") };
+      const out = { version: 22, has_token: Boolean(env.GH_TOKEN), last_run: await env.VOTES.get("x:lastrun", "json"),
+        rebuild: env.PLACES ? await roomAsk(env, { action: "due" }).catch(() => null) : null };
       if (env.GH_TOKEN) {
         const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/weekly.yml`, {
           headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "underground-votes" },
@@ -844,6 +859,14 @@ export class Places {
   constructor(state) { this.state = state; this.held = null; }
   async fetch(request) {
     const b = await request.json();
+    const json = (o) => new Response(JSON.stringify(o), { headers: { "Content-Type": "application/json" } });
+    // Also kept here: when something last changed, and when the rebuild last ran (see rebuildIfChanged).
+    if (b.action === "changed") { await this.state.storage.put("changed", Date.now()); return json({ ok: true }); }
+    if (b.action === "ran") { await this.state.storage.put("ran", Date.now()); return json({ ok: true }); }
+    if (b.action === "due") {
+      const changed = (await this.state.storage.get("changed")) || 0, ran = (await this.state.storage.get("ran")) || 0;
+      return json({ due: changed > ran, changed, ran });
+    }
     if (!this.held) this.held = (await this.state.storage.get("held")) || {};
     const now = Date.now();
     for (const [k, v] of Object.entries(this.held)) if (now - v.at > 120000) delete this.held[k];
