@@ -5,7 +5,7 @@
   // the home page (welcome.html), which asks for one. Only a curtain: the files themselves are public on GitHub.
   if ((function gate() {
     try {
-      if (/^(welcome|chat)\.html$/.test(location.pathname.split("/").pop())) return false;
+      if (/^(welcome|chat)(\.html)?$/.test(location.pathname.split("/").pop())) return false;
       if (localStorage.getItem("vote-pin")) return false;
       const css = document.querySelector('link[rel="stylesheet"]');
       const root = css ? css.href.replace(/assets\/[^/]*$/, "") : "";
@@ -262,10 +262,17 @@
   let playIn = () => {};          // play every card in a container, in order (set in the player section)
   let playAt = () => {};          // play a card from track n (set in the player section) // set further down: loads your votes once the PIN is known
 
+  // This page's file name, e.g. "liked.html". Cloudflare serves pages without the ".html" (/liked), GitHub
+  // with it: both give the same name here.
+  function pageName() {
+    const last = decodeURIComponent(location.pathname.split("/").pop() || "") || "index.html";
+    return /\./.test(last) ? last : last + ".html";
+  }
+
   // Mark the page you're on in the site bar (a weekly page or label page counts as its parent).
   (function markPage() {
     const path = location.pathname;
-    let page = path.split("/").pop() || "index.html";
+    let page = pageName();
     if (/\/(digests|labels)\//.test(path)) page = /\/digests\//.test(path) ? "archive.html" : "labels.html";
     if (page === "self-released.html") page = "index.html";
     document.querySelectorAll(".site-nav a[data-page]").forEach((a) => {
@@ -1693,7 +1700,7 @@
     let who = null;
     try { who = localStorage.getItem("vote-pin") && localStorage.getItem("vote-user"); } catch (e) { /* private mode */ }
     if (!who || who === "owner" || !worker) return Promise.resolve();
-    const page = (location.pathname.split("/").pop() || "index.html");
+    const page = pageName();
     const kind = { "index.html": "week", "": "week", "backlog.html": "backlog", "taste.html": "taste", "liked.html": "liked" }[page];
     const main = document.querySelector("main");
     if (!kind || !main || /\/digests\//.test(location.pathname)) return Promise.resolve();

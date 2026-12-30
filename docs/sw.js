@@ -10,7 +10,7 @@ self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 function ours(req) {
   if (req.method !== "GET" || req.headers.has("range") || req.destination === "audio") return false;
   const u = new URL(req.url);
-  if (u.origin === self.location.origin) return /\/(dj\.html|set-data\.json|assets\/[^/]+)$/.test(u.pathname);
+  if (u.origin === self.location.origin) return /\/(dj(\.html)?|set-data\.json|assets\/[^/]+)$/.test(u.pathname);
   return u.hostname.endsWith("bcbits.com") || /\/(set|lists|tracks)$/.test(u.pathname);
 }
 
