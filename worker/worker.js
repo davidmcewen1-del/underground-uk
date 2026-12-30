@@ -8,7 +8,7 @@
 //   POST /people  {"name": "Sam", "pin": "4821"} or {"name": "Sam", "remove": true}   (owner only)
 //   GET  /all?what=votes|saved|set|lists -> {"owner": {...}, "people": {"Sam": {...}}}   (owner only: the hourly update)
 // Needs: a KV namespace bound as VOTES, and a secret VOTE_KEY (your voting PIN).
-// Optional: a variable ALLOWED_ORIGIN, e.g. https://yourname.github.io
+// Optional: a variable ALLOWED_ORIGIN, e.g. https://yourname.github.io (several: separated by commas)
 //
 //   GET  /check  -> {ok:true} if the PIN is right
 //   GET  /votes  -> {"bc:123": {"vote": 1, "at": "..."}, ...}
@@ -51,6 +51,14 @@ async function startRun(env, inputs) {
     answer: res.ok ? "" : (await res.text()).slice(0, 300) }));
 }
 
+// The site's address(es) allowed to call here: the one asking, if it's on the list.
+function allowOrigin(env, request) {
+  const list = String(env.ALLOWED_ORIGIN || "*").split(",").map((x) => x.trim()).filter(Boolean);
+  if (list.includes("*")) return "*";
+  const origin = request.headers.get("Origin") || "";
+  return list.includes(origin) ? origin : list[0];
+}
+
 // The hourly rebuild only when something changed (version 22): a like, save, bag, style or person since the
 // last one; and once each morning anyway. Saves GitHub's minutes (a private repository gets 2,000 a month).
 const CHANGES = new Set(["/vote", "/save", "/set", "/lists", "/styles", "/share-set", "/session-set", "/people"]);
@@ -82,13 +90,13 @@ export default {
     catch (e) {
       if (!/limit|quota|too many/i.test(String((e && e.message) || e))) throw e;
       return new Response(JSON.stringify({ error: "busy" }), { status: 503, headers: {
-        "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*", "Content-Type": "application/json" } });
+        "Access-Control-Allow-Origin": allowOrigin(env, request), "Vary": "Origin", "Content-Type": "application/json" } });
     }
   },
 
   async handle(request, env, ctx) {
     const cors = {
-      "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
+      "Access-Control-Allow-Origin": allowOrigin(env, request), "Vary": "Origin",
       "Access-Control-Allow-Headers": "Content-Type, Authorization, Range",
       "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges, X-Copy",
       "Access-Control-Allow-Methods": "GET, POST, OPTIONS",

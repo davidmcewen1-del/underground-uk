@@ -45,6 +45,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    env:
+      CF_READY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -90,6 +92,15 @@ jobs:
           git diff --cached --quiet || git commit -m "Digest for $(date +%G-W%V)"
           git pull --rebase -X theirs   # code pushed during the run; on a clash over data files this run's (newer) copy wins
           git push
+
+      # The site's new home (version 22): Cloudflare, at cratedigging.lab-works.workers.dev (site/wrangler.toml).
+      - name: Publish to Cloudflare
+        if: env.CF_READY == 'true'
+        working-directory: site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 deploy
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

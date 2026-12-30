@@ -1,0 +1,10 @@
+# The site itself (version 22): the built pages in ../docs, served by Cloudflare as a static Worker
+# (no code of its own). Published by the "Weekly digest" workflow after each build; Cloudflare Access
+# can lock it to the members' emails. The vote server is a separate Worker (../worker).
+name = "cratedigging"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "../docs"
+html_handling = "auto-trailing-slash"
+not_found_handling = "none"

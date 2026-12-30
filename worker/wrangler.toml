@@ -13,7 +13,7 @@ preview_urls = false
 crons = ["17 * * * *"]
 
 [vars]
-ALLOWED_ORIGIN = "https://davidmcewen1-del.github.io"
+ALLOWED_ORIGIN = "https://cratedigging.lab-works.workers.dev,https://davidmcewen1-del.github.io"
 
 [[kv_namespaces]]
 binding = "VOTES"
