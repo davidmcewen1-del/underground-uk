@@ -3,7 +3,7 @@
   "art": "https://f4.bcbits.com/img/a3813362144_2.jpg",
   "bpm": 129.0,
   "camelot": "8A",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "£3.00",
   "formats": [
    "Vinyl LP £12.49 (sold out)"
@@ -25,7 +25,7 @@
   "art": "https://f4.bcbits.com/img/a0927406751_2.jpg",
   "bpm": 120.0,
   "camelot": "5A",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "$10.00",
   "formats": [
    "Vinyl LP $28.00 (sold out)",
@@ -39,7 +39,7 @@
   "art": "https://f4.bcbits.com/img/a1322049588_2.jpg",
   "bpm": 119.45,
   "camelot": "2A",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "£2.50",
   "formats": [],
   "grid": 0.12,
@@ -50,7 +50,7 @@
   "art": "https://f4.bcbits.com/img/a3732261064_2.jpg",
   "bpm": 113.51,
   "camelot": "2A",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "£6.99",
   "formats": [
    "Vinyl LP £19.16"
@@ -63,7 +63,7 @@
   "art": "https://f4.bcbits.com/img/a4127281960_2.jpg",
   "bpm": 129.95,
   "camelot": "12B",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "£1000.00",
   "formats": [
    "Vinyl LP £14.00"
@@ -76,7 +76,7 @@
   "art": "https://f4.bcbits.com/img/a3899103392_2.jpg",
   "bpm": 129.16,
   "camelot": "1A",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "£5.00",
   "formats": [],
   "grid": 0.364,
@@ -98,10 +98,10 @@
   "art": "https://f4.bcbits.com/img/a1865240354_2.jpg",
   "bpm": 127.51,
   "camelot": "6A",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "£6.00",
   "formats": [
-   "Vinyl LP £12.00"
+   "Vinyl LP £12.00 (sold out)"
   ],
   "grid": 0.24,
   "key": "G minor",
@@ -120,7 +120,7 @@
   "art": "https://f4.bcbits.com/img/a1486002434_2.jpg",
   "bpm": 132.0,
   "camelot": "10A",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "$2.00",
   "formats": [
    "Vinyl LP $16.00"
@@ -142,7 +142,7 @@
   "art": "https://f4.bcbits.com/img/a3756548607_2.jpg",
   "bpm": 123.48,
   "camelot": "11B",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "€1.50",
   "formats": [],
   "grid": 0.475,
@@ -153,7 +153,7 @@
   "art": "https://f4.bcbits.com/img/a1367976802_2.jpg",
   "bpm": 134.0,
   "camelot": "7B",
-  "checked": "2026-12-15",
+  "checked": "2026-12-30",
   "digital": "£1.50",
   "formats": [
    "Other Vinyl £15.99"
