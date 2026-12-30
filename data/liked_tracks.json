@@ -1515,6 +1515,19 @@
    }
   ]
  },
+ "bc:1813462011": {
+  "ref": "bc:track:1813462011",
+  "tracks": [
+   {
+    "bpm": 114.71,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 0,
+    "seconds": 171,
+    "title": "Morrow"
+   }
+  ]
+ },
  "bc:1827391191": {
   "ref": "bc:album:1827391191",
   "tracks": [
@@ -4359,6 +4372,171 @@
    }
   ]
  },
+ "bc:3307321886": {
+  "ref": "bc:album:3307321886",
+  "tracks": [
+   {
+    "bpm": 122.77,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 152,
+    "title": "River Love"
+   },
+   {
+    "bpm": 142.28,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 1,
+    "seconds": 152,
+    "title": "That's Why I Cry"
+   },
+   {
+    "bpm": 122.73,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 2,
+    "seconds": 166,
+    "title": "I'll Be There"
+   },
+   {
+    "bpm": 132.02,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 3,
+    "seconds": 137,
+    "title": "Dreams Never Hurt Nobody"
+   },
+   {
+    "bpm": 111.39,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 166,
+    "title": "A Tear"
+   },
+   {
+    "bpm": 123.56,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 5,
+    "seconds": 120,
+    "title": "I'm Gonna Be A Fool Next Monday"
+   },
+   {
+    "bpm": 142.11,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 6,
+    "seconds": 152,
+    "title": "Tell Him"
+   },
+   {
+    "bpm": 108.71,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 7,
+    "seconds": 143,
+    "title": "I Should Have Loved You"
+   },
+   {
+    "bpm": 136.29,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 8,
+    "seconds": 135,
+    "title": "How Much Land (Does A Man Need)"
+   },
+   {
+    "bpm": 123.82,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 9,
+    "seconds": 157,
+    "title": "Palm Of Your Hand"
+   },
+   {
+    "bpm": 110.03,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 10,
+    "seconds": 157,
+    "title": "Kiddio"
+   },
+   {
+    "bpm": 84.99,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 11,
+    "seconds": 164,
+    "title": "Nite Owl"
+   },
+   {
+    "bpm": 130.51,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 12,
+    "seconds": 135,
+    "title": "Sing On Baby"
+   },
+   {
+    "bpm": 110.54,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 13,
+    "seconds": 149,
+    "title": "Heartbreak Society"
+   },
+   {
+    "bpm": 116.86,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 14,
+    "seconds": 159,
+    "title": "The Big Change"
+   },
+   {
+    "bpm": 91.5,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 15,
+    "seconds": 150,
+    "title": "So What"
+   },
+   {
+    "bpm": 74.09,
+    "camelot": "5B",
+    "key": "Eb major",
+    "n": 16,
+    "seconds": 149,
+    "title": "Lonely Moon"
+   },
+   {
+    "bpm": 113.89,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 17,
+    "seconds": 163,
+    "title": "What's a Matter Baby"
+   },
+   {
+    "bpm": 115.95,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 18,
+    "seconds": 137,
+    "title": "Now I Lay Me Down To Weep"
+   },
+   {
+    "bpm": 113.47,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 19,
+    "seconds": 144,
+    "title": "You Got Me Crazy"
+   }
+  ]
+ },
  "bc:3317660410": {
   "ref": "bc:track:3317660410",
   "tracks": [
@@ -5254,6 +5432,19 @@
     "n": 0,
     "seconds": 202,
     "title": "Canton Strut"
+   }
+  ]
+ },
+ "bc:4108175456": {
+  "ref": "bc:track:4108175456",
+  "tracks": [
+   {
+    "bpm": 120.02,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 0,
+    "seconds": 377,
+    "title": "On Your Way"
    }
   ]
  },

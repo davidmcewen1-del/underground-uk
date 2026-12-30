@@ -1124,6 +1124,33 @@
   "url": null,
   "vote": -1
  },
+ "bc:1376594061": {
+  "artist": "Robert Strauss",
+  "at": "2026-12-30T22:50:54.320Z",
+  "kind": "daily",
+  "label": "Robert Strauss",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "hip hop",
+   "r&b",
+   "deep-house",
+   "disco",
+   "electro",
+   "funk",
+   "hip hop",
+   "house",
+   "r'n'b",
+   "slum village",
+   "soul",
+   "soul jazz",
+   "techno",
+   "tokyo dawn records"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1381848159": {
   "artist": "slavestudios",
   "at": "2026-12-30T17:04:08.758Z",
@@ -1143,6 +1170,27 @@
    "slavestudios",
    "techno",
    "underground techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:1388243125": {
+  "artist": "Michael Paul",
+  "at": "2026-12-30T22:48:27.867Z",
+  "kind": "crate",
+  "label": "Kalita Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "african",
+   "r&b/soul",
+   "soul",
+   "boogie",
+   "caribbean",
+   "disco",
+   "funk",
+   "reggae",
+   "world music"
   ],
   "url": null,
   "vote": -1
@@ -1498,6 +1546,21 @@
   ],
   "url": null,
   "vote": 1
+ },
+ "bc:1478164734": {
+  "artist": "Various Artists",
+  "at": "2026-12-30T22:47:33.707Z",
+  "kind": "crate",
+  "label": "Jazzman Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "jazz",
+   "modal jazz",
+   "spiritual jazz"
+  ],
+  "url": null,
+  "vote": -1
  },
  "bc:1479362302": {
   "artist": "House Of Quiet, Casey Garfield, Piper Wright",
@@ -2521,6 +2584,38 @@
    "house",
    "nu disco",
    "disco"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:1813462011": {
+  "artist": "Omasta",
+  "at": "2026-12-30T22:48:52.700Z",
+  "kind": "radio",
+  "label": "Omasta",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "jazz",
+   "intrumental hip-hop",
+   "jazz hop"
+  ],
+  "url": null,
+  "vote": 1
+ },
+ "bc:1818321747": {
+  "artist": "Beggar & Co",
+  "at": "2026-12-30T22:50:41.126Z",
+  "kind": "daily",
+  "label": "Clone Loft Supreme Series",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "disco",
+   "funk"
   ],
   "url": null,
   "vote": -1
@@ -4727,6 +4822,25 @@
   "url": null,
   "vote": 1
  },
+ "bc:2502409253": {
+  "artist": "Marla Kether",
+  "at": "2026-12-30T22:54:53.980Z",
+  "kind": "crate",
+  "label": "Strut",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "afro house",
+   "broken beat",
+   "deep house",
+   "electronic",
+   "hip hop",
+   "latin house",
+   "rap"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2514079867": {
   "artist": "Closed Eye Visualisation",
   "at": "2026-12-13T15:47:50.862Z",
@@ -5456,6 +5570,24 @@
    "bassline house",
    "handbag house",
    "speed garage"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2768716672": {
+  "artist": "musclecars",
+  "at": "2026-12-30T22:52:27.317Z",
+  "kind": "crate",
+  "label": "BBE",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "coloringlessons",
+   "dance",
+   "electronic",
+   "house",
+   "jazz",
+   "soul"
   ],
   "url": null,
   "vote": -1
@@ -6968,6 +7100,17 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:3307321886": {
+  "artist": "Various Artists",
+  "at": "2026-12-30T22:48:34.174Z",
+  "kind": "daily",
+  "label": "BBE",
+  "radio": [],
+  "section": "other",
+  "tags": [],
+  "url": null,
+  "vote": 1
  },
  "bc:3324643378": {
   "artist": "DFS",
@@ -9287,6 +9430,27 @@
   "url": null,
   "vote": -1
  },
+ "bc:4026687361": {
+  "artist": "Love Injection",
+  "at": "2026-12-30T22:54:45.857Z",
+  "kind": "crate",
+  "label": "BBE",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "electronic",
+   "house",
+   "new york",
+   "club",
+   "eclectic",
+   "house",
+   "new york",
+   "soulful house",
+   "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:4032765912": {
   "artist": "Primordial State",
   "at": "2026-12-16T08:59:12.367Z",
@@ -9475,6 +9639,25 @@
   "url": null,
   "vote": -1
  },
+ "bc:4108175456": {
+  "artist": "Omar S",
+  "at": "2026-12-30T22:55:30.066Z",
+  "kind": "daily",
+  "label": "Omar S",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "deep house",
+   "detroit house",
+   "detroit techno",
+   "electronic",
+   "house",
+   "house music",
+   "techno"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:4111919073": {
   "artist": "Billy Evans",
   "at": "2026-12-23T21:29:24.328Z",
@@ -9526,6 +9709,25 @@
    "house",
    "jazz",
    "soul"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:4125096978": {
+  "artist": "corto.alto",
+  "at": "2026-12-30T22:50:10.534Z",
+  "kind": "radio",
+  "label": "corto.alto",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "hip hop",
+   "jazz",
+   "neo-soul",
+   "scotland",
+   "groove"
   ],
   "url": null,
   "vote": -1
@@ -10349,6 +10551,28 @@
   "url": null,
   "vote": -1
  },
+ "bc:52876698": {
+  "artist": "Various Artists",
+  "at": "2026-12-30T22:50:03.697Z",
+  "kind": "because",
+  "label": "Soundway Records",
+  "radio": [],
+  "section": "funk",
+  "tags": [
+   "asian",
+   "indonesia",
+   "soundway records",
+   "south east asian",
+   "boogie",
+   "disco",
+   "funk",
+   "pop",
+   "synth",
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:531215098": {
   "artist": "The Brand New Heavies",
   "at": "2026-12-30T17:27:59.329Z",
@@ -11135,7 +11359,7 @@
  },
  "bc:764262090": {
   "artist": "DFS",
-  "at": "2026-12-17T13:38:17.099Z",
+  "at": "2026-12-30T22:32:32.312Z",
   "kind": "radio",
   "label": "DFS",
   "radio": [
@@ -11151,7 +11375,7 @@
    "rhythm and blues"
   ],
   "url": null,
-  "vote": 1
+  "vote": -1
  },
  "bc:765177481": {
   "artist": "CRYME",
@@ -11651,6 +11875,21 @@
    "fusion",
    "modal",
    "soul jazz"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:952356497": {
+  "artist": "Your Brother's Keeper & Gary Bartz",
+  "at": "2026-12-30T22:48:57.253Z",
+  "kind": "radio",
+  "label": "Your Brother's Keeper & Gary Bartz",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "jazz"
   ],
   "url": null,
   "vote": -1
