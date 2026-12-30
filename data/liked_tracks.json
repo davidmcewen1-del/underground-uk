@@ -526,6 +526,59 @@
    }
   ]
  },
+ "bc:1345306742": {
+  "ref": "bc:album:1345306742",
+  "tracks": [
+   {
+    "bpm": 129.99,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 194,
+    "title": "Look at my skin"
+   },
+   {
+    "bpm": 124.36,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 1,
+    "seconds": 217,
+    "title": "Rich Like Oprah Feat. Shanique Marie"
+   },
+   {
+    "bpm": 141.79,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 144,
+    "title": "X Man"
+   },
+   {
+    "bpm": 129.99,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 3,
+    "seconds": 194,
+    "title": "Look at my skin (clean)"
+   },
+   {
+    "bpm": 124.35,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 217,
+    "title": "Rich like Oprah (clean)"
+   },
+   {
+    "bpm": 104.88,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 5,
+    "seconds": 144,
+    "title": "X Man (clean)"
+   }
+  ]
+ },
  "bc:1362531148": {
   "ref": "bc:album:1362531148",
   "tracks": [
@@ -666,6 +719,160 @@
     "n": 0,
     "seconds": 198,
     "title": "El Mundo Se Acabó (feat. MACHIRAN)"
+   }
+  ]
+ },
+ "bc:1396328214": {
+  "ref": "bc:album:1396328214",
+  "tracks": [
+   {
+    "bpm": 119.12,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 252,
+    "title": "She Sings Something"
+   },
+   {
+    "bpm": 168.04,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 1,
+    "seconds": 148,
+    "title": "Tucker From Sucker"
+   },
+   {
+    "bpm": 94.0,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 2,
+    "seconds": 217,
+    "title": "Live At Patch Point Berlin"
+   },
+   {
+    "bpm": 124.89,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 3,
+    "seconds": 64,
+    "title": "Für Tayo"
+   },
+   {
+    "bpm": 94.0,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 4,
+    "seconds": 174,
+    "title": "Oh Mord Have Lercy"
+   },
+   {
+    "bpm": 94.22,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 5,
+    "seconds": 260,
+    "title": "Coming To You Grey Feat. Shanique Marie"
+   },
+   {
+    "bpm": 121.0,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 6,
+    "seconds": 305,
+    "title": "Pam Pam Pam Pam Pam = Five Pams"
+   },
+   {
+    "bpm": 125.0,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 7,
+    "seconds": 669,
+    "title": "The Sexton In The Winter"
+   },
+   {
+    "bpm": 112.11,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 8,
+    "seconds": 179,
+    "title": "Artificial Love Feat. The Shiny People"
+   },
+   {
+    "bpm": 123.77,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 9,
+    "seconds": 212,
+    "title": "A Dancing Crustacean At The Bus Station Feat. Tóke"
+   },
+   {
+    "bpm": 89.99,
+    "camelot": "11A",
+    "key": "F# minor",
+    "n": 10,
+    "seconds": 168,
+    "title": "Donai & Camar Helped With The Voices Tóke"
+   },
+   {
+    "bpm": 131.01,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 11,
+    "seconds": 160,
+    "title": "The Jamaican Pesto Manifesto"
+   },
+   {
+    "bpm": 132.0,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 12,
+    "seconds": 175,
+    "title": "Mighty God Of Daniel"
+   },
+   {
+    "bpm": 106.54,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 13,
+    "seconds": 168,
+    "title": "Cité Soleil Feat. Kat7"
+   },
+   {
+    "bpm": 89.31,
+    "camelot": "8B",
+    "key": "C major",
+    "n": 14,
+    "seconds": 680,
+    "title": "Disgorge Your Colonized Sample Packs"
+   }
+  ]
+ },
+ "bc:1398298101": {
+  "ref": "bc:album:1398298101",
+  "tracks": [
+   {
+    "bpm": 135.34,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 171,
+    "title": "Mistake"
+   },
+   {
+    "bpm": 70.19,
+    "camelot": "9B",
+    "key": "G major",
+    "n": 1,
+    "seconds": 261,
+    "title": "Third Eye"
+   },
+   {
+    "bpm": 132.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 2,
+    "seconds": 225,
+    "title": "Calcutta's Coldest"
    }
   ]
  },
@@ -970,6 +1177,91 @@
     "n": 0,
     "seconds": 234,
     "title": "Moody feat. Tarah Petersen"
+   }
+  ]
+ },
+ "bc:1585202696": {
+  "ref": "bc:album:1585202696",
+  "tracks": [
+   {
+    "bpm": 131.97,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 0,
+    "seconds": 242,
+    "title": "The Homeless Problem"
+   },
+   {
+    "bpm": 108.72,
+    "camelot": "2B",
+    "key": "F# major",
+    "n": 1,
+    "seconds": 245,
+    "title": "Illegal Gunshot"
+   },
+   {
+    "bpm": 111.78,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 2,
+    "seconds": 223,
+    "title": "Love Talk"
+   },
+   {
+    "bpm": 84.39,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 3,
+    "seconds": 248,
+    "title": "Hooligan 69"
+   },
+   {
+    "bpm": 175.91,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 4,
+    "seconds": 250,
+    "title": "Spliffhead (Remix)"
+   },
+   {
+    "bpm": 110.85,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 5,
+    "seconds": 240,
+    "title": "The Killing"
+   },
+   {
+    "bpm": 128.69,
+    "camelot": "12A",
+    "key": "Db minor",
+    "n": 6,
+    "seconds": 241,
+    "title": "Wipe the Needle"
+   },
+   {
+    "bpm": 135.51,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 7,
+    "seconds": 280,
+    "title": "Ragga Trip"
+   },
+   {
+    "bpm": 125.3,
+    "camelot": "1B",
+    "key": "B major",
+    "n": 8,
+    "seconds": 225,
+    "title": "18 Inch Speaker"
+   },
+   {
+    "bpm": 110.93,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 9,
+    "seconds": 192,
+    "title": "Juggling"
    }
   ]
  },
@@ -1479,6 +1771,27 @@
     "n": 9,
     "seconds": 224,
     "title": "Authentic Leadership - Ranking Ann"
+   }
+  ]
+ },
+ "bc:1969920643": {
+  "ref": "bc:album:1969920643",
+  "tracks": [
+   {
+    "bpm": 136.61,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 320,
+    "title": "Make It Better"
+   },
+   {
+    "bpm": 136.87,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 1,
+    "seconds": 300,
+    "title": "Restless Sleep"
    }
   ]
  },
@@ -4433,6 +4746,19 @@
    }
   ]
  },
+ "bc:3683874167": {
+  "ref": "bc:track:3683874167",
+  "tracks": [
+   {
+    "bpm": 119.0,
+    "camelot": "7A",
+    "key": "D minor",
+    "n": 0,
+    "seconds": 428,
+    "title": "Pum Pum Poetry"
+   }
+  ]
+ },
  "bc:369316738": {
   "ref": "bc:track:369316738",
   "tracks": [
@@ -4443,6 +4769,19 @@
     "n": 0,
     "seconds": 310,
     "title": "Motion"
+   }
+  ]
+ },
+ "bc:3693724904": {
+  "ref": "bc:track:3693724904",
+  "tracks": [
+   {
+    "bpm": 112.58,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 0,
+    "seconds": 470,
+    "title": "Donald Byrd - Love Has Come Around"
    }
   ]
  },
@@ -4690,6 +5029,43 @@
     "n": 4,
     "seconds": 394,
     "title": "Pleasure (Instrumental)"
+   }
+  ]
+ },
+ "bc:4087755469": {
+  "ref": "bc:album:4087755469",
+  "tracks": [
+   {
+    "bpm": 151.27,
+    "camelot": "9A",
+    "key": "E minor",
+    "n": 0,
+    "seconds": 269,
+    "title": "Amor Satyr - Kika Uma Vez"
+   },
+   {
+    "bpm": 152.02,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 1,
+    "seconds": 324,
+    "title": "Amor Satyr - Toca Aquela"
+   },
+   {
+    "bpm": 99.24,
+    "camelot": "6A",
+    "key": "G minor",
+    "n": 2,
+    "seconds": 269,
+    "title": "Amor Satyr - Atola"
+   },
+   {
+    "bpm": 150.96,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 3,
+    "seconds": 324,
+    "title": "Amor Satyr - Fode Denovo"
    }
   ]
  },
@@ -6161,6 +6537,91 @@
     "n": 13,
     "seconds": 89,
     "title": "After Hours - Outro"
+   }
+  ]
+ },
+ "bc:959247280": {
+  "ref": "bc:album:959247280",
+  "tracks": [
+   {
+    "bpm": 135.61,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 0,
+    "seconds": 318,
+    "title": "Vibsing Ting"
+   },
+   {
+    "bpm": 135.23,
+    "camelot": "4B",
+    "key": "Ab major",
+    "n": 1,
+    "seconds": 190,
+    "title": "Ghosts Feat P Money"
+   },
+   {
+    "bpm": 131.99,
+    "camelot": "3B",
+    "key": "Db major",
+    "n": 2,
+    "seconds": 266,
+    "title": "A Letter To EZ"
+   },
+   {
+    "bpm": 127.97,
+    "camelot": "4A",
+    "key": "F minor",
+    "n": 3,
+    "seconds": 192,
+    "title": "Touch"
+   },
+   {
+    "bpm": 130.01,
+    "camelot": "11B",
+    "key": "A major",
+    "n": 4,
+    "seconds": 254,
+    "title": "Baked Beans"
+   },
+   {
+    "bpm": 129.55,
+    "camelot": "12B",
+    "key": "E major",
+    "n": 5,
+    "seconds": 270,
+    "title": "Hold Me"
+   },
+   {
+    "bpm": 130.02,
+    "camelot": "1A",
+    "key": "Ab minor",
+    "n": 6,
+    "seconds": 127,
+    "title": "New Day feat Swindle & Skilliam"
+   },
+   {
+    "bpm": 133.92,
+    "camelot": "2A",
+    "key": "Eb minor",
+    "n": 7,
+    "seconds": 332,
+    "title": "Only One"
+   },
+   {
+    "bpm": 129.98,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 8,
+    "seconds": 271,
+    "title": "Three Eyes"
+   },
+   {
+    "bpm": 132.0,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 9,
+    "seconds": 256,
+    "title": "Three Eyes (DJ Q Remix) - Bandcamp Bonus"
    }
   ]
  },
