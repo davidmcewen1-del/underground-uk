@@ -768,6 +768,25 @@
   "url": null,
   "vote": 1
  },
+ "bc:1220604755": {
+  "artist": "Moodymann",
+  "at": "2026-12-30T23:27:04.458Z",
+  "kind": "because",
+  "label": "Moodymann",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "funk",
+   "house",
+   "jazz",
+   "moodymann",
+   "soul",
+   "techno"
+  ],
+  "url": null,
+  "vote": 1
+ },
  "bc:1222978274": {
   "artist": "The Voodoos",
   "at": "2026-12-13T16:00:22.512Z",
@@ -3122,6 +3141,26 @@
   "url": null,
   "vote": -1
  },
+ "bc:196603700": {
+  "artist": "Shaka Loves You",
+  "at": "2026-12-30T23:27:55.974Z",
+  "kind": "radio",
+  "label": "Shaka Loves You",
+  "radio": [
+   "Craig Charles"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "disco edit",
+   "disco house",
+   "disco rework",
+   "electronic",
+   "classic disco",
+   "disco"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:1967948089": {
   "artist": "Sam Goku",
   "at": "2026-12-15T11:11:57.111Z",
@@ -4597,6 +4636,19 @@
   "url": null,
   "vote": -1
  },
+ "bc:244770181": {
+  "artist": "Various Artists",
+  "at": "2026-12-30T23:28:32.172Z",
+  "kind": "crate",
+  "label": "Acid Jazz Records",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "united kingdom"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:245284618": {
   "artist": "AB",
   "at": "2026-12-13T13:26:21.635Z",
@@ -4837,6 +4889,21 @@
    "hip hop",
    "latin house",
    "rap"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2513754846": {
+  "artist": "The Fred Moss Band",
+  "at": "2026-12-30T23:28:47.334Z",
+  "kind": "crate",
+  "label": "Athens Of The North",
+  "radio": [],
+  "section": "reissues & label digs",
+  "tags": [
+   "disco",
+   "r&b",
+   "soul"
   ],
   "url": null,
   "vote": -1
@@ -5094,6 +5161,33 @@
   "url": null,
   "vote": -1
  },
+ "bc:2585964627": {
+  "artist": "The Isley Brothers",
+  "at": "2026-12-30T23:27:34.491Z",
+  "kind": "radio",
+  "label": "Dominic Dawson",
+  "radio": [
+   "Craig Charles"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "afro house",
+   "deep house",
+   "electronic",
+   "funk",
+   "socially conscious music",
+   "soul",
+   "soulful house",
+   "the isley brothers",
+   "dub flex",
+   "house",
+   "re-edits",
+   "re-versions",
+   "japan"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2593692256": {
   "artist": "RAMP",
   "at": "2026-12-13T15:58:19.918Z",
@@ -5332,6 +5426,19 @@
    "acoustic",
    "singer-songwriter"
   ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:2677281074": {
+  "artist": "Komos records",
+  "at": "2026-12-30T23:28:24.856Z",
+  "kind": "radio",
+  "label": "Komos records",
+  "radio": [
+   "Gilles Peterson"
+  ],
+  "section": "on the radio",
+  "tags": [],
   "url": null,
   "vote": -1
  },
@@ -5839,6 +5946,27 @@
   "url": null,
   "vote": -1
  },
+ "bc:283914826": {
+  "artist": "islander",
+  "at": "2026-12-30T23:27:52.274Z",
+  "kind": "self",
+  "label": null,
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "brighton",
+   "house",
+   "bass",
+   "bassline",
+   "garage",
+   "house",
+   "speed garage",
+   "ukg"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:2842873304": {
   "artist": "DJ Sprinter",
   "at": "2026-12-23T21:23:31.641Z",
@@ -6216,6 +6344,17 @@
   ],
   "url": null,
   "vote": -1
+ },
+ "bc:2967275334": {
+  "artist": "The Ragga Twins",
+  "at": "2026-12-30T23:28:42.535Z",
+  "kind": "daily",
+  "label": "Shut Up and Dance",
+  "radio": [],
+  "section": "other",
+  "tags": [],
+  "url": null,
+  "vote": 1
  },
  "bc:2982174459": {
   "artist": "Fila Brazillia",
@@ -7655,6 +7794,26 @@
   "url": null,
   "vote": 1
  },
+ "bc:3457231500": {
+  "artist": "Belony Edits",
+  "at": "2026-12-30T23:27:28.689Z",
+  "kind": "radio",
+  "label": "Belony Edits",
+  "radio": [
+   "Craig Charles"
+  ],
+  "section": "on the radio",
+  "tags": [
+   "dance",
+   "disco",
+   "electronic",
+   "house",
+   "nudisco",
+   "soul"
+  ],
+  "url": null,
+  "vote": -1
+ },
  "bc:3460728800": {
   "artist": "Jacques Chapelle",
   "at": "2026-12-13T14:00:00.967Z",
@@ -8441,6 +8600,29 @@
   "tags": [
    "electronic",
    "electro",
+   "techno"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:3722083463": {
+  "artist": "Polyswitch",
+  "at": "2026-12-30T23:27:10.961Z",
+  "kind": "because",
+  "label": "Polyswitch",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "dance",
+   "deep house",
+   "electronic",
+   "electronica",
+   "house",
+   "modern funk",
+   "electronica",
+   "house",
+   "modern soul",
+   "nu-jazz",
    "techno"
   ],
   "url": null,
@@ -11283,6 +11465,30 @@
    "south african",
    "ama",
    "live amapiano"
+  ],
+  "url": null,
+  "vote": -1
+ },
+ "bc:733446034": {
+  "artist": "Booka Shade",
+  "at": "2026-12-30T23:27:23.579Z",
+  "kind": "because",
+  "label": "Booka Shade",
+  "radio": [],
+  "section": "house & disco",
+  "tags": [
+   "electronic",
+   "house",
+   "melodichouse&techno",
+   "techno",
+   "deep house",
+   "electronic",
+   "house",
+   "melodic house",
+   "minimal",
+   "reissue",
+   "remixes",
+   "tech house"
   ],
   "url": null,
   "vote": -1

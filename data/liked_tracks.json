@@ -330,6 +330,67 @@
    }
   ]
  },
+ "bc:1220604755": {
+  "ref": "bc:album:1220604755",
+  "tracks": [
+   {
+    "bpm": 122.65,
+    "camelot": "7B",
+    "key": "F major",
+    "n": 0,
+    "seconds": 365,
+    "title": "I'll Provide"
+   },
+   {
+    "bpm": 128.09,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 1,
+    "seconds": 315,
+    "title": "I Think Of Saturday"
+   },
+   {
+    "bpm": 103.05,
+    "camelot": "6B",
+    "key": "Bb major",
+    "n": 2,
+    "seconds": 355,
+    "title": "Got Me Coming Back Rite Now"
+   },
+   {
+    "bpm": 127.03,
+    "camelot": "8A",
+    "key": "A minor",
+    "n": 3,
+    "seconds": 439,
+    "title": "If I Gave U My Love"
+   },
+   {
+    "bpm": 116.09,
+    "camelot": "5A",
+    "key": "C minor",
+    "n": 4,
+    "seconds": 515,
+    "title": "Downtown"
+   },
+   {
+    "bpm": 99.0,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 5,
+    "seconds": 386,
+    "title": "Deeper Shadow"
+   },
+   {
+    "bpm": 121.05,
+    "camelot": "3A",
+    "key": "Bb minor",
+    "n": 6,
+    "seconds": 288,
+    "title": "I Got Werk (live)"
+   }
+  ]
+ },
  "bc:1276247787": {
   "ref": "bc:album:1276247787",
   "tracks": [
@@ -3482,6 +3543,19 @@
     "n": 11,
     "seconds": 146,
     "title": "abdua"
+   }
+  ]
+ },
+ "bc:2967275334": {
+  "ref": "bc:track:2967275334",
+  "tracks": [
+   {
+    "bpm": 129.74,
+    "camelot": "10A",
+    "key": "B minor",
+    "n": 0,
+    "seconds": 260,
+    "title": "Spliff Head"
    }
   ]
  },

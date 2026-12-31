@@ -625,6 +625,12 @@
   "checked": "2026-11-07",
   "tracks": []
  },
+ "bc:1220604755": {
+  "album": null,
+  "checked": "2026-12-31",
+  "tracks": [],
+  "v": 2
+ },
  "bc:1227325799": {
   "album": "https://open.spotify.com/album/2KfoSkR2VMFgjXWLHaLSCj",
   "checked": "2026-10-17",
@@ -1481,7 +1487,7 @@
  },
  "bc:1487916231": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -1545,13 +1551,13 @@
  },
  "bc:1533533108": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
  "bc:1534433975": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -1846,7 +1852,7 @@
  },
  "bc:162369385": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -2898,7 +2904,7 @@
  },
  "bc:203386439": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -3066,7 +3072,7 @@
  },
  "bc:2109722423": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -3257,7 +3263,7 @@
  },
  "bc:2195011202": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -3322,9 +3328,11 @@
   ]
  },
  "bc:2236585292": {
-  "album": null,
-  "checked": "2026-12-16",
-  "tracks": [],
+  "album": "https://open.spotify.com/album/2kFkoRoZBrcYMn0YypPxNY",
+  "checked": "2026-12-31",
+  "tracks": [
+   "spotify:track:64JBqyffVEwgEKoyPGjTCv"
+  ],
   "v": 2
  },
  "bc:2239071179": {
@@ -3578,7 +3586,7 @@
  },
  "bc:2351703539": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -3796,7 +3804,7 @@
  },
  "bc:2425966174": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -3929,7 +3937,7 @@
  },
  "bc:2493572942": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -4339,7 +4347,7 @@
  },
  "bc:2666662307": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -4490,7 +4498,7 @@
  },
  "bc:2743389610": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -4846,7 +4854,7 @@
  },
  "bc:2871919501": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -5079,6 +5087,14 @@
   "album": null,
   "checked": "2026-12-15",
   "tracks": []
+ },
+ "bc:2967275334": {
+  "album": "https://open.spotify.com/track/6MYYOr2szAXMEuRhW7sglC",
+  "checked": "2026-12-31",
+  "tracks": [
+   "spotify:track:6MYYOr2szAXMEuRhW7sglC"
+  ],
+  "v": 2
  },
  "bc:2969059176": {
   "album": null,
@@ -5427,7 +5443,7 @@
  },
  "bc:3135049798": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -5557,7 +5573,7 @@
  },
  "bc:3199065818": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -5654,7 +5670,7 @@
  },
  "bc:3231160420": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -6044,7 +6060,7 @@
  },
  "bc:3367091013": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -6156,7 +6172,7 @@
  },
  "bc:3398513380": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -6240,13 +6256,13 @@
  },
  "bc:342473729": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
  "bc:3426487549": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -6262,7 +6278,7 @@
  },
  "bc:3436982317": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -6807,7 +6823,7 @@
  },
  "bc:3663868170": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -7262,7 +7278,7 @@
  },
  "bc:3861067037": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -7671,7 +7687,7 @@
  },
  "bc:4057397870": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -8412,7 +8428,7 @@
  },
  "bc:541506524": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -8746,7 +8762,7 @@
  },
  "bc:642707213": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -9137,7 +9153,7 @@
  },
  "bc:794463062": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -9193,9 +9209,14 @@
   ]
  },
  "bc:810413714": {
-  "album": null,
-  "checked": "2026-12-16",
-  "tracks": [],
+  "album": "https://open.spotify.com/album/0ifG7JDPeddgaqeIKibug9",
+  "checked": "2026-12-31",
+  "tracks": [
+   "spotify:track:724YbBDm5TDxysKb6qELbC",
+   "spotify:track:6rjzmOBkAEN86P6f9Crn3k",
+   "spotify:track:5nP6daS5gpTRqAaOyaBgnW",
+   "spotify:track:1fWHpOPg84L3bT4K0LZUuY"
+  ],
   "v": 2
  },
  "bc:815841501": {
@@ -9421,7 +9442,7 @@
  },
  "bc:864868674": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -23310,7 +23331,7 @@
  },
  "dg:39008837": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -29291,7 +29312,7 @@
  },
  "dg:39146529": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -30000,7 +30021,7 @@
  },
  "dg:39159342": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -31359,7 +31380,7 @@
  },
  "dg:39183234": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -32377,7 +32398,7 @@
  },
  "dg:39203277": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -33098,7 +33119,7 @@
  },
  "dg:39220905": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
@@ -36179,7 +36200,7 @@
  },
  "dg:39287225": {
   "album": null,
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "tracks": [],
   "v": 2
  },
