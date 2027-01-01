@@ -12,6 +12,7 @@
   "https://mulhollanddd.bandcamp.com": "2026-12-29",
   "https://newregencyorchestra.bandcamp.com": "2026-12-29",
   "https://nubiyantwist.bandcamp.com": "2026-12-29",
+  "https://pablodutta.bandcamp.com": "2027-01-01",
   "https://spiritualjazz.bandcamp.com": "2026-12-29",
   "https://tenderlonious.bandcamp.com": "2026-12-16",
   "https://toccamusic.bandcamp.com": "2026-12-29",
@@ -157,6 +158,15 @@
    "https://nubiyantwist.bandcamp.com/album/nubiyan-twist-wf103",
    "https://nubiyantwist.bandcamp.com/track/nubiyan-twist-work-house-wf102",
    "https://nubiyantwist.bandcamp.com/track/nubiyan-twist-figure-numatic-wf101"
+  ],
+  "https://pablodutta.bandcamp.com": [
+   "https://pablodutta.bandcamp.com/album/third-eye-ep",
+   "https://pablodutta.bandcamp.com/album/bengal-electronic",
+   "https://pablodutta.bandcamp.com/track/big-dek-energy",
+   "https://pablodutta.bandcamp.com/track/pyaar-zindagi",
+   "https://pablodutta.bandcamp.com/album/dek-bass-2026",
+   "https://pablodutta.bandcamp.com/album/bangla-box",
+   "https://pablodutta.bandcamp.com/album/edits-from-the-east-25"
   ],
   "https://spiritualjazz.bandcamp.com": [
    "https://spiritualjazz.bandcamp.com/album/spiritual-jazz-19-west-coast-usa-part-1",
@@ -375,6 +385,7 @@
   "/album-of-the-day/bacao-rhythm-and-steel-band-expansions-review": "2026-12-19",
   "/album-of-the-day/bob-marley-and-the-wailers-soul-rebels-review": "2026-12-25",
   "/album-of-the-day/britti-hello-im-britti-review": "2026-12-22",
+  "/album-of-the-day/bunny-scott-to-love-somebody-review": "2027-01-01",
   "/album-of-the-day/butcher-brown-king-butch-review": "2026-12-19",
   "/album-of-the-day/cosmic-analog-ensemble-les-grandes-vacances-review": "2026-12-22",
   "/album-of-the-day/damon-locks-d-composed-dawning-review": "2026-12-16",
@@ -396,6 +407,7 @@
   "/album-of-the-day/marcos-resende-index-marcos-resende-index-review": "2026-12-19",
   "/album-of-the-day/megiapa-intentions-review": "2026-12-16",
   "/album-of-the-day/natalie-bergman-my-home-is-not-in-this-world-review": "2026-12-22",
+  "/album-of-the-day/pachyman-return-review": "2027-01-01",
   "/album-of-the-day/parlor-greens-emeralds-review": "2026-12-16",
   "/album-of-the-day/potential-badboy-elusive-review": "2026-12-16",
   "/album-of-the-day/sabrina-bellaouel-al-hadr": "2026-12-25",
@@ -410,6 +422,7 @@
   "/album-of-the-day/various-artists-fight-the-fire-digital-reggae-conscious-roots-and-dub-in-nigeria-review": "2026-12-16",
   "/album-of-the-day/yaya-bey-do-it-afraid-review": "2026-12-22",
   "/best-jazz/the-best-jazz-on-bandcamp-november-2026": "2026-12-16",
+  "/best-jazz/the-best-jazz-on-bandcamp-october-2026": "2027-01-01",
   "/features/adam-and-jordan-chini-interview": "2026-12-19",
   "/features/annie-and-the-caldwells-cant-lose-my-soul-interview": "2026-12-22",
   "/features/bailefunk-kakeko-feature": "2026-12-18",
@@ -421,6 +434,7 @@
   "/features/liam-bailey-zero-grace-interview": "2026-12-29",
   "/features/shut-up-dance-dj-pj-smiley-feature": "2026-12-25",
   "/features/the-jack-moves-cruiserweight-interview": "2026-12-25",
+  "/features/the-pearls-on-and-on-interview": "2027-01-01",
   "/features/the-staples-jr-singers-when-do-we-get-paid-interview": "2026-12-19",
   "/features/the-womack-sisters-feature": "2026-12-16",
   "/features/tokyo-riddim-japanese-reggae-feature": "2026-12-29",
@@ -428,6 +442,7 @@
   "/hidden-gems/inokasira-rangers-rangers-patrol-1977-1982-uk-review": "2026-12-29",
   "/hidden-gems/maryn-e-cootes-maskeraad-review": "2026-12-19",
   "/hidden-gems/select-level-self-titled-review": "2026-12-19",
+  "/label-profile/a-guide-to-the-jamaican-label-equiknoxx-who-are-reinventing-the-sound-of-dancehall": "2027-01-01",
   "/label-profile/drink-sum-wtr-label-profile": "2026-12-19",
   "/label-profile/easy-star-records-album-guide": "2026-12-22",
   "/label-profile/kribo-records-label-profile": "2026-12-22",
@@ -438,18 +453,21 @@
   "/lists/brazilian-funk-list": "2026-12-18",
   "/lists/brit-funk-list": "2026-12-19",
   "/lists/classic-ska-list": "2026-12-29",
+  "/lists/dennis-bovell-list": "2027-01-01",
   "/lists/folk-meets-dub-and-reggae-album-list": "2026-12-22",
   "/lists/how-the-roots-radics-revolutionized-jamaican-reggae": "2026-12-22",
   "/lists/leroy-burgess-disco-story": "2026-12-19",
+  "/lists/lovers-rock-list": "2027-01-01",
   "/lists/lowrider-soul-guide": "2026-12-22",
   "/lists/mad-professor-ariwa-sounds-album-guide": "2026-12-16",
   "/lists/nothern-soul-list": "2026-12-22",
   "/lists/paul-hillery-folk-funk-feature": "2026-12-18",
   "/lists/sly-and-robbie-discography-list": "2026-12-29",
+  "/lists/u-roy-discography-list": "2027-01-01",
   "/lists/westbound-records-guide": "2026-12-19",
   "/lists/women-of-boogie-funk-list": "2026-12-19"
  },
- "discogs_max_id": 39536480,
+ "discogs_max_id": 39580106,
  "dug": {
   "bc:acidjazz": [
    "https://acidjazz.bandcamp.com/album/acid-jazz-2026-pt-1",
@@ -744,7 +762,7 @@
   ]
  },
  "found_failed": {},
- "last_run": "2026-12-25T09:22:05.993709+00:00",
+ "last_run": "2027-01-01T08:29:55.683614+00:00",
  "liked_playlist": "https://open.spotify.com/playlist/3IcuFgpEcjYaJM2vBHRzsK",
  "recs_checked": {
   "bc:1009597854": "2026-12-16",
@@ -754,10 +772,40 @@
   "bc:1124108665": "2026-12-16",
   "bc:1179035674": "2026-12-18",
   "bc:1214607233": "2026-12-16",
+  "bc:1220604755": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://saultglobal.bandcamp.com/album/untitled-black-is",
+    "https://floatingpoints.bandcamp.com/album/promises",
+    "https://3chairsdetroit.bandcamp.com/album/3-chairs-collection-1997-2013",
+    "https://saultglobal.bandcamp.com/album/untitled-rise",
+    "https://loshermanosdetroit.bandcamp.com/album/family-2",
+    "https://loshermanosdetroit.bandcamp.com/album/wild-fusion-2",
+    "https://loshermanosdetroit.bandcamp.com/album/on-another-level"
+   ]
+  },
   "bc:1276247787": "2026-12-16",
   "bc:1293843879": "2026-12-16",
   "bc:1295347200": "2026-12-16",
   "bc:1326345073": "2026-12-16",
+  "bc:1345306742": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://equiknoxx.bandcamp.com/album/basic-tools-mixtape",
+    "https://gavsborg.bandcamp.com/album/1-hour-service",
+    "https://timecow.bandcamp.com/album/elephant-man",
+    "https://unkleg.bandcamp.com/album/an-honest-meal",
+    "https://gavsborg.bandcamp.com/album/jamaican-drum-machine",
+    "https://gavsborg.bandcamp.com/album/quality-time-sound-system",
+    "https://gavsborg.bandcamp.com/album/kevin-from-ivory-coast"
+   ]
+  },
   "bc:1362531148": {
    "at": "2026-12-25",
    "for": [
@@ -775,6 +823,36 @@
   },
   "bc:1364332774": "2026-12-16",
   "bc:1396022528": "2026-12-16",
+  "bc:1396328214": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://equiknoxx.bandcamp.com/album/basic-tools-mixtape",
+    "https://timecow.bandcamp.com/album/elephant-man",
+    "https://space-afrika.bandcamp.com/album/hybtwibt",
+    "https://unkleg.bandcamp.com/album/an-honest-meal",
+    "https://nickdeane.bandcamp.com/album/ile-ife",
+    "https://harriscole.bandcamp.com/album/always-less-ep",
+    "https://jonnyfaith.com/album/night-lights"
+   ]
+  },
+  "bc:1398298101": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://softclip.bandcamp.com/album/heat-death",
+    "https://wddsmusic.bandcamp.com/album/park-interior",
+    "https://pugilist.bandcamp.com/album/static-bp019",
+    "https://staininz.bandcamp.com/album/demon-child",
+    "https://whitepeach.bandcamp.com/album/wprlp002-basic-shapes",
+    "https://mxchrd.bandcamp.com/album/24-25-edits",
+    "https://doctorjeep.bandcamp.com/album/dia-de-los-muertos"
+   ]
+  },
   "bc:1411787499": "2026-12-18",
   "bc:1467632535": "2026-12-16",
   "bc:147170243": "2026-12-16",
@@ -783,6 +861,21 @@
   "bc:1531657512": "2026-12-16",
   "bc:1533533108": "2026-12-16",
   "bc:1534433975": "2026-12-16",
+  "bc:1585202696": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://shutupanddance.bandcamp.com/album/dance-before-the-police-come",
+    "https://shutupanddance.bandcamp.com/album/how-the-east-was-won-1989-2009",
+    "https://foulplaydnb.bandcamp.com/album/origins",
+    "https://saultglobal.bandcamp.com/album/untitled-black-is",
+    "https://discosextendes.bandcamp.com/album/subliminar",
+    "https://lacremecollective.bandcamp.com/album/flac-vol-2",
+    "https://fukstep.bandcamp.com/album/system-crash-tools"
+   ]
+  },
   "bc:162369385": "2026-12-16",
   "bc:1627691448": "2026-12-16",
   "bc:1640463230": "2026-12-18",
@@ -821,6 +914,21 @@
     "https://blutausnord.bandcamp.com/album/stases"
    ]
   },
+  "bc:1813462011": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://bloto.bandcamp.com/album/atmosfera",
+    "https://bloto.bandcamp.com/album/grzybnia",
+    "https://eabs.bandcamp.com/album/in-search-of-a-better-tomorrow",
+    "https://eabs.bandcamp.com/album/reflections-of-purple-sun",
+    "https://uniri.bandcamp.com/album/infinite-reflections",
+    "https://telemakus.bandcamp.com/album/eight-ring-revival-2",
+    "https://mincka.bandcamp.com/album/mincka"
+   ]
+  },
   "bc:1827391191": "2026-12-16",
   "bc:1832650262": "2026-12-16",
   "bc:1870249745": "2026-12-16",
@@ -840,6 +948,21 @@
     "https://kinkai.bandcamp.com/album/bubblewrapped",
     "https://armandhammer.bandcamp.com/album/snakes-ladders",
     "https://liesrecords.bandcamp.com/album/in-my-apartment"
+   ]
+  },
+  "bc:1969920643": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://wajang.bandcamp.com/album/speed-dembow-vol-ii",
+    "https://overmono.bandcamp.com/album/bmw-track-so-u-kno",
+    "https://djsprinter.bandcamp.com/album/rumble-daisy-icie",
+    "https://music.pearsonsound.com/album/alien-mode-ep",
+    "https://neillandstrumm.bandcamp.com/album/don-cardaman-ep",
+    "https://kusharora.bandcamp.com/album/rattle",
+    "https://commodomusic.bandcamp.com/album/scabz-guah"
    ]
   },
   "bc:1970268976": "2026-12-16",
@@ -925,7 +1048,37 @@
     "https://bookashade.bandcamp.com/album/movements-20th-anniversary-super-deluxe-edition"
    ]
   },
+  "bc:2925742809": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://swingerslabel.bandcamp.com/album/swingin-wax-0001",
+    "https://captainwallop.bandcamp.com/album/sex-files-ep",
+    "https://captainwallop.bandcamp.com/album/preface-ep",
+    "https://swingerslabel.bandcamp.com/album/swingin-wax-0002",
+    "https://bigmizglasgow.bandcamp.com/album/wanna-get-down-ht26",
+    "https://stonestaro.bandcamp.com/album/physics",
+    "https://dantepd.bandcamp.com/album/new-places"
+   ]
+  },
   "bc:294154274": "2026-12-16",
+  "bc:2967275334": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://saultglobal.bandcamp.com/album/untitled-black-is",
+    "https://theraggatwins.bandcamp.com/album/reggae-owes-me-money",
+    "https://moodymann.bandcamp.com/album/taken-away",
+    "https://intlanthem.bandcamp.com/album/universal-beings",
+    "https://seekersinternational.bandcamp.com/album/seekersinternational-presents-ragga-preservation-society-worldwide-sound",
+    "https://seekersinternational.bandcamp.com/album/skrsintl-presents-the-ragga-preservation-society-ep",
+    "https://gumstudio.bandcamp.com/album/riddim-seeker"
+   ]
+  },
   "bc:2982174459": "2026-12-16",
   "bc:299260708": {
    "at": "2026-12-25",
@@ -957,6 +1110,21 @@
   "bc:3264571582": "2026-12-16",
   "bc:3290309828": "2026-12-16",
   "bc:3292029044": "2026-12-16",
+  "bc:3307321886": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://psychemagik.bandcamp.com/album/psychemagik-archive-2009-2017",
+    "https://saultglobal.bandcamp.com/album/untitled-black-is",
+    "https://ostinatorecords.bandcamp.com/album/sweet-as-broken-dates-lost-somali-tapes-from-the-horn-of-africa",
+    "https://saultglobal.bandcamp.com/album/untitled-rise",
+    "https://kinkai.bandcamp.com/album/bubblewrapped",
+    "https://armandhammer.bandcamp.com/album/snakes-ladders",
+    "https://liesrecords.bandcamp.com/album/in-my-apartment"
+   ]
+  },
   "bc:3317660410": "2026-12-16",
   "bc:3363821385": {
    "at": "2026-12-25",
@@ -975,6 +1143,20 @@
   },
   "bc:3367091013": "2026-12-16",
   "bc:3367325522": "2026-12-16",
+  "bc:3369848311": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://psychemagik.bandcamp.com/album/psychemagik-archive-2009-2017",
+    "https://lenleise.bandcamp.com/album/len-leise-edits-ll001",
+    "https://nubiyantwist.bandcamp.com/album/jungle-run",
+    "https://sunburstmusic.bandcamp.com/album/ave-africa-the-complete-recordings-1973-1976",
+    "https://pdqb.bandcamp.com/album/contact-imminent",
+    "https://dawnagain.bandcamp.com/album/all-day-i-dream-about-schooners"
+   ]
+  },
   "bc:3398513380": "2026-12-16",
   "bc:3400945629": "2026-12-16",
   "bc:3411856066": "2026-12-16",
@@ -982,12 +1164,57 @@
   "bc:3426487549": "2026-12-16",
   "bc:3436982317": "2026-12-16",
   "bc:3452547472": "2026-12-16",
+  "bc:3482141282": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://atmosfearuk.bandcamp.com/album/dancing-in-outer-space-outer-space",
+    "https://lenleise.bandcamp.com/album/len-leise-edits-ll001",
+    "https://saultglobal.bandcamp.com/album/untitled-black-is",
+    "https://str4ta.bandcamp.com/album/aspects-2",
+    "https://favoriterecordings.bandcamp.com/album/fusion-global-sounds-1970-1983",
+    "https://favoriterecordings.bandcamp.com/album/esperanto",
+    "https://jd73.bandcamp.com/album/pyramid"
+   ]
+  },
   "bc:3510651303": "2026-12-16",
   "bc:3620665732": "2026-12-18",
   "bc:3626157211": "2026-12-22",
   "bc:3663868170": "2026-12-16",
   "bc:3682643160": "2026-12-22",
+  "bc:3683874167": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://timecow.bandcamp.com/album/elephant-man",
+    "https://unkleg.bandcamp.com/album/an-honest-meal",
+    "https://equiknoxx.bandcamp.com/album/basic-tools-mixtape",
+    "https://gavsborg.bandcamp.com/album/domestic-audio-workstation",
+    "https://kusharora.bandcamp.com/album/alley-ghost",
+    "https://mcfoxmcr.bandcamp.com/album/juice-flow-remixes",
+    "https://timecow.bandcamp.com/album/travels"
+   ]
+  },
   "bc:369316738": "2026-12-16",
+  "bc:3693724904": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://favoriterecordings.bandcamp.com/album/aor-global-sounds-vol-5-1977-1984-selected-by-charles-maurice",
+    "https://tramprecords.bandcamp.com/album/virtue-recording-studios-2",
+    "https://favoriterecordings.bandcamp.com/album/voodoo-ray-interplanetary-bounce",
+    "https://favoriterecordings.bandcamp.com/album/givin-it-up-pour-moi-a-va",
+    "https://favoriterecordings.bandcamp.com/album/funky-baby-love-karukera-cest-comme-a",
+    "https://tramprecords.bandcamp.com/album/can-you-feel-it-vol-2-modern-soul-disco-boogie-1976-84",
+    "https://willsessions.bandcamp.com/album/the-one"
+   ]
+  },
   "bc:3712864105": "2026-12-16",
   "bc:3815553108": "2026-12-18",
   "bc:3823400160": "2026-12-16",
@@ -1027,7 +1254,37 @@
   },
   "bc:4057397870": "2026-12-16",
   "bc:4087367141": "2026-12-19",
+  "bc:4087755469": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://lsdxoxo.bandcamp.com/album/body-mods",
+    "https://holdinghandsrecords.bandcamp.com/album/baile-bias-ukraine-humanitarian-appeal-fundraiser",
+    "https://jerryhorny.bandcamp.com/album/amor-satyr-vuk-vuk-ep",
+    "https://paceplayazsociety.bandcamp.com/album/ghettolympics-vol-1",
+    "https://jenseninterceptor.bandcamp.com/album/interception",
+    "https://getsomecourage.bandcamp.com/album/music-for-waltzers",
+    "https://courtesy707.bandcamp.com/album/courtesy-intimate-yell-against-interpretation"
+   ]
+  },
   "bc:410327192": "2026-12-16",
+  "bc:4108175456": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://moodymann.bandcamp.com/album/sinner",
+    "https://moodymann.bandcamp.com/album/demos-cassettes-adats-floppies-pt-1",
+    "https://moodymann.bandcamp.com/album/taken-away",
+    "https://floatingpoints.bandcamp.com/album/promises",
+    "https://motech.bandcamp.com/album/so-sheik-ft-los-hermanos-salar-ansari-alexis-tyrel-remixes",
+    "https://nu-era.bandcamp.com/album/evolve",
+    "https://cygormanwukush.bandcamp.com/album/prophit"
+   ]
+  },
   "bc:4136661383": {
    "at": "2026-12-25",
    "for": [
@@ -1041,6 +1298,21 @@
     "https://nightowlsreggaesoul.bandcamp.com/album/theres-a-break-in-the-road-inner-city-blues-make-me-wanna-holler",
     "https://rhythmsteady.bandcamp.com/album/shallow-fantasies",
     "https://dubwiser1love.bandcamp.com/album/a-part-of-everything"
+   ]
+  },
+  "bc:4141580110": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://swingerslabel.bandcamp.com/album/swingin-wax-0001",
+    "https://swingerslabel.bandcamp.com/album/swingin-wax-0002",
+    "https://badumtish.bandcamp.com/album/cuz-i-like-it-ep",
+    "https://silvabumpa.bandcamp.com/album/check-dis-out",
+    "https://stonestaro.bandcamp.com/album/physics",
+    "https://ellmurphy.bandcamp.com/album/believe",
+    "https://ellmurphy.bandcamp.com/album/time-is-now-white-vol-4"
    ]
   },
   "bc:4219592761": "2026-12-16",
@@ -1078,32 +1350,49 @@
   "bc:794463062": "2026-12-16",
   "bc:810413714": "2026-12-16",
   "bc:818230182": "2026-12-16",
+  "bc:823260628": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://saultglobal.bandcamp.com/album/untitled-black-is",
+    "https://psychemagik.bandcamp.com/album/psychemagik-archive-2009-2017",
+    "https://mrbongo.bandcamp.com/album/motivation-extract",
+    "https://moodymann.bandcamp.com/album/taken-away",
+    "https://nu-era.bandcamp.com/album/nouveau-synthetic-compositions",
+    "https://flamingopier.bandcamp.com/album/woven-together",
+    "https://still-music.bandcamp.com/album/the-love-magician-archives-disco-new-york-city-1978-79-vol-2"
+   ]
+  },
   "bc:862566770": "2026-12-18",
   "bc:864868674": "2026-12-16",
   "bc:874349464": "2026-12-18",
   "bc:927614342": "2026-12-18",
+  "bc:959247280": {
+   "at": "2027-01-01",
+   "for": [
+    ""
+   ],
+   "urls": [
+    "https://flavadubs.bandcamp.com/album/more-love-2-2",
+    "https://flavadubs.bandcamp.com/album/more-love",
+    "https://lsdxoxo.bandcamp.com/album/body-mods",
+    "https://royaltroyalt.bandcamp.com/album/flat-shoe-riddim",
+    "https://djqmusic.bandcamp.com/album/all-that-i-could",
+    "https://humanmovement.bandcamp.com/album/50-50"
+   ]
+  },
   "bc:995388221": "2026-12-16"
  },
  "spotify_blocked_until": "2026-10-16T11:15+00:00",
  "spotify_searches": [
   {
-   "at": "2026-12-30T17:18+00:00",
-   "n": 9
-  },
-  {
-   "at": "2026-12-30T18:18+00:00",
-   "n": 6
-  },
-  {
-   "at": "2026-12-30T23:18+00:00",
-   "n": 3
-  },
-  {
-   "at": "2026-12-31T08:18+00:00",
-   "n": 39
+   "at": "2027-01-01T08:29+00:00",
+   "n": 22
   }
  ],
- "week": "2026-W52",
- "week_discogs_min_id": 39469170,
- "week_since": "2026-12-16"
+ "week": "2026-W53",
+ "week_discogs_min_id": 39536480,
+ "week_since": "2026-12-23"
 }
